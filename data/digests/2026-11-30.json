@@ -1,0 +1,323 @@
+{
+ "date": "2026-11-30",
+ "weekday": "pirmadienis",
+ "title": "Ispanijoje laimi dešinieji, lustai kyla; bitkoinas – žemiau 60 tūkst. $",
+ "lead": "Po geriausios nuo 2025 m. balandžio savaitės JAV akcijos pirmadienį toliau kyla, Europą palaiko lustų bendrovės ir dešiniųjų pergalė Ispanijos rinkimuose. Bitkoinas baigia blogiausią mėnesį nuo 2022 m.; Baltijos indeksų pokyčiai įsigalioja antradienį.",
+ "generated_at": "2026-11-30T17:20:00+02:00",
+ "prices_available": false,
+ "sections": [
+  {
+   "id": "rinka",
+   "title": "Rinkos nuotaika",
+   "items": [
+    {
+     "headline": "JAV: geriausia savaitė nuo 2025 m. balandžio, pirmadienį – dar +0,5–0,9 %",
+     "tags": [
+      "SPY",
+      "QQQ"
+     ],
+     "text": "Penktadienį (sutrumpinta sesija) S&P 500 pakilo 1,6 % iki 7 297,49, Nasdaq Composite – 2,3 % iki 24 129,50, Dow – 1,2 % iki 50 774,94; kilo visi 11 S&P sektorių, puslaidininkių indeksas – apie 4,7 %. Per savaitę Nasdaq pakilo 6,7 %, S&P 500 – 5,6 %, Dow – 5,5 %. Pirmadienį apie 10 val. Niujorko laiku S&P 500 buvo ≈ +0,5 %, Nasdaq ≈ +0,8–0,9 %, Dow ≈ +0,3 %. 10 metų JAV obligacijų pajamingumas – apie 4,93–4,96 %. OPEC+ sekmadienį paliko 2027 m. I ketv. gavybos kvotas nepakeistas; Brent nafta pirmadienį brango apie 1,2 %, WTI – apie 1,3 % (≈ 84 $).",
+     "why": "Rinka beveik neabejoja, kad FED gruodžio 9 d. pakels palūkanas 0,25 p. p. (CME FedWatch – apie 97 %). Šią savaitę svarbūs ISM ir darbo rinkos duomenys (penktadienį), o Newsquawk pažymi, kad dalis prekiautojų kilimą vadina laikinu atšokimu.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Zacks: rinkos naujienos lapkričio 30 d.",
+       "url": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30-2026",
+       "type": "media",
+       "published": "2026-11-30T00:00:00+00:00"
+      },
+      {
+       "name": "Capp Notes: penktadienio uždarymas",
+       "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
+       "type": "media",
+       "published": "2026-11-27T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: rinka tiesiogiai, lapkričio 30 d.",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+       "type": "media",
+       "published": "2026-11-30T00:00:00+00:00"
+      },
+      {
+       "name": "Newsquawk: JAV atidarymo apžvalga",
+       "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---30th-november-2026",
+       "type": "media",
+       "published": "2026-11-30T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Ispanijos rinkimai: PP ir Vox – 186 iš 350 vietų, bankai kyla",
+     "tags": [
+      "IBEX",
+      "STOXX600"
+     ],
+     "text": "Sekmadienio pirmalaikiuose rinkimuose Alberto Núñezo Feijóo Liaudies partija (PP) ir kraštutinių dešiniųjų Vox kartu gavo 186 iš 350 vietų (daugumai reikia 176); oficialios koalicijos sutarties dar nėra, premjeras Pedro Sánchezas pripažino pralaimėjimą. IBEX 35 ryte buvo pakilęs iki ~1 %, vėliau prieaugis sumažėjo iki ≈ +0,2 %; CaixaBank, Santander ir BBVA buvo pakilę daugiau nei 1 %. STOXX 600 pirmadienį svyravo ≈ +0,2–0,6 % (645–648 punktai); ASML, Infineon, Aixtron ir Soitec kilo ≈ 2,5–4,5 %. S&P penktadienį pakeitė Prancūzijos reitingo (A+) perspektyvą į neigiamą.",
+     "why": "Reuters duomenimis, investuotojai tikisi, kad dešiniųjų vyriausybė panaikins arba sumažins bankams taikomą neeilinį (windfall) mokestį. Tačiau koalicijos derybos dar neprasidėjo, tad galutinė politika neaiški.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Newsquawk: Europos akcijų atidarymo apžvalga",
+       "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---30th-november-2026",
+       "type": "media",
+       "published": "2026-11-30T00:00:00+00:00"
+      },
+      {
+       "name": "Reuters (per MarketScreener): Europos akcijos kyla",
+       "url": "https://www.marketscreener.com/news/european-stocks-rise-as-tech-rebound-spain-lift-mood-ce7851dedd8ff027",
+       "type": "media",
+       "published": "2026-11-30T00:00:00+00:00"
+      },
+      {
+       "name": "Dow Jones (per MarketScreener): Europos vidurdienio apžvalga",
+       "url": "https://www.marketscreener.com/news/european-midday-briefing-shares-rise-as-investors-regain-confidence-risk-appetite-ce7851dedd8ff62d",
+       "type": "media",
+       "published": "2026-11-30T00:00:00+00:00"
+      },
+      {
+       "name": "PiQ: STOXX 600 kyla po Ispanijos rinkimų",
+       "url": "https://piqmarkets.com/story/stoxx-600-rises-0-6-as-tech-gains-and-spain-election-lift-europe",
+       "type": "media",
+       "published": "2026-11-30T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Bitkoinas – žemiau 60 tūkst. $: lapkritis blogiausias nuo 2022 m. birželio",
+     "tags": [
+      "BTC",
+      "MSTR"
+     ],
+     "text": "Pirmadienio rytą bitkoinas vėl nukrito žemiau 60 000 $ (laikinai iki ≈ 58 300 $); per lapkritį jis nukrito daugiau nei 23 %. Farside duomenimis, JAV bitkoino ETF per 8 prekybos dienas iki penktadienio neteko 3,44 mlrd. $; SoSoValue duomenimis, mėnesio ištraukimai gali viršyti rekordinius 5,7 mlrd. $. Strategy (MSTR) šalinama iš MSCI pasaulinių indeksų – JPMorgan vertinimu, pasyvūs fondai gali parduoti apie 2,8 mlrd. $ akcijų.",
+     "why": "Nuomonės skiriasi: JPMorgan ir K33 Research mato kapituliacijos požymių (pvz., neigiamas finansavimo tarifas), tačiau ETF lėšų nutekėjimas ir priverstiniai indeksinių fondų pardavimai kol kas tęsiasi.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "StockAnalysis: blogiausias bitkoino mėnuo nuo 2022 m.",
+       "url": "https://stockanalysis.com/news/bitcoin-worst-month-since-2022-november-2026/",
+       "type": "media",
+       "published": "2026-11-30T00:00:00+00:00"
+      },
+      {
+       "name": "CoinDesk: Strategy pasitraukimas iš MSCI indeksų",
+       "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+       "type": "media",
+       "published": "2026-11-30T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imones",
+   "title": "Įmonių naujienos",
+   "items": [
+    {
+     "headline": "Nvidia: J. Huang gruodžio 1 d. – uždarame pokalbyje su trimis Kongreso komitetais",
+     "tags": [
+      "NVDA"
+     ],
+     "text": "Pagal lapkričio 17 d. Atstovų rūmų Užsienio reikalų komiteto pranešimą, Jensenas Huangas gruodžio 1 d. dalyvaus uždarame protokoluojamame pokalbyje (transcribed interview) su Užsienio reikalų, Kinijos komunistų partijos ir Žvalgybos komitetais, o gruodžio 2 d. – Nvidia generalinis patarėjas Timas Teteris. Komitetų laiške minimos DI lustų kontrabandos ir eksporto kontrolės temos. J. Huangas lapkričio 23 d. grąžintas į generalinio direktoriaus pareigas. Penktadienį akcija pakilo 0,8 % iki 150,49 $.",
+     "why": "Pokalbis uždaras, todėl neaišku, kiek informacijos bus paskelbta. Investuotojams svarbu, ar atsiras naujų eksporto apribojimų ar valdysenos klausimų.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "FourWeekMBA: J. Huang – trijuose Atstovų rūmų komitetuose gruodžio 1 d.",
+       "url": "https://fourweekmba.com/ai-huang-faces-3-house-panels-dec-1-20-days-after-nvidia-exit/",
+       "type": "media",
+       "published": "2026-11-17T00:00:00+00:00"
+      },
+      {
+       "name": "Newsquawk: J. Huang pokalbis Kongrese",
+       "url": "https://www.newsquawk.com/headlines/former-nvidia-nvda-ceo-jensen-huang-will-appear-before-us-house-panels-on-december-1",
+       "type": "media",
+       "published": "2026-11-17T00:00:00+00:00"
+      },
+      {
+       "name": "Axios: J. Huang sutiko atvykti į Kongresą",
+       "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates",
+       "type": "media",
+       "published": "2026-11-17T00:00:00+00:00"
+      },
+      {
+       "name": "Current Logic: rinka lapkričio 27 d.",
+       "url": "https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026",
+       "type": "media",
+       "published": "2026-11-27T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic penktadienį +11 % – vėl virš 83 $ IPO kainos",
+     "tags": [
+      "ANT"
+     ],
+     "text": "Lapkričio 27 d. sutrumpintoje sesijoje Anthropic akcija pakilo 10,98 % iki 91,88 $ (dienos intervalas 84,51–93,39 $), apyvarta – apie 143 mln. akcijų. Lapkričio 25 d. ji buvo nukritusi iki 73,85 $ dienos žemumos. Konkreti kilimo priežastis šaltiniuose nenurodyta – akcija kilo kartu su DI ir lustų sektoriumi. Gruodžio 15 d. – pirmasis vidinių akcininkų pardavimo apribojimų palengvinimas (iki 303 mln. akcijų).",
+     "why": "Akcija labai svyruoja: per pirmas 6 prekybos dienas jos kaina svyravo nuo 73,85 $ iki 115,10 $. InvestAI turinį rengia Claude (Anthropic modelis), todėl pateikiami tik faktai.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "StockAnalysis: Anthropic (ANT) kaina",
+       "url": "https://stockanalysis.com/stocks/ant/",
+       "type": "media",
+       "published": "2026-11-27T00:00:00+00:00"
+      },
+      {
+       "name": "Capp Notes: penktadienio uždarymas",
+       "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
+       "type": "media",
+       "published": "2026-11-27T00:00:00+00:00"
+      },
+      {
+       "name": "Finimize: Anthropic po IPO",
+       "url": "https://finimize.com/content/ant-asset-snapshot",
+       "type": "media",
+       "published": "2026-11-27T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Marvell rezultatus skelbs antradienį; penktadienį akcija +7,3 %",
+     "tags": [
+      "MRVL",
+      "MU"
+     ],
+     "text": "Marvell III ketv. (2027 finansinių metų) rezultatus paskelbs gruodžio 1 d., konferencinis skambutis – 13:30 Ramiojo vandenyno laiku (23:30 Vilniaus). Penktadienį akcija pakilo 7,34 %, pirmadienio rytą – dar apie 6–7 %. Micron penktadienį pakilo 7,6 % iki 646,95 $, Sandisk – 16 %: kartu su atminties bendrovėmis kilo po Kioxia bandymo, kuriame SSD diskai panaudoti kaip papildoma atmintis Nvidia GB200 serveriuose.",
+     "why": "Marvell rezultatai – vienas pirmųjų DI lustų sektoriaus rodiklių po lapkričio išpardavimo. Šią savaitę rezultatus skelbia ir Salesforce, Okta, MongoDB.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Marvell: konferencinio skambučio pranešimas",
+       "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+       "type": "primary",
+       "published": "2026-11-06T00:00:00+00:00"
+      },
+      {
+       "name": "Current Logic: rinka lapkričio 27 d.",
+       "url": "https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026",
+       "type": "media",
+       "published": "2026-11-27T00:00:00+00:00"
+      },
+      {
+       "name": "Capp Notes: penktadienio uždarymas",
+       "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
+       "type": "media",
+       "published": "2026-11-27T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: rinka tiesiogiai, lapkričio 30 d.",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+       "type": "media",
+       "published": "2026-11-30T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nuo gruodžio 1 d. – OMX Baltic Benchmark pokyčiai; INVL Technology keičia rinkos formuotoją",
+     "tags": [
+      "IDX1R",
+      "LVN1T",
+      "HPR1T",
+      "PZV1L",
+      "INC1L"
+     ],
+     "text": "Nasdaq pusmečio peržiūros sprendimu nuo gruodžio 1 d. į OMX Baltic Benchmark indeksą įtraukiamos IPAS Indexo (IDX1R) ir Liven (LVN1T), išbraukiamos Hepsor (HPR1T) ir Pieno žvaigždės (PZV1L); OMX Baltic 10 sudėtis nesikeičia. INVL Technology pranešė, kad lapkričio 30 d. baigėsi rinkos formavimo sutartis su Artea banku, o nuo gruodžio 1 d. (gavus Nasdaq Vilnius patvirtinimą) rinkos formuotoja bus Orion Securities, kuri turės teikti pirkimo ir pardavimo pavedimus bent 85 % prekybos laiko.",
+     "why": "Indekso sudėtis svarbi indeksą sekantiems fondams ir akcijų likvidumui. Rinkos formuotojas padeda palaikyti pavedimus abiejose pusėse, kai prekyba menka.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Nasdaq: OMX Baltic Benchmark indekso pokyčiai",
+       "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=be71a44af8601555e7f6326a13b3f3112&lang=en",
+       "type": "primary",
+       "published": "2026-11-23T00:00:00+00:00"
+      },
+      {
+       "name": "Nasdaq: OMX Baltic 10 indekso peržiūra",
+       "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=b801ba55b0809a46e99078a31696653b2&lang=en",
+       "type": "primary",
+       "published": "2026-11-23T00:00:00+00:00"
+      },
+      {
+       "name": "INVL Technology: nauja rinkos formavimo sutartis",
+       "url": "https://www.globenewswire.com/news-release/2026/11/30/3412045/0/lt/invl-technology-informuoja-apie-naujos-rinkos-formavimo-sutarties-sudarym%C4%85.html",
+       "type": "primary",
+       "published": "2026-11-30T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obligacijos",
+   "title": "Obligacijos",
+   "items": [
+    {
+     "headline": "KRS siūlo 9,25 % obligacijas; PN Project pasirašymas baigiasi šiandien",
+     "tags": [
+      "KRS",
+      "PN Project"
+     ],
+     "text": "UAB KRS nuo lapkričio 30 d. iki gruodžio 16 d. Lietuvos, Latvijos ir Estijos investuotojams siūlo 2 000 obligacijų su 9,25 % palūkanomis; kaina – 1 008,94 € (100,894 %), atsiskaitymas – gruodžio 18 d. Lapkričio 30 d. baigiasi AS PN Project 13-osios dalies (5 528 obligacijos, 10 % palūkanos, kaina 1 004,27 €) pasirašymas, atsiskaitymas – gruodžio 2 d.",
+     "why": "Aukštos palūkanos paprastai reiškia didesnę emitento riziką. Brokerių pavedimų priėmimo terminai gali būti ankstesni nei oficiali siūlymo pabaiga.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Nasdaq Vilnius: UAB KRS obligacijų viešas siūlymas",
+       "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=b2ff0fcc34df4b42e3499efc6850c8003&lang=en",
+       "type": "primary",
+       "published": "2026-11-30T00:00:00+00:00"
+      },
+      {
+       "name": "Nasdaq Vilnius: priminimas apie AS PN Project obligacijas",
+       "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=b3a82c3bfe3dce99ed99d138ed0c6524a&lang=en",
+       "type": "primary",
+       "published": "2026-11-30T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-01",
+   "text": "Įsigalioja OMX Baltic Benchmark pokyčiai; ISM pramonės indeksas; Marvell, Okta, MongoDB rezultatai; J. Huang pokalbis Kongrese",
+   "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=be71a44af8601555e7f6326a13b3f3112&lang=en"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "JAV lapkričio darbo rinkos duomenys (NFP)",
+   "url": "https://stockanalysis.com/news/bitcoin-worst-month-since-2022-november-2026/"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Baigiasi Artea banko savų akcijų supirkimas",
+   "url": "https://www.globenewswire.com/news-release/2026/11/26/3410810/0/lt/patikslinimas-ab-artea-banko-valdybos-sprendimas-d%C4%97l-sav%C5%B3-akcij%C5%B3-%C4%AFsigijimo.html"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "FED palūkanų sprendimas (posėdis gruodžio 8–9 d.)",
+   "url": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30-2026"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Ignitis grupės neeilinis akcininkų susirinkimas (dividendai)",
+   "url": "https://www.globenewswire.com/news-release/2026/11/11/3400468/0/en/ignitis-group-s-updated-financial-calendar-2026.html"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Pirmasis Anthropic akcijų pardavimo apribojimų (lock-up) palengvinimas – iki 303 mln. akcijų",
+   "url": "https://financefeeds.com/anthropic-ipo-lock-up-insider-selling-dates/"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "DelfinGroup dividendų ex-data; baigiasi KRS obligacijų siūlymas",
+   "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=b2ff0fcc34df4b42e3499efc6850c8003&lang=en"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "ECB palūkanų sprendimas",
+   "url": "https://www.financecalendar.com/event/ecb-rate-decision-december-2026/"
+  }
+ ]
+}
