@@ -1836,6 +1836,13 @@
      "type": "Akcija",
      "sector": "Technologijos",
      "country": "Pietų Korėja"
+    },
+    {
+     "s": "OMXCOP:VWS",
+     "n": "Vestas Wind Systems",
+     "type": "Akcija",
+     "sector": "Pramonė (vėjo energetika)",
+     "country": "Danija"
     }
    ]
   },

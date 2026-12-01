@@ -1,0 +1,287 @@
+{
+ "date": "2026-12-01",
+ "weekday": "antradienis",
+ "title": "J. Huang Kapitolijuje, lustai kyla; euro zonos infliacija – 3,7 %",
+ "lead": "Gruodį JAV akcijos pradeda kilimu – Nvidia brangsta, nors J. Huang apklausiamas Kongrese. Euro zonos infliacija lėtėja iki 3,7 %, STOXX 600 kyla ketvirtą sesiją; Baltijoje – Invaldos INVL tarpiniai dividendai ir Aprangos lapkričio apyvarta +8,7 %.",
+ "generated_at": "2026-12-01T17:40:00+02:00",
+ "prices_available": false,
+ "sections": [
+  {
+   "id": "rinka",
+   "title": "Rinkos nuotaika",
+   "items": [
+    {
+     "headline": "JAV: lustai vėl kyla, ISM pramonės indeksas – 55,4",
+     "tags": [
+      "SPY",
+      "QQQ",
+      "BTC"
+     ],
+     "text": "Apie 10 val. Niujorko laiku S&P 500 buvo pakilęs ≈ 0,6 %, Nasdaq Composite – ≈ 0,7 %, Dow – ≈ 0,1 %. Nvidia kilo apie 3 %, Palantir – apie 4 %, AMD ir Broadcom – daugiau nei 2 %. Lapkritį technologijų sektoriaus fondas XLK neteko beveik 10 %. ISM lapkričio pramonės PMI – 55,4 (spalį 55,5): 11-as plėtros mėnuo iš eilės, naujų užsakymų indeksas pakilo iki 56,9, kainų – nukrito iki 70,2. 10 metų JAV obligacijų pajamingumas trumpam viršijo 5 %. WTI nafta brango ≈ 2,7 % iki ≈ 84,7 $ (išpuoliai prieš laivybą Hormūzo sąsiauryje), bitkoinas – ≈ 60 800 $ (+2–3 %).",
+     "why": "Kainų indekso kritimas rodo lėtėjantį sąnaudų augimą gamyboje, tačiau pajamingumas ties 5 % ir FED posėdis gruodžio 8–9 d. išlieka svarbiausi rinkos veiksniai. Po rinkos uždarymo rezultatus skelbia Marvell, Okta ir MongoDB.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Dimsum Daily: JAV akcijos kyla gruodžio pradžioje",
+       "url": "https://www.dimsumdaily.hk/us-stocks-rise-as-december-trading-opens-with-gains-in-artificial-intelligence-shares%EF%BF%BC/",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "ISM: lapkričio pramonės PMI ataskaita",
+       "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
+       "type": "primary",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: rinka tiesiogiai, gruodžio 1 d.",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "JournalArta: JAV akcijos prieš atidarymą",
+       "url": "https://journalarta.com/en/2026/12/01/us-stocks-to-watch-today-ibm-ctas-adp-and-more-december-1-2026/",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Euro zonos infliacija lėtėja iki 3,7 %, STOXX 600 – ketvirta kilimo sesija",
+     "tags": [
+      "STOXX600",
+      "VWS"
+     ],
+     "text": "Eurostat išankstiniu vertinimu, lapkritį metinė euro zonos infliacija sulėtėjo iki 3,7 % (spalį – 4,0 %), bazinė – iki 2,4 % (2,6 %), energijos kainos per metus – +18,1 % (spalį +21 %). Reuters duomenimis, STOXX 600 apie 9:44 GMT buvo pakilęs ≈ 0,5 % iki ≈ 647 punktų – ketvirtą sesiją iš eilės; kalnakasybos sektorius kilo ≈ 1,6–1,8 %, energetikos – ≈ 1,2–1,4 %, bankai – ≈ 0,8–0,9 %, technologijos smuko ≈ 0,2–0,4 %. Vestas pakilo ≈ 7 % po BofA reitingo pakėlimo iki „pirkti“, Lufthansa krito ≈ 3 % po JPMorgan reitingo sumažinimo. Euro zonos pramonė lapkritį augo sparčiausiai per 4,5 metų.",
+     "why": "Reuters (LSEG duomenys) rašo, kad rinka tikisi ECB palūkanų kėlimo 0,25 p. p. gruodžio 17 d. posėdyje; lėtėjanti infliacija kol kas šių lūkesčių nepakeitė.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Eurostat: euro zonos infliacijos išankstinis įvertis",
+       "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+       "type": "primary",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "GMK Center: euro zonos infliacija – 3,7 %",
+       "url": "https://gmk.center/en/news/eurozone-inflation-slowed-to-3-7-in-november/",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "Reuters (per WHBL): Europos akcijos kyla dėl bankų ir žaliavų",
+       "url": "https://whbl.com/2026/12/01/european-shares-gain-on-strength-in-banks-commodity-shares/",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "Reuters (per WTBX): STOXX 600 – ketvirta kilimo sesija",
+       "url": "https://wtbx.com/2026/12/01/european-shares-gain-on-strength-in-banks-commodity-shares/",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imones",
+   "title": "Įmonių naujienos",
+   "items": [
+    {
+     "headline": "J. Huang apklausiamas Kongrese, Nvidia akcija kyla",
+     "tags": [
+      "NVDA"
+     ],
+     "text": "Gruodžio 1 d. Jensenas Huangas dalyvavo uždarame, protokoluojamame pokalbyje su Atstovų rūmų Užsienio reikalų ir Kinijos reikalų komitetais (Žvalgybos komitetas iš sesijos išbrauktas). AP duomenimis, tiriami jo ryšiai su Singapūro bendrovės Megaspeed vadove Alice Huang, kurią JAV pareigūnai laiko Kinijos šnipe, ir ar pažangiausi Nvidia lustai pateko į Kiniją pažeidžiant eksporto kontrolę. Gruodžio 2 d. komitetuose kalbės generalinis patarėjas T. Teteris, gruodžio 3 d. – vieši J. Huang klausymai Senato bankininkystės komitete. Prieš prekybą akcija buvo +1,4 % (≈ 153 $), sesijos pradžioje – ≈ +3 %; per lapkritį ji nukrito apie 25 %.",
+     "why": "Įstatymų leidėjai svarsto griežtesnę eksporto kontrolę, kuri galėtų patekti į metų pabaigos gynybos įstatymų paketą. Pokalbio protokolas gali būti paskelbtas jau trečiadienį.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "AP (per BNN Bloomberg): J. Huang Kapitolijuje",
+       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "TokenPost: Nvidia +1,4 % prieš prekybą",
+       "url": "https://www.tokenpost.com/news/regulation/66085",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "Dimsum Daily: JAV akcijos kyla gruodžio pradžioje",
+       "url": "https://www.dimsumdaily.hk/us-stocks-rise-as-december-trading-opens-with-gains-in-artificial-intelligence-shares%EF%BF%BC/",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: rinka tiesiogiai, gruodžio 1 d.",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic pirmadienį +15,9 % iki 106,45 $; įtraukta į MSCI indeksą",
+     "tags": [
+      "ANT"
+     ],
+     "text": "Lapkričio 30 d. Anthropic akcija pakilo 15,86 % iki 106,45 $ (IPO kaina – 83 $); tai ≈ 40 % virš praėjusios savaitės dienos žemumos (73,85 $). Po prekybos pabaigos ji įtraukta į MSCI Global Standard indeksą. Antradienį prieš prekybą akcija buvo ≈ 2–3 % pigesnė (≈ 103 $).",
+     "why": "Akcija ir toliau labai svyruoja; gruodžio 15 d. – pirmasis vidinių akcininkų pardavimo apribojimų palengvinimas. InvestAI turinį rengia Claude (Anthropic modelis), todėl pateikiami tik faktai.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Yahoo Finance: Anthropic akcijos išlaiko prieaugį",
+       "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-holds-gains-after-stunning-rally-095433893.html",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "StockAnalysis: Anthropic (ANT) kainų istorija",
+       "url": "https://stockanalysis.com/stocks/ant/history/",
+       "type": "media",
+       "published": "2026-11-27T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Invalda INVL akcininkai patvirtino 2 € tarpinius dividendus",
+     "tags": [
+      "IVL1L",
+      "dividendai"
+     ],
+     "text": "Gruodžio 1 d. neeilinis akcininkų susirinkimas patvirtino 24,9 mln. € tarpinių dividendų už 2026 m. 9 mėnesius – 2,00 € akcijai. Ex-data – gruodžio 14 d., teisių apskaitos diena – gruodžio 15 d. Kartu su 12,06 mln. € dividendų už 2025 m. šiemet akcininkams paskirstyta beveik 37 mln. €. Bendrovė pažymi, kad tarpinius dividendus moka pirmą kartą per daugiau nei 30 metų.",
+     "why": "Bendrovė neturi patvirtintos dividendų politikos, todėl kiekvienas sprendimas priimamas atskirai. Dividendus gaus tie, kurie akcijas turės iki ex-datos.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Invalda INVL: akcininkai pritarė dividendams",
+       "url": "https://www.globenewswire.com/news-release/2026/12/01/3412610/0/lt/invalda-invl-akcinink%C5%B3-susirinkimas-pritar%C4%97-dividend%C5%B3-paskyrimui.html",
+       "type": "primary",
+       "published": "2026-12-01T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Apranga: lapkričio apyvarta +8,7 % iki 37,4 mln. €",
+     "tags": [
+      "APG1L"
+     ],
+     "text": "Aprangos grupės mažmeninė apyvarta (su PVM) lapkritį siekė 37,4 mln. € – 8,7 % daugiau nei prieš metus. Per sausį–lapkritį – 364,3 mln. € (+8,8 %): Lietuvoje +10,5 %, Latvijoje +5,9 %, Estijoje +6,6 %. Grupė valdo 174 parduotuves (93,7 tūkst. m², +1,1 %).",
+     "why": "Lapkritis apima „Juodojo penktadienio“ akcijas, tad svarbus metų pabaigos pardavimų rodiklis. Apyvarta – ne pelnas: maržos paaiškės ketvirčio ataskaitoje.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Apranga: lapkričio apyvarta",
+       "url": "https://www.globenewswire.com/news-release/2026/12/01/3412927/0/lt/aprangos-grup%C4%97s-apyvarta-2026-m-lapkri%C4%8Dio-m%C4%97nes%C4%AF.html",
+       "type": "primary",
+       "published": "2026-12-01T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Civinity užbaigė Stell įsigijimą; Žemaitijos pienas statys 12 mln. € pastatą",
+     "tags": [
+      "Civinity",
+      "ZMP1L"
+     ],
+     "text": "Civinity įsigijo 51 % Estijos įmonės Stell akcijų (≈ 1 500 darbuotojų, 2025 m. pajamos – 42,1 mln. €, EBITDA – 3 mln. €); visos Stell vertė sandoryje – 19,2 mln. €. Grupės proforminės pajamos su Stell – apie 163 mln. €, EBITDA – beveik 13 mln. €. Žemaitijos pienas lapkričio 30 d. pasirašė ≈ 12 mln. € (be PVM) rangos sutartį naujam ≈ 6 823 m² gamybiniam pastatui Telšiuose; darbus planuojama baigti 2028 m. I ketv.",
+     "why": "Civinity šiemet per dvi viešas obligacijų emisijas pritraukė apie 18,7 mln. €, todėl įsigijimai svarbūs ir jos obligacijų turėtojams. Žemaitijos pieno investicija rodo gamybos plėtros planus.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Civinity: užbaigtas Stell įsigijimas",
+       "url": "https://www.globenewswire.com/news-release/2026/12/01/3412579/0/lt/civinity-u%C5%BEbaig%C4%97-did%C5%BEiausi%C4%85-%C4%AFsigijim%C4%85-grup%C4%99-papild%C4%97-42-mln-eur%C5%B3-metini%C5%B3-pajam%C5%B3-estijos-verslas.html",
+       "type": "primary",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "Žemaitijos pienas: statybos rangos sutartis",
+       "url": "https://www.globenewswire.com/news-release/2026/12/01/3413086/0/lt/ab-%C5%BEemaitijos-pienas-sudar%C4%97-sutart%C4%AF-d%C4%97l-gamybin%C4%97s-infrastrukt%C5%ABros-pl%C4%97tros.html",
+       "type": "primary",
+       "published": "2026-12-01T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obligacijos",
+   "title": "Obligacijos",
+   "items": [
+    {
+     "headline": "Tewox siūlo trečiąją 8 % obligacijų dalį iki 2 mln. €",
+     "tags": [
+      "Tewox"
+     ],
+     "text": "AB Tewox gruodžio 1–15 d. Lietuvos, Latvijos ir Estijos investuotojams siūlo trečiąją obligacijų dalį – iki 2 mln. € (galima didinti). Palūkanos – 8,00 % per metus, nominali vertė – 1 000 €, kaina – 1 025,69 € (su sukauptomis palūkanomis), išpirkimas – 2029 m. vasario 21 d. Pasirašoma per Nasdaq aukcioną, emisijos data – gruodžio 18 d.",
+     "why": "Didesnės palūkanos paprastai reiškia didesnę emitento riziką. Brokerių pavedimų priėmimo terminai gali baigtis anksčiau nei oficialus siūlymo laikotarpis.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Tewox: trečiasis obligacijų platinimo etapas",
+       "url": "https://www.globenewswire.com/news-release/2026/12/01/3412618/0/lt/prane%C5%A1imas-d%C4%97l-ab-tewox-obligacij%C5%B3-tre%C4%8Diojo-platinimo-etapo.html",
+       "type": "primary",
+       "published": "2026-12-01T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-02",
+   "text": "Nvidia generalinio patarėjo T. Teterio pokalbis Atstovų rūmų komitetuose",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Vieši J. Huang klausymai Senato bankininkystės komitete",
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "JAV lapkričio darbo rinkos duomenys (NFP)",
+   "url": "https://stockanalysis.com/news/bitcoin-worst-month-since-2022-november-2026/"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Baigiasi Artea banko savų akcijų supirkimas",
+   "url": "https://www.globenewswire.com/news-release/2026/11/26/3410810/0/lt/patikslinimas-ab-artea-banko-valdybos-sprendimas-d%C4%97l-sav%C5%B3-akcij%C5%B3-%C4%AFsigijimo.html"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "FED palūkanų sprendimas (posėdis gruodžio 8–9 d.)",
+   "url": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30-2026"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Ignitis grupės neeilinis akcininkų susirinkimas (dividendai)",
+   "url": "https://www.globenewswire.com/news-release/2026/11/11/3400468/0/en/ignitis-group-s-updated-financial-calendar-2026.html"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Invalda INVL dividendų (2 €) ex-data",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412610/0/lt/invalda-invl-akcinink%C5%B3-susirinkimas-pritar%C4%97-dividend%C5%B3-paskyrimui.html"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Pirmasis Anthropic lock-up palengvinimas; baigiasi Tewox obligacijų siūlymas",
+   "url": "https://financefeeds.com/anthropic-ipo-lock-up-insider-selling-dates/"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "DelfinGroup dividendų ex-data; baigiasi KRS obligacijų siūlymas",
+   "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=b2ff0fcc34df4b42e3499efc6850c8003&lang=en"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "ECB palūkanų sprendimas",
+   "url": "https://www.financecalendar.com/event/ecb-rate-decision-december-2026/"
+  }
+ ]
+}

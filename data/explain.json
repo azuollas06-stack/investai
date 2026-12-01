@@ -1,39 +1,34 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-11-30",
-   "direction": "mixed",
-   "move": "+0,8 % lapkričio 27 d. (150,49 $); ≈ −37 % nuo 52 sav. piko",
-   "headline": "Prieš J. Huang pokalbį Kongrese akcija atsilieka nuo lustų sektoriaus",
+   "date": "2026-12-01",
+   "direction": "up",
+   "move": "≈ +1,4 % prieš prekybą, ≈ +3 % sesijos pradžioje gruodžio 1 d.; ≈ −25 % per lapkritį",
+   "headline": "Kyla nepaisant J. Huang apklausos Kongrese",
    "points": [
-    "Lapkričio 27 d. akcija pakilo tik 0,8 % iki 150,49 $, nors puslaidininkių indeksas kilo apie 4,7 %; didžiąją sesijos dalį ji prekiavo silpniau.",
-    "Gruodžio 1 d. J. Huangas dalyvaus uždarame pokalbyje su trimis Atstovų rūmų komitetais, gruodžio 2 d. – generalinis patarėjas T. Teteris; komitetų laiške minimos DI lustų kontrabandos ir eksporto kontrolės temos.",
-    "Lapkričio 23 d. J. Huangas grąžintas į generalinio direktoriaus pareigas; tą dieną akcija šoktelėjo apie 31 %."
+    "Gruodžio 1 d. prieš prekybą akcija pakilo 1,4 % iki ≈ 153 $, sesijos pradžioje – apie 3 %; kartu kilo AMD, Broadcom ir Micron.",
+    "Tą pačią dieną J. Huang dalyvavo uždarame pokalbyje su Atstovų rūmų Užsienio reikalų ir Kinijos reikalų komitetais dėl ryšių su Megaspeed vadove Alice Huang ir galimo lustų patekimo į Kiniją.",
+    "Per lapkritį akcija nukrito apie 25 %; J. Huang buvo atsistatydinęs vidury lapkričio ir grąžintas į pareigas praėjusią savaitę."
    ],
-   "context": "Pokalbis uždaras – neaišku, ar bus paskelbtas jo protokolas. FED sprendimas – gruodžio 9 d.",
+   "context": "Gruodžio 2 d. komitetuose kalbės generalinis patarėjas T. Teteris, gruodžio 3 d. – vieši J. Huang klausymai Senato bankininkystės komitete.",
    "status": "media",
    "sources": [
     {
-     "name": "Current Logic: rinka lapkričio 27 d.",
-     "url": "https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026",
-     "published": "2026-11-27"
+     "name": "TokenPost: Nvidia +1,4 % prieš prekybą",
+     "url": "https://www.tokenpost.com/news/regulation/66085",
+     "published": "2026-12-01"
     },
     {
-     "name": "Capp Notes: penktadienio uždarymas",
-     "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
-     "published": "2026-11-27"
+     "name": "AP (per BNN Bloomberg): J. Huang Kapitolijuje",
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/",
+     "published": "2026-12-01"
     },
     {
-     "name": "FourWeekMBA: J. Huang – trijuose Atstovų rūmų komitetuose gruodžio 1 d.",
-     "url": "https://fourweekmba.com/ai-huang-faces-3-house-panels-dec-1-20-days-after-nvidia-exit/",
-     "published": "2026-11-17"
-    },
-    {
-     "name": "Axios: J. Huang sutiko atvykti į Kongresą",
-     "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates",
-     "published": "2026-11-17"
+     "name": "Dimsum Daily: JAV akcijos kyla gruodžio pradžioje",
+     "url": "https://www.dimsumdaily.hk/us-stocks-rise-as-december-trading-opens-with-gains-in-artificial-intelligence-shares%EF%BF%BC/",
+     "published": "2026-12-01"
     }
    ]
   },
@@ -129,28 +124,31 @@
    ]
   },
   "BITSTAMP:BTCUSD": {
-   "date": "2026-11-30",
-   "direction": "down",
-   "move": "≈ 58 300–59 400 $ lapkričio 30 d.; > −23 % per lapkritį",
-   "headline": "Blogiausias mėnuo nuo 2022 m. birželio, ETF lėšos traukiasi",
+   "date": "2026-12-01",
+   "direction": "up",
+   "move": "≈ 60 800 $ gruodžio 1 d. (≈ +2–3 %); lapkritį > −23 %",
+   "headline": "Atšoko virš 60 tūkst. $ po blogiausio mėnesio nuo 2022 m.",
    "points": [
-    "Lapkričio 30 d. rytą bitkoinas vėl nukrito žemiau 60 000 $, laikinai iki ≈ 58 300 $; per lapkritį – daugiau nei 23 % (Bloomberg duomenimis).",
-    "Farside duomenimis, JAV bitkoino ETF per 8 prekybos dienas iki lapkričio 27 d. neteko 3,44 mlrd. $, iš jų IBIT – 2,79 mlrd. $.",
-    "Strategy (MSTR) šalinama iš MSCI indeksų; JPMorgan vertinimu, pasyvūs fondai gali parduoti apie 2,8 mlrd. $ jos akcijų.",
-    "Mėnesio žemuma – apie 55 000 $ lapkričio 21 d. (CoinGlass)."
+    "Gruodžio 1 d. rytą (JAV laiku) bitkoinas kainavo apie 60 836 $ – ≈ 2–3 % daugiau nei prieš parą.",
+    "Lapkritis buvo blogiausias mėnuo nuo 2022 m. birželio, o JAV bitkoino ETF patyrė didžiausią mėnesinį lėšų nutekėjimą nuo jų atsiradimo.",
+    "Aiškios atšokimo priežasties šaltiniuose nerasta – tą rytą kilo ir JAV akcijų ateities sandoriai."
    ],
-   "context": "Gruodžio 9 d. FED sprendimas; rinka tikisi palūkanų kėlimo.",
    "status": "media",
    "sources": [
     {
-     "name": "StockAnalysis: blogiausias bitkoino mėnuo nuo 2022 m.",
-     "url": "https://stockanalysis.com/news/bitcoin-worst-month-since-2022-november-2026/",
-     "published": "2026-11-30"
+     "name": "Yahoo Finance: rinka tiesiogiai, gruodžio 1 d.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
+     "published": "2026-12-01"
     },
     {
-     "name": "CoinDesk: Strategy pasitraukimas iš MSCI indeksų",
-     "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
-     "published": "2026-11-30"
+     "name": "JournalArta: JAV akcijos prieš atidarymą",
+     "url": "https://journalarta.com/en/2026/12/01/us-stocks-to-watch-today-ibm-ctas-adp-and-more-december-1-2026/",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "Dimsum Daily: JAV akcijos kyla gruodžio pradžioje",
+     "url": "https://www.dimsumdaily.hk/us-stocks-rise-as-december-trading-opens-with-gains-in-artificial-intelligence-shares%EF%BF%BC/",
+     "published": "2026-12-01"
     }
    ]
   },
@@ -340,32 +338,27 @@
    ]
   },
   "NASDAQ:ANT": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "direction": "up",
-   "move": "+10,98 % lapkričio 27 d. iki 91,88 $ (IPO kaina – 83 $)",
-   "headline": "Kilo kartu su DI sektoriumi ir grįžo virš IPO kainos",
+   "move": "+15,86 % lapkričio 30 d. iki 106,45 $ (IPO kaina – 83 $); gruodžio 1 d. prieš prekybą ≈ −2–3 %",
+   "headline": "Antrą sesiją iš eilės kilo dviženkliu procentu; įtraukta į MSCI indeksą",
    "points": [
-    "Lapkričio 27 d. sutrumpintoje sesijoje akcija pakilo 10,98 % iki 91,88 $; dienos intervalas – 84,51–93,39 $, apyvarta – apie 143 mln. akcijų.",
-    "Lapkričio 25 d. akcija buvo nukritusi iki 73,85 $ – žemiausios kainos nuo prekybos pradžios (aukščiausia – 115,10 $ lapkričio 19 d.).",
-    "Atskiros bendrovės naujienos, paaiškinančios kilimą, šaltiniuose nerasta – tą dieną puslaidininkių indeksas kilo apie 4,7 %, Nasdaq 100 – 2,6 %."
+    "Lapkričio 27 d. akcija pakilo 10,98 % iki 91,88 $, lapkričio 30 d. – dar 15,86 % iki 106,45 $; tai ≈ 40 % virš lapkričio 25 d. žemumos (73,85 $).",
+    "Lapkričio 30 d. po prekybos pabaigos akcija įtraukta į MSCI Global Standard indeksą; Yahoo Finance mini ir Canaccord Genuity, Wedbush bei William Blair „pirkti“ reitingus (tikslinės kainos – iki 135 $).",
+    "Gruodžio 1 d. prieš prekybą akcija buvo ≈ 103 $ – apie 2–3 % žemiau pirmadienio uždarymo."
    ],
    "context": "Gruodžio 15 d. – pirmasis lock-up palengvinimas (iki 303 mln. akcijų); platintojų papildomo paskirstymo opcionas galioja iki gruodžio 18 d. Išsamiau – skiltyje „Naujienos ir įvykiai“.",
    "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
    "status": "media",
    "sources": [
     {
-     "name": "StockAnalysis: Anthropic (ANT) kaina",
-     "url": "https://stockanalysis.com/stocks/ant/",
-     "published": "2026-11-27"
+     "name": "Yahoo Finance: Anthropic akcijos išlaiko prieaugį",
+     "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-holds-gains-after-stunning-rally-095433893.html",
+     "published": "2026-12-01"
     },
     {
-     "name": "Capp Notes: penktadienio uždarymas",
-     "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "Finimize: Anthropic po IPO",
-     "url": "https://finimize.com/content/ant-asset-snapshot",
+     "name": "StockAnalysis: Anthropic (ANT) kainų istorija",
+     "url": "https://stockanalysis.com/stocks/ant/history/",
      "published": "2026-11-27"
     }
    ]
@@ -817,22 +810,22 @@
    ]
   },
   "OMXVSE:IVL1L": {
-   "date": "2026-11-27",
+   "date": "2026-12-01",
    "direction": "mixed",
-   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: 9 mėn. rezultatai",
-   "headline": "9 mėn. grynasis pelnas 18,5 mln. € (+33 %), artėja sprendimas dėl dividendų",
+   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: 2 € tarpiniai dividendai",
+   "headline": "Akcininkai patvirtino 24,9 mln. € tarpinius dividendus",
    "points": [
-    "Grynasis pelnas per 9 mėn. – 18,5 mln. € (prieš metus 13,9 mln. €).",
-    "Nuosavas kapitalas – 265,2 mln. € (21,31 € akcijai), vertė akcijai +21,2 % per metus.",
-    "Klientų valdomas turtas – 2,3 mlrd. € (+11,3 %); Litagra pardavimas pridėjo 7,3 mln. €.",
-    "Ataskaita parengta neeiliniam susirinkimui, kuris spręs dėl dividendų už trumpesnį nei finansiniai metai laikotarpį."
+    "Gruodžio 1 d. neeilinis susirinkimas patvirtino 2,00 € dividendų akcijai (iš viso 24,9 mln. €) už 2026 m. 9 mėnesius.",
+    "Ex-data – gruodžio 14 d., teisių apskaitos diena – gruodžio 15 d.",
+    "Kartu su 12,06 mln. € už 2025 m. šiemet paskirstyta beveik 37 mln. €; tarpiniai dividendai mokami pirmą kartą per daugiau nei 30 metų."
    ],
+   "context": "Ex-dieną akcijos kaina paprastai sumažėja maždaug dividendo suma.",
    "status": "primary",
    "sources": [
     {
-     "name": "Invalda INVL: 9 mėn. finansinė informacija",
-     "url": "https://globenewswire.com/news-release/2026/11/27/3411084/0/en/ab-invalda-invl-unaudited-financial-information-for-9-months-of-2026.html",
-     "published": "2026-11-27"
+     "name": "Invalda INVL: akcininkai pritarė dividendams",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412610/0/lt/invalda-invl-akcinink%C5%B3-susirinkimas-pritar%C4%97-dividend%C5%B3-paskyrimui.html",
+     "published": "2026-12-01"
     }
    ]
   },
@@ -928,6 +921,49 @@
      "name": "Capp Notes: penktadienio uždarymas",
      "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
      "published": "2026-11-27"
+    }
+   ]
+  },
+  "OMXVSE:APG1L": {
+   "date": "2026-12-01",
+   "direction": "mixed",
+   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: lapkričio apyvarta",
+   "headline": "Lapkričio apyvarta +8,7 % iki 37,4 mln. €",
+   "points": [
+    "Lapkričio mažmeninė apyvarta (su PVM) – 37,4 mln. €, 8,7 % daugiau nei prieš metus.",
+    "Sausio–lapkričio apyvarta – 364,3 mln. € (+8,8 %): Lietuvoje +10,5 %, Latvijoje +5,9 %, Estijoje +6,6 %.",
+    "Grupė valdo 174 parduotuves (93,7 tūkst. m², +1,1 %)."
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Apranga: lapkričio apyvarta",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412927/0/lt/aprangos-grup%C4%97s-apyvarta-2026-m-lapkri%C4%8Dio-m%C4%97nes%C4%AF.html",
+     "published": "2026-12-01"
+    }
+   ]
+  },
+  "OMXCOP:VWS": {
+   "date": "2026-12-01",
+   "direction": "up",
+   "move": "≈ +7,2–7,6 % gruodžio 1 d. ryte",
+   "headline": "BofA pakėlė reitingą iš „prasčiau už rinką“ į „pirkti“",
+   "points": [
+    "Reuters duomenimis, gruodžio 1 d. ryte Vestas buvo labiausiai kilusi STOXX 600 akcija (+7,6 % 8:17 GMT, +7,2 % 9:44 GMT).",
+    "Priežastis – BofA Global Research reitingo pakėlimas iš „underperform“ į „buy“.",
+    "Tą pačią dieną kilo ir kitos atsinaujinančios energetikos bei komunalinės akcijos: Orsted ≈ +2,9 %, RWE ≈ +2,1 %."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Reuters (per WHBL): Europos akcijos kyla dėl bankų ir žaliavų",
+     "url": "https://whbl.com/2026/12/01/european-shares-gain-on-strength-in-banks-commodity-shares/",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "Reuters (per WTBX): STOXX 600 – ketvirta kilimo sesija",
+     "url": "https://wtbx.com/2026/12/01/european-shares-gain-on-strength-in-banks-commodity-shares/",
+     "published": "2026-12-01"
     }
    ]
   }

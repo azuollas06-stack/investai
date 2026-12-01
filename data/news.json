@@ -1,14 +1,7 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
-  {
-   "date": "2026-11-30",
-   "kind": "bonds",
-   "title": "Baigiasi PN Project obligacijų pasirašymas (10 %)",
-   "symbols": [],
-   "url": "https://view.news.eu.nasdaq.com/view?id=1475833&lang=en"
-  },
   {
    "date": "2026-11-30",
    "kind": "company",
@@ -37,11 +30,29 @@
   {
    "date": "2026-12-01",
    "kind": "company",
-   "title": "J. Huang (Nvidia) uždaras pokalbis su trimis Atstovų rūmų komitetais; gruodžio 2 d. – generalinis patarėjas T. Teteris",
+   "title": "J. Huang (Nvidia) uždaras pokalbis Atstovų rūmų Užsienio reikalų ir Kinijos komitetuose",
    "symbols": [
     "NASDAQ:NVDA"
    ],
-   "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/"
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "company",
+   "title": "Nvidia generalinio patarėjo T. Teterio pokalbis Atstovų rūmų komitetuose",
+   "symbols": [
+    "NASDAQ:NVDA"
+   ],
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/"
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "company",
+   "title": "Vieši J. Huang klausymai Senato bankininkystės komitete",
+   "symbols": [
+    "NASDAQ:NVDA"
+   ],
+   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/"
   },
   {
    "date": "2026-12-04",
@@ -67,6 +78,15 @@
    "url": "https://www.globenewswire.com/news-release/2026/11/11/3400468/0/en/ignitis-group-s-updated-financial-calendar-2026.html"
   },
   {
+   "date": "2026-12-14",
+   "kind": "dividend",
+   "title": "Invalda INVL dividendų ex-data (2,00 € akcijai)",
+   "symbols": [
+    "OMXVSE:IVL1L"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412610/0/lt/invalda-invl-akcinink%C5%B3-susirinkimas-pritar%C4%97-dividend%C5%B3-paskyrimui.html"
+  },
+  {
    "date": "2026-12-15",
    "kind": "company",
    "title": "Pirmasis Anthropic akcijų pardavimo apribojimų (lock-up) palengvinimas – iki 303 mln. akcijų",
@@ -74,6 +94,13 @@
     "NASDAQ:ANT"
    ],
    "url": "https://financefeeds.com/anthropic-ipo-lock-up-insider-selling-dates/"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "bonds",
+   "title": "Baigiasi Tewox 8 % obligacijų trečiosios dalies siūlymas",
+   "symbols": [],
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412618/0/lt/prane%C5%A1imas-d%C4%97l-ab-tewox-obligacij%C5%B3-tre%C4%8Diojo-platinimo-etapo.html"
   },
   {
    "date": "2026-12-16",
@@ -123,6 +150,250 @@
   }
  ],
  "stories": [
+  {
+   "id": "nvidia-huang-kongresas",
+   "date": "2026-12-01",
+   "kind": "company",
+   "title": "J. Huang apklausiamas Kongrese – tiriami ryšiai su Megaspeed ir eksporto kontrolė",
+   "symbols": [
+    "NASDAQ:NVDA"
+   ],
+   "lead": "Grąžintas į Nvidia vadovo pareigas Jensenas Huangas gruodžio 1 d. dalyvavo uždarame pokalbyje su dviem Atstovų rūmų komitetais. Gruodžio 3 d. jo laukia vieši klausymai Senate. Akcija tą rytą kilo.",
+   "facts": [
+    "Pokalbis vyko su Užsienio reikalų ir Kinijos reikalų komitetais; Žvalgybos komitetas iš sesijos išbrauktas. Protokolas gali būti paskelbtas jau gruodžio 2 d.",
+    "Tiriami J. Huang ryšiai su Singapūro bendrovės Megaspeed vadove Alice Huang, kurią JAV pareigūnai laiko Kinijos šnipe, ir ar pažangiausi Nvidia lustai pateko į Kiniją.",
+    "J. Huang vidury lapkričio atsistatydino, o praėjusią savaitę buvo grąžintas į pareigas po D. Trumpo įsikišimo. Gruodžio 1 d. jis teigė netikėjęs, kad A. Huang yra šnipė.",
+    "Gruodžio 1 d. akcija prieš prekybą kilo 1,4 % (≈ 153 $), sesijos pradžioje – apie 3 %; per lapkritį ji nukrito apie 25 %."
+   ],
+   "pro": [
+    {
+     "who": "D. Trumpo administracijos pareigūnai",
+     "text": "Anot AP, JAV pareigūnai mano, kad J. Huang nekelia grėsmės nacionaliniam saugumui.",
+     "source": "AP"
+    },
+    {
+     "who": "TokenPost",
+     "text": "Pažymi, kad akcija dalį lapkričio nuostolių atgauna dar prieš viešus klausymus.",
+     "source": "TokenPost"
+    }
+   ],
+   "con": [
+    {
+     "who": "Johnas Moolenaaras, Kinijos reikalų komiteto pirmininkas",
+     "text": "Reikalauja iš J. Huang skaidrumo; jo grąžinimas sukėlė abiejų partijų pasipiktinimą.",
+     "source": "AP"
+    },
+    {
+     "who": "Willas Hobbsas, Brooks Macdonald",
+     "text": "Mano, kad technologijų akcijų perspektyva dabar „gana sudėtinga“.",
+     "source": "Reuters"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "AP (per BNN Bloomberg): J. Huang Kapitolijuje",
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "TokenPost: Nvidia +1,4 % prieš prekybą",
+     "url": "https://www.tokenpost.com/news/regulation/66085",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "Dimsum Daily: JAV akcijos kyla gruodžio pradžioje",
+     "url": "https://www.dimsumdaily.hk/us-stocks-rise-as-december-trading-opens-with-gains-in-artificial-intelligence-shares%EF%BF%BC/",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "Reuters (per WTBX): STOXX 600 – ketvirta kilimo sesija",
+     "url": "https://wtbx.com/2026/12/01/european-shares-gain-on-strength-in-banks-commodity-shares/",
+     "published": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-ipo",
+   "date": "2026-12-01",
+   "kind": "ipo",
+   "title": "Anthropic: +11 % ir +15,9 % per dvi sesijas – akcija vėl virš 100 $",
+   "symbols": [
+    "NASDAQ:ANT"
+   ],
+   "lead": "Claude kūrėjos Anthropic akcijos lapkričio 19 d. pradėjo prekybą po 83 $ IPO kainos. Lapkričio 25 d. jos buvo nukritusios iki 73,85 $, o lapkričio 27 ir 30 d. pakilo atitinkamai 10,98 % ir 15,86 % – iki 106,45 $.",
+   "facts": [
+    "Pirmasis sandoris – 111,50 $, didžiausia kaina – 115,10 $ (lapkričio 19 d.), mažiausia – 73,85 $ (lapkričio 25 d.).",
+    "Lapkričio 30 d. akcija uždarė 106,45 $ (+15,86 %); po prekybos ji įtraukta į MSCI Global Standard indeksą. Gruodžio 1 d. prieš prekybą – ≈ 103 $.",
+    "Dario ir Daniela Amodei per IPO platintojams pardavė akcijų po maždaug 280 mln. $ kiekvienas (iš viso ≈ 560 mln. $).",
+    "Pagal prospektą vidinių akcininkų pardavimo apribojimai švelninami etapais: gruodžio 15 d. (iki 303 mln. akcijų), sausio 5 ir 19 d., vasario 2 d.; platintojų papildomo paskirstymo opcionas galioja iki gruodžio 18 d.",
+    "Finimize duomenimis, III ketv. pajamos – apie 17 mlrd. $, veiklos nuostolis – 567 mln. $, pinigai ir trumpalaikės investicijos – 131,8 mlrd. $; prospekte nurodyta ~900 mlrd. $ įsipareigojimų skaičiavimo infrastruktūrai."
+   ],
+   "pro": [
+    {
+     "who": "Canaccord Genuity",
+     "text": "Pradėjo vertinimą reitingu „pirkti“ su 135 $ tiksline kaina; bendrovę laiko didele verslo DI platforma.",
+     "source": "Tech Funding News"
+    },
+    {
+     "who": "Wedbush",
+     "text": "Reitingas „geriau už rinką“, tikslinė kaina 120 $; tikisi reikšmingos verslo DI rinkos dalies nepaisant konkurencijos.",
+     "source": "Tech Funding News"
+    },
+    {
+     "who": "Brett Winton, ARK Invest",
+     "text": "Mano, kad rinka nepakankamai įvertina bendrovės augimą; ARK fondai po IPO įsigijo apie 2,7 mln. akcijų.",
+     "source": "CNBC / TipRanks (per StockAnalysis)"
+    }
+   ],
+   "con": [
+    {
+     "who": "Aswath Damodaran, NYU Stern",
+     "text": "Diskontuotų pinigų srautų modelyje akcijos vertę įvertino 76 $ – žemiau IPO kainos; mini skaičiavimo kaštus ir reguliavimo riziką.",
+     "source": "24/7 Wall St."
+    },
+    {
+     "who": "Jay Ritter, Floridos universitetas",
+     "text": "Istoriškai IPO, įvertinti 20–40 kartų pardavimų, per trejus metus nuo pirmos dienos uždarymo uždirbdavo vidutiniškai tik ~3 %.",
+     "source": "Yahoo Finance"
+    },
+    {
+     "who": "Dan Ives, Yorkville Ives",
+     "text": "Steigėjų akcijų pardavimą per IPO pavadino blogu signalu rinkai.",
+     "source": "Yahoo Finance"
+    }
+   ],
+   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Yahoo Finance: Anthropic akcijos išlaiko prieaugį",
+     "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-holds-gains-after-stunning-rally-095433893.html",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "StockAnalysis: Anthropic (ANT) kaina",
+     "url": "https://stockanalysis.com/stocks/ant/",
+     "published": "2026-11-27"
+    },
+    {
+     "name": "Capp Notes: penktadienio uždarymas",
+     "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
+     "published": "2026-11-27"
+    },
+    {
+     "name": "Finimize: Anthropic po IPO",
+     "url": "https://finimize.com/content/ant-asset-snapshot",
+     "published": "2026-11-27"
+    },
+    {
+     "name": "GSM Global: JAV biržų uždarymas lapkričio 25 d.",
+     "url": "https://gsmglobalnews.com/article/d20261125-mktclose1.html",
+     "published": "2026-11-25"
+    },
+    {
+     "name": "Stock Titan: rinka lapkričio 25 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026",
+     "published": "2026-11-25"
+    },
+    {
+     "name": "TradingKey: rinkų apžvalga lapkričio 24 d.",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262321021-market-recap-nasdaq-slips-nvidia-anthropic-breaks-ipo-price-dell-tradingkey",
+     "published": "2026-11-25"
+    },
+    {
+     "name": "MarketSpeaker: Anthropic prieš prekybą −4,8 %",
+     "url": "https://marketspeaker.com/briefs/anthropic-stock-nearly-5-percent-premarket-november-25/",
+     "published": "2026-11-25"
+    },
+    {
+     "name": "FinanceFeeds: Anthropic akcijų pardavimo apribojimų (lock-up) datos",
+     "url": "https://financefeeds.com/anthropic-ipo-lock-up-insider-selling-dates/",
+     "published": "2026-11-25"
+    },
+    {
+     "name": "Tech Funding News: analitikų vertinimai po kritimo žemiau IPO kainos",
+     "url": "https://techfundingnews.com/anthropic-stock-drops-below-83-ipo-price-as-canaccord-wedbush-and-oppenheimer-stay-bullish/",
+     "published": "2026-11-25"
+    },
+    {
+     "name": "Yahoo Finance: Anthropic trumpam žemiau IPO kainos",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-rebound-090614276.html",
+     "published": "2026-11-24"
+    },
+    {
+     "name": "AP / BNN Bloomberg: Anthropic pirmoji prekybos diena",
+     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/19/anthropic-set-to-begin-trading-as-a-us15-trillion-company-in-the-biggest-ipo-on-record/",
+     "published": "2026-11-19"
+    },
+    {
+     "name": "Forbes: Anthropic uždarymas 97 $",
+     "url": "https://www.forbes.com/sites/fionariley/2026/11/19/anthropic-ipo-live-stock-closes-day-at-97-up-more-than-17/",
+     "published": "2026-11-19"
+    },
+    {
+     "name": "24/7 Wall St.: antroji Anthropic prekybos diena",
+     "url": "https://247wallst.com/investing/2026/11/20/anthropic-stock-falls-9-6-before-the-bell-on-its-second-day-of-trading-facebook-and-uber-both-fell-11-on-day-2-heres-what-happened-next/",
+     "published": "2026-11-20"
+    },
+    {
+     "name": "24/7 Wall St.: A. Damodarano vertinimas",
+     "url": "https://247wallst.com/investing/2026/11/20/anthropic-shares-are-tumbling-heres-what-nyus-dean-of-valuation-says-its-really-worth/",
+     "published": "2026-11-20"
+    },
+    {
+     "name": "Seoul Economic Daily: Anthropic antrą dieną −10 %",
+     "url": "https://en.sedaily.com/world/2026/11/20/anthropic-shares-sink-10-percent-on-second-day-as-ai-trade",
+     "published": "2026-11-20"
+    }
+   ]
+  },
+  {
+   "id": "euro-infliacija-lapkritis",
+   "date": "2026-12-01",
+   "kind": "macro",
+   "title": "Euro zonos infliacija lėtėja iki 3,7 %, bet ECB kėlimas tebelaukiamas",
+   "symbols": [],
+   "lead": "Eurostat išankstiniu vertinimu, lapkritį euro zonos infliacija sumažėjo iki 3,7 % nuo 4,0 % spalį. Rinka vis tiek tikisi, kad ECB gruodžio 17 d. pakels palūkanas 0,25 p. p.",
+   "facts": [
+    "Bazinė infliacija (be energijos, maisto, alkoholio ir tabako) – 2,4 % (spalį 2,6 %).",
+    "Energijos kainos per metus – +18,1 % (spalį +21 %).",
+    "Šalyse: Italija – 5,6 %, Prancūzija – 3,2 %, Vokietija – 2,7 %.",
+    "ECB spalio 29 d. palūkanų nekeitė po kėlimų birželį ir rugsėjį; euro zonos pramonė lapkritį augo sparčiausiai per 4,5 metų."
+   ],
+   "pro": [
+    {
+     "who": "Christine Lagarde, ECB",
+     "text": "Lapkričio 30 d. teigė, kad 2026 m. ekonomikos augimas greičiausiai viršys rugsėjo prognozę dėl DI investicijų ir valdžios išlaidų.",
+     "source": "GMK Center"
+    }
+   ],
+   "con": [
+    {
+     "who": "Christine Lagarde, ECB",
+     "text": "Kartu perspėjo, kad brangesnis skolinimasis, energijos kainos, geopolitika ir muitai artimiausiais mėnesiais slėgs ekonomiką.",
+     "source": "GMK Center"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Eurostat: euro zonos infliacijos išankstinis įvertis",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "GMK Center: euro zonos infliacija – 3,7 %",
+     "url": "https://gmk.center/en/news/eurozone-inflation-slowed-to-3-7-in-november/",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "Reuters (per WTBX): STOXX 600 – ketvirta kilimo sesija",
+     "url": "https://wtbx.com/2026/12/01/european-shares-gain-on-strength-in-banks-commodity-shares/",
+     "published": "2026-12-01"
+    }
+   ]
+  },
   {
    "id": "bitkoinas-lapkritis",
    "date": "2026-11-30",
@@ -235,251 +506,6 @@
      "name": "PiQ: STOXX 600 kyla po Ispanijos rinkimų",
      "url": "https://piqmarkets.com/story/stoxx-600-rises-0-6-as-tech-gains-and-spain-election-lift-europe",
      "published": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "id": "anthropic-ipo",
-   "date": "2026-11-30",
-   "kind": "ipo",
-   "title": "Anthropic po IPO: kritimas iki 73,85 $, penktadienį +11 % iki 91,88 $",
-   "symbols": [
-    "NASDAQ:ANT"
-   ],
-   "lead": "Claude kūrėjos Anthropic akcijos lapkričio 19 d. pradėjo prekybą Nasdaq po 83 $ IPO kainos ir pirmą dieną uždarė ties 97,17 $. Lapkričio 25 d. jos buvo nukritusios iki 73,85 $, o lapkričio 27 d. pakilo 10,98 % iki 91,88 $ – vėl virš IPO kainos.",
-   "facts": [
-    "Pirmasis sandoris – 111,50 $, didžiausia kaina – 115,10 $ (lapkričio 19 d.), mažiausia – 73,85 $ (lapkričio 25 d.).",
-    "Lapkričio 25 d. akcija uždarė 82,79 $, lapkričio 27 d. – 91,88 $ (+10,98 %, apyvarta ≈ 143 mln. akcijų); konkreti kilimo priežastis šaltiniuose nenurodyta, tą dieną kilo visas DI ir lustų sektorius.",
-    "Pagal prospektą vidinių akcininkų pardavimo apribojimai švelninami etapais: gruodžio 15 d. (iki 303 mln. akcijų), sausio 5 ir 19 d., vasario 2 d.; platintojų papildomo paskirstymo opcionas (iki 147 mln. akcijų) galioja iki gruodžio 18 d.",
-    "Pritraukta suma šaltiniuose skiriasi: 81,3 mlrd. $ (980 mln. akcijų po 83 $) arba 93,5 mlrd. $ su papildomu paskirstymu.",
-    "Finimize duomenimis, III ketv. pajamos – apie 17 mlrd. $ (+47 % palyginti su II ketv.), veiklos nuostolis – 567 mln. $, pinigai ir trumpalaikės investicijos – 131,8 mlrd. $.",
-    "Pagal prospektą bendrovė turi ~900 mlrd. $ įsipareigojimų skaičiavimo infrastruktūrai."
-   ],
-   "pro": [
-    {
-     "who": "Canaccord Genuity",
-     "text": "Pradėjo vertinimą reitingu „pirkti“ su 135 $ tiksline kaina; bendrovę laiko didele verslo DI platforma.",
-     "source": "Tech Funding News"
-    },
-    {
-     "who": "Wedbush",
-     "text": "Reitingas „geriau už rinką“, tikslinė kaina 120 $; tikisi reikšmingos verslo DI rinkos dalies nepaisant konkurencijos.",
-     "source": "Tech Funding News"
-    },
-    {
-     "who": "Brett Winton, ARK Invest",
-     "text": "Mano, kad rinka nepakankamai įvertina bendrovės augimą; ARK fondai po IPO įsigijo apie 2,7 mln. akcijų.",
-     "source": "CNBC / TipRanks (per StockAnalysis)"
-    }
-   ],
-   "con": [
-    {
-     "who": "Aswath Damodaran, NYU Stern",
-     "text": "Diskontuotų pinigų srautų modelyje akcijos vertę įvertino 76 $ – žemiau IPO kainos; mini skaičiavimo kaštus ir reguliavimo riziką.",
-     "source": "24/7 Wall St."
-    },
-    {
-     "who": "Jay Ritter, Floridos universitetas",
-     "text": "Istoriškai IPO, įvertinti 20–40 kartų pardavimų, per trejus metus nuo pirmos dienos uždarymo uždirbdavo vidutiniškai tik ~3 %.",
-     "source": "Yahoo Finance"
-    },
-    {
-     "who": "Brian Armstrong, Coinbase vadovas",
-     "text": "Teigė, kad didžiausią naudą gavo ankstyvieji privatūs investuotojai, o viešosios rinkos pirkėjai kol kas patyrė nuostolių.",
-     "source": "TipRanks (per StockAnalysis)"
-    }
-   ],
-   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
-   "status": "media",
-   "sources": [
-    {
-     "name": "StockAnalysis: Anthropic (ANT) kaina",
-     "url": "https://stockanalysis.com/stocks/ant/",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "Capp Notes: penktadienio uždarymas",
-     "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "Finimize: Anthropic po IPO",
-     "url": "https://finimize.com/content/ant-asset-snapshot",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "GSM Global: JAV biržų uždarymas lapkričio 25 d.",
-     "url": "https://gsmglobalnews.com/article/d20261125-mktclose1.html",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "Stock Titan: rinka lapkričio 25 d.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "TradingKey: rinkų apžvalga lapkričio 24 d.",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262321021-market-recap-nasdaq-slips-nvidia-anthropic-breaks-ipo-price-dell-tradingkey",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "MarketSpeaker: Anthropic prieš prekybą −4,8 %",
-     "url": "https://marketspeaker.com/briefs/anthropic-stock-nearly-5-percent-premarket-november-25/",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "FinanceFeeds: Anthropic akcijų pardavimo apribojimų (lock-up) datos",
-     "url": "https://financefeeds.com/anthropic-ipo-lock-up-insider-selling-dates/",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "Tech Funding News: analitikų vertinimai po kritimo žemiau IPO kainos",
-     "url": "https://techfundingnews.com/anthropic-stock-drops-below-83-ipo-price-as-canaccord-wedbush-and-oppenheimer-stay-bullish/",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "Yahoo Finance: Anthropic trumpam žemiau IPO kainos",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-rebound-090614276.html",
-     "published": "2026-11-24"
-    },
-    {
-     "name": "AP / BNN Bloomberg: Anthropic pirmoji prekybos diena",
-     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/19/anthropic-set-to-begin-trading-as-a-us15-trillion-company-in-the-biggest-ipo-on-record/",
-     "published": "2026-11-19"
-    },
-    {
-     "name": "Forbes: Anthropic uždarymas 97 $",
-     "url": "https://www.forbes.com/sites/fionariley/2026/11/19/anthropic-ipo-live-stock-closes-day-at-97-up-more-than-17/",
-     "published": "2026-11-19"
-    },
-    {
-     "name": "24/7 Wall St.: antroji Anthropic prekybos diena",
-     "url": "https://247wallst.com/investing/2026/11/20/anthropic-stock-falls-9-6-before-the-bell-on-its-second-day-of-trading-facebook-and-uber-both-fell-11-on-day-2-heres-what-happened-next/",
-     "published": "2026-11-20"
-    },
-    {
-     "name": "24/7 Wall St.: A. Damodarano vertinimas",
-     "url": "https://247wallst.com/investing/2026/11/20/anthropic-shares-are-tumbling-heres-what-nyus-dean-of-valuation-says-its-really-worth/",
-     "published": "2026-11-20"
-    },
-    {
-     "name": "Seoul Economic Daily: Anthropic antrą dieną −10 %",
-     "url": "https://en.sedaily.com/world/2026/11/20/anthropic-shares-sink-10-percent-on-second-day-as-ai-trade",
-     "published": "2026-11-20"
-    }
-   ]
-  },
-  {
-   "id": "kinija-rinkos-parama",
-   "date": "2026-11-27",
-   "kind": "macro",
-   "title": "Pekinas pažadėjo stipresnę akcijų rinkos paramą – CSI 300 +4,2 %",
-   "symbols": [],
-   "lead": "Kinijos Valstybės taryba penktadienį pažadėjo stipresnę akcijų rinkos paramą per valstybinius fondus. Kinijos akcijos pakilo labiausiai nuo 2024 m. spalio, o technologijų indeksas STAR 50 – 15 %.",
-   "facts": [
-    "Pranešta, kad Central Huijin stiprins „beveik stabilizavimo fondo“ vaidmenį, o maržinio skolinimo taisyklės švelninamos (Reuters, remiantis Xinhua).",
-    "CSI 300 +4,2 %, Šanchajaus Composite +3,7 %, STAR 50 +15 %, puslaidininkių subindeksas +19 % – daugiausia per dieną istorijoje.",
-    "Hang Seng +2,1 %, Hang Seng Tech – daugiau nei +6 %; juanis arti stipriausio lygio per ketverius metus.",
-    "Iki šio šuolio STAR 50 ir ChiNext nuo liepos buvo nukritę maždaug 50 %, CSI 300 nuo metų pradžios – apie 12–13 %."
-   ],
-   "pro": [
-    {
-     "who": "Kenny Ng, Everbright Securities International",
-     "text": "Vertina tai kaip stiprų postūmį rinkoms.",
-     "source": "Reuters"
-    },
-    {
-     "who": "Winnie Wu, BofA Global Research",
-     "text": "Mano, kad žinia skirta atkurti pasitikėjimą ir stabilizuoti likvidumą.",
-     "source": "Reuters"
-    }
-   ],
-   "con": [
-    {
-     "who": "Charu Chanana, Saxo Bank",
-     "text": "Tai politinio ryžto, bet dar ne ekonomikos pagrindų lūžis – kad dugnas būtų patvarus, atšokimą turi paremti rodikliai.",
-     "source": "Reuters"
-    },
-    {
-     "who": "Diling Wu, Pepperstone",
-     "text": "Pažymi, kad pareiškime nebuvo nei finansavimo sumų, nei tikslų, nei terminų.",
-     "source": "Oninvest / Bloomberg"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Reuters (per WHBL): Kinijos akcijos ir juanis kyla",
-     "url": "https://whbl.com/2026/11/27/china-stocks-yuan-rally-after-beijing-vows-stronger-market-support/",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "Oninvest: Kinijos akcijos šoktelėjo",
-     "url": "https://en.oninvest.com/article/stocks-in-china-soared-following-beijing-s-unexpected-announcement-of-market-support-measures",
-     "published": "2026-11-27"
-    }
-   ]
-  },
-  {
-   "id": "section-301-muitai",
-   "date": "2026-11-26",
-   "kind": "macro",
-   "title": "JAV siūlo 15–20 % muitus Kinijai, ES ir dar 12 ekonomikų",
-   "symbols": [],
-   "lead": "Lapkričio 25 d. JAV prekybos atstovo biuras pasiūlė naujus Section 301 muitus 14 ekonomikų dėl „perteklinių gamybos pajėgumų“. Pasiūlymas dar nėra galutinis: laukia viešų pastabų ir klausymų etapas, todėl muitai įsigaliotų ne anksčiau nei 2027 m.",
-   "facts": [
-    "ES, Japonijai ir Pietų Korėjai siūloma 15 % – tiek, kiek numatyta jų susitarimuose su JAV; Kinijai – 20 %, kai kurioms Pietryčių Azijos šalims – 17–18 % (šaltiniai dėl kai kurių šalių tarifų skiriasi).",
-    "Tyrimas apėmė 14 ekonomikų: Kiniją, ES, Japoniją, Pietų Korėją, Indiją, Taivaną, Šveicariją, Vietnamą ir kitas; dėl Meksikos ir Norvegijos sprendimo dar nėra.",
-    "Muitai netaikomi puslaidininkiams, automobiliams, plienui ir aliuminiui (jiems taikomos kitos priemonės).",
-    "Pastabos priimamos iki 2027 m. sausio 5 d., klausymai prasideda sausio 25 d.",
-    "Ketvirtadienį Europos biržos kilo: STOXX 600 ≈ +1,3 %, DAX ≈ +1,7 %; šaltiniai tai sieja su švelnesniu nei tikėtasi pasiūlymu."
-   ],
-   "pro": [
-    {
-     "who": "Stephen Brown, Capital Economics",
-     "text": "Pasiūlymas mažiau grėsmingas, nei atrodo: nauji muitai iš esmės pakeistų vasarą paskelbtus ir apimtų ribotą prekių ratą, todėl kainas kilstelėtų tik nežymiai.",
-     "source": "EUalive"
-    },
-    {
-     "who": "Chang Pao-Li, Singapūro vadybos universitetas",
-     "text": "Section 301 pagrindas teisiškai tvirtesnis nei anksčiau naudoti nepaprastųjų įgaliojimų muitai; teisminiai ginčai tikėtini, bet istoriškai jie dažniau palankūs administracijai.",
-     "source": "EUalive"
-    }
-   ],
-   "con": [
-    {
-     "who": "Olof Gill, Europos Komisijos atstovas",
-     "text": "ES griežtai atmeta prielaidą, kad Europa kuria perteklinius pajėgumus, ir apgailestauja dėl vienašališkų veiksmų.",
-     "source": "EUalive"
-    },
-    {
-     "who": "Bernd Lange, Europos Parlamento prekybos komiteto pirmininkas",
-     "text": "JAV išvadas pavadino „absurdiškomis“; tarifai virš 15 % pažeistų susitarimą ir galėtų sukelti atsakomąsias priemones.",
-     "source": "EUalive"
-    }
-   ],
-   "status": "media",
-   "note": "Šaltiniai skiriasi dėl kai kurių šalių tarifų ir dėl to, ar muitai sumuojami su liepos muitais.",
-   "sources": [
-    {
-     "name": "EUalive: JAV siūlo Section 301 muitus ES ir dar 13 partnerių",
-     "url": "https://eualive.net/u-s-proposes-new-section-301-tariffs-on-eu-and-13-other-partners-over-manufacturing-overcapacity/",
-     "published": "2026-11-26"
-    },
-    {
-     "name": "The Private Banker: 15–20 % muitai Kinijai, ES ir kitiems",
-     "url": "https://leprivatebanker.com/2026/11/25/u-s-proposes-section-301-tariffs-of-15-to-20-on-china-the-eu-and-12-other-economies-over-excess-capacity/",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "Vinetur: 15 % muitas ES prekėms",
-     "url": "https://www.vinetur.com/en/20261126111986/the-us-proposed-15-tariffs-on-european-union-goods-under-section-301.html",
-     "published": "2026-11-26"
-    },
-    {
-     "name": "Yahoo Finance UK: Europos akcijos kyla",
-     "url": "https://uk.finance.yahoo.com/news/european-stocks-rally-us-tariff-094415881.html",
-     "published": "2026-11-26"
     }
    ]
   }
