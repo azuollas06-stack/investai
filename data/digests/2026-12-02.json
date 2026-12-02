@@ -1,0 +1,299 @@
+{
+ "date": "2026-12-02",
+ "weekday": "trečiadienis",
+ "title": "Mirė W. Buffettas; Nvidia ir Marvell smunka, Europa kyla",
+ "lead": "Mirė 96 metų Warrenas Buffettas – Berkshire akcija prieš prekybą apie −1 %. Nasdaq atsidarė žemyn: Nvidia spaudžia Kongreso kritika, Marvell – rezultatai ir Lumentum sandoris; STOXX 600 – aukščiausias nuo lapkričio 17 d., bitkoinas vėl žemiau 60 tūkst. $.",
+ "generated_at": "2026-12-02T17:20:00+02:00",
+ "prices_available": false,
+ "sections": [
+  {
+   "id": "rinka",
+   "title": "Rinkos nuotaika",
+   "items": [
+    {
+     "headline": "JAV: Nasdaq atsidarė žemyn, Dow kyla; ADP – +76 tūkst. darbo vietų",
+     "tags": [
+      "SPY",
+      "QQQ",
+      "DIA"
+     ],
+     "text": "Prieš atidarymą Nasdaq-100 ateities sandoriai buvo smukę apie 0,5–1 %. 9:35 val. Niujorko laiku S&P 500 buvo −0,11 % (7 396), Dow +0,41 % (51 146), Nasdaq Composite −0,56 % (24 661). ADP duomenimis, lapkritį privatus sektorius sukūrė 76 tūkst. darbo vietų (Reuters apklausos lūkestis – 80 tūkst.), spalio skaičius sumažintas iki 67 tūkst. 10 metų JAV obligacijų pajamingumas – apie 5,04–5,07 %, o rinkos kainose gruodžio 9 d. FED palūkanų kėlimo 0,25 p. p. tikimybė – ≈ 88–94 %. Rezultatus po rinkos uždarymo skelbia Salesforce.",
+     "why": "Rinka tikisi FED palūkanų kėlimo, todėl darbo rinkos duomenys svarbūs; penktadienį skelbiama oficiali lapkričio darbo rinkos ataskaita (lūkestis – +90 tūkst., nedarbas 4,1 %). Dow ir Nasdaq skirtumas rodo, kad šiandien spaudžiamos technologijų akcijos.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Business Upturn: JAV akcijos atsidarė nevienodai",
+       "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-open-mixed-on-wednesday-as-nasdaq-falls/",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "Reuters (per KELO): ADP – 76 tūkst. darbo vietų",
+       "url": "https://kelo.com/2026/12/02/us-private-payrolls-increase-moderately-in-november-adp-says/",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
+       "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "Admiral Markets: bitkoinas ir pajamingumai gruodžio 2 d.",
+       "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "Salesforce: III ketv. rezultatų data",
+       "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
+       "type": "primary",
+       "published": "2026-12-02T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Europa: STOXX 600 – aukščiausias nuo lapkričio 17 d.; nafta brangsta",
+     "tags": [
+      "STOXX600"
+     ],
+     "text": "Investing.com duomenimis, STOXX 600 pakilo ≈ 0,8 % iki aukščiausio lygio nuo lapkričio 17 d.; CAC 40 +1,4 %, IBEX 35 +1 %, FTSE 100 +0,8 %, DAX +0,7 %. Inditex kilo ≈ 2,5 % (lapkričio pardavimai be valiutų įtakos +8 %), Berkeley krito ≈ 13 % po metinio pelno įspėjimo. Brent nafta brango ≈ 1,5 % iki 96,24 $, WTI – iki 87,67 $: IRGC karinis jūrų laivynas pranešė, kad Hormūzo sąsiauryje du tanklaiviai užplaukė ant jūrinių minų ir užsidegė.",
+     "why": "Lloyds Bank analitikų vertinimu, vakarykščiai lėtesnės euro zonos infliacijos duomenys greičiausiai nesutrukdys ECB pakelti palūkanų gruodžio 17 d. Brangstanti nafta didina infliacijos riziką.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Investing.com: Europos akcijos – arti dviejų savaičių aukštumų",
+       "url": "https://www.investing.com/news/stock-market-news/european-shares-pause-near-2week-highs-as-nvidia-scrutiny-ecb-speeches-temper-5060460",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "AP (per BNN Bloomberg): rinkos gruodžio 2 d. rytą",
+       "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
+       "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Bitkoinas vėl žemiau 60 tūkst. $; ETF lėšos teka lauk 10 dienų iš eilės",
+     "tags": [
+      "BTC"
+     ],
+     "text": "Apie 11:30 UTC bitkoinas Kraken biržoje kainavo ≈ 59 700 $ (paros intervalas 59 481–61 457 $). Gruodžio 1 d. JAV bitkoino ETF neteko 314,4 mln. $ – dešimtą dieną iš eilės; lapkritį nutekėjo ≈ 6,2 mlrd. $, rekordinė mėnesio suma. Baimės ir godumo indeksas – 12 („ekstremali baimė“).",
+     "why": "Admiral Markets kritimą sieja su ETF lėšų nutekėjimu, aukštais obligacijų pajamingumais ir laukiamu FED palūkanų kėlimu.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Admiral Markets: bitkoino kaina gruodžio 2 d.",
+       "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imones",
+   "title": "Įmonių naujienos",
+   "items": [
+    {
+     "headline": "Mirė Warrenas Buffettas (96); Berkshire akcija – apie −1 %",
+     "tags": [
+      "BRK.B",
+      "BRK.A"
+     ],
+     "text": "Berkshire Hathaway gruodžio 1 d. pranešė, kad mirė jos garbės pirmininkas Warrenas Buffettas. Generalinis direktorius nuo 2026 m. sausio – Gregas Abelis, valdybos pirmininkas nuo rugsėjo – Howardas Buffettas. Pranešime nurodyta, kad savo Berkshire akcijas W. Buffettas patikėjo vaikams; po lapkričio dovanojimo jis turėjo 182 140 A klasės akcijų. BRK.B prieš prekybą buvo ≈ 1 % žemiau, po valandų prekybos – ≈ 0,9 % (569,10 $).",
+     "why": "Valdymo perdavimas įvyko anksčiau, todėl tiesioginis rinkos poveikis kol kas mažas. Outlook India rašo, kad likusios akcijos iki 2034 m. pabaigos atiteks šeimos fondams, o jas konvertuojant į B klasę rinkoje ilgainiui atsiras daugiau B akcijų.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Berkshire Hathaway: pranešimas apie W. Buffetto mirtį",
+       "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+       "type": "primary",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
+       "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "Outlook India: kas bus su Berkshire po W. Buffetto mirties",
+       "url": "https://www.outlookindia.com/international/what-happens-to-berkshire-hathaway-after-warren-buffett-death-greg-abel-howard-buffett-cash-pile-shares-voting-control",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "Startup Fortune: Berkshire akcija beveik nejudėjo",
+       "url": "https://startupfortune.com/berkshire-hathaway-shares-barely-move-after-warren-buffetts-death-at-96/",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia: kongresmenai kaltina J. Huang „sąmoningu aklumu“, akcija krenta",
+     "tags": [
+      "NVDA"
+     ],
+     "text": "Po ≈ 12 val. trukusio uždaro pokalbio Atstovų rūmų Užsienio reikalų komiteto pirmininkas Brianas Mastas teigė, kad J. Huang rodė „sąmoningą aklumą“ nacionalinio saugumo rizikoms, o Kinijos komiteto pirmininkas Johnas Moolenaaras – kad jo patikimumas „smarkiai nukentėjo“. Anot demokrato Gregory Meekso, J. Huang pirmą kartą pripažino, kad dalis lustų (nebūtinai Nvidia) pateko į Kiniją. Antradienį akcija kilo 2,8 %, trečiadienį prieš prekybą – ≈ 2 % žemiau. Šiandien komitetuose kalba Nvidia generalinis patarėjas Timas Teteris.",
+     "why": "Gruodžio 3 d. – vieši J. Huang klausymai Senato bankininkystės komitete; Kongresas svarsto eksporto kontrolės pasiūlymus, kurie gali būti prijungti prie metų pabaigos gynybos įstatymo.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "AP (per BNN Bloomberg): J. Huang 12 val. pokalbis",
+       "url": "https://bnnbloomberg.ca/business/international/2026/12/02/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "AP (per BNN Bloomberg): rinkos gruodžio 2 d. rytą",
+       "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
+       "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Marvell: rezultatai – kaip tikėtasi, akcija prieš prekybą −7 %",
+     "tags": [
+      "MRVL"
+     ],
+     "text": "III finansinio ketvirčio pajamos – 3,16 mlrd. $ (+52 % per metus; lūkestis 3,15 mlrd. $), koreguotas EPS – 1,11 $ (lūkestis 1,10 $); duomenų centrų pajamos +75 %. IV ketv. pajamų prognozė – 3,9 mlrd. $ ±5 % (analitikų vidurkis ≈ 3,73–3,75 mlrd. $). Bendrovė pateikė registracijos dokumentą dėl 115 mlrd. $ vertės Lumentum įsigijimo akcijomis ir tikisi jį užbaigti iki 2027 m. pabaigos. Antradienį akcija kilo 6,03 % iki 153,67 $, trečiadienį prieš prekybą – ≈ −7,2 %.",
+     "why": "Newsquawk rašo, kad prognozė nesiekė optimistiškiausių lūkesčių, o investuotojai abejoja Lumentum sandorio kaina; dalis analitikų mažino tikslines kainas.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Yahoo Finance: Marvell akcija krenta po III ketv. rezultatų",
+       "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "Seeking Alpha: Marvell rezultatai ir Lumentum sandoris",
+       "url": "https://seekingalpha.com/news/4678119-marvell-slides-amid-in-line-q3-results-guidance-updates-lumentum-deal",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      },
+      {
+       "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
+       "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic: finansų vadovas pardavė akcijų už ≈ 75 mln. $",
+     "tags": [
+      "ANT"
+     ],
+     "text": "Pagal gruodžio 1 d. priimtą Form 4, Anthropic finansų vadovas Krishna Rao lapkričio 27 d. pasinaudojo opcionais (1,299 $ už akciją) ir pardavė 830 000 A klasės akcijų vidutiniškai po ≈ 90,60 $ (≈ 75 mln. $). Pažymėtas ne 10b5-1 planas. Jam lieka 2 016 100 akcijų ir daugiau kaip 11 mln. opcionų. Gruodžio 1 d. ANT kilo 4,05 % iki 110,76 $ – ketvirtą sesiją iš eilės ir aukščiausiai uždarymo lygiu nuo listingo.",
+     "why": "24/7 Wall St. nurodo, kad prospektas leido ne steigėjams vadovams parduoti dalį akcijų nuo pirmos prekybos dienos. Gruodžio 15 d. – pirmasis lock-up palengvinimas. InvestAI turinį rengia Claude (Anthropic modelis), todėl pateikiami tik faktai.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "24/7 Wall St.: Anthropic finansų vadovo akcijų pardavimas",
+       "url": "https://247wallst.com/investing/2026/12/02/anthropics-cfo-sold-75-million-of-stock-just-8-days-after-the-ipo/",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "Motley Fool: Anthropic akcija kyla 4 dienas iš eilės",
+       "url": "https://www.fool.com/investing/2026/12/02/anthropic-stock-has-risen-4-days-in-a-row-here-s-the-growth-behind-it/",
+       "type": "media",
+       "published": "2026-12-02T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Baltija: Tewox GAV +22 %; EK leido Latvijai remti airBaltic iki 175 mln. €",
+     "tags": [
+      "Tewox",
+      "airBaltic"
+     ],
+     "text": "AB Tewox grynųjų aktyvų vertė lapkričio pabaigoje – 54,48 mln. € (spalio pabaigoje – 44,59 mln. €, +9,89 mln. €). Europos Komisija gruodžio 1 d. patvirtino iki 175 mln. € Latvijos valstybės pagalbą airBaltic šešiems veiklos mėnesiams; 30 mln. € trumpalaikė balandžio paskola nelaikoma valstybės pagalba. ERR duomenimis, airBaltic vykdo restruktūrizavimą pagal JAV procedūrą, kuriai reikia daugumos kreditorių pritarimo.",
+     "why": "Tewox šiuo metu siūlo trečiąją 8 % obligacijų dalį (iki gruodžio 15 d.), todėl GAV pokytis aktualus obligacijų investuotojams. Aiškios Tewox GAV augimo priežasties pranešime nenurodyta.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Tewox: 2026 m. lapkričio GAV",
+       "url": "https://www.globenewswire.com/news-release/2026/12/02/3414057/0/lt/ab-tewox-skelbia-2026-m-lapkri%C4%8Dio-m%C4%97n-gav.html",
+       "type": "primary",
+       "published": "2026-12-02T00:00:00+00:00"
+      },
+      {
+       "name": "ERR: EK patvirtino pagalbą airBaltic",
+       "url": "https://news.err.ee/1610212027/aviation-expert-latvian-state-guarantee-vital-for-airbaltic",
+       "type": "media",
+       "published": "2026-12-01T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-03",
+   "text": "Vieši J. Huang (Nvidia) klausymai Senato bankininkystės komitete",
+   "url": "https://bnnbloomberg.ca/business/international/2026/12/02/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "JAV lapkričio darbo rinkos duomenys (NFP)",
+   "url": "https://kelo.com/2026/12/02/us-private-payrolls-increase-moderately-in-november-adp-says/"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Baigiasi Artea banko savų akcijų supirkimas",
+   "url": "https://www.globenewswire.com/news-release/2026/11/26/3410810/0/lt/patikslinimas-ab-artea-banko-valdybos-sprendimas-d%C4%97l-sav%C5%B3-akcij%C5%B3-%C4%AFsigijimo.html"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "FED palūkanų sprendimas; Broadcom IV ketv. rezultatai",
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Ignitis grupės neeilinis akcininkų susirinkimas (dividendai)",
+   "url": "https://www.globenewswire.com/news-release/2026/11/11/3400468/0/en/ignitis-group-s-updated-financial-calendar-2026.html"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Invalda INVL dividendų (2 €) ex-data",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412610/0/lt/invalda-invl-akcinink%C5%B3-susirinkimas-pritar%C4%97-dividend%C5%B3-paskyrimui.html"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Pirmasis Anthropic lock-up palengvinimas; baigiasi Tewox obligacijų siūlymas",
+   "url": "https://247wallst.com/investing/2026/12/02/anthropics-cfo-sold-75-million-of-stock-just-8-days-after-the-ipo/"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "DelfinGroup dividendų ex-data; baigiasi KRS obligacijų siūlymas",
+   "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=b2ff0fcc34df4b42e3499efc6850c8003&lang=en"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "ECB palūkanų sprendimas",
+   "url": "https://www.financecalendar.com/event/ecb-rate-decision-december-2026/"
+  }
+ ]
+}

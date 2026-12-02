@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-12-01",
-   "direction": "up",
-   "move": "≈ +1,4 % prieš prekybą, ≈ +3 % sesijos pradžioje gruodžio 1 d.; ≈ −25 % per lapkritį",
-   "headline": "Kyla nepaisant J. Huang apklausos Kongrese",
+   "date": "2026-12-02",
+   "direction": "down",
+   "move": "+2,8 % gruodžio 1 d. (156,67 $); ≈ −2 % prieš prekybą gruodžio 2 d.",
+   "headline": "Kongresmenai kritikuoja J. Huang po 12 val. pokalbio",
    "points": [
-    "Gruodžio 1 d. prieš prekybą akcija pakilo 1,4 % iki ≈ 153 $, sesijos pradžioje – apie 3 %; kartu kilo AMD, Broadcom ir Micron.",
-    "Tą pačią dieną J. Huang dalyvavo uždarame pokalbyje su Atstovų rūmų Užsienio reikalų ir Kinijos reikalų komitetais dėl ryšių su Megaspeed vadove Alice Huang ir galimo lustų patekimo į Kiniją.",
-    "Per lapkritį akcija nukrito apie 25 %; J. Huang buvo atsistatydinęs vidury lapkričio ir grąžintas į pareigas praėjusią savaitę."
+    "Gruodžio 1 d. J. Huang ≈ 12 val. atsakinėjo į Atstovų rūmų komitetų klausimus; B. Mastas kalbėjo apie „sąmoningą aklumą“, J. Moolenaaras – apie „smarkiai nukentėjusį“ patikimumą.",
+    "Anot G. Meekso, J. Huang pirmą kartą pripažino, kad dalis lustų (nebūtinai Nvidia) pateko į Kiniją; Nvidia teigia plečianti eksporto kontrolės atitikties programą.",
+    "Antradienį akcija pakilo 2,8 % ir buvo didžiausia S&P 500 kilimo prisidėjėja, trečiadienį prieš prekybą – ≈ 2 % žemiau."
    ],
-   "context": "Gruodžio 2 d. komitetuose kalbės generalinis patarėjas T. Teteris, gruodžio 3 d. – vieši J. Huang klausymai Senato bankininkystės komitete.",
+   "context": "Gruodžio 3 d. – vieši J. Huang klausymai Senato bankininkystės komitete.",
    "status": "media",
    "sources": [
     {
-     "name": "TokenPost: Nvidia +1,4 % prieš prekybą",
-     "url": "https://www.tokenpost.com/news/regulation/66085",
-     "published": "2026-12-01"
+     "name": "AP (per BNN Bloomberg): J. Huang 12 val. pokalbis",
+     "url": "https://bnnbloomberg.ca/business/international/2026/12/02/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated",
+     "published": "2026-12-02"
     },
     {
-     "name": "AP (per BNN Bloomberg): J. Huang Kapitolijuje",
-     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/",
-     "published": "2026-12-01"
+     "name": "AP (per BNN Bloomberg): rinkos gruodžio 2 d. rytą",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/",
+     "published": "2026-12-02"
     },
     {
-     "name": "Dimsum Daily: JAV akcijos kyla gruodžio pradžioje",
-     "url": "https://www.dimsumdaily.hk/us-stocks-rise-as-december-trading-opens-with-gains-in-artificial-intelligence-shares%EF%BF%BC/",
-     "published": "2026-12-01"
+     "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
+     "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
+     "published": "2026-12-02"
     }
    ]
   },
@@ -124,31 +124,21 @@
    ]
   },
   "BITSTAMP:BTCUSD": {
-   "date": "2026-12-01",
-   "direction": "up",
-   "move": "≈ 60 800 $ gruodžio 1 d. (≈ +2–3 %); lapkritį > −23 %",
-   "headline": "Atšoko virš 60 tūkst. $ po blogiausio mėnesio nuo 2022 m.",
+   "date": "2026-12-02",
+   "direction": "down",
+   "move": "≈ 59 700 $ gruodžio 2 d. ~11:30 UTC (paros intervalas 59 481–61 457 $)",
+   "headline": "Vėl žemiau 60 tūkst. $: ETF nutekėjimas ir laukiamas FED kėlimas",
    "points": [
-    "Gruodžio 1 d. rytą (JAV laiku) bitkoinas kainavo apie 60 836 $ – ≈ 2–3 % daugiau nei prieš parą.",
-    "Lapkritis buvo blogiausias mėnuo nuo 2022 m. birželio, o JAV bitkoino ETF patyrė didžiausią mėnesinį lėšų nutekėjimą nuo jų atsiradimo.",
-    "Aiškios atšokimo priežasties šaltiniuose nerasta – tą rytą kilo ir JAV akcijų ateities sandoriai."
+    "Gruodžio 1 d. JAV bitkoino ETF neteko 314,4 mln. $ – dešimtą dieną iš eilės; lapkritį nutekėjo ≈ 6,2 mlrd. $ (rekordas).",
+    "10 metų JAV obligacijų pajamingumas – ≈ 5,04–5,07 %; rinkos kainose gruodžio 9 d. FED kėlimo 0,25 p. p. tikimybė – ≈ 88–94 %.",
+    "Baimės ir godumo indeksas nukrito iki 12 („ekstremali baimė“) nuo 19 lapkričio 30 d."
    ],
    "status": "media",
    "sources": [
     {
-     "name": "Yahoo Finance: rinka tiesiogiai, gruodžio 1 d.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "JournalArta: JAV akcijos prieš atidarymą",
-     "url": "https://journalarta.com/en/2026/12/01/us-stocks-to-watch-today-ibm-ctas-adp-and-more-december-1-2026/",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "Dimsum Daily: JAV akcijos kyla gruodžio pradžioje",
-     "url": "https://www.dimsumdaily.hk/us-stocks-rise-as-december-trading-opens-with-gains-in-artificial-intelligence-shares%EF%BF%BC/",
-     "published": "2026-12-01"
+     "name": "Admiral Markets: bitkoino kaina gruodžio 2 d.",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows",
+     "published": "2026-12-02"
     }
    ]
   },
@@ -302,64 +292,52 @@
    ]
   },
   "NASDAQ:AMD": {
-   "date": "2026-11-20",
-   "direction": "down",
-   "move": "−7,72 % lapkričio 19 d. (iki 489,19 $); ≈ −16 % per savaitę",
-   "headline": "Trumpųjų pozicijų fondas Hunterbrook susiejo AMD programinę įrangą su sankcionuota Kinijos bendrove",
+   "date": "2026-12-02",
+   "direction": "up",
+   "move": "+8,40 % gruodžio 1 d. (463,70 $)",
+   "headline": "Daugiametė partnerystė su Waymo",
    "points": [
-    "Lapkričio 19 d. Hunterbrook paskelbė, kad AMD firmware randama Kinijos serverių gamintojos IEIT (JAV eksporto ribojimų sąraše nuo 2025 m. kovo) atnaujinimuose; ataskaita pripažįsta, kad tiesiogiai pažeidimo neįrodo.",
-    "Hunterbrook fondas turi trumpąją poziciją AMD akcijose, t. y. uždirba, jei kaina krinta.",
-    "AMD teigė, kad ataskaita iškreipia jos veiklą ir kad bendrovė laikosi JAV eksporto kontrolės taisyklių.",
-    "Tą pačią dieną visas lustų sektorius krito kartu su Nvidia; penktadienį prieš atidarymą AMD buvo dar apie −4 %."
+    "Gruodžio 1 d. Alphabet bendrovė Waymo ir AMD paskelbė daugiametę partnerystę: AMD įterptiniai procesoriai bus naudojami Waymo autonominio vairavimo kompiuteriuose.",
+    "Sandorio vertė ir trukmė neatskleistos; Motley Fool pažymi, kad Waymo taip pat naudoja Nvidia technologijas ir savo lustą.",
+    "Tą dieną kilo visas lustų sektorius, bet AMD aplenkė daugumą; įterptinių sistemų segmentas sudaro ≈ 8 % AMD pardavimų."
    ],
-   "context": "Pagal AMD ataskaitas, 2025 m. Kinijai ir Honkongui teko ~22 % pajamų (7,75 mlrd. $).",
    "status": "media",
    "sources": [
     {
-     "name": "Motley Fool: Hunterbrook ataskaita apie AMD",
-     "url": "https://www.fool.com/investing/2026/11/19/first-nvidia-now-amd-a-short-seller-just-put-its-china-business-under-the-microscope/",
-     "published": "2026-11-19"
+     "name": "Motley Fool: kodėl AMD akcija kyla",
+     "url": "https://www.fool.com/investing/2026/12/01/why-amd-stock-is-up-today/",
+     "published": "2026-12-01"
     },
     {
-     "name": "CNBC: AMD krinta po trumpųjų pozicijų ataskaitos",
-     "url": "https://www.cnbc.com/2026/11/19/amd-falls-on-short-seller-report-of-alleged-china-exposure.html",
-     "published": "2026-11-19"
-    },
-    {
-     "name": "Motley Fool / Yahoo: lapkričio 19 d. rinkos",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-19-222025646.html",
-     "published": "2026-11-19"
-    },
-    {
-     "name": "StockTitan: rinka lapkričio 20 d. (cituoja CNBC)",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026",
-     "published": "2026-11-20"
+     "name": "Parameter: AMD ir Waymo sandoris",
+     "url": "https://parameter.io/amd-stock-jumps-7-after-waymo-signs-multiyear-chip-deal/",
+     "published": "2026-12-01"
     }
    ]
   },
   "NASDAQ:ANT": {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "direction": "up",
-   "move": "+15,86 % lapkričio 30 d. iki 106,45 $ (IPO kaina – 83 $); gruodžio 1 d. prieš prekybą ≈ −2–3 %",
-   "headline": "Antrą sesiją iš eilės kilo dviženkliu procentu; įtraukta į MSCI indeksą",
+   "move": "+4,05 % gruodžio 1 d. iki 110,76 $ (IPO kaina – 83 $); ketvirta kilimo sesija iš eilės",
+   "headline": "Aukščiausias uždarymas nuo listingo; finansų vadovas pardavė akcijų už ≈ 75 mln. $",
    "points": [
-    "Lapkričio 27 d. akcija pakilo 10,98 % iki 91,88 $, lapkričio 30 d. – dar 15,86 % iki 106,45 $; tai ≈ 40 % virš lapkričio 25 d. žemumos (73,85 $).",
-    "Lapkričio 30 d. po prekybos pabaigos akcija įtraukta į MSCI Global Standard indeksą; Yahoo Finance mini ir Canaccord Genuity, Wedbush bei William Blair „pirkti“ reitingus (tikslinės kainos – iki 135 $).",
-    "Gruodžio 1 d. prieš prekybą akcija buvo ≈ 103 $ – apie 2–3 % žemiau pirmadienio uždarymo."
+    "Gruodžio 1 d. akcija uždarė 110,76 $ (dienos intervalas 101,40–113,16 $) – ≈ 50 % virš lapkričio 25 d. žemumos (73,85 $); po valandų prekybos – 108,63 $ (−1,92 %).",
+    "Pagal Form 4, finansų vadovas Krishna Rao lapkričio 27 d. pasinaudojo opcionais ir pardavė 830 000 akcijų vidutiniškai po ≈ 90,60 $; 10b5-1 plano žymos nėra.",
+    "Motley Fool rašo, kad kilimas sutapo su prospekte nurodytu teigiamu veiklos pinigų srautu (+6,6 mlrd. $ per 9 mėn.), nors veiklos nuostolis per tą laikotarpį – 1,3 mlrd. $."
    ],
-   "context": "Gruodžio 15 d. – pirmasis lock-up palengvinimas (iki 303 mln. akcijų); platintojų papildomo paskirstymo opcionas galioja iki gruodžio 18 d. Išsamiau – skiltyje „Naujienos ir įvykiai“.",
+   "context": "Gruodžio 15 d. – pirmasis lock-up palengvinimas (iki 174 mln. A ir 129 mln. N klasės akcijų). Išsamiau – skiltyje „Naujienos ir įvykiai“.",
    "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
    "status": "media",
    "sources": [
     {
-     "name": "Yahoo Finance: Anthropic akcijos išlaiko prieaugį",
-     "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-holds-gains-after-stunning-rally-095433893.html",
-     "published": "2026-12-01"
+     "name": "24/7 Wall St.: finansų vadovo akcijų pardavimas",
+     "url": "https://247wallst.com/investing/2026/12/02/anthropics-cfo-sold-75-million-of-stock-just-8-days-after-the-ipo/",
+     "published": "2026-12-02"
     },
     {
-     "name": "StockAnalysis: Anthropic (ANT) kainų istorija",
-     "url": "https://stockanalysis.com/stocks/ant/history/",
-     "published": "2026-11-27"
+     "name": "Motley Fool: Anthropic kyla 4 dienas iš eilės",
+     "url": "https://www.fool.com/investing/2026/12/02/anthropic-stock-has-risen-4-days-in-a-row-here-s-the-growth-behind-it/",
+     "published": "2026-12-02"
     }
    ]
   },
@@ -755,32 +733,32 @@
    ]
   },
   "NASDAQ:MRVL": {
-   "date": "2026-11-30",
-   "direction": "up",
-   "move": "+7,34 % lapkričio 27 d.; pirmadienio rytą ≈ +6–7 %",
-   "headline": "Kyla prieš gruodžio 1 d. skelbiamus rezultatus",
+   "date": "2026-12-02",
+   "direction": "down",
+   "move": "+6,03 % gruodžio 1 d. (153,67 $), ≈ −7,2 % prieš prekybą gruodžio 2 d.",
+   "headline": "Rezultatai atitiko lūkesčius, bet investuotojai abejoja Lumentum sandoriu",
    "points": [
-    "Bendrovė III ketv. (2027 finansinių metų) rezultatus paskelbs gruodžio 1 d.; konferencinis skambutis – 13:30 Ramiojo vandenyno laiku.",
-    "Lapkričio 27 d. akcija pakilo 7,34 %, kartu su puslaidininkių indeksu (≈ +4,7 %); pirmadienį apie 10 val. Niujorko laiku – dar apie +6,9 %.",
-    "Atskiros bendrovės naujienos, paaiškinančios kilimą, šaltiniuose nerasta. Ankstesnėje šio paaiškinimo versijoje klaidingai nurodyta, kad rezultatai jau paskelbti – jie bus skelbiami gruodžio 1 d."
+    "III fin. ketv. pajamos – 3,16 mlrd. $ (+52 %), koreguotas EPS – 1,11 $; abu rodikliai vos viršijo analitikų lūkesčius.",
+    "IV ketv. pajamų prognozė – 3,9 mlrd. $ ±5 % (analitikų vidurkis ≈ 3,73–3,75 mlrd. $), duomenų centrų pajamos turėtų daugiau nei padvigubėti.",
+    "Newsquawk: prognozė nesiekė optimistiškiausių vertinimų, investuotojai abejoja 115 mlrd. $ vertės Lumentum įsigijimo kaina; sandorį tikimasi užbaigti iki 2027 m. pabaigos."
    ],
-   "context": "Po rezultatų akcija istoriškai stipriai svyruoja.",
-   "status": "primary",
+   "context": "Yahoo Finance duomenimis, akcija šiemet buvo pakilusi beveik 80 %, bet tebėra gerokai žemiau birželio rekordo.",
+   "status": "media",
    "sources": [
     {
-     "name": "Marvell: konferencinio skambučio pranešimas",
-     "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
-     "published": "2026-11-06"
+     "name": "Yahoo Finance: Marvell po III ketv. rezultatų",
+     "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html",
+     "published": "2026-12-01"
     },
     {
-     "name": "Capp Notes: penktadienio uždarymas",
-     "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
-     "published": "2026-11-27"
+     "name": "Seeking Alpha: Marvell ir Lumentum",
+     "url": "https://seekingalpha.com/news/4678119-marvell-slides-amid-in-line-q3-results-guidance-updates-lumentum-deal",
+     "published": "2026-12-01"
     },
     {
-     "name": "Yahoo Finance: rinka tiesiogiai, lapkričio 30 d.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
-     "published": "2026-11-30"
+     "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
+     "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
+     "published": "2026-12-02"
     }
    ]
   },
@@ -964,6 +942,41 @@
      "name": "Reuters (per WTBX): STOXX 600 – ketvirta kilimo sesija",
      "url": "https://wtbx.com/2026/12/01/european-shares-gain-on-strength-in-banks-commodity-shares/",
      "published": "2026-12-01"
+    }
+   ]
+  },
+  "NYSE:BRK.B": {
+   "date": "2026-12-02",
+   "direction": "down",
+   "move": "≈ −1 % prieš prekybą gruodžio 2 d.; po valandų prekybos gruodžio 1 d. ≈ −0,9 % (569,10 $)",
+   "headline": "Mirė Warrenas Buffettas; reakcija kol kas nedidelė",
+   "points": [
+    "Berkshire Hathaway gruodžio 1 d. pranešė, kad mirė 96 metų garbės pirmininkas W. Buffettas; vadovu nuo 2026 m. sausio dirba Gregas Abelis, valdybos pirmininkas – Howardas Buffettas.",
+    "Po lapkričio dovanojimo W. Buffettas turėjo 182 140 A klasės akcijų; Outlook India rašo, kad likusios akcijos iki 2034 m. pabaigos atiteks šeimos fondams.",
+    "B klasės akcija po valandų prekybos nukrito ≈ 0,9 % (nuo 574,13 iki 569,10 $), trečiadienį prieš prekybą – ≈ 1 %; 2025 m. gegužę, kai W. Buffettas paskelbė apie pasitraukimą, A klasės akcija per sesiją krito 4,9 %."
+   ],
+   "context": "Berkshire nemoka dividendų; Outlook India duomenimis, bendrovė turi apie 373 mlrd. $ pinigų ir vėl superka savas akcijas.",
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Berkshire Hathaway: pranešimas apie W. Buffetto mirtį",
+     "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "Startup Fortune: Berkshire akcija beveik nejudėjo",
+     "url": "https://startupfortune.com/berkshire-hathaway-shares-barely-move-after-warren-buffetts-death-at-96/",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "Outlook India: kas bus su Berkshire",
+     "url": "https://www.outlookindia.com/international/what-happens-to-berkshire-hathaway-after-warren-buffett-death-greg-abel-howard-buffett-cash-pile-shares-voting-control",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
+     "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
+     "published": "2026-12-02"
     }
    ]
   }

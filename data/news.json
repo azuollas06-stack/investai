@@ -1,49 +1,15 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
   {
-   "date": "2026-11-30",
-   "kind": "company",
-   "title": "Artea bankas pradeda savų akcijų supirkimą olandiško aukciono būdu (iki 3 mln. akcijų, 0,81–0,85 €, iki gruodžio 8 d.)",
-   "symbols": [
-    "OMXVSE:SAB1L"
-   ],
-   "url": "https://www.globenewswire.com/news-release/2026/11/26/3410810/0/lt/patikslinimas-ab-artea-banko-valdybos-sprendimas-d%C4%97l-sav%C5%B3-akcij%C5%B3-%C4%AFsigijimo.html"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "company",
-   "title": "Įsigalioja OMX Baltic Benchmark pokyčiai: įtraukiamos IDX1R ir LVN1T, išbraukiamos HPR1T ir PZV1L",
-   "symbols": [],
-   "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=be71a44af8601555e7f6326a13b3f3112&lang=en"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "earnings",
-   "title": "Marvell III ketv. rezultatai (skambutis 23:30 Vilniaus laiku)",
-   "symbols": [
-    "NASDAQ:MRVL"
-   ],
-   "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "company",
-   "title": "J. Huang (Nvidia) uždaras pokalbis Atstovų rūmų Užsienio reikalų ir Kinijos komitetuose",
-   "symbols": [
-    "NASDAQ:NVDA"
-   ],
-   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/"
-  },
-  {
    "date": "2026-12-02",
-   "kind": "company",
-   "title": "Nvidia generalinio patarėjo T. Teterio pokalbis Atstovų rūmų komitetuose",
+   "kind": "earnings",
+   "title": "Salesforce III fin. ketv. rezultatai (po JAV rinkos uždarymo)",
    "symbols": [
-    "NASDAQ:NVDA"
+    "NYSE:CRM"
    ],
-   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/"
+   "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx"
   },
   {
    "date": "2026-12-03",
@@ -52,7 +18,7 @@
    "symbols": [
     "NASDAQ:NVDA"
    ],
-   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/"
+   "url": "https://bnnbloomberg.ca/business/international/2026/12/02/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated"
   },
   {
    "date": "2026-12-04",
@@ -67,6 +33,15 @@
    "title": "JAV FED palūkanų sprendimas (posėdis gruodžio 8–9 d.)",
    "symbols": [],
    "url": "https://marketspeaker.com/us-pce-inflation-october-2026-core-prices-fed-december/"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "earnings",
+   "title": "Broadcom IV ketv. ir 2026 fin. metų rezultatai",
+   "symbols": [
+    "NASDAQ:AVGO"
+   ],
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
   },
   {
    "date": "2026-12-10",
@@ -151,160 +126,259 @@
  ],
  "stories": [
   {
-   "id": "nvidia-huang-kongresas",
-   "date": "2026-12-01",
+   "id": "buffett-mirtis",
+   "date": "2026-12-02",
    "kind": "company",
-   "title": "J. Huang apklausiamas Kongrese – tiriami ryšiai su Megaspeed ir eksporto kontrolė",
+   "title": "Mirė Warrenas Buffettas – kas toliau Berkshire Hathaway?",
    "symbols": [
-    "NASDAQ:NVDA"
+    "NYSE:BRK.B",
+    "NYSE:BRK.A"
    ],
-   "lead": "Grąžintas į Nvidia vadovo pareigas Jensenas Huangas gruodžio 1 d. dalyvavo uždarame pokalbyje su dviem Atstovų rūmų komitetais. Gruodžio 3 d. jo laukia vieši klausymai Senate. Akcija tą rytą kilo.",
+   "lead": "Berkshire Hathaway gruodžio 1 d. pranešė, kad mirė jos garbės pirmininkas, 96 metų Warrenas Buffettas. Vadovavimas perduotas anksčiau, todėl akcijos reakcija kol kas siekia apie 1 %.",
    "facts": [
-    "Pokalbis vyko su Užsienio reikalų ir Kinijos reikalų komitetais; Žvalgybos komitetas iš sesijos išbrauktas. Protokolas gali būti paskelbtas jau gruodžio 2 d.",
-    "Tiriami J. Huang ryšiai su Singapūro bendrovės Megaspeed vadove Alice Huang, kurią JAV pareigūnai laiko Kinijos šnipe, ir ar pažangiausi Nvidia lustai pateko į Kiniją.",
-    "J. Huang vidury lapkričio atsistatydino, o praėjusią savaitę buvo grąžintas į pareigas po D. Trumpo įsikišimo. Gruodžio 1 d. jis teigė netikėjęs, kad A. Huang yra šnipė.",
-    "Gruodžio 1 d. akcija prieš prekybą kilo 1,4 % (≈ 153 $), sesijos pradžioje – apie 3 %; per lapkritį ji nukrito apie 25 %."
+    "Generalinis direktorius nuo 2026 m. sausio 1 d. – Gregas Abelis, valdybos pirmininkas nuo rugsėjo – Howardas Buffettas.",
+    "Pranešime nurodyta, kad savo Berkshire akcijas W. Buffettas patikėjo vaikams Susie, Howardui ir Peteriui; po lapkričio dovanojimo jis turėjo 182 140 A klasės akcijų.",
+    "Outlook India: likusios akcijos iki 2034 m. pabaigos atiteks šeimos fondams; viena A akcija konvertuojama į 1 500 B akcijų, todėl šeimos balsų kontrolė mažės.",
+    "BRK.B po valandų prekybos krito ≈ 0,9 % (569,10 $), trečiadienį prieš prekybą – ≈ 1 %; Berkshire turi apie 373 mlrd. $ pinigų ir nemoka dividendų."
    ],
    "pro": [
     {
-     "who": "D. Trumpo administracijos pareigūnai",
-     "text": "Anot AP, JAV pareigūnai mano, kad J. Huang nekelia grėsmės nacionaliniam saugumui.",
-     "source": "AP"
+     "who": "Howardas Buffettas, Berkshire valdybos pirmininkas",
+     "text": "Pakartojo tėvo žodžius, kad bendrovė yra „puikiose rankose“.",
+     "source": "Business Wire"
     },
     {
-     "who": "TokenPost",
-     "text": "Pažymi, kad akcija dalį lapkričio nuostolių atgauna dar prieš viešus klausymus.",
-     "source": "TokenPost"
+     "who": "Reuters",
+     "text": "Pažymi, kad G. Abelis aktyviau nei W. Buffettas naudoja pinigų atsargas – Berkshire vėl superka savas akcijas.",
+     "source": "Outlook India"
     }
    ],
    "con": [
     {
-     "who": "Johnas Moolenaaras, Kinijos reikalų komiteto pirmininkas",
-     "text": "Reikalauja iš J. Huang skaidrumo; jo grąžinimas sukėlė abiejų partijų pasipiktinimą.",
+     "who": "Judith Murphy, Startup Fortune",
+     "text": "Mano, kad G. Abelis pasitikėjimą, kurį turėjo W. Buffettas, dar turės užsitarnauti, o pirmasis išbandymas bus pinigų atsargų panaudojimas.",
+     "source": "Startup Fortune"
+    },
+    {
+     "who": "Outlook India",
+     "text": "Atkreipia dėmesį, kad fondams konvertuojant ir parduodant akcijas rinkoje ilgainiui atsiras daugiau B klasės akcijų.",
+     "source": "Outlook India"
+    }
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Berkshire Hathaway: pranešimas apie W. Buffetto mirtį",
+     "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "Outlook India: kas bus su Berkshire",
+     "url": "https://www.outlookindia.com/international/what-happens-to-berkshire-hathaway-after-warren-buffett-death-greg-abel-howard-buffett-cash-pile-shares-voting-control",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "Startup Fortune: Berkshire akcija beveik nejudėjo",
+     "url": "https://startupfortune.com/berkshire-hathaway-shares-barely-move-after-warren-buffetts-death-at-96/",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
+     "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
+     "published": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-huang-kongresas",
+   "date": "2026-12-02",
+   "kind": "company",
+   "title": "Kongresmenai kaltina J. Huang „sąmoningu aklumu“; Nvidia akcija krenta",
+   "symbols": [
+    "NASDAQ:NVDA"
+   ],
+   "lead": "Po ≈ 12 val. trukusio uždaro pokalbio Atstovų rūmų komitetuose kongresmenai abejoja Nvidia vadovo atsakymais. Gruodžio 2 d. kalba bendrovės generalinis patarėjas, gruodžio 3 d. – vieši J. Huang klausymai Senate.",
+   "facts": [
+    "Gruodžio 1 d. J. Huang davė parodymus prisiekęs; dalyvavo Užsienio reikalų ir Kinijos reikalų komitetai, Žvalgybos komitetas nori jį apklausti slaptai.",
+    "J. Huang teigė netikintis, kad buvusi Megaspeed vadovė Alice Huang yra šnipė, ir nežinantis apie lustų nukreipimą į Kiniją; daug kartų atsakė „neprisimenu“.",
+    "Anot demokrato G. Meekso, J. Huang pirmą kartą pripažino, kad dalis lustų (nebūtinai Nvidia) pateko į Kiniją.",
+    "Antradienį akcija pakilo 2,8 %, trečiadienį prieš prekybą – ≈ 2 % žemiau.",
+    "Kongresas svarsto eksporto kontrolės pasiūlymus, kuriuos gali prijungti prie metų pabaigos gynybos įstatymo."
+   ],
+   "pro": [
+    {
+     "who": "Donaldas Trumpas",
+     "text": "Sakė, kad J. Huang turėtų „grįžti prie darbo“, ir palygino jį su beisbolo legenda Babe Ruthu.",
      "source": "AP"
     },
     {
-     "who": "Willas Hobbsas, Brooks Macdonald",
-     "text": "Mano, kad technologijų akcijų perspektyva dabar „gana sudėtinga“.",
-     "source": "Reuters"
+     "who": "Nvidia",
+     "text": "Teigia plečianti nacionalinio saugumo ir eksporto kontrolės programas bei samdanti naujų atitikties pareigūnų.",
+     "source": "AP"
+    }
+   ],
+   "con": [
+    {
+     "who": "Brianas Mastas, Užsienio reikalų komiteto pirmininkas",
+     "text": "J. Huang rodė „sąmoningą aklumą“ rizikoms; į klausimą, ar jis tinkamas vadovauti Nvidia, atsakė „ne“.",
+     "source": "AP"
+    },
+    {
+     "who": "Johnas Moolenaaras, Kinijos reikalų komiteto pirmininkas",
+     "text": "J. Huang patikimumas nacionalinio saugumo klausimais „smarkiai nukentėjo“.",
+     "source": "AP"
     }
    ],
    "status": "media",
    "sources": [
     {
+     "name": "AP (per BNN Bloomberg): J. Huang 12 val. pokalbis",
+     "url": "https://bnnbloomberg.ca/business/international/2026/12/02/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "AP (per BNN Bloomberg): rinkos gruodžio 2 d. rytą",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
+     "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
+     "published": "2026-12-02"
+    },
+    {
      "name": "AP (per BNN Bloomberg): J. Huang Kapitolijuje",
      "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "TokenPost: Nvidia +1,4 % prieš prekybą",
-     "url": "https://www.tokenpost.com/news/regulation/66085",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "Dimsum Daily: JAV akcijos kyla gruodžio pradžioje",
-     "url": "https://www.dimsumdaily.hk/us-stocks-rise-as-december-trading-opens-with-gains-in-artificial-intelligence-shares%EF%BF%BC/",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "Reuters (per WTBX): STOXX 600 – ketvirta kilimo sesija",
-     "url": "https://wtbx.com/2026/12/01/european-shares-gain-on-strength-in-banks-commodity-shares/",
      "published": "2026-12-01"
     }
    ]
   },
   {
-   "id": "anthropic-ipo",
-   "date": "2026-12-01",
-   "kind": "ipo",
-   "title": "Anthropic: +11 % ir +15,9 % per dvi sesijas – akcija vėl virš 100 $",
+   "id": "marvell-iii-ketv",
+   "date": "2026-12-02",
+   "kind": "earnings",
+   "title": "Marvell: rezultatai atitiko lūkesčius, bet akcija krenta dėl Lumentum sandorio",
    "symbols": [
-    "NASDAQ:ANT"
+    "NASDAQ:MRVL"
    ],
-   "lead": "Claude kūrėjos Anthropic akcijos lapkričio 19 d. pradėjo prekybą po 83 $ IPO kainos. Lapkričio 25 d. jos buvo nukritusios iki 73,85 $, o lapkričio 27 ir 30 d. pakilo atitinkamai 10,98 % ir 15,86 % – iki 106,45 $.",
+   "lead": "Marvell gruodžio 1 d. paskelbė III finansinio ketvirčio rezultatus, vos viršijusius lūkesčius, ir pakėlė ketvirčio prognozę. Vis dėlto prieš prekybą akcija smuko apie 7 %.",
    "facts": [
-    "Pirmasis sandoris – 111,50 $, didžiausia kaina – 115,10 $ (lapkričio 19 d.), mažiausia – 73,85 $ (lapkričio 25 d.).",
-    "Lapkričio 30 d. akcija uždarė 106,45 $ (+15,86 %); po prekybos ji įtraukta į MSCI Global Standard indeksą. Gruodžio 1 d. prieš prekybą – ≈ 103 $.",
-    "Dario ir Daniela Amodei per IPO platintojams pardavė akcijų po maždaug 280 mln. $ kiekvienas (iš viso ≈ 560 mln. $).",
-    "Pagal prospektą vidinių akcininkų pardavimo apribojimai švelninami etapais: gruodžio 15 d. (iki 303 mln. akcijų), sausio 5 ir 19 d., vasario 2 d.; platintojų papildomo paskirstymo opcionas galioja iki gruodžio 18 d.",
-    "Finimize duomenimis, III ketv. pajamos – apie 17 mlrd. $, veiklos nuostolis – 567 mln. $, pinigai ir trumpalaikės investicijos – 131,8 mlrd. $; prospekte nurodyta ~900 mlrd. $ įsipareigojimų skaičiavimo infrastruktūrai."
+    "Pajamos – 3,16 mlrd. $ (+52 % per metus), koreguotas EPS – 1,11 $; lūkesčiai – 3,15 mlrd. $ ir 1,10 $.",
+    "Duomenų centrų pajamos augo 75 %; IV ketv. tikimasi, kad jos daugiau nei padvigubės.",
+    "IV ketv. pajamų prognozė – 3,9 mlrd. $ ±5 %, koreguoto EPS – 1,38–1,56 $.",
+    "Bendrovė pateikė registracijos dokumentą dėl 115 mlrd. $ vertės Lumentum įsigijimo akcijomis; užbaigti tikimasi iki 2027 m. pabaigos.",
+    "Antradienį akcija kilo 6,03 % iki 153,67 $, trečiadienį prieš prekybą – ≈ −7,2 %."
    ],
    "pro": [
     {
-     "who": "Canaccord Genuity",
-     "text": "Pradėjo vertinimą reitingu „pirkti“ su 135 $ tiksline kaina; bendrovę laiko didele verslo DI platforma.",
-     "source": "Tech Funding News"
+     "who": "Mattas Murphy, Marvell vadovas",
+     "text": "Teigia, kad duomenų centrų užsakymai išlieka „išskirtinai stiprūs“, o dėl Lumentum sandorio užbaigimo jis vis optimistiškesnis.",
+     "source": "Yahoo Finance"
     },
     {
-     "who": "Wedbush",
-     "text": "Reitingas „geriau už rinką“, tikslinė kaina 120 $; tikisi reikšmingos verslo DI rinkos dalies nepaisant konkurencijos.",
-     "source": "Tech Funding News"
-    },
-    {
-     "who": "Brett Winton, ARK Invest",
-     "text": "Mano, kad rinka nepakankamai įvertina bendrovės augimą; ARK fondai po IPO įsigijo apie 2,7 mln. akcijų.",
-     "source": "CNBC / TipRanks (per StockAnalysis)"
+     "who": "Analitikai (Yahoo Finance duomenys)",
+     "text": "38 iš 43 analitikų akcijai teikia „pirkti“ reitingą.",
+     "source": "Yahoo Finance"
     }
    ],
    "con": [
     {
-     "who": "Aswath Damodaran, NYU Stern",
-     "text": "Diskontuotų pinigų srautų modelyje akcijos vertę įvertino 76 $ – žemiau IPO kainos; mini skaičiavimo kaštus ir reguliavimo riziką.",
+     "who": "Newsquawk",
+     "text": "Prognozė nesiekė optimistiškiausių vertinimų, o investuotojai abejoja Lumentum įsigijimo kaina.",
+     "source": "Newsquawk"
+    },
+    {
+     "who": "Benzinga",
+     "text": "Po rezultatų dalis analitikų sumažino tikslines kainas.",
+     "source": "Benzinga"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Yahoo Finance: Marvell po III ketv. rezultatų",
+     "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "Seeking Alpha: Marvell ir Lumentum",
+     "url": "https://seekingalpha.com/news/4678119-marvell-slides-amid-in-line-q3-results-guidance-updates-lumentum-deal",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
+     "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "Benzinga: analitikai mažina prognozes",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
+     "published": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-ipo",
+   "date": "2026-12-02",
+   "kind": "ipo",
+   "title": "Anthropic: keturios kilimo sesijos iš eilės; finansų vadovas pardavė akcijų už ≈ 75 mln. $",
+   "symbols": [
+    "NASDAQ:ANT"
+   ],
+   "lead": "Claude kūrėjos Anthropic akcija gruodžio 1 d. pakilo 4,05 % iki 110,76 $ – aukščiausio uždarymo nuo listingo (IPO kaina – 83 $). Tą pačią dieną paskelbtas Form 4 parodė, kad finansų vadovas lapkričio 27 d. pardavė dalį akcijų.",
+   "facts": [
+    "Gruodžio 1 d. uždarymas – 110,76 $ (intervalas 101,40–113,16 $), ≈ 50 % virš lapkričio 25 d. žemumos (73,85 $); po valandų prekybos – 108,63 $.",
+    "Krishna Rao lapkričio 27 d. pasinaudojo opcionais (1,299 $) ir pardavė 830 000 akcijų vidutiniškai po ≈ 90,60 $ (≈ 75 mln. $); 10b5-1 plano žyma nepažymėta. Jam lieka 2 016 100 akcijų ir ≈ 11,1 mln. opcionų.",
+    "Dario ir Daniela Amodei per IPO pardavė po 3 378 378 akcijas.",
+    "Prospekto duomenimis, per 9 mėn. pajamos – 33,2 mlrd. $, veiklos pinigų srautas – +6,6 mlrd. $, veiklos nuostolis – 1,3 mlrd. $.",
+    "Gruodžio 15 d. pardavimui gali tapti prieinama iki 174 mln. A ir 129 mln. N klasės akcijų; kiti palengvinimai – sausio 5 ir 19 d., vasario 2 d."
+   ],
+   "pro": [
+    {
+     "who": "Motley Fool autorius",
+     "text": "Kilimą sieja su sparčiu pajamų augimu ir teigiamu pinigų srautu; Motley Fool turi Anthropic akcijų.",
+     "source": "Motley Fool"
+    },
+    {
+     "who": "Canaccord Genuity",
+     "text": "Reitingas „pirkti“, tikslinė kaina 135 $; bendrovę laiko didele verslo DI platforma.",
+     "source": "Tech Funding News"
+    },
+    {
+     "who": "24/7 Wall St.",
+     "text": "Finansų vadovo pardavimą vertina kaip nedidelį ir prospekto leidžiamą sandorį, mažai ką sakantį apie perspektyvas.",
+     "source": "24/7 Wall St."
+    }
+   ],
+   "con": [
+    {
+     "who": "24/7 Wall St.",
+     "text": "Mano, kad gruodžio 15 d. akcijų išlaisvinimas kainą gali paveikti labiau nei vadovo pardavimas.",
      "source": "24/7 Wall St."
     },
     {
-     "who": "Jay Ritter, Floridos universitetas",
-     "text": "Istoriškai IPO, įvertinti 20–40 kartų pardavimų, per trejus metus nuo pirmos dienos uždarymo uždirbdavo vidutiniškai tik ~3 %.",
-     "source": "Yahoo Finance"
+     "who": "Aswath Damodaran, NYU Stern",
+     "text": "Diskontuotų pinigų srautų modelyje akcijos vertę įvertino 76 $; mini skaičiavimo kaštus ir reguliavimo riziką.",
+     "source": "24/7 Wall St."
     },
     {
-     "who": "Dan Ives, Yorkville Ives",
-     "text": "Steigėjų akcijų pardavimą per IPO pavadino blogu signalu rinkai.",
-     "source": "Yahoo Finance"
+     "who": "Motley Fool (rizikų skyrius)",
+     "text": "Primena, kad teigiamas pinigų srautas dar nereiškia pelningumo – veiklos nuostolis išlieka.",
+     "source": "Motley Fool"
     }
    ],
    "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
    "status": "media",
    "sources": [
     {
-     "name": "Yahoo Finance: Anthropic akcijos išlaiko prieaugį",
-     "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-holds-gains-after-stunning-rally-095433893.html",
-     "published": "2026-12-01"
+     "name": "24/7 Wall St.: finansų vadovo akcijų pardavimas",
+     "url": "https://247wallst.com/investing/2026/12/02/anthropics-cfo-sold-75-million-of-stock-just-8-days-after-the-ipo/",
+     "published": "2026-12-02"
     },
     {
-     "name": "StockAnalysis: Anthropic (ANT) kaina",
-     "url": "https://stockanalysis.com/stocks/ant/",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "Capp Notes: penktadienio uždarymas",
-     "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "Finimize: Anthropic po IPO",
-     "url": "https://finimize.com/content/ant-asset-snapshot",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "GSM Global: JAV biržų uždarymas lapkričio 25 d.",
-     "url": "https://gsmglobalnews.com/article/d20261125-mktclose1.html",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "Stock Titan: rinka lapkričio 25 d.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "TradingKey: rinkų apžvalga lapkričio 24 d.",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262321021-market-recap-nasdaq-slips-nvidia-anthropic-breaks-ipo-price-dell-tradingkey",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "MarketSpeaker: Anthropic prieš prekybą −4,8 %",
-     "url": "https://marketspeaker.com/briefs/anthropic-stock-nearly-5-percent-premarket-november-25/",
-     "published": "2026-11-25"
+     "name": "Motley Fool: Anthropic kyla 4 dienas iš eilės",
+     "url": "https://www.fool.com/investing/2026/12/02/anthropic-stock-has-risen-4-days-in-a-row-here-s-the-growth-behind-it/",
+     "published": "2026-12-02"
     },
     {
      "name": "FinanceFeeds: Anthropic akcijų pardavimo apribojimų (lock-up) datos",
@@ -317,33 +391,8 @@
      "published": "2026-11-25"
     },
     {
-     "name": "Yahoo Finance: Anthropic trumpam žemiau IPO kainos",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-rebound-090614276.html",
-     "published": "2026-11-24"
-    },
-    {
-     "name": "AP / BNN Bloomberg: Anthropic pirmoji prekybos diena",
-     "url": "https://www.bnnbloomberg.ca/business/company-news/2026/11/19/anthropic-set-to-begin-trading-as-a-us15-trillion-company-in-the-biggest-ipo-on-record/",
-     "published": "2026-11-19"
-    },
-    {
-     "name": "Forbes: Anthropic uždarymas 97 $",
-     "url": "https://www.forbes.com/sites/fionariley/2026/11/19/anthropic-ipo-live-stock-closes-day-at-97-up-more-than-17/",
-     "published": "2026-11-19"
-    },
-    {
-     "name": "24/7 Wall St.: antroji Anthropic prekybos diena",
-     "url": "https://247wallst.com/investing/2026/11/20/anthropic-stock-falls-9-6-before-the-bell-on-its-second-day-of-trading-facebook-and-uber-both-fell-11-on-day-2-heres-what-happened-next/",
-     "published": "2026-11-20"
-    },
-    {
      "name": "24/7 Wall St.: A. Damodarano vertinimas",
      "url": "https://247wallst.com/investing/2026/11/20/anthropic-shares-are-tumbling-heres-what-nyus-dean-of-valuation-says-its-really-worth/",
-     "published": "2026-11-20"
-    },
-    {
-     "name": "Seoul Economic Daily: Anthropic antrą dieną −10 %",
-     "url": "https://en.sedaily.com/world/2026/11/20/anthropic-shares-sink-10-percent-on-second-day-as-ai-trade",
      "published": "2026-11-20"
     }
    ]
@@ -391,121 +440,6 @@
      "name": "Reuters (per WTBX): STOXX 600 – ketvirta kilimo sesija",
      "url": "https://wtbx.com/2026/12/01/european-shares-gain-on-strength-in-banks-commodity-shares/",
      "published": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "id": "bitkoinas-lapkritis",
-   "date": "2026-11-30",
-   "kind": "macro",
-   "title": "Bitkoinas žemiau 60 tūkst. $: blogiausias mėnuo nuo 2022 m.",
-   "symbols": [
-    "BITSTAMP:BTCUSD",
-    "NASDAQ:MSTR"
-   ],
-   "lead": "Bitkoinas lapkritį neteko daugiau nei 23 % vertės, o pirmadienį vėl nukrito žemiau 60 000 $. Spaudimą didina ETF lėšų nutekėjimas ir Strategy pašalinimas iš MSCI indeksų.",
-   "facts": [
-    "Lapkričio 30 d. rytą kaina laikinai nukrito iki ≈ 58 300 $; mėnesio žemuma – ≈ 55 000 $ lapkričio 21 d.",
-    "Per lapkritį – daugiau nei −23 %, rinkos vertė sumažėjo daugiau nei 350 mlrd. $ (Bloomberg, per StockAnalysis).",
-    "JAV bitkoino ETF per 8 prekybos dienas neteko 3,44 mlrd. $ (Farside); mėnesio ištraukimai gali viršyti 5,7 mlrd. $ (SoSoValue).",
-    "Strategy (MSTR) šalinama iš MSCI indeksų; JPMorgan vertinimu, pasyvūs fondai gali parduoti apie 2,8 mlrd. $ akcijų."
-   ],
-   "pro": [
-    {
-     "who": "JPMorgan (N. Panigirtzoglou komanda)",
-     "text": "Rekordiškai žemas Strategy vertės ir bitkoinų santykis (≈ 0,88) gali rodyti kapituliaciją; vidutinę gavybos savikainą vertina apie 86 000 $.",
-     "source": "CoinDesk"
-    },
-    {
-     "who": "K33 Research (V. Lunde)",
-     "text": "Neigiamas finansavimo tarifas ir apsidraudimo lygis opcionuose anksčiau sutapdavo su vietinėmis žemumomis.",
-     "source": "CoinDesk"
-    }
-   ],
-   "con": [
-    {
-     "who": "JPMorgan",
-     "text": "Pažymi, kad priverstiniai MSCI indeksinių fondų pardavimai gali iškreipti kapituliacijos signalą.",
-     "source": "CoinDesk"
-    },
-    {
-     "who": "Farside / SoSoValue duomenys",
-     "text": "ETF lėšos traukiasi kiekvieną dieną, lapkritis gali būti rekordinis pagal ištraukimus – institucinė paklausa kol kas silpna.",
-     "source": "StockAnalysis, CoinDesk"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "StockAnalysis: blogiausias bitkoino mėnuo nuo 2022 m.",
-     "url": "https://stockanalysis.com/news/bitcoin-worst-month-since-2022-november-2026/",
-     "published": "2026-11-30"
-    },
-    {
-     "name": "CoinDesk: Strategy pasitraukimas iš MSCI indeksų",
-     "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
-     "published": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "id": "ispanijos-rinkimai",
-   "date": "2026-11-30",
-   "kind": "macro",
-   "title": "Ispanijos rinkimuose laimėjo PP ir Vox – rinka tikisi mažesnio mokesčio bankams",
-   "symbols": [],
-   "lead": "Lapkričio 29 d. pirmalaikiuose Ispanijos rinkimuose Liaudies partija (PP) ir kraštutinių dešiniųjų Vox kartu gavo daugumą parlamente. Pirmadienį Ispanijos bankų akcijos kilo, tačiau koalicijos sutarties dar nėra.",
-   "facts": [
-    "PP ir Vox kartu gavo 186 iš 350 vietų (daugumai reikia 176); premjeras P. Sánchezas pripažino pralaimėjimą (Newsquawk).",
-    "IBEX 35 ryte buvo pakilęs iki ~1 %, vėliau prieaugis sumažėjo iki ≈ +0,2 %; CaixaBank, Santander ir BBVA buvo pakilę daugiau nei 1 % (Reuters).",
-    "Penktadienį IBEX 35 uždarė +1,72 % (19 387 punktai).",
-    "Capital Economics prognozuoja apie 2,5 % Ispanijos ekonomikos augimą šiais ir kitais metais (euro zonoje – apie 1 %)."
-   ],
-   "pro": [
-    {
-     "who": "Investuotojai (Reuters apžvalga)",
-     "text": "Tikisi, kad dešiniųjų vyriausybė panaikins arba sumažins neeilinį bankų mokestį.",
-     "source": "Reuters (per MarketScreener)"
-    },
-    {
-     "who": "SEB",
-     "text": "Rezultatas atveria kelią pirmajam naujam biudžetui nuo 2023 m.",
-     "source": "Dow Jones (per MarketScreener)"
-    }
-   ],
-   "con": [
-    {
-     "who": "Newsquawk",
-     "text": "Oficialios PP ir Vox koalicijos sutarties dar nėra – partijos tik deklaruoja atvirumą bendrai vyriausybei.",
-     "source": "Newsquawk"
-    },
-    {
-     "who": "PiQ rinkų apžvalga",
-     "text": "Vox gali kelti reikalavimus dėl migracijos, žemės ūkio ir užsienio politikos, o tai gali apsunkinti derybas.",
-     "source": "PiQ"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Newsquawk: Europos akcijų atidarymo apžvalga",
-     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---30th-november-2026",
-     "published": "2026-11-30"
-    },
-    {
-     "name": "Reuters (per MarketScreener): Europos akcijos kyla",
-     "url": "https://www.marketscreener.com/news/european-stocks-rise-as-tech-rebound-spain-lift-mood-ce7851dedd8ff027",
-     "published": "2026-11-30"
-    },
-    {
-     "name": "Dow Jones (per MarketScreener): Europos vidurdienio apžvalga",
-     "url": "https://www.marketscreener.com/news/european-midday-briefing-shares-rise-as-investors-regain-confidence-risk-appetite-ce7851dedd8ff62d",
-     "published": "2026-11-30"
-    },
-    {
-     "name": "PiQ: STOXX 600 kyla po Ispanijos rinkimų",
-     "url": "https://piqmarkets.com/story/stoxx-600-rises-0-6-as-tech-gains-and-spain-election-lift-europe",
-     "published": "2026-11-30"
     }
    ]
   }
