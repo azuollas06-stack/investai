@@ -90,7 +90,7 @@ const SIG = (() => {
     const k = a.score >= 7 ? "7+" : a.score >= 6 ? "6" : a.score >= 5 ? "5" : a.score >= 3 ? "3-4" : null;
     const b = cal && cal.buckets && cal.buckets[k];
     if (!b || !b.n) return "";
-    return `<p class="sig-hist">Panašūs signalai istoriškai: <b class="${cls(b.q50)}">${pct(b.q50)}</b> mediana · 🎯 ${Math.round(b.target * 100)} % · 🛑 ${Math.round(b.stop * 100)} %</p>`;
+    return `<p class="sig-hist">Panašūs signalai istoriškai: <b class="nw ${cls(b.q50)}">${pct(b.q50).replace(" ", "\u00a0")}</b> mediana · <span class="nw">🎯 ${Math.round(b.target * 100)}\u00a0%</span> · <span class="nw">🛑 ${Math.round(b.stop * 100)}\u00a0%</span></p>`;
   }
 
   function cardHTML(a, max, i) {

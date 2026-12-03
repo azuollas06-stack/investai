@@ -2688,3 +2688,4 @@ html.ia-lock { overflow: hidden; }
 }
 .sig-hist { margin: -4px 0 0; font-size: 13px; color: var(--muted); font-weight: 600; }
 .sig-hist b.up { color: var(--up); } .sig-hist b.down { color: var(--down); }
+.nw { white-space: nowrap; }
