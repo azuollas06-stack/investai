@@ -85,13 +85,23 @@ const SIG = (() => {
     return `<div class="sig-chips">${chip("JAV rinka", r.stocks)}${chip("Kripta", r.crypto)}<span class="sig-chip muted">Atnaujinta ${ago(d.generated_at)}</span></div>`;
   }
 
+  function histLine(a) {
+    const cal = _data && _data.calibration && _data.calibration[a.kind === "crypto" ? "crypto" : "stocks"];
+    const k = a.score >= 7 ? "7+" : a.score >= 6 ? "6" : a.score >= 5 ? "5" : a.score >= 3 ? "3-4" : null;
+    const b = cal && cal.buckets && cal.buckets[k];
+    if (!b || !b.n) return "";
+    return `<p class="sig-hist">Panašūs signalai istoriškai: <b class="${cls(b.q50)}">${pct(b.q50)}</b> mediana · 🎯 ${Math.round(b.target * 100)} % · 🛑 ${Math.round(b.stop * 100)} %</p>`;
+  }
+
   function cardHTML(a, max, i) {
     const [word, sc] = strength(a.score, max);
     const up = (a.target / a.price - 1), dn = (a.stop / a.price - 1);
     const reasons = a.reasons || [];
-    return `<article class="sig-card card" style="--i:${i}">
+    const co = a.fund && a.fund.name ? a.fund.name : a.kind === "crypto" ? "Kripta" : "Akcija";
+    return `<article class="sig-card card" style="--i:${i}" data-i="${i}" tabindex="0" role="button" aria-label="${esc(name(a.symbol))}: pilna analizė">
       <div class="sig-card-top">
-        <a class="sig-sym" href="${extLink(a)}" target="_blank" rel="noopener"><b>${esc(name(a.symbol))}</b><small>${a.kind === "crypto" ? "Kripta" : "Akcija"}</small></a>
+        <div class="sig-sym"><b>${esc(name(a.symbol))}</b><small>${esc(co)}</small></div>
+        ${spark(a.hist)}
         <div class="sig-px"><b>${money(a.price)}</b><small class="${cls(a.ret_1d)}">${pct(a.ret_1d)} per parą</small></div>
       </div>
       <div class="sig-score ${sc}" title="Balas ${a.score} iš ${max}">
@@ -106,7 +116,16 @@ const SIG = (() => {
         <span><small>Stop</small><b class="down">${money(a.stop)}</b><em>${pct(dn, 0)}</em></span>
         <span><small>Rizika : grąža</small><b>1 : ${(up / -dn).toFixed(1).replace(".", ",")}</b></span>
       </div>
+      ${histLine(a)}
+      <span class="sig-open">Pilna analizė ${icon("chevron", 16)}</span>
     </article>`;
+  }
+
+  function spark(h) {
+    if (!h || h.length < 5) return "";
+    const d = h.slice(-60), lo = Math.min(...d), hi = Math.max(...d), W = 90, H = 34;
+    const pts = d.map((v, i) => `${(i / (d.length - 1) * W).toFixed(1)},${(H - 2 - (v - lo) / ((hi - lo) || 1) * (H - 4)).toFixed(1)}`).join(" ");
+    return `<svg class="sig-spark ${d[d.length - 1] >= d[0] ? "up" : "down"}" viewBox="0 0 ${W} ${H}" aria-hidden="true"><polyline points="${pts}"/></svg>`;
   }
 
   // Treniruočių sąskaitos kreivė prieš S&P 500 (abu nuo 100)
@@ -209,8 +228,12 @@ const SIG = (() => {
         </div>
         <p class="sig-foot">Tai tavo asmeninio boto signalai: neįprasto aktyvumo požymiai, o ne investavimo rekomendacijos. Istoriniai ir treniruočių rezultatai negarantuoja ateities grąžos.
           <button type="button" class="linkish" id="sig-out">Užrakinti šiame įrenginyje</button></p>`;
+      let shown = [];
+      const openAt = (el) => { const c = el.closest(".sig-card"); if (c && typeof SIGD !== "undefined") SIGD.open(shown[+c.dataset.i], d); };
+      $("#sig-list").addEventListener("click", (e) => { if (!e.target.closest("summary, a")) openAt(e.target); });
+      $("#sig-list").addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.classList.contains("sig-card")) { e.preventDefault(); openAt(e.target); } });
       const draw = (k) => {
-        const list = ranked.filter((a) => k === "all" || a.kind === k);
+        const list = shown = ranked.filter((a) => k === "all" || a.kind === k);
         $("#sig-list").innerHTML = list.length ? list.map((a, i) => cardHTML(a, max, i)).join("") : `<p class="muted sig-empty">Šiuo metu kandidatų nėra.</p>`;
         document.querySelectorAll("#sig-seg [data-k]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.k === k)));
       };
