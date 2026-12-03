@@ -2462,3 +2462,119 @@ html.ia-lock { overflow: hidden; }
 .tm-movers { grid-template-columns: 1fr; }
 @media (min-width: 560px) { .tm-movers { grid-template-columns: 1fr 1fr; } }
 .tm-movers a > span:first-child { flex: none; display: grid; min-width: 0; }
+
+/* ===================== v2: paprastesnė struktūra + Signalai ===================== */
+@media (max-width: 860px) { .tabbar { grid-template-columns: repeat(4, 1fr); } }
+.ai-fab { display: none !important; }                 /* AI – antraštės mygtuku, ne plaukiojančiu */
+.ai-head { color: var(--ai); }
+.ai-head svg path { fill: currentColor; stroke-width: 1.2; }
+.ai-head[hidden] { display: none; }
+
+/* Pagrindinis */
+.today-head { margin: 8px 4px 22px; }
+.today-date { margin: 0; font-size: 14px; font-weight: 700; color: var(--amber); }
+.today-head h1 { margin: 2px 0 4px; font-size: clamp(28px, 6vw, 38px); font-weight: 800; letter-spacing: -.035em; line-height: 1.1; }
+.today-status { margin: 0; font-size: 13.5px; color: var(--muted); }
+.home2 .grp-wrap { margin-bottom: 26px; }
+.pf-cta, .sig-tz-lock { display: flex; align-items: center; gap: 14px; color: var(--sea); text-decoration: none; padding: 16px; }
+.pf-cta > span:nth-child(2), .sig-tz-lock > span:nth-child(2) { flex: 1; display: flex; flex-direction: column; gap: 3px; }
+.pf-cta b, .sig-tz-lock b { font-size: 16px; }
+.pf-cta small, .sig-tz-lock small { color: var(--muted); font-size: 13.5px; line-height: 1.4; }
+.pf-cta-ico { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: var(--amber-soft); color: var(--amber); }
+.pf-cta > svg, .sig-tz-lock > svg { color: var(--muted); flex: none; }
+
+/* Signalų kortelė pagrindiniame */
+.sig-tz { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; color: var(--sea); text-decoration: none; }
+.sig-tz-paper { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; padding-bottom: 10px; margin-bottom: 4px; border-bottom: 1px solid var(--line); }
+.sig-tz-paper small { width: 100%; color: var(--muted); font-size: 12.5px; font-weight: 600; }
+.sig-tz-paper b { font-size: 24px; font-weight: 800; letter-spacing: -.02em; }
+.sig-tz-paper span { font-size: 14px; font-weight: 700; }
+.sig-tz-row { display: grid; grid-template-columns: 64px 1fr 28px 62px; align-items: center; gap: 10px; padding: 7px 0; font-size: 15px; }
+.sig-tz-row > span:last-child { text-align: right; font-weight: 700; font-size: 14px; }
+.sig-tz-s { font-weight: 800; text-align: right; }
+.sig-tz-foot { display: flex; align-items: center; justify-content: flex-end; gap: 4px; margin-top: 6px; color: var(--muted); font-size: 13px; }
+.sig-empty { padding: 12px 4px; font-size: 14.5px; }
+
+/* Signalų puslapis */
+.sig-head { margin: 8px 4px 18px; }
+.sig-head h1 { margin: 0 0 6px; font-size: clamp(28px, 6vw, 38px); font-weight: 800; letter-spacing: -.035em; }
+.sig-head p { margin: 0; color: var(--muted); max-width: 60ch; line-height: 1.5; }
+.sig-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.sig-chip { display: inline-flex; align-items: baseline; gap: 6px; padding: 8px 12px; border-radius: 999px; background: var(--surface); font-size: 13.5px; font-weight: 700; box-shadow: inset 0 0 0 1px var(--line); }
+.sig-chip small { font-weight: 600; color: var(--muted); font-size: 12px; }
+.sig-chip.up { color: var(--up); } .sig-chip.down { color: var(--down); } .sig-chip.muted { color: var(--muted); font-weight: 600; }
+
+.sig-lock { max-width: 420px; margin: 8px auto 40px; text-align: center; display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
+.sig-lock h2 { margin: 0; font-size: 22px; }
+.sig-lock p { margin: 0; color: var(--muted); line-height: 1.5; font-size: 14.5px; }
+.sig-lock-ico { align-self: center; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 18px; background: var(--amber-soft); color: var(--amber); }
+.sig-lock input[type=password] { font: 600 17px var(--font); padding: 13px 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface-2); color: var(--sea); }
+.sig-lock input[type=password]:focus { outline: 2px solid var(--amber); outline-offset: 1px; }
+.sig-remember { display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 14px; color: var(--muted); }
+.sig-err { color: var(--down) !important; font-weight: 700; }
+
+.sig-paper { margin-bottom: 26px; padding: 18px; }
+.sig-paper-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.sig-paper-top small { display: block; color: var(--muted); font-size: 12.5px; font-weight: 600; margin-bottom: 2px; }
+.sig-eq { display: block; font-size: 32px; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; }
+.sig-paper-top .up, .sig-paper-top .down, .sig-paper-top .muted { font-weight: 700; font-size: 14.5px; }
+.sig-verdict { flex: none; display: flex; flex-direction: column; align-items: flex-end; padding: 8px 12px; border-radius: 12px; font-weight: 800; font-size: 14px; background: color-mix(in srgb, currentColor 10%, transparent); }
+.sig-verdict small { font-weight: 700; font-size: 12.5px; }
+.sig-curve { width: 100%; height: 90px; margin: 14px 0 4px; display: block; }
+.sig-curve polyline { fill: none; stroke-width: 2.2; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+.sig-curve .c-bot { stroke: var(--amber); } .sig-curve .c-spy { stroke: var(--muted); stroke-dasharray: 4 4; stroke-width: 1.6; }
+.sig-legend { display: flex; gap: 16px; font-size: 12.5px; color: var(--muted); font-weight: 600; }
+.sig-legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+.sig-legend i.c-bot { background: var(--amber); } .sig-legend i.c-spy { background: var(--muted); }
+.sig-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 14px; }
+.sig-stats span { display: flex; flex-direction: column; gap: 2px; padding: 10px; border-radius: 12px; background: var(--surface-2); }
+.sig-stats small { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+.sig-stats b { font-size: 16px; font-weight: 800; }
+.sig-stats-j { margin: 0 0 12px; }
+.sig-pos { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.sig-pos li { display: grid; grid-template-columns: 70px 1fr 64px; align-items: center; gap: 12px; font-size: 15px; }
+.sig-pos li > span:last-child { text-align: right; font-weight: 700; }
+.sig-track { position: relative; height: 6px; border-radius: 3px; background: linear-gradient(90deg, color-mix(in srgb, var(--down) 55%, transparent), var(--surface-2) 45%, color-mix(in srgb, var(--up) 55%, transparent)); }
+.sig-track i { position: absolute; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--sea); box-shadow: 0 0 0 3px var(--surface); }
+
+.sig-page .grp-head { flex-wrap: wrap; }
+.sig-note { margin: -2px 4px 12px; font-size: 13.5px; color: var(--muted); line-height: 1.45; }
+.sig-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-bottom: 28px; }
+.sig-card { padding: 16px; display: flex; flex-direction: column; gap: 12px; animation: sigIn .35s both; animation-delay: calc(var(--i) * 40ms); }
+@keyframes sigIn { from { opacity: 0; transform: translateY(6px); } }
+@media (prefers-reduced-motion: reduce) { .sig-card { animation: none; } }
+.sig-card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.sig-sym { display: flex; flex-direction: column; color: var(--sea); text-decoration: none; }
+.sig-sym b { font-size: 20px; font-weight: 800; letter-spacing: -.02em; }
+.sig-sym small, .sig-px small { font-size: 12.5px; color: var(--muted); font-weight: 600; }
+.sig-px { display: flex; flex-direction: column; align-items: flex-end; }
+.sig-px b { font-size: 17px; font-weight: 800; }
+.sig-px small.up { color: var(--up); } .sig-px small.down { color: var(--down); }
+.sig-score { display: flex; flex-direction: column; gap: 6px; }
+.sig-bar { display: block; height: 8px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
+.sig-bar i { display: block; height: 100%; border-radius: 4px; background: var(--muted); }
+.s-hi .sig-bar i, .sig-bar.s-hi i { background: var(--up); }
+.s-mid .sig-bar i, .sig-bar.s-mid i { background: var(--amber); }
+.s-lo .sig-bar i, .sig-bar.s-lo i { background: var(--muted); }
+.sig-score-t { font-size: 13px; color: var(--muted); font-weight: 600; }
+.sig-score-t b { font-size: 15px; color: var(--sea); }
+.sig-sent { color: var(--amber); }
+.sig-reasons, .sig-warns, .sig-reasons ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.sig-reasons li { display: flex; gap: 8px; font-size: 14px; line-height: 1.35; }
+.sig-reasons li > span { flex: none; width: 20px; text-align: center; }
+.sig-more summary { cursor: pointer; color: var(--info); font-size: 13.5px; font-weight: 700; list-style: none; }
+.sig-more summary::-webkit-details-marker { display: none; }
+.sig-more details[open] summary { margin-bottom: 6px; }
+.sig-warns li { font-size: 13.5px; line-height: 1.35; padding: 8px 10px; border-radius: 10px; background: var(--warn-soft); color: var(--warn); font-weight: 600; }
+.sig-levels { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+.sig-levels span { display: flex; flex-direction: column; gap: 1px; }
+.sig-levels small { font-size: 11.5px; color: var(--muted); font-weight: 600; }
+.sig-levels b { font-size: 14.5px; font-weight: 800; }
+.sig-levels em { font-style: normal; font-size: 12px; color: var(--muted); font-weight: 600; }
+.sig-ico { font-size: 18px !important; }
+.sig-foot { margin: 6px 4px 24px; font-size: 13px; color: var(--muted); line-height: 1.5; }
+.sig-foot .linkish { margin-left: 4px; font-size: 13px; }
+@media (max-width: 860px) {
+  .sig-stats { grid-template-columns: repeat(2, 1fr); }
+  .sig-grid { grid-template-columns: 1fr; }
+}
