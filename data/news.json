@@ -1,16 +1,7 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
-  {
-   "date": "2026-12-02",
-   "kind": "earnings",
-   "title": "Salesforce III fin. ketv. rezultatai (po JAV rinkos uždarymo)",
-   "symbols": [
-    "NYSE:CRM"
-   ],
-   "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx"
-  },
   {
    "date": "2026-12-03",
    "kind": "company",
@@ -18,7 +9,7 @@
    "symbols": [
     "NASDAQ:NVDA"
    ],
-   "url": "https://bnnbloomberg.ca/business/international/2026/12/02/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated"
+   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
   },
   {
    "date": "2026-12-04",
@@ -42,6 +33,15 @@
     "NASDAQ:AVGO"
    ],
    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "company",
+   "title": "Atstovų rūmų komitetas prašo J. Huang liudyti",
+   "symbols": [
+    "NASDAQ:NVDA"
+   ],
+   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026"
   },
   {
    "date": "2026-12-10",
@@ -126,6 +126,224 @@
  ],
  "stories": [
   {
+   "id": "nsa-postkvantinis-sifravimas",
+   "date": "2026-12-03",
+   "kind": "macro",
+   "title": "NSA ragina skubiai keisti šifravimą – bitkoinas krenta, kibernetinis saugumas kyla",
+   "symbols": [
+    "BITSTAMP:BTCUSD",
+    "BITSTAMP:ETHUSD",
+    "NASDAQ:MSTR",
+    "NASDAQ:COIN",
+    "NASDAQ:CRWD",
+    "NASDAQ:PANW",
+    "NYSE:NET"
+   ],
+   "lead": "Gruodžio 2 d. NSA paragino nacionalinio saugumo sistemas nedelsiant pereiti prie postkvantinės kriptografijos, nurodydama pažangiųjų DI bendrovių atradimus. Kitą rytą bitkoinas nukrito ≈ 12 % iki žemiausio lygio nuo 2024 m. rugpjūčio, o kibernetinio saugumo akcijos pakilo 7–13 %.",
+   "facts": [
+    "NSA, CISA ir ONCD teigia, kad naujausi atradimai nėra tiesioginė plataus masto grėsmė naudojamai kriptografijai, bet ragina inventorizuoti pažeidžiamus algoritmus ir diegti CNSA 2.0 standartus.",
+    "Lapkričio 30 d. Anthropic paskelbė teorinius darbus apie ML-KEM ir ML-DSA standartų matematiką; 21 kriptografo grupė įvertino, kad ataka praktiškai neįgyvendinama (> 2^1000 kvantinių operacijų). NSA bendrovių neįvardijo.",
+    "Bitkoinas nukrito iki ≈ 52 tūkst. $ (trumpam < 51 tūkst. $), eteris – ≈ 9–11 %; per 4 val. likviduota > 1 mlrd. $ pozicijų.",
+    "Strategy prieš prekybą smuko ≈ 16–17 %, Coinbase ≈ 10–12 %; Palo Alto Networks +8,4 %, Cloudflare +8,1 %, CrowdStrike +7,2 %.",
+    "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ir Oracle parėmė NSA raginimą pereiti prie NIST postkvantinių standartų."
+   ],
+   "pro": [
+    {
+     "who": "Ourielis Ohayonas, eToro",
+     "text": "Rizika reali, bet sprendžiama, todėl perspėja nuo aklo pardavinėjimo.",
+     "source": "Bloomberg (per swissinfo)"
+    },
+    {
+     "who": "Cryptography Incident Review Group (21 kriptografas)",
+     "text": "Ataka toli gražu nepažeidžia NIST standartų – jos mastą pavadino „galaktiniu“; siūlo perėjimą spartinti, o ne stabdyti.",
+     "source": "Decrypt"
+    },
+    {
+     "who": "Scott Aaronson, kvantinės kompiuterijos mokslininkas",
+     "text": "Rezultatas nesukels artimos grėsmės naudojamoms šifravimo sistemoms.",
+     "source": "BetaNews"
+    }
+   ],
+   "con": [
+    {
+     "who": "Matthew Prince'as, Cloudflare vadovas",
+     "text": "Sako gavęs informacijos apie „didelį dalyką“, nesusijusį su Anthropic darbais, ir ragina RSA bei elipsinių kreivių šifravimą laikyti rizikingu.",
+     "source": "Decrypt"
+    },
+    {
+     "who": "Joachimas Klementas, Panmure Liberum",
+     "text": "Kriptovaliutų investuotojai baiminasi, kad DI padedami įsilaužėliai galėtų lengviau pavogti monetas.",
+     "source": "Bloomberg (per swissinfo)"
+    },
+    {
+     "who": "Vitalikas Buterinas, Ethereum įkūrėjas",
+     "text": "Kritikuoja, kaip buvo atskleisti praėjusios savaitės atradimai, ir sako, kad rezultatus reikėjo skelbti atvirai.",
+     "source": "Decrypt"
+    }
+   ],
+   "disclosure": "Istorijoje minimi Anthropic tyrimai. InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+   "status": "primary",
+   "sources": [
+    {
+     "name": "NSA: raginimas nedelsiant pereiti prie postkvantinės kriptografijos",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "Decrypt: bitkoinas krenta po NSA įspėjimo",
+     "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "Bloomberg (per swissinfo): rinkų apžvalga",
+     "url": "https://www.swissinfo.ch/eng/stocks-fall-as-bitcoin-rout-spurs-flight-from-risk:-markets-wrap/92478783",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "BetaNews: Anthropic gardelių kriptografijos tyrimai",
+     "url": "https://betanews.com/article/anthropic-claude-lattice-cryptography-papers/",
+     "published": "2026-12-01"
+    },
+    {
+     "name": "The Block: Strategy ir Coinbase akcijos smunka",
+     "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "StockTitan: prekyba prieš atidarymą gruodžio 3 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
+     "published": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "salesforce-iii-ketv",
+   "date": "2026-12-03",
+   "kind": "earnings",
+   "title": "Salesforce: rekordinis ketvirtis, bet akcija krenta ≈ 9 % dėl prognozės",
+   "symbols": [
+    "NYSE:CRM"
+   ],
+   "lead": "Salesforce III fin. ketvirčio pajamos ir pelnas viršijo lūkesčius, tačiau IV ketvirčio prognozė buvo žemesnė nei tikėjosi analitikai. Akcija po valandų prekybos krito ≈ 10–11 %.",
+   "facts": [
+    "Pajamos – 11,6 mlrd. $ (+13 %, iš jų 470 mln. $ – Informatica), koreguotas EPS – 4,14 $ (lūkestis ≈ 3,45 $).",
+    "cRPO – 33,6 mlrd. $ (+14 %); vadovybė IV ketvirčiui tikisi ≈ 10 % cRPO augimo (pastoviomis valiutomis).",
+    "IV ketv. prognozė: 12,14–12,29 mlrd. $ pajamų ir 3,39–3,41 $ EPS (sutarimas – 12,34 mlrd. $ ir ≈ 3,55 $).",
+    "Metinė pajamų prognozė – 46,25–46,40 mlrd. $ (vidurkis padidintas 75 mln. $); 2030 fin. m. tikslas – 63 mlrd. $.",
+    "DI produktų užsakymai +180 %; klientų su > 10 mln. $ naujais užsakymais – +167 %."
+   ],
+   "pro": [
+    {
+     "who": "Marcas Benioffas, Salesforce vadovas",
+     "text": "Ketvirtį vadina geriausiu bendrovės istorijoje.",
+     "source": "BigGo Finance"
+    },
+    {
+     "who": "Robin Washington, Salesforce finansų vadovė",
+     "text": "Teigia, kad DI didina platformos vertę, o augimas ne lėtėja, o greitėja.",
+     "source": "BigGo Finance"
+    }
+   ],
+   "con": [
+    {
+     "who": "Newsquawk",
+     "text": "Kritimą sieja su silpnesne prognoze, užsakymais ir laisvuoju pinigų srautu bei nerimu dėl DI keliamos konkurencijos.",
+     "source": "Newsquawk"
+    },
+    {
+     "who": "Brentas Thillas, Jefferies",
+     "text": "Konferenciniame pokalbyje klausė, kodėl cRPO augimas lėtėja nuo 15 % iki ≈ 10 %; vadovybė nurodė Informatica palyginimo bazę ir atnaujinimų laiką.",
+     "source": "BigGo Finance"
+    }
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Salesforce: III fin. ketv. rezultatai (SEC 8-K priedas)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "BigGo Finance: Salesforce rezultatų konferencinis pokalbis",
+     "url": "https://finance.biggo.com/news/US_CRM_2026-12-02",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "Investing.com (per Yahoo): kas judina rinkas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "Newsquawk: Europos rinkų atidarymo apžvalga",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026",
+     "published": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-huang-kongresas",
+   "date": "2026-12-03",
+   "kind": "company",
+   "title": "J. Huang liudija Senate; Nvidia akcija krenta antrą dieną",
+   "symbols": [
+    "NASDAQ:NVDA"
+   ],
+   "lead": "Gruodžio 3 d. Nvidia vadovas Jensenas Huangas viešai liudija Senato bankininkystės komitete apie eksporto kontrolę ir galimą lustų nukreipimą į Kiniją. Akcija trečiadienį krito 3,16 %, ketvirtadienį po atidarymo – ≈ 3,3 %.",
+   "facts": [
+    "Parengtose pastabose J. Huang teigia, kad Nvidia nepardavinėjo lustų klientams, kurie juos nukreipė į Kiniją, ir įsipareigoja stabdyti kontrabandą.",
+    "CBS duomenimis, jis taip pat teigs netikėjęs, kad Megaspeed vadovė Alice Huang yra Kinijos žvalgybos agentė.",
+    "Trečiadienį akcija krito 3,16 % po generalinio patarėjo T. Teterio parodymų; ketvirtadienį 9:33 Niujorko laiku – 146,76 $ (−3,3 %).",
+    "Praėjusį mėnesį J. Huang atsistatydino, bet po 11 dienų valdyba jį grąžino; Atstovų rūmų komitetas prašo jo liudyti gruodžio 9 d."
+   ],
+   "pro": [
+    {
+     "who": "Nvidia",
+     "text": "Teigia plečianti nacionalinio saugumo ir eksporto kontrolės programas bei samdanti naujų atitikties pareigūnų.",
+     "source": "AP"
+    },
+    {
+     "who": "Donaldas Trumpas",
+     "text": "Sakė, kad J. Huang turėtų „grįžti prie darbo“; administracija valdybai patvirtino neturinti teisinių pretenzijų J. Huang.",
+     "source": "AP / CBS News"
+    }
+   ],
+   "con": [
+    {
+     "who": "Johnas Kennedy, senatorius (R)",
+     "text": "Sako, kad tai rimta, nes rizikuojama nacionaliniu saugumu, ir tikisi sąžiningų, pilnų atsakymų.",
+     "source": "CBS News"
+    },
+    {
+     "who": "Brianas Mastas, Užsienio reikalų komiteto pirmininkas",
+     "text": "J. Huang rodė „sąmoningą aklumą“ nacionalinio saugumo rizikoms.",
+     "source": "CBS News / AP"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "JAV Senato bankininkystės komitetas: klausymai dėl eksporto kontrolės",
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "CBS News: J. Huang klausymai Senate (tiesiogiai)",
+     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "Yahoo Finance: rinkos gruodžio 3 d. (tiesiogiai)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "Investing.com (per Yahoo): kas judina rinkas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html",
+     "published": "2026-12-03"
+    }
+   ]
+  },
+  {
    "id": "buffett-mirtis",
    "date": "2026-12-02",
    "kind": "company",
@@ -185,134 +403,6 @@
     {
      "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
      "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
-     "published": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "id": "nvidia-huang-kongresas",
-   "date": "2026-12-02",
-   "kind": "company",
-   "title": "Kongresmenai kaltina J. Huang „sąmoningu aklumu“; Nvidia akcija krenta",
-   "symbols": [
-    "NASDAQ:NVDA"
-   ],
-   "lead": "Po ≈ 12 val. trukusio uždaro pokalbio Atstovų rūmų komitetuose kongresmenai abejoja Nvidia vadovo atsakymais. Gruodžio 2 d. kalba bendrovės generalinis patarėjas, gruodžio 3 d. – vieši J. Huang klausymai Senate.",
-   "facts": [
-    "Gruodžio 1 d. J. Huang davė parodymus prisiekęs; dalyvavo Užsienio reikalų ir Kinijos reikalų komitetai, Žvalgybos komitetas nori jį apklausti slaptai.",
-    "J. Huang teigė netikintis, kad buvusi Megaspeed vadovė Alice Huang yra šnipė, ir nežinantis apie lustų nukreipimą į Kiniją; daug kartų atsakė „neprisimenu“.",
-    "Anot demokrato G. Meekso, J. Huang pirmą kartą pripažino, kad dalis lustų (nebūtinai Nvidia) pateko į Kiniją.",
-    "Antradienį akcija pakilo 2,8 %, trečiadienį prieš prekybą – ≈ 2 % žemiau.",
-    "Kongresas svarsto eksporto kontrolės pasiūlymus, kuriuos gali prijungti prie metų pabaigos gynybos įstatymo."
-   ],
-   "pro": [
-    {
-     "who": "Donaldas Trumpas",
-     "text": "Sakė, kad J. Huang turėtų „grįžti prie darbo“, ir palygino jį su beisbolo legenda Babe Ruthu.",
-     "source": "AP"
-    },
-    {
-     "who": "Nvidia",
-     "text": "Teigia plečianti nacionalinio saugumo ir eksporto kontrolės programas bei samdanti naujų atitikties pareigūnų.",
-     "source": "AP"
-    }
-   ],
-   "con": [
-    {
-     "who": "Brianas Mastas, Užsienio reikalų komiteto pirmininkas",
-     "text": "J. Huang rodė „sąmoningą aklumą“ rizikoms; į klausimą, ar jis tinkamas vadovauti Nvidia, atsakė „ne“.",
-     "source": "AP"
-    },
-    {
-     "who": "Johnas Moolenaaras, Kinijos reikalų komiteto pirmininkas",
-     "text": "J. Huang patikimumas nacionalinio saugumo klausimais „smarkiai nukentėjo“.",
-     "source": "AP"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "AP (per BNN Bloomberg): J. Huang 12 val. pokalbis",
-     "url": "https://bnnbloomberg.ca/business/international/2026/12/02/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated",
-     "published": "2026-12-02"
-    },
-    {
-     "name": "AP (per BNN Bloomberg): rinkos gruodžio 2 d. rytą",
-     "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/",
-     "published": "2026-12-02"
-    },
-    {
-     "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
-     "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
-     "published": "2026-12-02"
-    },
-    {
-     "name": "AP (per BNN Bloomberg): J. Huang Kapitolijuje",
-     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/01/nvidias-jensen-huang-appears-for-questioning-on-capitol-hill-as-probes-begin/",
-     "published": "2026-12-01"
-    }
-   ]
-  },
-  {
-   "id": "marvell-iii-ketv",
-   "date": "2026-12-02",
-   "kind": "earnings",
-   "title": "Marvell: rezultatai atitiko lūkesčius, bet akcija krenta dėl Lumentum sandorio",
-   "symbols": [
-    "NASDAQ:MRVL"
-   ],
-   "lead": "Marvell gruodžio 1 d. paskelbė III finansinio ketvirčio rezultatus, vos viršijusius lūkesčius, ir pakėlė ketvirčio prognozę. Vis dėlto prieš prekybą akcija smuko apie 7 %.",
-   "facts": [
-    "Pajamos – 3,16 mlrd. $ (+52 % per metus), koreguotas EPS – 1,11 $; lūkesčiai – 3,15 mlrd. $ ir 1,10 $.",
-    "Duomenų centrų pajamos augo 75 %; IV ketv. tikimasi, kad jos daugiau nei padvigubės.",
-    "IV ketv. pajamų prognozė – 3,9 mlrd. $ ±5 %, koreguoto EPS – 1,38–1,56 $.",
-    "Bendrovė pateikė registracijos dokumentą dėl 115 mlrd. $ vertės Lumentum įsigijimo akcijomis; užbaigti tikimasi iki 2027 m. pabaigos.",
-    "Antradienį akcija kilo 6,03 % iki 153,67 $, trečiadienį prieš prekybą – ≈ −7,2 %."
-   ],
-   "pro": [
-    {
-     "who": "Mattas Murphy, Marvell vadovas",
-     "text": "Teigia, kad duomenų centrų užsakymai išlieka „išskirtinai stiprūs“, o dėl Lumentum sandorio užbaigimo jis vis optimistiškesnis.",
-     "source": "Yahoo Finance"
-    },
-    {
-     "who": "Analitikai (Yahoo Finance duomenys)",
-     "text": "38 iš 43 analitikų akcijai teikia „pirkti“ reitingą.",
-     "source": "Yahoo Finance"
-    }
-   ],
-   "con": [
-    {
-     "who": "Newsquawk",
-     "text": "Prognozė nesiekė optimistiškiausių vertinimų, o investuotojai abejoja Lumentum įsigijimo kaina.",
-     "source": "Newsquawk"
-    },
-    {
-     "who": "Benzinga",
-     "text": "Po rezultatų dalis analitikų sumažino tikslines kainas.",
-     "source": "Benzinga"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Yahoo Finance: Marvell po III ketv. rezultatų",
-     "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "Seeking Alpha: Marvell ir Lumentum",
-     "url": "https://seekingalpha.com/news/4678119-marvell-slides-amid-in-line-q3-results-guidance-updates-lumentum-deal",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
-     "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
-     "published": "2026-12-02"
-    },
-    {
-     "name": "Benzinga: analitikai mažina prognozes",
-     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63787176/marvell-analysts-slash-their-forecasts-following-q3-results",
      "published": "2026-12-02"
     }
    ]
@@ -394,52 +484,6 @@
      "name": "24/7 Wall St.: A. Damodarano vertinimas",
      "url": "https://247wallst.com/investing/2026/11/20/anthropic-shares-are-tumbling-heres-what-nyus-dean-of-valuation-says-its-really-worth/",
      "published": "2026-11-20"
-    }
-   ]
-  },
-  {
-   "id": "euro-infliacija-lapkritis",
-   "date": "2026-12-01",
-   "kind": "macro",
-   "title": "Euro zonos infliacija lėtėja iki 3,7 %, bet ECB kėlimas tebelaukiamas",
-   "symbols": [],
-   "lead": "Eurostat išankstiniu vertinimu, lapkritį euro zonos infliacija sumažėjo iki 3,7 % nuo 4,0 % spalį. Rinka vis tiek tikisi, kad ECB gruodžio 17 d. pakels palūkanas 0,25 p. p.",
-   "facts": [
-    "Bazinė infliacija (be energijos, maisto, alkoholio ir tabako) – 2,4 % (spalį 2,6 %).",
-    "Energijos kainos per metus – +18,1 % (spalį +21 %).",
-    "Šalyse: Italija – 5,6 %, Prancūzija – 3,2 %, Vokietija – 2,7 %.",
-    "ECB spalio 29 d. palūkanų nekeitė po kėlimų birželį ir rugsėjį; euro zonos pramonė lapkritį augo sparčiausiai per 4,5 metų."
-   ],
-   "pro": [
-    {
-     "who": "Christine Lagarde, ECB",
-     "text": "Lapkričio 30 d. teigė, kad 2026 m. ekonomikos augimas greičiausiai viršys rugsėjo prognozę dėl DI investicijų ir valdžios išlaidų.",
-     "source": "GMK Center"
-    }
-   ],
-   "con": [
-    {
-     "who": "Christine Lagarde, ECB",
-     "text": "Kartu perspėjo, kad brangesnis skolinimasis, energijos kainos, geopolitika ir muitai artimiausiais mėnesiais slėgs ekonomiką.",
-     "source": "GMK Center"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Eurostat: euro zonos infliacijos išankstinis įvertis",
-     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "GMK Center: euro zonos infliacija – 3,7 %",
-     "url": "https://gmk.center/en/news/eurozone-inflation-slowed-to-3-7-in-november/",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "Reuters (per WTBX): STOXX 600 – ketvirta kilimo sesija",
-     "url": "https://wtbx.com/2026/12/01/european-shares-gain-on-strength-in-banks-commodity-shares/",
-     "published": "2026-12-01"
     }
    ]
   }

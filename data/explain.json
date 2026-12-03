@@ -1,34 +1,40 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "direction": "down",
-   "move": "+2,8 % gruodžio 1 d. (156,67 $); ≈ −2 % prieš prekybą gruodžio 2 d.",
-   "headline": "Kongresmenai kritikuoja J. Huang po 12 val. pokalbio",
+   "move": "−3,16 % gruodžio 2 d.; ≈ −3,3 % gruodžio 3 d. po atidarymo (146,76 $)",
+   "headline": "J. Huang viešai liudija Senate dėl lustų nukreipimo į Kiniją",
    "points": [
-    "Gruodžio 1 d. J. Huang ≈ 12 val. atsakinėjo į Atstovų rūmų komitetų klausimus; B. Mastas kalbėjo apie „sąmoningą aklumą“, J. Moolenaaras – apie „smarkiai nukentėjusį“ patikimumą.",
-    "Anot G. Meekso, J. Huang pirmą kartą pripažino, kad dalis lustų (nebūtinai Nvidia) pateko į Kiniją; Nvidia teigia plečianti eksporto kontrolės atitikties programą.",
-    "Antradienį akcija pakilo 2,8 % ir buvo didžiausia S&P 500 kilimo prisidėjėja, trečiadienį prieš prekybą – ≈ 2 % žemiau."
+    "Gruodžio 3 d. J. Huang liudija Senato bankininkystės komitete; parengtose pastabose teigia, kad Nvidia nepardavinėjo lustų klientams, kurie juos nukreipė į Kiniją.",
+    "Trečiadienį akcija krito 3,16 % po generalinio patarėjo T. Teterio parodymų, sulaukusių abiejų partijų kritikos.",
+    "Ketvirtadienį prieš prekybą akcija buvo smukusi daugiau nei 4 %; AMD, Broadcom ir Intel krito daugiau nei 1 %.",
+    "Atstovų rūmų komitetas paprašė J. Huang liudyti dar ir gruodžio 9 d."
    ],
-   "context": "Gruodžio 3 d. – vieši J. Huang klausymai Senato bankininkystės komitete.",
+   "context": "Kongresas svarsto eksporto kontrolės pasiūlymus, kuriuos gali prijungti prie metų pabaigos gynybos įstatymo.",
    "status": "media",
    "sources": [
     {
-     "name": "AP (per BNN Bloomberg): J. Huang 12 val. pokalbis",
-     "url": "https://bnnbloomberg.ca/business/international/2026/12/02/nvidias-jensen-huang-wraps-marathon-12-hour-interview-but-leaves-lawmakers-frustrated",
-     "published": "2026-12-02"
+     "name": "JAV Senato bankininkystės komitetas: klausymai dėl eksporto kontrolės",
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+     "published": "2026-12-03"
     },
     {
-     "name": "AP (per BNN Bloomberg): rinkos gruodžio 2 d. rytą",
-     "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/",
-     "published": "2026-12-02"
+     "name": "Yahoo Finance: rinkos gruodžio 3 d. (tiesiogiai)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+     "published": "2026-12-03"
     },
     {
-     "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
-     "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
-     "published": "2026-12-02"
+     "name": "Investing.com (per Yahoo): kas judina rinkas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "Newsquawk: Europos rinkų atidarymo apžvalga",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026",
+     "published": "2026-12-03"
     }
    ]
   },
@@ -124,21 +130,38 @@
    ]
   },
   "BITSTAMP:BTCUSD": {
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "direction": "down",
-   "move": "≈ 59 700 $ gruodžio 2 d. ~11:30 UTC (paros intervalas 59 481–61 457 $)",
-   "headline": "Vėl žemiau 60 tūkst. $: ETF nutekėjimas ir laukiamas FED kėlimas",
+   "move": "≈ −12 % gruodžio 3 d. iki ≈ 52 tūkst. $ (trumpam < 51 tūkst. $); žemiausia nuo 2024 m. rugpjūčio",
+   "headline": "NSA įspėjimas dėl šifravimo sukėlė baimę dėl bitkoino saugumo",
    "points": [
-    "Gruodžio 1 d. JAV bitkoino ETF neteko 314,4 mln. $ – dešimtą dieną iš eilės; lapkritį nutekėjo ≈ 6,2 mlrd. $ (rekordas).",
-    "10 metų JAV obligacijų pajamingumas – ≈ 5,04–5,07 %; rinkos kainose gruodžio 9 d. FED kėlimo 0,25 p. p. tikimybė – ≈ 88–94 %.",
-    "Baimės ir godumo indeksas nukrito iki 12 („ekstremali baimė“) nuo 19 lapkričio 30 d."
+    "Gruodžio 2 d. NSA paragino nedelsiant pereiti prie postkvantinės kriptografijos, nurodydama pažangiųjų DI bendrovių atradimus; agentūros pabrėžė, kad tiesioginės plataus masto grėsmės nėra.",
+    "Per keturias valandas likviduota daugiau nei 1 mlrd. $ ilgųjų pozicijų; Glassnode duomenimis, kaina pasiekė realizuotą kainą – pirmą kartą nuo 2023 m. kovo.",
+    "Glassnode skaičiavimu, ≈ 6 mln. BTC (≈ 30 % pasiūlos) laikoma adresuose su matomais viešaisiais raktais, kurie teoriškai pažeidžiamesni ateities kvantiniams kompiuteriams.",
+    "Gruodžio 2 d. JAV bitkoino ETF pritraukė 190 mln. $ – nutekėjimo serija nutrūko, bet tai kritimo nesustabdė."
    ],
+   "context": "Bitkoinas naudoja elipsinių kreivių kriptografiją; jos pakeitimui reikėtų tinklo dalyvių sutarimo. Penktadienį – JAV darbo rinkos ataskaita, gruodžio 9 d. – FED sprendimas.",
    "status": "media",
    "sources": [
     {
-     "name": "Admiral Markets: bitkoino kaina gruodžio 2 d.",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-2-december-2026-etf-outflows",
+     "name": "NSA: raginimas nedelsiant pereiti prie postkvantinės kriptografijos",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
      "published": "2026-12-02"
+    },
+    {
+     "name": "Decrypt: bitkoinas krenta po NSA įspėjimo",
+     "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "The Block: Strategy ir Coinbase akcijos smunka",
+     "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "Bloomberg (per swissinfo): rinkų apžvalga",
+     "url": "https://www.swissinfo.ch/eng/stocks-fall-as-bitcoin-rout-spurs-flight-from-risk:-markets-wrap/92478783",
+     "published": "2026-12-03"
     }
    ]
   },
@@ -194,57 +217,60 @@
    ]
   },
   "NASDAQ:PANW": {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "direction": "up",
-   "move": "+9,9 % lapkričio 18 d. (iki 339,92 $)",
-   "headline": "Rekordinis ketvirtis ir pakelta metinė prognozė",
+   "move": "+8,4 % prieš prekybą gruodžio 3 d.",
+   "headline": "Kibernetinio saugumo akcijos kyla po NSA šifravimo įspėjimo",
    "points": [
-    "Pirmojo finansinio ketvirčio pajamos – 3,44 mlrd. $ (+39 %), LSEG lūkesčiai – 3,31 mlrd. $; NGS ARR – 9,73 mlrd. $ (+66 %).",
-    "Metinių pajamų prognozė pakelta iki 14,52–14,57 mlrd. $ (buvo 14,10–14,20 mlrd. $).",
-    "Paskelbtas 4,5 mlrd. $ Applied Compute (DI modelių platforma) įsigijimas.",
-    "Jefferies tikslinę kainą sumažino nuo 450 $ iki 400 $ (TradingKey duomenimis)."
+    "Gruodžio 3 d. 9:01 Niujorko laiku akcija buvo +8,4 %; kartu kilo Zscaler (+7,5 %) ir Netskope (+12,8 %).",
+    "Gruodžio 2 d. NSA paragino nacionalinio saugumo sistemas nedelsiant pereiti prie postkvantinės kriptografijos; didžiosios technologijų bendrovės parėmė šį raginimą."
    ],
-   "context": "Bendrovė augimą sieja su DI keliamomis kibernetinėmis grėsmėmis; GAAP veiklos pelnas sumažėjo iki 96 mln. $.",
+   "context": "Kiek perėjimas prie naujų standartų padidins bendrovės pajamas, šaltiniuose nevertinama.",
    "status": "media",
    "sources": [
     {
-     "name": "TradingKey: rezultatai ir Applied Compute",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262312701-palo-alto-networks-raises-outlook-applied-compute-deal-panw-389-93-november-19-2026-tradingkey",
-     "published": "2026-11-19"
+     "name": "StockTitan: prekyba prieš atidarymą gruodžio 3 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
+     "published": "2026-12-03"
     },
     {
-     "name": "Reuters / Investing.com: sektoriaus šuolis",
-     "url": "https://www.investing.com/news/stock-market-news/palo-altos-raised-sales-forecast-powers-cybersecurity-stock-rally-5038632",
-     "published": "2026-11-19"
+     "name": "NSA: raginimas nedelsiant pereiti prie postkvantinės kriptografijos",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "published": "2026-12-02"
     },
     {
-     "name": "Investopedia / Yahoo: lapkričio 18 d. rinkos",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-125812319.html",
-     "published": "2026-11-18"
+     "name": "Decrypt: bitkoinas krenta po NSA įspėjimo",
+     "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+     "published": "2026-12-03"
     }
    ]
   },
   "NASDAQ:CRWD": {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "direction": "up",
-   "move": "+7,95 % lapkričio 18 d.",
-   "headline": "Kilo kartu su sektoriumi po Palo Alto prognozės pakėlimo",
+   "move": "+7,2 % prieš prekybą gruodžio 3 d.",
+   "headline": "Kibernetinio saugumo akcijos kyla po NSA šifravimo įspėjimo",
    "points": [
-    "Lapkričio 18 d. Palo Alto Networks pakėlė metinę pajamų prognozę ir paskelbė apie stiprią paklausą dėl DI grėsmių.",
-    "CrowdStrike tą dieną pakilo apie 8 %, Fortinet – apie 6 %.",
-    "Savų naujienų CrowdStrike šaltiniuose nenurodyta – judėjimą lėmė sektoriaus nuotaika."
+    "Gruodžio 3 d. 9:01 Niujorko laiku akcija buvo +7,2 %; kartu kilo Zscaler (+7,5 %) ir Netskope (+12,8 %).",
+    "Gruodžio 2 d. NSA paragino nacionalinio saugumo sistemas nedelsiant pereiti prie postkvantinės kriptografijos; didžiosios technologijų bendrovės parėmė šį raginimą."
    ],
+   "context": "Kiek perėjimas prie naujų standartų padidins bendrovės pajamas, šaltiniuose nevertinama.",
    "status": "media",
    "sources": [
     {
-     "name": "Reuters / Investing.com: sektoriaus šuolis",
-     "url": "https://www.investing.com/news/stock-market-news/palo-altos-raised-sales-forecast-powers-cybersecurity-stock-rally-5038632",
-     "published": "2026-11-19"
+     "name": "StockTitan: prekyba prieš atidarymą gruodžio 3 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
+     "published": "2026-12-03"
     },
     {
-     "name": "Investopedia / Yahoo: lapkričio 18 d. rinkos",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-125812319.html",
-     "published": "2026-11-18"
+     "name": "NSA: raginimas nedelsiant pereiti prie postkvantinės kriptografijos",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "Decrypt: bitkoinas krenta po NSA įspėjimo",
+     "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+     "published": "2026-12-03"
     }
    ]
   },
@@ -855,26 +881,27 @@
    ]
   },
   "NASDAQ:MSTR": {
-   "date": "2026-11-30",
+   "date": "2026-12-03",
    "direction": "down",
-   "move": "≈ −1,2 % prieš prekybą lapkričio 30 d. (≈ 80 $)",
-   "headline": "Šalinama iš MSCI indeksų, bitkoinas žemiau 60 tūkst. $",
+   "move": "≈ −15–17 % gruodžio 3 d. (≈ 69,6–71,4 $; trečiadienio uždarymas – 83,97 $)",
+   "headline": "Bitkoino kritimas nustūmė akciją žemiau 52 savaičių žemumos",
    "points": [
-    "Po lapkričio peržiūros Strategy šalinama iš MSCI pasaulinių akcijų indeksų; JPMorgan vertinimu, pasyvūs fondai gali parduoti apie 2,8 mlrd. $ akcijų.",
-    "JPMorgan duomenimis, bendrovės vertės ir turimų bitkoinų santykis nukrito iki rekordiškai žemo ≈ 0,88.",
-    "Pirmadienį prieš prekybą akcija buvo apie 1,2 % žemiau."
+    "The Block duomenimis, prieš prekybą akcija smuko 17 % iki 69,64 $ (žemiausiai – 68,20 $).",
+    "Trečiojo ketvirčio pabaigoje Strategy turėjo 848 517 BTC; nuo metų pradžios akcija ≈ −52 %.",
+    "Lapkričio 30 d. Strategy pašalinta iš MSCI indeksų; bendrovė turi 1 mlrd. $ akcijų supirkimo leidimą."
    ],
+   "context": "Akcijos kaina labai priklauso nuo bitkoino kainos, todėl paprastai svyruoja kelis kartus labiau nei pati kriptovaliuta.",
    "status": "media",
    "sources": [
     {
-     "name": "CoinDesk: Strategy pasitraukimas iš MSCI indeksų",
-     "url": "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
-     "published": "2026-11-30"
+     "name": "The Block: Strategy ir Coinbase akcijos smunka",
+     "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+     "published": "2026-12-03"
     },
     {
-     "name": "StockAnalysis: blogiausias bitkoino mėnuo nuo 2022 m.",
-     "url": "https://stockanalysis.com/news/bitcoin-worst-month-since-2022-november-2026/",
-     "published": "2026-11-30"
+     "name": "24/7 Wall St.: Strategy – 52 savaičių žemumoje",
+     "url": "https://247wallst.com/investing/2026/12/03/strategy-tumbles-15-to-52-week-low-as-quantum-encryption-scare-hits-bitcoin-mara-and-coinbase-drop-9/",
+     "published": "2026-12-03"
     }
    ]
   },
@@ -977,6 +1004,189 @@
      "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
      "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
      "published": "2026-12-02"
+    }
+   ]
+  },
+  "BITSTAMP:ETHUSD": {
+   "date": "2026-12-03",
+   "direction": "down",
+   "move": "≈ −9–11 % gruodžio 3 d. iki ≈ 1 510–1 530 $",
+   "headline": "Krito kartu su bitkoinu dėl postkvantinio šifravimo baimių",
+   "points": [
+    "Bloomberg duomenimis, eteris nukrito 8,8 % iki 1 511 $, Decrypt – ≈ 10 % iki ≈ 1 530 $.",
+    "Didžiosios kriptovaliutos ir altkoinai smuko 10–15 %; Solana ≈ −13 %.",
+    "Vitalikas Buterinas kritikavo praėjusios savaitės atradimų atskleidimo būdą, sakydamas, kad rezultatus reikėjo skelbti atvirai."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Bloomberg (per swissinfo): rinkų apžvalga",
+     "url": "https://www.swissinfo.ch/eng/stocks-fall-as-bitcoin-rout-spurs-flight-from-risk:-markets-wrap/92478783",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "Decrypt: bitkoinas krenta po NSA įspėjimo",
+     "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+     "published": "2026-12-03"
+    }
+   ]
+  },
+  "NASDAQ:COIN": {
+   "date": "2026-12-03",
+   "direction": "down",
+   "move": "≈ −9–12 % gruodžio 3 d. (≈ 95–99 $)",
+   "headline": "Kriptovaliutų birža krenta kartu su bitkoinu",
+   "points": [
+    "Prieš prekybą akcija smuko 12,26 % iki 94,85 $, atsidarius – ≈ 9 % žemiau (≈ 98,8 $).",
+    "Kartu krito Circle (≈ −10–12 %), Galaxy Digital (≈ −15 %), Robinhood (≈ −7 %).",
+    "Priežastis – bitkoino kritimas ≈ 12 % po NSA raginimo spartinti perėjimą prie postkvantinės kriptografijos."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "The Block: Strategy ir Coinbase akcijos smunka",
+     "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "24/7 Wall St.: Strategy – 52 savaičių žemumoje",
+     "url": "https://247wallst.com/investing/2026/12/03/strategy-tumbles-15-to-52-week-low-as-quantum-encryption-scare-hits-bitcoin-mara-and-coinbase-drop-9/",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "StockTitan: prekyba prieš atidarymą gruodžio 3 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
+     "published": "2026-12-03"
+    }
+   ]
+  },
+  "NYSE:CRCL": {
+   "date": "2026-12-03",
+   "direction": "down",
+   "move": "≈ −10–12 % gruodžio 3 d. prieš prekybą (44,46 $)",
+   "headline": "Stabiliųjų monetų leidėja krito kartu su visu kriptovaliutų sektoriumi",
+   "points": [
+    "The Block duomenimis, akcija nukrito 11,77 % iki 44,46 $; StockTitan – 9,8 % 9:01 Niujorko laiku.",
+    "Bendrovės specifinės naujienos šaltiniuose nerasta – kritimas sutapo su ≈ 12 % bitkoino kritimu."
+   ],
+   "status": "unverified",
+   "sources": [
+    {
+     "name": "The Block: Strategy ir Coinbase akcijos smunka",
+     "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "StockTitan: prekyba prieš atidarymą gruodžio 3 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
+     "published": "2026-12-03"
+    }
+   ]
+  },
+  "NYSE:CRM": {
+   "date": "2026-12-03",
+   "direction": "down",
+   "move": "≈ −9 % prieš prekybą gruodžio 3 d. (po valandų prekybos – ≈ −10–11 %)",
+   "headline": "Rezultatai viršijo lūkesčius, bet IV ketv. prognozė – silpnesnė",
+   "points": [
+    "III fin. ketv. pajamos – 11,6 mlrd. $ (+13 %), koreguotas EPS – 4,14 $ (+27 %), cRPO – 33,6 mlrd. $ (+14 %).",
+    "IV ketv. prognozė: 12,14–12,29 mlrd. $ pajamų ir 3,39–3,41 $ EPS – mažiau nei analitikų sutarimas (12,34 mlrd. $, ≈ 3,55 $).",
+    "Vadovybė nurodo, kad DI produktų užsakymai išaugo 180 %, o prognozę dalinai lemia valiutų svyravimai; Newsquawk mini ir nerimą dėl laisvojo pinigų srauto bei DI konkurencijos.",
+    "Užbaigus 25 mlrd. $ akcijų supirkimą, akcijų skaičius sumažėjo ≈ 14 %."
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Salesforce: III fin. ketv. rezultatai (SEC 8-K priedas)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "Investing.com (per Yahoo): kas judina rinkas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "Newsquawk: Europos rinkų atidarymo apžvalga",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "BigGo Finance: Salesforce rezultatų konferencinis pokalbis",
+     "url": "https://finance.biggo.com/news/US_CRM_2026-12-02",
+     "published": "2026-12-02"
+    }
+   ]
+  },
+  "NYSE:SNOW": {
+   "date": "2026-12-03",
+   "direction": "up",
+   "move": "≈ +8,5 % po valandų prekybos gruodžio 2 d.",
+   "headline": "Pajamos viršijo lūkesčius, metinė prognozė padidinta",
+   "points": [
+    "Newsquawk duomenimis, akcija po valandų prekybos kilo 8,5 % po pajamų, viršijusių lūkesčius, ir padidintos metų prognozės.",
+    "StockTitan: produktų pajamų augimas paspartėjo iki 45 %."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Newsquawk: Europos rinkų atidarymo apžvalga",
+     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "StockTitan: prekyba prieš atidarymą gruodžio 3 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
+     "published": "2026-12-03"
+    }
+   ]
+  },
+  "NYSE:NET": {
+   "date": "2026-12-03",
+   "direction": "up",
+   "move": "+8,1 % prieš prekybą gruodžio 3 d.",
+   "headline": "Kibernetinio saugumo akcijos kyla po NSA šifravimo įspėjimo",
+   "points": [
+    "Gruodžio 3 d. 9:01 Niujorko laiku akcija buvo +8,1 %; kartu kilo Zscaler (+7,5 %) ir Netskope (+12,8 %).",
+    "Gruodžio 2 d. NSA paragino nacionalinio saugumo sistemas nedelsiant pereiti prie postkvantinės kriptografijos; didžiosios technologijų bendrovės parėmė šį raginimą.",
+    "Cloudflare vadovas M. Prince'as sakė, kad bendrovė gavo informacijos apie „didelį dalyką“, kurio negali detalizuoti, ir ragino skubiai pereiti prie postkvantinių standartų."
+   ],
+   "context": "Kiek perėjimas prie naujų standartų padidins bendrovės pajamas, šaltiniuose nevertinama.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "StockTitan: prekyba prieš atidarymą gruodžio 3 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "NSA: raginimas nedelsiant pereiti prie postkvantinės kriptografijos",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+     "published": "2026-12-02"
+    },
+    {
+     "name": "Decrypt: bitkoinas krenta po NSA įspėjimo",
+     "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
+     "published": "2026-12-03"
+    }
+   ]
+  },
+  "OMXTSE:TAL1T": {
+   "date": "2026-12-03",
+   "direction": "mixed",
+   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: lapkričio statistika",
+   "headline": "Krovinių +10,7 %, keleivių −1,3 %; frachtuotojas nutraukia veiklą",
+   "points": [
+    "Lapkritį pervežta 372 267 keleiviai (−1,3 %), 21 968 krovinių vienetai (+10,7 %), 44 960 automobilių (−3,6 %).",
+    "Estijos–Švedijos linijoje kritimas visose kategorijose; Paldiskio–Kapelskeriaus maršrutas nutrauktas nuo gegužės 1 d.",
+    "Laivo St. Patrick frachtuotojas Hibernia Line ketina nutraukti veiklą; Tallink „svarsto savo poziciją“."
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Tallink Grupp: 2026 m. lapkričio statistika",
+     "url": "https://www.globenewswire.com/news-release/2026/12/03/3414472/0/en/as-tallink-grupp-statistics-for-november-2026.html",
+     "published": "2026-12-03"
     }
    ]
   }
