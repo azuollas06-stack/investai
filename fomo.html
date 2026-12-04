@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>try{var d=document.documentElement,t=localStorage.getItem("investai.theme");if(t!=="dark"&&t!=="light")t="light";d.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="light"?"#f3f5f9":"#0a1930";try{localStorage.removeItem("investai.style")}catch(e){}}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=aff2abd4">
+<link rel="stylesheet" href="assets/style.css?v=182bcf62">
 <script src="assets/viz.js?v=6bbfcc39" defer></script>
 <script src="assets/app.js?v=7595ff98" defer></script>
 <script src="assets/glossary.js?v=470a6839" defer></script>
@@ -44,6 +44,17 @@
   </form>
   <p class="fomo-warn">⚠️ ~98 % pump.fun token'ų baigiasi „rug“ arba „pump &amp; dump“ (Solidus Labs, 2025). Tai rizikos įrankis, ne pirkimo signalai.</p>
   <div id="fomo-result"></div>
+  <section class="grp-wrap mr" id="mr">
+    <div class="grp-head"><h2>🚀 Ankstyvas radaras</h2><span class="grp-note" id="mr-upd"><i class="mr-live"></i>gyvai</span></div>
+    <p class="mr-intro">Robotas kas minutę stebi kiekvieną ką tik į biržą patekusį Solana token'ą ir ieško tų, kurių pirmos valandos atrodo kaip tikras augimas: gilus likvidumas, daugiau pirkėjų nei pardavėjų, kylantys dugnai, švari rizikos patikra. Kiekvieną įspėjimą jis vėliau pats patikrina ir parodo, kaip sekėsi – ir gerai, ir blogai.</p>
+    <div id="mr-proof"><div class="skel" style="height:120px;border-radius:18px"></div></div>
+    <div class="mr-seg seg" role="tablist">
+      <button type="button" role="tab" aria-selected="true" aria-pressed="true" data-mr="live">Dabar stebimi</button>
+      <button type="button" role="tab" aria-selected="false" aria-pressed="false" data-mr="alerts">Įspėjimai ir rezultatai</button>
+    </div>
+    <ul class="grp" id="mr-list"><li class="skel" style="height:260px"></li></ul>
+    <p class="mr-foot">Rezultatai skaičiuojami su 3 % sandorio kaštais. Jei likvidumas dingo („rug“), rezultatas laikomas −100 %. Tai eksperimentas su tikrais duomenimis, ne pirkimo signalai: dauguma tokių token'ų vis tiek nukrenta.</p>
+  </section>
   <section class="grp-wrap" id="fomo-recent-wrap" hidden>
     <div class="grp-head"><h2>Tavo patikrinti</h2><button type="button" class="linkish" id="fomo-clear">Išvalyti</button></div>
     <ul class="grp" id="fomo-recent"></ul>
@@ -52,8 +63,8 @@
     <div class="grp-head"><h2>Dabar populiaru</h2><span class="grp-note">DexScreener · Solana</span></div>
     <ul class="grp" id="fomo-trend"><li class="skel" style="height:260px"></li></ul>
   </section>
-  <p class="sig-foot">Duomenys: DexScreener, RugCheck, Solana blockchain. Rizikos balas – automatinis patikrinimas, ne investavimo rekomendacija. Net „mažesnė rizika“ nereiškia, kad token'as nenukris.</p>
+  <p class="sig-foot">Duomenys: GeckoTerminal, DexScreener, RugCheck, Solana blockchain. Rizikos balas – automatinis patikrinimas, ne investavimo rekomendacija. Net „mažesnė rizika“ nereiškia, kad token'as nenukris.</p>
 </main>
-<script src="assets/fomo.js?v=696cfdd4" defer></script>
+<script src="assets/fomo.js?v=fad15228" defer></script>
 </body>
 </html>

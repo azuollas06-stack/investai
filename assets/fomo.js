@@ -130,6 +130,90 @@ const FOMO = (() => {
     } catch { $("#fomo-trend").innerHTML = '<li class="empty-note">Nepavyko įkelti populiarių token\'ų.</li>'; }
   }
 
+  /* ---------- Ankstyvas radaras ---------- */
+  let MR = null, mrTab = "live", mrTimer = null;
+  const xf = (x) => (x === null || x === undefined ? "–" : x >= 10 ? `×${Math.round(x)}` : `×${x.toFixed(x >= 2 ? 1 : 2).replace(".", ",")}`);
+  const pp = (v) => (v === null || v === undefined ? "–" : `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.round(Math.abs(v) * 100).toLocaleString("lt-LT")} %`);
+  const scCls = (s) => (s >= 65 ? "hot" : s >= 40 ? "warm" : "cold");
+  function spark(a) {
+    if (!a || a.length < 2) return "";
+    const lo = Math.min(...a), hi = Math.max(...a), r = hi - lo || hi || 1;
+    const pts = a.map((v, i) => `${((i / (a.length - 1)) * 100).toFixed(1)},${(30 - ((v - lo) / r) * 28 - 1).toFixed(1)}`).join(" ");
+    return `<svg class="sig-spark mr-spark ${a[a.length - 1] >= a[0] ? "up" : "down"}" viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}"/></svg>`;
+  }
+  const ava = (t) => (t.img ? `<img src="${esc(t.img)}" alt="" class="row-ava fomo-ava" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.visibility='hidden'">` : `<span class="row-ico">🪙</span>`);
+  function proofHTML(v) {
+    const s = v.stats || {}, any = s.h1 || s.h6 || s.h24;
+    const t = v.today || {};
+    const tile = (k, lbl) => {
+      const x = s[k];
+      if (!x) return `<div class="mr-tile"><small>Po ${lbl}</small><b class="muted">–</b><em>kaupiama</em></div>`;
+      return `<div class="mr-tile"><small>Po ${lbl} · ${x.n} įsp.</small><b class="${x.median > 0 ? "up" : "down"}">${pp(x.median)}</b>
+        <em>mediana · pelningi ${Math.round(x.win * 100)} %</em><em>„rug“ ${Math.round(x.rug * 100)} % · ×2 pasiekė ${Math.round(x.x2 * 100)} %</em></div>`;
+    };
+    return `<div class="card mr-proof">
+      <div class="mr-proof-h"><b>Kaip sekasi radarui</b><small>${any ? "tikri rezultatai, ne atgalinis testas" : "statistika kaupiama – pirmi rezultatai praėjus 1 val. po pirmo įspėjimo"}</small></div>
+      <div class="mr-tiles">${tile("h1", "1 val.")}${tile("h6", "6 val.")}${tile("h24", "24 val.")}</div>
+      <div class="mr-funnel"><span><b>${(v.tracking || 0).toLocaleString("lt-LT")}</b> stebima dabar</span><span><b>${(t.tracked || 0).toLocaleString("lt-LT")}</b> naujų šiandien</span><span><b>${(t.checked || 0).toLocaleString("lt-LT")}</b> patikrinta rizikai</span><span><b>${t.alerts || 0}</b> įspėjimų šiandien</span></div>
+    </div>`;
+  }
+  function liveHTML(v) {
+    const L = v.live || [];
+    if (!L.length) return '<li class="empty-note">Radaras dar renka duomenis. Pirmi kandidatai atsiras per kelias minutes po paleidimo.</li>';
+    return L.map((t) => `<li class="row mr-row"><button type="button" class="row-main fomo-row" data-ca="${esc(t.mint)}">
+      ${ava(t)}
+      <span class="row-txt"><b>${esc(t.sym || short(t.mint))}${t.alerted ? ' <i class="mr-tag">įspėta</i>' : ""}</b>
+        <small>${t.age} min. · FDV ${usd(t.fdv)} · liq. ${usd(t.liq)}${t.buys1 ? ` · ${t.buys1}/${t.sells1} pirk./pard.` : ""}</small>
+        ${t.why && t.why[0] ? `<small class="mr-why">✓ ${esc(t.why[0])}</small>` : ""}
+        ${t.flags && t.flags[0] ? `<small class="mr-flag">⚠️ ${esc(t.flags[0])}</small>` : ""}</span>
+      ${spark(t.spark)}
+      <span class="row-val"><span class="mr-score ${scCls(t.score)}">${t.score}</span><small class="${t.chg > 0 ? "up" : t.chg < 0 ? "down" : "muted"}">${pp(t.chg)}</small></span>
+    </button></li>`).join("");
+  }
+  function alertsHTML(v) {
+    const A = v.alerts || [];
+    if (!A.length) return `<li class="empty-note">Įspėjimų dar nebuvo. Robotas įspėja tik kai balas ≥ ${v.threshold || 65} ir rizikos patikra be didelių raudonų vėliavų – tai nutinka retai, ir taip turi būti.</li>`;
+    return A.map((a) => {
+      const res = (k, l) => (a.out && a.out[k] !== undefined ? `<span class="${a.out[k] * (1 - (v.cost || 0.03)) > 1 ? "up" : "down"}">${l}: ${xf(a.out[k])}</span>` : `<span class="muted">${l}: laukiam</span>`);
+      return `<li class="row mr-row"><button type="button" class="row-main fomo-row" data-ca="${esc(a.mint)}">
+        ${ava(a)}
+        <span class="row-txt"><b>${esc(a.sym || short(a.mint))} <i class="mr-tag">balas ${a.score}</i></b>
+          <small>įspėta ${age(a.t)} atgal · FDV ${usd(a.fdv)} · ${a.age} min. nuo starto</small>
+          <small class="mr-out">${res("h1", "1 val.")}${res("h6", "6 val.")}${res("h24", "24 val.")}</small></span>
+        <span class="row-val"><b class="${a.now >= 1 ? "up" : "down"}">${a.now === 0 ? "rug" : xf(a.now)}</b><small class="muted">maks. ${xf(a.max)}</small></span>
+      </button></li>`;
+    }).join("");
+  }
+  function drawMR() {
+    if (!MR) return;
+    $("#mr-proof").innerHTML = proofHTML(MR);
+    $("#mr-list").innerHTML = mrTab === "live" ? liveHTML(MR) : alertsHTML(MR);
+    const sec = MR.updated ? Math.max(0, Math.round((Date.now() - MR.updated) / 1000)) : null;
+    $("#mr-upd").innerHTML = `<i class="mr-live${sec !== null && sec < 180 ? "" : " off"}"></i>${sec === null ? "paleidžiama" : sec < 90 ? `prieš ${sec} s` : `prieš ${Math.round(sec / 60)} min.`}`;
+  }
+  async function loadMR() {
+    try {
+      const r = await fetch(`${await api()}/memes`);
+      const j = await r.json();
+      if (!r.ok) throw new Error(j.error);
+      MR = j; drawMR();
+    } catch {
+      if (!MR) { $("#mr-proof").innerHTML = ""; $("#mr-list").innerHTML = '<li class="empty-note">Radaras dar nepasiekiamas (įsijungs po serverio atnaujinimo).</li>'; }
+    }
+  }
+  function startMR() {
+    if (!$("#mr")) return;
+    const tabs = [...document.querySelectorAll("[data-mr]")];
+    tabs.forEach((b) => b.addEventListener("click", () => {
+      mrTab = b.dataset.mr;
+      tabs.forEach((x) => { x.setAttribute("aria-selected", String(x === b)); x.setAttribute("aria-pressed", String(x === b)); });
+      drawMR();
+    }));
+    loadMR();
+    clearInterval(mrTimer);
+    mrTimer = setInterval(() => { if (!document.hidden && document.body.dataset.page === "fomo") loadMR(); }, 30000);
+  }
+
   async function page() {
     const form = $("#fomo-form"), input = $("#fomo-ca");
     form.addEventListener("submit", (e) => {
@@ -149,10 +233,10 @@ const FOMO = (() => {
       if (cp) { navigator.clipboard?.writeText(cp.dataset.copy); cp.textContent = "Nukopijuota ✓"; }
     });
     $("#fomo-clear").addEventListener("click", () => { try { localStorage.removeItem(HIST); } catch {} drawHist(); });
-    drawHist(); drawTrend();
+    drawHist(); drawTrend(); startMR();
     const q = new URLSearchParams(location.search).get("ca");
     if (q && extractCA(q)) { input.value = extractCA(q); scan(extractCA(q)); }
   }
-  return { page, resultHTML };
+  return { page, resultHTML, proofHTML, liveHTML, alertsHTML };
 })();
 async function pageFomo() { await FOMO.page(); }

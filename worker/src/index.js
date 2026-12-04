@@ -4,7 +4,8 @@
 import { DurableObject } from "cloudflare:workers";
 import { Push } from "./push.js";
 import { handleFomo } from "./fomo.js";
-export { Push };
+import { MemeRadar } from "./memes.js";
+export { Push, MemeRadar };
 
 const MAX_MESSAGES = 12;
 const MAX_CHARS = 2000;
@@ -390,6 +391,22 @@ export default {
     if (url.pathname === "/" && req.method === "GET") return json({ ok: true, provider: env.PROVIDER, model: env.MODEL }, 200, c.headers);
 
     /* ----- Fomo: memecoin rizikos skeneris (svetainė ir signalų botas) ----- */
+    /* ----- Memecoin radaras: ką tik į biržą patekę token'ai + sąžininga įspėjimų statistika ----- */
+    if (url.pathname === "/memes" && req.method === "GET") {
+      const k = (req.headers.get("X-Bot-Key") || "").trim();
+      const bot = env.BOT_KEY_HASH && /^[0-9a-f]{64}$/.test(k) && (await sha256hex(k)) === env.BOT_KEY_HASH;
+      if (!c.ok && !bot) return json({ error: "Užklausa ne iš InvestAI svetainės." }, 403, c.headers);
+      const key = new Request("https://memes.cache/view");
+      let body = null;
+      const hit = await caches.default.match(key);
+      if (hit) body = await hit.text();
+      else {
+        body = JSON.stringify(await env.MEMES.get(env.MEMES.idFromName("radar")).view());
+        ctx.waitUntil(caches.default.put(key, new Response(body, { headers: { "Cache-Control": "max-age=20" } })));
+      }
+      return new Response(body, { headers: { ...c.headers, "Content-Type": "application/json; charset=utf-8" } });
+    }
+
     if (req.method === "GET") {
       const fr = await handleFomo(req, env, url, c, ctx, { json, sha256hex, today });
       if (fr) return fr;
@@ -595,6 +612,11 @@ export default {
     return json({ error: "Nerasta." }, 404, c.headers);
   },
   async scheduled(event, env, ctx) {
+    if (event.cron === "* * * * *") {
+      // Memecoin radaras – kas minutę, visą parą
+      ctx.waitUntil(env.MEMES.get(env.MEMES.idFromName("radar")).tick().then((r) => console.log("memes", JSON.stringify(r))).catch((e) => console.log("memes err", String(e))));
+      return;
+    }
     const push = env.PUSH.get(env.PUSH.idFromName("push"));
     if (event.cron === "0 6 * * 1-5") ctx.waitUntil(push.morning().then((r) => console.log("morning", JSON.stringify(r))));
     else if (event.cron === "0 17 * * 0") ctx.waitUntil(push.weekly().then((r) => console.log("weekly", JSON.stringify(r))));
