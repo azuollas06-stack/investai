@@ -3,6 +3,7 @@
 
 const RADAR = (() => {
   const URL_ENC = "https://raw.githubusercontent.com/azuollas06-stack/signal-bot/main/public/radar.enc.json";
+  const URL_V3 = "https://raw.githubusercontent.com/azuollas06-stack/signal-bot/main/public/radar_v3.enc.json";
   const P = (v, d = 0) => (v === null || v === undefined || isNaN(v) ? "–" : `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v * 100).toFixed(d).replace(".", ",")} %`);
   const P0 = (v, d = 1) => (v === null || v === undefined || isNaN(v) ? "–" : `${(v * 100).toFixed(d).replace(".", ",")} %`);
   const big = (v) => (v >= 1e12 ? `$${(v / 1e12).toFixed(2).replace(".", ",")} trln.` : v >= 1e9 ? `$${(v / 1e9).toFixed(2).replace(".", ",")} mlrd.` : `$${Math.round(v / 1e6)} mln.`);
@@ -145,6 +146,61 @@ const RADAR = (() => {
     draw(cur);
     let n = 0; const t = setInterval(() => { if (typeof window.openAI === "function" || ++n > 20) { clearInterval(t); if (window.openAI) document.querySelectorAll(".mb-ask").forEach((b) => { b.hidden = false; }); } }, 300);
   }
+  /* ---------- V3: komponentų balai, rizikos, duomenų kokybė, validavimo būklė ---------- */
+  const CL = { growth: "Augimas", health: "Fin. sveikata", valuation: "Vertinimas", momentum: "Momentum", quality: "Kokybė", risk: "Rizika", data_quality: "Duomenų kokybė" };
+  const TL = { y3x36: "3× per 3 m.", y5x36: "5× per 3 m.", y10x60: "10× per 5 m." };
+  const n2 = (x) => (x == null ? "–" : x.toFixed(2).replace(".", ","));
+  function v3Status(v) {
+    const ms = (v && v.model_status) || {};
+    const rows = Object.entries(ms).map(([t, s]) => `<li><span>${TL[t] || t}</span><b>AUC ${n2(s.auc_model)} vs dydis ${n2(s.auc_size)}</b>
+      <em class="${s.prod_proven_vs_size ? "up" : "down"}">${s.prod_proven_vs_size ? "pranašumas įrodytas" : "pranašumas neįrodytas"}</em></li>`).join("");
+    const any = Object.values(ms).some((s) => s.prod_proven_vs_size);
+    return `<section class="card mb-proof v3-status">
+      <h3>Modelio patikimumas</h3>
+      <p>Griežtas testas (2017–2021, 3–5 m. embargo, 6 modeliai ir 4 paprastos taisyklės vienodomis sąlygomis). Pranašumas laikomas įrodytu tik pagal iš anksto užrašytą statistinę taisyklę.</p>
+      <ul class="v3-st">${rows}</ul>
+      <p class="sig-note">${any ? "Bent viename tiksle modelis statistiškai pranoko „mažiausių įmonių“ taisyklę." : "Šiuo metu modelis <b>statistiškai nepranoksta</b> paprastos taisyklės „rinkis mažiausias įmones“. Reitingą vertink kaip idėjų sąrašą, ne prognozę."}
+      Balas – vieta reitinge (procentilis), ne tikimybė. Tikimybės nerodomos, nes nėra patikimai kalibruotos.</p>
+    </section>`;
+  }
+  function compBars(c) {
+    return `<ul class="v3-comp">${Object.entries(CL).map(([k, lab]) => { const v = c && c[k]; return v == null ? "" :
+      `<li><span>${lab}</span><span class="v3-cb"><i class="${k === "risk" ? (v >= 70 ? "b" : "") : v >= 70 ? "g" : ""}" style="width:${Math.max(3, v)}%"></i></span><b>${Math.round(v)}</b></li>`; }).join("")}</ul>`;
+  }
+  function v3Card(a, i) {
+    const e = a.explain || {};
+    const pc = (x) => (x == null ? "–" : `${Math.round(x)}`);
+    return `<article class="card mb-card v3-card" style="--i:${i}">
+      <div class="mb-top"><div class="mb-prob"><b>${pc(a.score)}</b><small>balas / 100</small><em>ne tikimybė</em></div>
+        <div class="mb-id"><b>${esc(a.ticker || "")}</b><small>${esc(a.name || "")}${a.sector ? " · " + esc(a.sector) : ""}</small><small>${a.price ? money(a.price) + " · " : ""}${big(a.mcap)}</small></div>
+        ${spark(a.hist)}</div>
+      <p class="v3-vs">${esc(e.vs_size_baseline || "")} · tarp panašaus dydžio įmonių – ${pc(e.peer_percentile_same_size)}-asis procentilis${a.pct_5x != null ? ` · 5× reitingas ${pc(a.pct_5x)}` : ""}${a.pct_10x != null ? ` · 10× reitingas ${pc(a.pct_10x)}` : ""}</p>
+      ${compBars(a.components)}
+      <div class="mb-chips">
+        ${chip("Pajamos (12 mėn.)", P(a.rev_g), a.rev_g == null ? null : a.rev_g > 0.15)}
+        ${chip("Akceleracija", a.accel == null ? "–" : `${a.accel} ketv.`, a.accel >= 2 ? true : null)}
+        ${chip("Bendroji marža", P0(a.gm, 0), a.gm == null ? null : a.gm > 0.4)}
+        ${chip("Pinigų užtenka", a.cash_runway_y == null ? "–" : a.cash_runway_y >= 10 ? "pelninga" : `${a.cash_runway_y.toFixed(1).replace(".", ",")} m.`, a.cash_runway_y == null ? null : a.cash_runway_y >= 2)}
+        ${chip("Gr. skola / EBITDA", a.netdebt_ebitda == null ? "–" : `${a.netdebt_ebitda.toFixed(1).replace(".", ",")}×`, a.netdebt_ebitda == null ? null : a.netdebt_ebitda < 3)}
+        ${chip("EV / pajamos", a.ev_sales == null ? "–" : `${a.ev_sales.toFixed(1).replace(".", ",")}×`, null)}
+        ${chip("Momentum 6 mėn.", P(a.mom6), a.mom6 == null ? null : a.mom6 > 0)}
+      </div>
+      ${(e.positives || []).length ? `<div class="v3-why"><b>Kodėl įdomi</b><ul>${e.positives.slice(0, 5).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
+      ${(e.risks || []).length ? `<div class="v3-why r"><b>Rizikos</b><ul>${e.risks.slice(0, 4).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
+      ${(e.missing || []).length ? `<p class="mb-data">Trūksta duomenų: ${e.missing.map(esc).join(", ")}</p>` : ""}
+      <div class="mb-btns"><a class="btn" href="https://finance.yahoo.com/quote/${encodeURIComponent(a.ticker || "")}" target="_blank" rel="noopener">Yahoo ↗</a>
+        <a class="btn" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${encodeURIComponent(a.cik || "")}&type=10-&dateb=&owner=include&count=40" target="_blank" rel="noopener">SEC ataskaitos ↗</a></div>
+      <p class="mb-data">Duomenų kokybė ${pc((a.components || {}).data_quality)}/100 · finansiniai duomenys iki ${esc(a.data_end || "–")}${a.stale ? " (pasenę)" : ""}.</p>
+    </article>`;
+  }
+  function renderV3(D3) {
+    const root = $("#mb-root"), c = D3.candidates || [];
+    root.innerHTML = `<p class="sig-scan"><span class="pulse-dot"></span><span>V3 reitingas: <b>${(D3.n_universe || 0).toLocaleString("lt-LT")}</b> JAV biržos įmonių · duomenys ${esc(D3.date || "")} · atnaujinta ${SIG.ago(D3.generated_at)}</span></p>
+      ${v3Status(D3.validation)}
+      <div class="mb-grid">${c.length ? c.map(v3Card).join("") : `<p class="muted sig-empty">Kandidatų nėra.</p>`}</div>
+      <p class="sig-note">${esc(D3.disclaimer || "")}</p>`;
+  }
+
   async function page() {
     const root = $("#mb-root");
     window.SIG_LOCK_TITLE = "Multibagger radaras";
@@ -153,10 +209,14 @@ const RADAR = (() => {
       $("#sig-lock").addEventListener("submit", async (e) => {
         e.preventDefault();
         const pw = $("#sig-pw").value;
-        try { D = await SIG.loadUrl(URL_ENC, pw); SIG.setPw(pw, $("#sig-rem").checked); render(); }
+        try {
+          try { const D3 = await SIG.loadUrl(URL_V3, pw); if (D3 && D3.version === 3) { SIG.setPw(pw, $("#sig-rem").checked); renderV3(D3); return; } } catch (er) { if (er.message === "badpw") throw er; }
+          D = await SIG.loadUrl(URL_ENC, pw); SIG.setPw(pw, $("#sig-rem").checked); render();
+        }
         catch (err) { lock(err.message === "nodata" ? "Radaras dar neparuoštas – jis skaičiuojamas kartą per savaitę." : SIG.errorText(err)); }
       });
     };
+    try { const D3 = await SIG.loadUrl(URL_V3); if (D3 && D3.version === 3) { renderV3(D3); return; } } catch (e) { if (e.message === "locked") { lock(""); return; } }
     try { D = await SIG.loadUrl(URL_ENC); render(); }
     catch (e) {
       if (e.message === "nodata") root.innerHTML = `<p class="muted sig-empty">Radaras dar neparuoštas – pirmas skaičiavimas vyksta dabar (užtrunka iki valandos).</p>`;

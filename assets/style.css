@@ -2998,3 +2998,19 @@ body:has(#v-start:not([hidden])) .pf-fab { display: none; }
 /* Antraštės AI mygtukas neturi paveldėti AI lango antraštės (.ai-head) atitraukimų – kitaip iPhone su „iškirpte“ jis nuslysta žemyn */
 .head-actions .ai-head { display: inline-grid; place-items: center; padding: 0; gap: 0; }
 .head-actions .ai-head[hidden] { display: none; }
+
+/* ===== Radaras V3 ===== */
+.v3-st { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.v3-st li { display: grid; grid-template-columns: 110px 1fr auto; gap: 10px; align-items: center; font-size: 13.5px; }
+.v3-st b { font-weight: 700; } .v3-st em { font-style: normal; font-weight: 800; font-size: 12.5px; }
+.v3-st em.up { color: var(--up); } .v3-st em.down { color: var(--down); }
+.v3-vs { margin: 0; font-size: 13px; color: var(--sea-2); line-height: 1.45; }
+.v3-comp { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; }
+.v3-comp li { display: grid; grid-template-columns: 92px 1fr 28px; gap: 8px; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--sea-2); }
+.v3-comp b { text-align: right; color: var(--sea); }
+.v3-cb { height: 8px; border-radius: 4px; background: var(--surface-2); overflow: hidden; }
+.v3-cb i { display: block; height: 100%; border-radius: 4px; background: var(--muted); }
+.v3-cb i.g { background: var(--up); } .v3-cb i.b { background: var(--down); }
+.v3-why { font-size: 13.5px; } .v3-why b { font-size: 13px; color: var(--up); } .v3-why.r b { color: var(--warn); }
+.v3-why ul { margin: 4px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 3px; color: var(--sea-2); }
+@media (max-width: 560px) { .v3-comp { grid-template-columns: 1fr; } .v3-st li { grid-template-columns: 1fr; gap: 2px; } }
