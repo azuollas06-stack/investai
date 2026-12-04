@@ -3,6 +3,7 @@
 // Pokalbiai niekur nesaugomi; dienos limitams skaičiuojamas tik anoniminis IP adreso maišos kodas.
 import { DurableObject } from "cloudflare:workers";
 import { Push } from "./push.js";
+import { handleFomo } from "./fomo.js";
 export { Push };
 
 const MAX_MESSAGES = 12;
@@ -387,6 +388,12 @@ export default {
     const limiter = () => env.LIMITER.get(env.LIMITER.idFromName(today()));
 
     if (url.pathname === "/" && req.method === "GET") return json({ ok: true, provider: env.PROVIDER, model: env.MODEL }, 200, c.headers);
+
+    /* ----- Fomo: memecoin rizikos skeneris (svetainė ir signalų botas) ----- */
+    if (req.method === "GET") {
+      const fr = await handleFomo(req, env, url, c, ctx, { json, sha256hex, today });
+      if (fr) return fr;
+    }
 
     /* ----- Signalų botas (signal-bot): trumpa AI analizė kandidatui. Tik su boto raktu, ne iš naršyklės. ----- */
     if (url.pathname === "/thesis" && req.method === "POST") {
