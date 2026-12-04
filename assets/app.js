@@ -115,7 +115,7 @@ const MENU = [
   ["about", "apie.html", "Apie"], ["premium", "premium.html", "Premium"],
 ];
 // Kur grįžti, jei naršyklės istorijos nėra (pvz., atidaryta iš nuorodos)
-const PARENT = { asset: "rinkos.html", digest: "./", archive: "./", news: "./", premium: "./", about: "./", signals: "./", fomo: "./" };
+const PARENT = { asset: "rinkos.html", digest: "./", archive: "./", news: "./", premium: "./", about: "./", signals: "./", fomo: "./", radar: "signalai.html" };
 function goBack(page) {
   const same = document.referrer && new URL(document.referrer).origin === location.origin;
   if (same && history.length > 1) history.back();
@@ -208,7 +208,7 @@ function renderChrome(page) {
   const bar = document.createElement("nav");
   bar.className = "tabbar";
   bar.setAttribute("aria-label", "Pagrindinė navigacija");
-  bar.innerHTML = tabs.map(([id, href, label]) => `<a href="${href}"${id === page || (page === "asset" && id === "markets") ? ' aria-current="page"' : ""}><span class="tab-ico">${icon(id, 23)}</span><span>${label}</span></a>`).join("");
+  bar.innerHTML = tabs.map(([id, href, label]) => `<a href="${href}"${id === page || (page === "asset" && id === "markets") || (page === "radar" && id === "signals") ? ' aria-current="page"' : ""}><span class="tab-ico">${icon(id, 23)}</span><span>${label}</span></a>`).join("");
   document.body.append(bar);
   setupInstall(page);
 }
@@ -599,6 +599,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (page === "morning") await pageMorning();
     if (page === "signals" && typeof pageSignals === "function") await pageSignals();
     if (page === "fomo" && typeof pageFomo === "function") await pageFomo();
+    if (page === "radar" && typeof pageRadar === "function") await pageRadar();
   } catch (e) {
     console.error(e);
     const root = $("#app");

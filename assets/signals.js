@@ -64,7 +64,7 @@ const SIG = (() => {
   function lockHTML(msg = "") {
     return `<form class="sig-lock card" id="sig-lock">
       <span class="sig-lock-ico">${icon("lock", 26)}</span>
-      <h2>Asmeniniai signalai</h2>
+      <h2>${esc(window.SIG_LOCK_TITLE || "Asmeniniai signalai")}</h2>
       <p>Šie duomenys užšifruoti. Įvesk slaptažodį, kurį nustatei boto <b>SITE_PASSWORD</b> nustatyme.</p>
       <label class="sr-only" for="sig-pw">Slaptažodis</label>
       <input id="sig-pw" type="password" autocomplete="current-password" placeholder="Slaptažodis" required>
@@ -400,13 +400,26 @@ const SIG = (() => {
     if (!getPw()) return locked();
     try {
       const d = await load(), max = d.settings?.max_score || 15;
-      const p = d.paper, pick = (d.ranked || [])[0];
-      el.innerHTML = `<a class="sig-tz-link" href="signalai.html">${scanLine(d)}${heroHTML(pick, max, true) || `<p class="muted sig-empty">Šiandien kandidatų nėra.</p>`}</a>
+      const p = d.paper, pick = (d.ranked || [])[0], br = d.briefing;
+      const brHTML = br && br.antraste ? `<div class="card sig-brief"><div class="sig-hero-tag">${icon("spark", 15)} Rytinis briefing'as · ${esc(br.date || "")}</div>
+        <b>${esc(br.antraste)}</b><p>${esc(br.tekstas || "")}</p>
+        ${br.stebeti ? `<ul>${br.stebeti.split(";").map((x) => x.trim()).filter(Boolean).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>` : "";
+      el.innerHTML = `${brHTML}<a class="sig-tz-link" href="signalai.html">${scanLine(d)}${heroHTML(pick, max, true) || `<p class="muted sig-empty">Šiandien kandidatų nėra.</p>`}</a>
         ${p ? `<a class="grp sig-tz" href="signalai.html"><span class="sig-tz-paper"><small>Treniruočių sąskaita</small><b>${usd0(p.equity)}</b><span class="${cls(p.ret)}">${pct(p.ret)}</span>${p.spy_ret !== null && p.spy_ret !== undefined ? `<span class="muted">S&amp;P ${pct(p.spy_ret)}</span>` : ""}</span>
         <span class="sig-tz-foot">Atnaujinta ${ago(d.generated_at)} · visi signalai ${icon("chevron", 16)}</span></a>` : ""}`;
     } catch (e) { e.message === "badpw" ? (forget(), locked()) : (el.innerHTML = `<p class="muted sig-empty">${esc(errorText(e))}</p>`); }
   }
 
-  return { page, teaser, _decrypt: decrypt };
+  // Kitiems užšifruotiems failams (pvz. multibagger radarui) – tas pats slaptažodis
+  async function loadUrl(url, pw) {
+    pw = pw || getPw();
+    if (!pw) throw new Error("locked");
+    const r = await fetch(`${url}?t=${Math.floor(Date.now() / 60000)}`, { cache: "no-store" });
+    if (r.status === 404) throw new Error("nodata");
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const enc = await r.json();
+    try { return await decrypt(enc, pw); } catch { throw new Error("badpw"); }
+  }
+  return { page, teaser, loadUrl, lockHTML, setPw, forget, errorText, ring, pct, cls, ago, _decrypt: decrypt };
 })();
 async function pageSignals() { await SIG.page(); }

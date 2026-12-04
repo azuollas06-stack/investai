@@ -1,0 +1,154 @@
+// InvestAI Multibagger radaras: kas savaitę skaičiuojamas iš SEC ataskaitų (visa JAV rinka). Užšifruota tuo pačiu slaptažodžiu kaip Signalai.
+"use strict";
+
+const RADAR = (() => {
+  const URL_ENC = "https://raw.githubusercontent.com/azuollas06-stack/signal-bot/main/public/radar.enc.json";
+  const P = (v, d = 0) => (v === null || v === undefined || isNaN(v) ? "–" : `${v > 0 ? "+" : v < 0 ? "−" : ""}${Math.abs(v * 100).toFixed(d).replace(".", ",")} %`);
+  const P0 = (v, d = 1) => (v === null || v === undefined || isNaN(v) ? "–" : `${(v * 100).toFixed(d).replace(".", ",")} %`);
+  const big = (v) => (v >= 1e12 ? `$${(v / 1e12).toFixed(2).replace(".", ",")} trln.` : v >= 1e9 ? `$${(v / 1e9).toFixed(2).replace(".", ",")} mlrd.` : `$${Math.round(v / 1e6)} mln.`);
+  const money = (v) => (v >= 1 ? `$${v.toLocaleString("lt-LT", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}` : `$${Number(v.toPrecision(3))}`);
+  const BR = {
+    model: { ico: "🤖", title: "Modelis", sub: "Modelis išmoko iš 16 000 istorinių atvejų (2012–2021), kurie rodikliai pirmavo 3× kilimams. Rodoma tikimybė pakilti 3× per 3 metus." },
+    growth: { ico: "🚀", title: "Hiperaugimas", sub: "Nvidia 2016 profilis: pajamų augimas greitėja, marža kyla, akcija stipresnė už rinką" },
+    value: { ico: "💎", title: "Vertės kompaunderiai", sub: "Yartseva (2025) profilis: maža, pelninga, pigi pagal pinigų srautą, investicijos atsiperka" },
+  };
+  let D = null, cur = "model";
+
+  function spark(h) {
+    if (!h || h.length < 6) return "";
+    const lo = Math.min(...h), hi = Math.max(...h), W = 120, H = 40;
+    const pts = h.map((v, i) => `${(i / (h.length - 1) * W).toFixed(1)},${(H - 3 - (v - lo) / ((hi - lo) || 1) * (H - 6)).toFixed(1)}`).join(" ");
+    return `<svg class="mb-spark ${h[h.length - 1] >= h[0] ? "up" : "down"}" viewBox="0 0 ${W} ${H}" aria-hidden="true"><polyline points="${pts}"/></svg>`;
+  }
+  function growthBars(q) {
+    const g = (q || []).slice().reverse().filter((x) => x !== null && x !== undefined);
+    if (g.length < 2) return "";
+    const max = Math.max(...g.map(Math.abs), 0.01);
+    return `<div class="mb-gbars" title="Pajamų augimas per metus kiekvieną ketvirtį (seniausias kairėje)">${g.map((x) => `<span><i class="${x >= 0 ? "up" : "down"}" style="height:${Math.max(6, Math.abs(x) / max * 100)}%"></i><em>${Math.round(x * 100)}%</em></span>`).join("")}</div>`;
+  }
+  const chip = (lab, val, good) => (val === "–" ? "" : `<span class="mb-chip ${good === true ? "g" : good === false ? "b" : ""}"><small>${lab}</small>${val}</span>`);
+  function metrics(a) {
+    return [
+      chip("Kapitalizacija", big(a.mcap)),
+      chip("Pajamos", P(a.rev_g), a.rev_g === null ? null : a.rev_g > 0.15),
+      chip("Bendroji marža", P0(a.gm, 0), a.gm === null ? null : a.gm > 0.4),
+      chip("ROA", P0(a.roa), a.roa === null ? null : a.roa > 0.05 ? true : a.roa < 0 ? false : null),
+      chip("FCF pajamingumas", P0(a.fcf_yield), a.fcf_yield === null ? null : a.fcf_yield > 0.05 ? true : a.fcf_yield < 0 ? false : null),
+      chip("B/M", a.bm === null || a.bm === undefined ? "–" : a.bm.toFixed(2).replace(".", ","), a.bm === null ? null : a.bm > 0.4 ? true : null),
+      chip("vs rinka 12 mėn.", P(a.rs12), a.rs12 === null ? null : a.rs12 > 0),
+      chip("Nuo 12 mėn. žemumos", P(a.dist_low), null),
+    ].join("");
+  }
+  function probBadge(a) {
+    const base = D.stats && D.stats.model && (D.stats.model.walk_forward || {})[D.stats.model.chosen];
+    const b = base ? base.base : null;
+    return `<div class="mb-prob"><b>${Math.round((a.prob || 0) * 100)}%</b><small>3× per 3 m.</small>${b ? `<em>×${((a.prob || 0) / b).toFixed(1).replace(".", ",")} vs bazė</em>` : ""}</div>`;
+  }
+  function cardHTML(a, i, key) {
+    const ask = `Išanalizuok ${a.ticker} (${a.name}) kaip galimą ilgalaikį multibagger kandidatą. Mano radaras: ${BR[key].title}, balas ${a.score}/100. Priežastys: ${(a.why || []).join("; ")}. Kapitalizacija ${big(a.mcap)}. Kas turi įvykti, kad ji pakiltų 5–10 kartų, kokios didžiausios rizikos ir ką stebėti kas ketvirtį?`;
+    return `<article class="card mb-card" style="--i:${i}">
+      <div class="mb-top">${key === "model" ? probBadge(a) : SIG.ring(a.score, 100, 64)}
+        <div class="mb-id"><b>${esc(a.ticker)}</b><small>${esc(a.name)} · ${esc(a.exchange || "")}</small><small>${money(a.price)} · ${big(a.mcap)}</small></div>
+        ${spark(a.hist)}</div>
+      ${key === "growth" ? growthBars(a.q_growth) : ""}
+      <ul class="mb-why">${(a.why || []).map((w) => `<li>${esc(w)}</li>`).join("")}</ul>
+      <div class="mb-chips">${metrics(a)}</div>
+      ${a.debate ? `<details class="mb-debate"><summary>${icon("spark", 16)} AI debatas: optimistas vs skeptikas</summary>
+        <div class="mb-db"><b class="up">🐂 Optimistas</b><p>${esc(a.debate.bull)}</p></div>
+        <div class="mb-db"><b class="down">🐻 Skeptikas</b><p>${esc(a.debate.bear)}</p></div>
+        <div class="mb-db"><b>⚖️ Teisėjas</b><p>${esc(a.debate.verdict)}</p></div>
+        <div class="mb-db"><b>📋 Tezė galioja, kol:</b><ul>${[a.debate.kpi1, a.debate.kpi2, a.debate.kpi3].filter(Boolean).map((k) => `<li>${esc(k)}</li>`).join("")}</ul></div>
+      </details>` : ""}
+      <div class="mb-btns"><a class="btn" href="https://finance.yahoo.com/quote/${encodeURIComponent(a.ticker)}" target="_blank" rel="noopener">Yahoo ↗</a>
+        <a class="btn" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${encodeURIComponent(a.ticker)}&type=10-&dateb=&owner=include&count=40" target="_blank" rel="noopener">SEC ataskaitos ↗</a>
+        <button type="button" class="btn mb-ask" data-q="${esc(ask)}" hidden>${icon("spark", 16)} Klausk AI</button></div>
+      <p class="mb-data">Duomenys iki ${esc(a.data_end || "")} ketvirčio ataskaitos.</p>
+    </article>`;
+  }
+  const FEAT_LT = { log_mcap: "Įmonės dydis (mažesnė – geriau)", ps: "Kaina / pajamos", roa: "Pelningumas (ROA)", ret12: "Kilimas per 12 mėn.",
+    g0: "Pajamų augimas (paskutinis ketvirtis)", bm: "Kaina / nuosavas kapitalas", asset_g: "Turto augimas", rnd_int_na: "R&D duomenų buvimas",
+    rs12: "Stiprumas vs rinka", fcf_yield: "Pinigų srauto pajamingumas", dist_low: "Atstumas nuo 12 mėn. žemumos", gm: "Bendroji marža",
+    rev_g: "Pajamų augimas (12 mėn.)", accel: "Augimo akceleracija", dilution: "Naujų akcijų leidimas", ebitda_g: "EBITDA augimas", g1: "Pajamų augimas (prieš ketvirtį)" };
+  function modelStats(st) {
+    const m = st && st.model, w = m && (m.walk_forward || {})[m.chosen];
+    if (!w) return `<p class="sig-note">Modelis dar mokosi.</p>`;
+    const bar = (lab, v, base) => `<li><span>${lab}</span><span class="mb-pb"><i style="width:${Math.min(100, v / Math.max(base * 4, v) * 100)}%"></i><em style="left:${Math.min(100, base / Math.max(base * 4, v) * 100)}%"></em></span><b>${P0(v)}</b></li>`;
+    const imp = (m.importance || []).filter(([, v]) => v > 0).slice(0, 6);
+    const mx = Math.max(...imp.map(([, v]) => v), 0.001);
+    return `<section class="card mb-proof">
+      <h3>Ar modelis tikrai ką nors nuspėja?</h3>
+      <p>Sąžiningas testas: modelis mokėsi tik iš ankstesnių metų ir buvo tikrinamas su 2017–2021 m., kurių jis <b>nematė</b>. Kiek akcijų po 3 metų buvo pakilusios 3×:</p>
+      <ul class="mb-bars">${bar("Modelio top 30 kas metus", w.top30, w.base)}${bar("Modelio top 10 %", w.top10pct, w.base)}${bar("Visos akcijos", w.base, w.base)}</ul>
+      <p class="mb-legend"><span><i></i> Modelio pasirinktos</span><span><em></em> Bazė (atsitiktinė akcija)</span></p>
+      <p class="mb-lift">Top 30 akcijų pakilo 3× <b>${(w.lift30 || 0).toFixed(1).replace(".", ",")} karto dažniau</b> nei atsitiktinė akcija (${(w.n || 0).toLocaleString("lt-LT")} patikrintų atvejų, AUC ${(w.auc || 0).toFixed(2).replace(".", ",")}).</p>
+      ${imp.length ? `<h3 class="mb-h4">Ką modelis išmoko svarbiausia</h3><ul class="mb-imp">${imp.map(([k, v]) => `<li><span>${esc(FEAT_LT[k] || k)}</span><span class="mb-pb"><i style="width:${v / mx * 100}%"></i></span></li>`).join("")}</ul>` : ""}
+      <p class="sig-note">Sąžiningai: ~80 % net geriausių kandidatų 3× nepakyla, todėl prasminga tik plati krepšelio strategija. Kainų istorijoje trūksta iš biržos išbrauktų įmonių – tikri rezultatai būtų kiek prastesni.</p>
+    </section>`;
+  }
+  function statsHTML(st, key) {
+    if (key === "model") return modelStats(st);
+    if (!st || !st.base) return `<p class="sig-note">Istorinis testas dar skaičiuojamas.</p>`;
+    const b = st.base, p = st[key];
+    if (!p) return "";
+    const t = p.top30 || {};
+    const lift = b.x3_3y ? (t.x3_3y || 0) / b.x3_3y : null;
+    const bars = (lab, v, base) => `<li><span>${lab}</span><span class="mb-pb"><i style="width:${Math.min(100, (v || 0) / Math.max(base * 3, v || 0.01) * 100)}%"></i><em style="left:${Math.min(100, base / Math.max(base * 3, v || 0.01) * 100)}%"></em></span><b>${P0(v)}</b></li>`;
+    const bk = p.buckets || {};
+    return `<section class="card mb-proof">
+      <h3>Ar tai veikė praeityje?</h3>
+      <p>Kiekvienų metų pabaigoje 2012–2021 m. apskaičiavome šiuos balus tik iš tuo metu paskelbtų duomenų ir pažiūrėjome, kas nutiko po 3–5 metų. Top 30 kandidatų kiekvienais metais:</p>
+      <ul class="mb-bars">
+        ${bars("Pakilo 3× per 3 m.", t.x3_3y, b.x3_3y)}
+        ${t.max5x_5y !== undefined ? bars("Pasiekė 5× per 5 m.", t.max5x_5y, b.max5x_5y || 0) : ""}
+        ${t.max10x_5y !== undefined ? bars("Pasiekė 10× per 5 m.", t.max10x_5y, b.max10x_5y || 0) : ""}
+        ${bars("Nukrito per pusę per 3 m.", t.lost_half_3y, b.lost_half_3y)}
+      </ul>
+      <p class="mb-legend"><span><i></i> Radaro top 30</span><span><em></em> Visos akcijos (bazė)</span></p>
+      ${lift ? `<p class="mb-lift">${lift >= 1.15 ? `3× tikimybė <b>${lift.toFixed(1).replace(".", ",")} karto</b> didesnė nei atsitiktinės akcijos` : `3× tikimybė <b>tokia pati kaip bazės</b> – ši šaka randa ne raketas, o ${t.lost_half_3y < b.lost_half_3y ? "saugesnes akcijas (rečiau krenta per pusę)" : "kitokio profilio akcijas"}`} (${t.n || 0} atvejų).</p>` : ""}
+      <details class="mb-buckets"><summary>Pagal balą</summary><table><thead><tr><th>Balas</th><th>Atvejų</th><th>3× per 3 m.</th><th>10× per 5 m.</th></tr></thead><tbody>
+        ${Object.entries(bk).map(([k, v]) => `<tr><td>${k}</td><td>${v.n || 0}</td><td>${P0(v.x3_3y)}</td><td>${P0(v.max10x_5y)}</td></tr>`).join("")}</tbody></table></details>
+      <p class="sig-note">Sąžiningai: kainų istorijoje trūksta iš biržos išbrauktų įmonių, todėl tikri rezultatai būtų kiek prastesni. Net geriausi kandidatai dažniausiai 10× netampa – laimi platus krepšelis ir kantrybė.</p>
+    </section>`;
+  }
+  function render() {
+    const root = $("#mb-root"), c = D.candidates || {};
+    root.innerHTML = `<p class="sig-scan"><span class="pulse-dot"></span><span>Peržiūrėta <b>${(D.with_data || 0).toLocaleString("lt-LT")}</b> JAV įmonių · atnaujinta ${SIG.ago(D.generated_at)}</span></p>
+      <div class="seg mb-seg" id="mb-seg" role="group">${Object.entries(BR).map(([k, v]) => `<button type="button" data-k="${k}" aria-pressed="${k === cur}">${v.ico} ${v.title} <small>${(c[k] || []).length}</small></button>`).join("")}</div>
+      <p class="sig-note" id="mb-sub"></p>
+      <div id="mb-stats"></div>
+      <div class="mb-grid" id="mb-list"></div>`;
+    const draw = (k) => {
+      cur = k;
+      $("#mb-sub").textContent = BR[k].sub;
+      $("#mb-stats").innerHTML = statsHTML(D.stats, k);
+      const list = c[k] || [];
+      $("#mb-list").innerHTML = list.length ? list.map((a, i) => cardHTML(a, i, k)).join("") : `<p class="muted sig-empty">Šią savaitę kandidatų nėra.</p>`;
+      document.querySelectorAll("#mb-seg [data-k]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.k === k)));
+      if (typeof window.openAI === "function") document.querySelectorAll(".mb-ask").forEach((b) => { b.hidden = false; });
+    };
+    $("#mb-seg").addEventListener("click", (e) => { const b = e.target.closest("[data-k]"); if (b) draw(b.dataset.k); });
+    $("#mb-list").addEventListener("click", (e) => { const b = e.target.closest(".mb-ask"); if (b && window.openAI) window.openAI(b.dataset.q); });
+    draw(cur);
+    let n = 0; const t = setInterval(() => { if (typeof window.openAI === "function" || ++n > 20) { clearInterval(t); if (window.openAI) document.querySelectorAll(".mb-ask").forEach((b) => { b.hidden = false; }); } }, 300);
+  }
+  async function page() {
+    const root = $("#mb-root");
+    window.SIG_LOCK_TITLE = "Multibagger radaras";
+    const lock = (msg) => {
+      root.innerHTML = SIG.lockHTML(msg);
+      $("#sig-lock").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const pw = $("#sig-pw").value;
+        try { D = await SIG.loadUrl(URL_ENC, pw); SIG.setPw(pw, $("#sig-rem").checked); render(); }
+        catch (err) { lock(err.message === "nodata" ? "Radaras dar neparuoštas – jis skaičiuojamas kartą per savaitę." : SIG.errorText(err)); }
+      });
+    };
+    try { D = await SIG.loadUrl(URL_ENC); render(); }
+    catch (e) {
+      if (e.message === "nodata") root.innerHTML = `<p class="muted sig-empty">Radaras dar neparuoštas – pirmas skaičiavimas vyksta dabar (užtrunka iki valandos).</p>`;
+      else lock(e.message === "locked" ? "" : SIG.errorText(e));
+    }
+  }
+  return { page };
+})();
+async function pageRadar() { await RADAR.page(); }

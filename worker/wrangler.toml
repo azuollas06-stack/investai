@@ -19,7 +19,7 @@ PREMIUM_MULT = "2"
 ADMIN_HASH = "9348909a49b729d8adcbc997a2a6abc6fbdb535af35762b3656e74cb59ef9567"
 # Signalų botas (signal-bot): rakto maišos kodas ir dienos limitas AI analizėms
 BOT_KEY_HASH = "e073d4607d32b99610af9cbd415e0c8461b26a00c8aebc0891ec84aecbe1402f"
-BOT_DAY = "40"
+BOT_DAY = "60"
 # Fomo skeneris: skenavimų per dieną vienam IP ir iš viso
 FOMO_PER_IP = "300"
 FOMO_DAY = "20000"
