@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fomo – memecoin rizikos skeneris – InvestAI</title>
+<meta name="description" content="Kasdienė rinkų apžvalga lietuvių kalba su pirminiais šaltiniais, S&P 500 ir Baltijos akcijos, aktyvų grafikai ir naujienos.">
+<meta property="og:title" content="Fomo – memecoin rizikos skeneris – InvestAI">
+<meta property="og:description" content="Kasdienė rinkų apžvalga lietuvių kalba su pirminiais šaltiniais, S&P 500 ir Baltijos akcijos, aktyvų grafikai ir naujienos.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a1930">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="InvestAI">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>try{var d=document.documentElement,t=localStorage.getItem("investai.theme");if(t!=="dark"&&t!=="light")t="light";d.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="light"?"#f3f5f9":"#0a1930";try{localStorage.removeItem("investai.style")}catch(e){}}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css?v=9e4dd084">
+<script src="assets/viz.js?v=6bbfcc39" defer></script>
+<script src="assets/app.js?v=81220b8a" defer></script>
+<script src="assets/glossary.js?v=470a6839" defer></script>
+<script src="assets/pages.js?v=e030d069" defer></script>
+<script src="assets/alerts.js?v=f0085f96" defer></script>
+<script src="assets/plain.js?v=b0eaff8a" defer></script>
+<script src="assets/ai.js?v=a19a3eff" defer></script>
+<script src="assets/signals.js?v=8182bb90" defer></script>
+</head>
+<body data-page="fomo">
+<main class="app wrap wide fomo-page">
+  <header class="sig-head">
+    <h1>Fomo</h1>
+    <p>Memecoin rizikos skeneris (Solana). Įklijuok token'o adresą ar nuorodą ir per kelias sekundes pamatyk, ar tai ne spąstai.</p>
+  </header>
+  <form class="fomo-form card" id="fomo-form" autocomplete="off">
+    <label class="sr-only" for="fomo-ca">Token'o adresas</label>
+    <input id="fomo-ca" inputmode="text" spellcheck="false" placeholder="Pvz. DvdmEnzt…pump arba dexscreener nuoroda">
+    <button class="btn fomo-paste" type="button" hidden aria-label="Įklijuoti iš iškarpinės">📋</button>
+    <button class="btn primary" type="submit">Tikrinti</button>
+  </form>
+  <p class="fomo-warn">⚠️ ~98 % pump.fun token'ų baigiasi „rug“ arba „pump &amp; dump“ (Solidus Labs, 2025). Tai rizikos įrankis, ne pirkimo signalai.</p>
+  <div id="fomo-result"></div>
+  <section class="grp-wrap" id="fomo-recent-wrap" hidden>
+    <div class="grp-head"><h2>Tavo patikrinti</h2><button type="button" class="linkish" id="fomo-clear">Išvalyti</button></div>
+    <ul class="grp" id="fomo-recent"></ul>
+  </section>
+  <section class="grp-wrap">
+    <div class="grp-head"><h2>Dabar populiaru</h2><span class="grp-note">DexScreener · Solana</span></div>
+    <ul class="grp" id="fomo-trend"><li class="skel" style="height:260px"></li></ul>
+  </section>
+  <p class="sig-foot">Duomenys: DexScreener, RugCheck, Solana blockchain. Rizikos balas – automatinis patikrinimas, ne investavimo rekomendacija. Net „mažesnė rizika“ nereiškia, kad token'as nenukris.</p>
+</main>
+<script src="assets/fomo.js?v=696cfdd4" defer></script>
+</body>
+</html>

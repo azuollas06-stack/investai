@@ -13,6 +13,7 @@ const NAV = [
   ["home", "./", "Pradžia"],
   ["signals", "signalai.html", "Signalai"],
   ["markets", "rinkos.html", "Rinkos"],
+  ["fomo", "fomo.html", "Fomo"],
   ["portfolio", "portfelis.html", "Portfelis", "nav-cta"],
 ];
 // Portfelio juostos spalvos (tamsiam tekstui – šviesios spalvos)
@@ -75,6 +76,7 @@ const ICONS = {
   portfolio: '<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7"/><path d="M3 12.5h18"/>',
   markets: '<path d="M3 17l5.5-5.5 4 4L21 7"/><path d="M15.5 7H21v5.5"/>',
   signals: '<path d="M2 12h4l3-8 4 16 3-8h6"/>',
+  fomo: '<path d="M12 3c1 3.5 4.5 5.5 4.5 10a4.5 4.5 0 0 1-9 0c0-2 1-3.5 2-4.5.3 1.6 1.2 2.5 2.2 2.8C11.2 9 11 6 12 3z"/>',
   spark: '<path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/>',
   lock: '<rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
   digest: '<path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 19h4"/>',
@@ -113,7 +115,7 @@ const MENU = [
   ["about", "apie.html", "Apie"], ["premium", "premium.html", "Premium"],
 ];
 // Kur grįžti, jei naršyklės istorijos nėra (pvz., atidaryta iš nuorodos)
-const PARENT = { asset: "rinkos.html", digest: "./", archive: "./", news: "./", premium: "./", about: "./", signals: "./" };
+const PARENT = { asset: "rinkos.html", digest: "./", archive: "./", news: "./", premium: "./", about: "./", signals: "./", fomo: "./" };
 function goBack(page) {
   const same = document.referrer && new URL(document.referrer).origin === location.origin;
   if (same && history.length > 1) history.back();
@@ -596,6 +598,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (page === "asset") await pageAsset();
     if (page === "morning") await pageMorning();
     if (page === "signals" && typeof pageSignals === "function") await pageSignals();
+    if (page === "fomo" && typeof pageFomo === "function") await pageFomo();
   } catch (e) {
     console.error(e);
     const root = $("#app");
