@@ -17,6 +17,9 @@ GLOBAL_DAY = "600"
 PREMIUM_MULT = "2"
 # Atsiliepimų peržiūros rakto maišos kodas (patį raktą žino tik savininkas)
 ADMIN_HASH = "9348909a49b729d8adcbc997a2a6abc6fbdb535af35762b3656e74cb59ef9567"
+# Signalų botas (signal-bot): rakto maišos kodas ir dienos limitas AI analizėms
+BOT_KEY_HASH = "e073d4607d32b99610af9cbd415e0c8461b26a00c8aebc0891ec84aecbe1402f"
+BOT_DAY = "40"
 PREMIUM_AI_HASH = "b0deb5e24109eab3fbdc18111abd0130483828966d7bacbb225ff01c773c7797"
 
 [[durable_objects.bindings]]

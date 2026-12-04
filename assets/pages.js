@@ -218,14 +218,16 @@ async function renderLanding(P, all) {
 }
 
 async function pageHome() {
-  if (typeof INTRO !== "undefined") INTRO.maybe();
-  if (typeof ONBOARD !== "undefined") ONBOARD.mountHome();
-  $(".home-search").addEventListener("click", openSearch);
-  const [P, all] = await Promise.all([loadPrices(), allAssets()]);
-  $("#data-stamp").textContent = dataStamp(P).replace("Kainos atnaujintos ", "").replace(" · uždelstos iki ~15 min", "");
+  const now = new Date();
+  const dl = now.toLocaleDateString("lt-LT", { weekday: "long", month: "long", day: "numeric" });
+  $("#today-date").textContent = dl.charAt(0).toUpperCase() + dl.slice(1);
+  $("#today-hello").textContent = greeting();
+  if (typeof SIG !== "undefined") SIG.teaser($("#sig-teaser"));
+  const P = await loadPrices();
+  $("#data-stamp").textContent = dataStamp(P);
   // Rinkos
   $("#pulse").innerHTML = marketRows(P);
-  // Herojus
+  // Portfelis: suma ir pokytis, arba trumpas kvietimas įkelti
   const t = portfolioToday(P);
   if (t && t.rows.length) {
     const up = t.chg >= 0;
@@ -234,53 +236,21 @@ async function pageHome() {
       <span class="bal-chg ${up ? "up" : "down"}">${eur0(t.chg)} · ${fmtPct(t.pct, 2)} <small>per dieną</small></span></a>`;
     countUp($(".bal-num"), t.total, (v) => `${Math.round(v).toLocaleString("lt-LT")} €`);
   } else {
-    const words = "Sužinok, kur iš tikrųjų tavo pinigai".split(" ");
-    $("#hero").innerHTML = `<div class="bal bal-cta hero-anim"><span class="bal-label">${esc(greeting())}</span>
-      <span class="bal-title">${words.map((w, i) => `<span class="hw" style="--i:${i}">${w}</span>`).join(" ")}</span>
-      <span class="bal-lead">Nemokama portfelio analizė, rinkų naujienos ir AI asistentas – lietuviškai ir be reklamų.</span>
-      <a class="btn primary" href="portfelis.html">${icon("upload", 18)} Įkelti portfelio nuotrauką</a>
-      <a class="bal-sub" href="portfelis.html?pavyzdys=1">arba žiūrėti pavyzdį</a>
-      <button type="button" class="ld-hero-tour" id="tour-btn">${icon("play", 18)} Ką čia galiu padaryti? (1 min.)</button></div>`;
-    $("#tour-btn").addEventListener("click", () => typeof INTRO !== "undefined" && INTRO.open());
+    $("#hero").innerHTML = `<a class="grp grp-pad pf-cta" href="portfelis.html"><span class="pf-cta-ico">${icon("upload", 22)}</span>
+      <span><b>Įkelk portfelio nuotrauką</b><small>Pamatysi, kiek turi kiekvienoje šalyje, sektoriuje ir įmonėje. Duomenys lieka tavo naršyklėje.</small></span>${icon("chevron", 18)}</a>`;
   }
-  if (!(t && t.rows.length)) renderLanding(P, all).then(() => revealOnScroll(".ld-sec, .ld-f"));
   revealOnScroll(".app-grid .grp-wrap");
-  // Stebimi
-  const drawWatch = () => {
-    const wl = watchList().map((s) => all.find((a) => a.s === s) || { s, n: s.split(":")[1] }).filter((a) => P.items[a.s]);
-    $("#watch").innerHTML = wl.length ? wl.slice(0, 8).map((a) => assetRow(a, P.items[a.s], { star: true })).join("")
-      : `<li class="row row-empty">${starHTML("NASDAQ:NVDA", "Nvidia")}<span>Pažymėk akcijas žvaigždute – jos bus čia.</span></li>`;
-  };
-  drawWatch();
-  document.addEventListener("watchchange", drawWatch);
-  // Daugiausiai judėjo
-  const stocks = all.filter((a) => a.type === "Akcija" && !DUP_SKIP.has(a.s) && P.items[a.s] && P.items[a.s].mcap && P.items[a.s].d1 !== null && P.items[a.s].d1 !== undefined).sort((x, y) => P.items[y.s].d1 - P.items[x.s].d1);
-  let mode = "up";
-  const drawMv = () => {
-    const list = mode === "up" ? stocks.slice(0, 5) : stocks.slice(-5).reverse();
-    $("#movers").innerHTML = list.map((a) => assetRow(a, P.items[a.s], { star: true })).join("");
-    document.querySelectorAll("#mv-seg [data-mv]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.mv === mode)));
-  };
-  $("#mv-seg").addEventListener("click", (e) => { const b = e.target.closest("[data-mv]"); if (b) { mode = b.dataset.mv; drawMv(); } });
-  drawMv();
-  // Žemėlapis
-  const big = all.filter((a) => a.type === "Akcija" && !DUP_SKIP.has(a.s) && P.items[a.s] && P.items[a.s].mcap).map((a) => ({ a, p: P.items[a.s], v: P.items[a.s].mcap * (TO_EUR[P.items[a.s].cur] || 1) })).sort((x, y) => y.v - x.v).slice(0, 30);
-  $("#home-map").innerHTML = treemapHTML(big.map(({ a, p, v }) => ({ label: /^\d+$/.test(a.s.split(":")[1]) ? a.n.split(" ")[0] : a.s.split(":")[1].replace(/\..*/, ""), sub: fmtPct(p.d1), v, c: p.d1, href: assetUrl(a.s), title: `${a.n}: ${fmtPct(p.d1)} per dieną` })), { scale: 3, ratio: 0.75 });
-  fitTreemaps($("#home-map"));
-  // Naujienos ir kalendorius
-  const pfS = (() => { try { return (JSON.parse(localStorage.getItem("investai.portfolio.v1") || "{}").holdings || []).map((h) => yahooSym(h.s)).filter(Boolean).slice(0, 5); } catch { return []; } })();
+  // Naujienos
+  const pfS = (() => { try { return (JSON.parse(localStorage.getItem("investai.portfolio.v1") || "{}").holdings || []).map((h) => yahooSymbol(h.s)).filter(Boolean).slice(0, 5); } catch { return []; } })();
   const liveNews = loadHeadlines(pfS.length ? { q: "stock market", s: pfS.join(",") } : "markets").then((items) => {
     if (!items.length) return false;
     $("#news").innerHTML = items.slice(0, 5).map((x) => rowHTML({ href: x.link, ava: `<span class="row-ico">${icon("news", 20)}</span>`, title: esc(x.lt || x.title), sub: `${esc(x.source || "")}${x.time ? ` · ${agoLT(x.time)}` : ""}` }).replace("<a ", '<a target="_blank" rel="noopener" ')).join("");
     return true;
   }).catch(() => false);
   getJSON("data/news.json").then(async (n) => {
-    if (!(await liveNews)) $("#news").innerHTML = (n.stories || []).slice(0, 4).map((st) => rowHTML({ href: `naujienos.html#${st.id}`, ava: `<span class="row-ico">${icon(st.kind === "ipo" ? "premium" : st.kind === "earnings" ? "markets" : "news", 20)}</span>`, title: esc(st.title), sub: `${esc(KIND[st.kind] || "Naujiena")} · ${fmtShort(st.date)}` })).join("") || `<li class="row row-empty"><span>Naujienų nėra.</span></li>`;
-    const today = new Date().toISOString().slice(0, 10);
-    const ev = calendarEvents(n, P, all).filter((e) => e.date >= today).slice(0, 5);
-    $("#events").innerHTML = ev.map((e) => { const [, m, d] = e.date.split("-").map(Number); return rowHTML({ href: e.url, cls: e.mine ? "row-mine" : "", ava: `<span class="row-date${daysUntil(e.date) <= 1 ? " soon" : ""}"><b>${d}</b>${MONTHS[m - 1].slice(0, 3)}.</span>`, title: esc(e.title), sub: `${whenLabel(e.date)} · ${esc(KIND[e.kind] || "Įvykis")}${e.mine ? " · tavo" : ""}` }); }).join("");
-  }).catch(() => {});
-  // DI apžvalga
+    if (!(await liveNews)) $("#news").innerHTML = (n.stories || []).slice(0, 5).map((st) => rowHTML({ href: `naujienos.html#${st.id}`, ava: `<span class="row-ico">${icon("news", 20)}</span>`, title: esc(st.title), sub: esc(st.source || "") })).join("") || '<li class="empty-note">Naujienų dar nėra.</li>';
+  }).catch(async () => { if (!(await liveNews)) $("#news").innerHTML = '<li class="empty-note">Naujienų nepavyko įkelti.</li>'; });
+  // Dienos apžvalga
   try {
     const idx = await getJSON("data/index.json");
     const d = await getJSON(`data/digests/${idx.latest}.json`);
@@ -531,7 +501,7 @@ async function pageAsset() {
       const box = $("#w-news");
       box.innerHTML = `<div class="skel" style="height:320px"></div>`;
       const q = `${name.replace(/\s*\(.*\)$/, "")} ${isCrypto ? "crypto" : known && known.type === "ETF" ? "ETF" : "stock"}`;
-      loadHeadlines({ q, s: yahooSym(sym) }).then((items) => {
+      loadHeadlines({ q, s: yahooSymbol(sym) }).then((items) => {
         if (items.length) { box.innerHTML = `<h2 class="sec-h" style="margin-top:4px">Naujausios naujienos</h2><div></div>`; showHeadlines(box.lastElementChild, items, 10); }
         else { box.innerHTML = ""; tv(box, "timeline", { feedMode: "symbol", symbol: sym, width: "100%", height: 560, displayMode: "regular" }); }
       });
@@ -825,7 +795,7 @@ async function pageNews() {
     let hs = []; try { hs = (JSON.parse(localStorage.getItem("investai.portfolio.v1") || "{}").holdings || []).filter((h) => h.s && !h.s.startsWith("X:") && h.s !== "CASH").sort((a, b) => b.value - a.value).slice(0, 4); } catch {}
     const all = await allAssets().catch(() => []);
     const nm = (s) => ((all.find((a) => a.s === s) || {}).n || s.split(":")[1]).replace(/\s*\(.*\)$/, "");
-    const topics = [["Rinkos", "markets"], ...(hs.length ? [["Mano akcijos", { q: hs.map((h) => `"${nm(h.s)}"`).join(" OR ") + " stock", s: hs.map((h) => yahooSym(h.s)).filter(Boolean).join(",") }]] : []), ["Technologijos", "tech"], ["Kriptovaliutos", "crypto"], ["Baltija", "baltic"]];
+    const topics = [["Rinkos", "markets"], ...(hs.length ? [["Mano akcijos", { q: hs.map((h) => `"${nm(h.s)}"`).join(" OR ") + " stock", s: hs.map((h) => yahooSymbol(h.s)).filter(Boolean).join(",") }]] : []), ["Technologijos", "tech"], ["Kriptovaliutos", "crypto"], ["Baltija", "baltic"]];
     const seg = $("#hl-t"), list = $("#hl-list"), live = $("#hl-at");
     seg.innerHTML = topics.map(([l], i) => `<button type="button" data-i="${i}" aria-pressed="${i === 0}">${esc(l)}</button>`).join("");
     let cur = 0;

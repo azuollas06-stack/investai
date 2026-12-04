@@ -20,75 +20,56 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>try{var d=document.documentElement,t=localStorage.getItem("investai.theme");if(t!=="dark"&&t!=="light")t="light";d.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="light"?"#f3f5f9":"#0a1930";try{localStorage.removeItem("investai.style")}catch(e){}}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=ab600fcd">
+<link rel="stylesheet" href="assets/style.css?v=cacc9733">
 <script src="assets/viz.js?v=6bbfcc39" defer></script>
-<script src="assets/app.js?v=5af5f1c5" defer></script>
+<script src="assets/app.js?v=7d7a4706" defer></script>
 <script src="assets/glossary.js?v=470a6839" defer></script>
-<script src="assets/pages.js?v=3cc04c0e" defer></script>
+<script src="assets/pages.js?v=e030d069" defer></script>
 <script src="assets/alerts.js?v=f0085f96" defer></script>
-<script src="assets/onboard.js?v=e7bff3c4" defer></script>
 <script src="assets/plain.js?v=b0eaff8a" defer></script>
 <script src="assets/ai.js?v=a19a3eff" defer></script>
+<script src="assets/signals.js?v=8182bb90" defer></script>
 </head>
 <body data-page="home">
-<main class="app wrap wide">
-  <button type="button" class="home-search"><span data-icon="asset"></span>Ieškoti akcijų, fondų, kriptovaliutų</button>
-  <section class="app-hero" id="hero"><div class="skel" style="height:150px"></div></section>
-
-  <nav class="qa" aria-label="Greiti veiksmai">
-    <a href="portfelis.html"><span data-icon="upload"></span>Įkelti</a>
-    <a href="rytas.html"><span data-icon="morning"></span>Šiandien</a>
-    <a href="atranka.html"><span data-icon="screener"></span>Atranka</a>
-    <a href="irankiai.html"><span data-icon="tools"></span>Skaičiuoti</a>
-  </nav>
-
-  <div id="landing"></div>
+<main class="app wrap wide home2">
+  <section class="today-head">
+    <p class="today-date" id="today-date"></p>
+    <h1 id="today-hello">Labas</h1>
+    <p class="today-status" id="data-stamp"></p>
+  </section>
 
   <div class="app-grid">
     <div class="app-col">
       <section class="grp-wrap">
-        <div class="grp-head"><h2>Rinkos</h2><span class="grp-note" id="data-stamp"></span></div>
+        <div class="grp-head"><h2>Signalai</h2><a class="grp-link" href="signalai.html">Visi</a></div>
+        <div id="sig-teaser" class="sig-teaser"><div class="skel" style="height:140px"></div></div>
+      </section>
+
+      <section class="grp-wrap">
+        <div class="grp-head"><h2>Portfelis</h2></div>
+        <div id="hero"><div class="skel" style="height:96px"></div></div>
+      </section>
+
+      <section class="grp-wrap">
+        <div class="grp-head"><h2>Rinkos</h2><a class="grp-link" href="rinkos.html">Daugiau</a></div>
         <ul class="grp" id="pulse"><li class="skel" style="height:300px"></li></ul>
-      </section>
-
-      <section class="grp-wrap">
-        <div class="grp-head"><h2>Stebimi</h2><a class="grp-link" href="atranka.html?pf=watch">Visi</a></div>
-        <ul class="grp" id="watch"></ul>
-      </section>
-
-      <section class="grp-wrap">
-        <div class="grp-head"><h2>Daugiausiai judėjo</h2>
-          <div class="seg seg-sm" id="mv-seg" role="group" aria-label="Rodyti"><button type="button" data-mv="up" aria-pressed="true">Kilo</button><button type="button" data-mv="down" aria-pressed="false">Krito</button></div>
-        </div>
-        <ul class="grp" id="movers"></ul>
       </section>
     </div>
 
     <div class="app-col">
       <section class="grp-wrap">
+        <div class="grp-head"><h2>Dienos apžvalga</h2><a class="grp-link" href="archyvas.html">Archyvas</a></div>
+        <a class="grp grp-pad digest-mini" id="latest" href="apzvalga.html"></a>
+      </section>
+
+      <section class="grp-wrap">
         <div class="grp-head"><h2>Naujienos</h2><a class="grp-link" href="naujienos.html">Visos</a></div>
         <ul class="grp" id="news"><li class="skel" style="height:200px"></li></ul>
-      </section>
-
-      <section class="grp-wrap">
-        <div class="grp-head"><h2>Kalendorius</h2><a class="grp-link" href="naujienos.html#kalendorius">Visas</a></div>
-        <ul class="grp" id="events"></ul>
-      </section>
-
-      <section class="grp-wrap">
-        <div class="grp-head"><h2>Didžiausios įmonės</h2><a class="grp-link" href="rinkos.html">Žemėlapis</a></div>
-        <div class="grp grp-pad" id="home-map"></div>
-      </section>
-
-      <section class="grp-wrap">
-        <div class="grp-head"><h2>AI apžvalga</h2><a class="grp-link" href="rytas.html#apzvalga">Skaityti</a></div>
-        <a class="grp grp-pad digest-mini" id="latest" href="rytas.html#apzvalga"></a>
       </section>
     </div>
   </div>
 
   <p class="app-foot">InvestAI nepataria, ką pirkti ar parduoti. Kainos uždelstos iki ~15 min. <a href="apie.html">Apie</a></p>
 </main>
-<script src="assets/intro.js?v=6378abf3" defer></script>
 </body>
 </html>

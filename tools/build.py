@@ -10,17 +10,13 @@ PAGES = {
     "index": "InvestAI – suprask, kas vyksta rinkose",
     "apzvalga": "Dienos apžvalga – InvestAI",
     "naujienos": "Naujienos ir įvykiai – InvestAI",
-    "irankiai": "Skaičiuoklės – InvestAI",
     "rinkos": "Rinkos – InvestAI",
     "aktyvas": "Aktyvai – InvestAI",
     "portfelis": "Mano portfelis – InvestAI",
-    "strategija": "Strategija – InvestAI",
-    "atranka": "Akcijų atranka – InvestAI",
+    "signalai": "Signalai – InvestAI",
     "premium": "Premium – InvestAI",
     "archyvas": "Archyvas – InvestAI",
     "apie": "Apie – InvestAI",
-    "rytas": "Šiandien – InvestAI",
-    "zodynas": "Žodynas – InvestAI",
     "atsiliepimai": "Pranešimai – InvestAI",
 }
 def ver(rel):
@@ -28,6 +24,15 @@ def ver(rel):
 
 def bust(html):
     return re.sub(r'(src|href)="(assets/[^"?]+\.(?:js|css))"', lambda m: f'{m.group(1)}="{m.group(2)}?v={ver(m.group(2))}"', html)
+
+# Pašalinti puslapiai: lieka trumpas peradresavimas, kad senos nuorodos veiktų
+REDIRECTS = {"atranka": "signalai.html", "irankiai": "./", "strategija": "portfelis.html", "zodynas": "./", "rytas": "./"}
+for name, target in REDIRECTS.items():
+    (ROOT / f"{name}.html").write_text(f'''<!doctype html><html lang="lt"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={target}"><link rel="canonical" href="{target}"><title>InvestAI</title>
+<script>location.replace({target!r} + location.search + location.hash)</script></head><body><a href="{target}">InvestAI</a></body></html>
+''', encoding="utf-8")
+    print("redirect", name, "->", target)
 
 for name, title in PAGES.items():
     body = (ROOT / f"tools/pages/{name}.body.html").read_text(encoding="utf-8")

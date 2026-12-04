@@ -10,12 +10,10 @@ const STATUS = {
 const MONTHS = ["sausio", "vasario", "kovo", "balandžio", "gegužės", "birželio", "liepos", "rugpjūčio", "rugsėjo", "spalio", "lapkričio", "gruodžio"];
 const WEEKDAYS = ["sekmadienis", "pirmadienis", "antradienis", "trečiadienis", "ketvirtadienis", "penktadienis", "šeštadienis"];
 const NAV = [
-  ["morning", "rytas.html", "Šiandien"],
-  ["news", "naujienos.html", "Naujienos"],
+  ["home", "./", "Pradžia"],
+  ["signals", "signalai.html", "Signalai"],
   ["markets", "rinkos.html", "Rinkos"],
-  ["screener", "atranka.html", "Atranka"],
-  ["premium", "premium.html", "Premium"],
-  ["portfolio", "portfelis.html", "Mano portfelis", "nav-cta"],
+  ["portfolio", "portfelis.html", "Portfelis", "nav-cta"],
 ];
 // Portfelio juostos spalvos (tamsiam tekstui – šviesios spalvos)
 const PALETTE = ["#4f8cff", "#f5b335", "#2ec4b6", "#ff7a59", "#a77bff", "#8bd450", "#ff6fae", "#5ad1ff", "#c9a227", "#8fa3c0"];
@@ -76,6 +74,9 @@ const ICONS = {
   morning: '<circle cx="12" cy="13" r="4"/><path d="M12 3v2M4.2 7.2l1.4 1.4M19.8 7.2l-1.4 1.4M2 17h20M5 21h14"/>',
   portfolio: '<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7"/><path d="M3 12.5h18"/>',
   markets: '<path d="M3 17l5.5-5.5 4 4L21 7"/><path d="M15.5 7H21v5.5"/>',
+  signals: '<path d="M2 12h4l3-8 4 16 3-8h6"/>',
+  spark: '<path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4z"/>',
+  lock: '<rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',
   digest: '<path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 19h4"/>',
   screener: '<path d="M4 5h16l-6 7.5V19l-4 2v-8.5z"/>',
   news: '<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 9h6M7 13h10M7 17h10"/><rect x="15" y="7.5" width="3" height="3" rx=".5"/>',
@@ -106,14 +107,13 @@ const FIG = {
   gem: '<path d="M32 24H64L84 44L48 80L12 44L32 24Z"/><path d="M12 44H84M32 24L36 44L48 80L60 44L64 24"/>',
 };
 const icon = (id, size = 22) => FIG[id] ? `<svg viewBox="0 0 96 96" width="${size}" height="${size}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">${FIG[id]}</svg>` : `<svg viewBox="0 0 24 24" width="${size}" height="${size}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICONS[id] || ""}</svg>`;
+// Poraštės nuorodos (pagrindiniai skyriai – NAV)
 const MENU = [
-  ["home", "./", "Pradžia"], ["morning", "rytas.html", "Šiandien"], ["portfolio", "portfelis.html", "Mano portfelis"],
-  ["news", "naujienos.html", "Naujienos"], ["calendar", "naujienos.html#kalendorius", "Kalendorius"], ["markets", "rinkos.html", "Rinkos"],
-  ["screener", "atranka.html", "Atranka"], ["tools", "irankiai.html", "Skaičiuoklės"], ["glossary", "zodynas.html", "Žodynas"],
-  ["premium", "premium.html", "Premium"], ["about", "apie.html", "Apie InvestAI"], ["play", "./?intro=1", "Trumpas turas"],
+  ["news", "naujienos.html", "Naujienos"], ["digest", "apzvalga.html", "Dienos apžvalga"], ["archive", "archyvas.html", "Archyvas"],
+  ["about", "apie.html", "Apie"], ["premium", "premium.html", "Premium"],
 ];
 // Kur grįžti, jei naršyklės istorijos nėra (pvz., atidaryta iš nuorodos)
-const PARENT = { asset: "rinkos.html", digest: "rytas.html", archive: "rytas.html", tools: "./", premium: "./", about: "./", glossary: "./" };
+const PARENT = { asset: "rinkos.html", digest: "./", archive: "./", news: "./", premium: "./", about: "./", signals: "./" };
 function goBack(page) {
   const same = document.referrer && new URL(document.referrer).origin === location.origin;
   if (same && history.length > 1) history.back();
@@ -177,30 +177,19 @@ function renderChrome(page) {
         <span>Invest<b>AI</b></span>
       </a>
       <nav id="main-nav">${NAV.map(([id, href, label, cls]) => `<a href="${href}"${cls ? ` class="${cls}"` : ""}${id === page ? ' aria-current="page"' : ""}>${label}</a>`).join("")}</nav>
-      <div class="head-actions"><button class="icon-btn search-open" type="button" aria-label="Ieškoti akcijų, fondų ir kriptovaliutų">${icon("asset", 22)}</button><button class="icon-btn theme-btn" type="button" aria-label="${currentTheme() === "dark" ? "Įjungti šviesią temą" : "Įjungti tamsią temą"}">${THEME_ICON}</button><button class="icon-btn menu-open" type="button" aria-label="Visi puslapiai" aria-haspopup="dialog">${icon("menu", 24)}</button></div>
+      <div class="head-actions"><button class="icon-btn ai-head" type="button" data-ai-open hidden aria-label="Klausti AI asistento">${icon("spark", 22)}</button><button class="icon-btn search-open" type="button" aria-label="Ieškoti akcijų, fondų ir kriptovaliutų">${icon("asset", 22)}</button><button class="icon-btn theme-btn" type="button" aria-label="${currentTheme() === "dark" ? "Įjungti šviesią temą" : "Įjungti tamsią temą"}">${THEME_ICON}</button></div>
     </div>`;
   document.body.prepend(header);
   $(".theme-btn", header).addEventListener("click", toggleTheme);
   $(".search-open", header).addEventListener("click", openSearch);
   if (showBack) $(".back-btn", header).addEventListener("click", () => goBack(page));
 
-  const sheet = document.createElement("dialog");
-  sheet.className = "sheet";
-  sheet.setAttribute("aria-label", "Visi puslapiai");
-  sheet.innerHTML = `<div class="sheet-head"><b>Visi puslapiai</b><button class="icon-btn sheet-close" type="button" aria-label="Uždaryti">${icon("close", 22)}</button></div>
-    <nav class="sheet-grid">${MENU.map(([id, href, label], i) => `<a href="${href}" class="mi mi-${id}" style="--i:${i}"${id === page || (id === "morning" && (page === "digest" || page === "archive")) ? ' aria-current="page"' : ""}><span class="sheet-ico">${icon(id, 22)}</span><span class="mi-l">${label}</span><small class="mi-live" data-live="${id}"></small></a>`).join("")}</nav>`;
-  document.body.append(sheet);
-  const close = () => { sheet.classList.add("closing"); setTimeout(() => { sheet.classList.remove("closing"); sheet.close(); }, 160); };
-  $(".menu-open", header).addEventListener("click", () => { sheet.showModal(); if (document.activeElement) document.activeElement.blur(); menuLive(sheet); });
-  $(".sheet-close", sheet).addEventListener("click", close);
-  sheet.addEventListener("click", (e) => { if (e.target === sheet) close(); });
-
   const footer = document.createElement("footer");
   footer.innerHTML = `
     <div class="wrap wide">
       <div class="foot-grid">
         <a class="logo" href="./"><span>Invest<b>AI</b></span></a>
-        <nav class="foot-links" aria-label="Kiti puslapiai">${MENU.slice(1).map(([, href, label]) => `<a href="${href}">${label}</a>`).join("")}</nav>
+        <nav class="foot-links" aria-label="Kiti puslapiai">${MENU.map(([, href, label]) => `<a href="${href}">${label}</a>`).join("")}</nav>
       </div>
       <div class="legend">
         <span class="badge primary">Pirminis šaltinis</span><span>įmonės ar biržos pranešimas</span>
@@ -212,16 +201,13 @@ function renderChrome(page) {
     </div>`;
   document.body.append(footer);
 
-  // Apatinė navigacija telefone
-  const tabs = [["home", "./", "Pradžia"], ["portfolio", "portfelis.html", "Portfelis"], ["markets", "rinkos.html", "Rinkos"], ["news", "naujienos.html", "Naujienos"]];
-  const inTabs = tabs.some(([id]) => id === page) || page === "asset";
+  // Apatinė navigacija telefone: 4 skyriai
+  const tabs = NAV.map(([id, href, label]) => [id, href, label]);
   const bar = document.createElement("nav");
   bar.className = "tabbar";
   bar.setAttribute("aria-label", "Pagrindinė navigacija");
-  bar.innerHTML = tabs.map(([id, href, label]) => `<a href="${href}"${id === page || (page === "asset" && id === "markets") ? ' aria-current="page"' : ""}><span class="tab-ico">${icon(id, 23)}</span><span>${label}</span></a>`).join("")
-    + `<button type="button" class="tab-more"${inTabs ? "" : ' aria-current="page"'}><span class="tab-ico">${icon("grid", 23)}</span><span>Daugiau</span></button>`;
+  bar.innerHTML = tabs.map(([id, href, label]) => `<a href="${href}"${id === page || (page === "asset" && id === "markets") ? ' aria-current="page"' : ""}><span class="tab-ico">${icon(id, 23)}</span><span>${label}</span></a>`).join("");
   document.body.append(bar);
-  $(".tab-more", bar).addEventListener("click", () => sheet.showModal());
   setupInstall(page);
 }
 
@@ -609,7 +595,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (page === "news") await pageNews();
     if (page === "asset") await pageAsset();
     if (page === "morning") await pageMorning();
-    if (page === "glossary") pageGlossary();
+    if (page === "signals" && typeof pageSignals === "function") await pageSignals();
   } catch (e) {
     console.error(e);
     const root = $("#app");

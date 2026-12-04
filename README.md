@@ -1,5 +1,7 @@
 # InvestAI
 
+**v2:** 4 skyriai – Pradžia, Signalai, Rinkos, Portfelis. Signalai ateina iš [signal-bot](https://github.com/azuollas06-stack/signal-bot) (užšifruoti, atrakinami slaptažodžiu naršyklėje).
+
 Kasdienė Baltijos akcijų rinkos apžvalga lietuvių kalba, su pirminiais šaltiniais ir pažymėtu patikimumu.
 
 ## Kaip veikia
