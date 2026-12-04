@@ -618,8 +618,8 @@ export default {
       return;
     }
     const push = env.PUSH.get(env.PUSH.idFromName("push"));
-    if (event.cron === "0 6 * * 1-5") ctx.waitUntil(push.morning().then((r) => console.log("morning", JSON.stringify(r))));
-    else if (event.cron === "0 17 * * 0") ctx.waitUntil(push.weekly().then((r) => console.log("weekly", JSON.stringify(r))));
+    if (event.cron === "0 6 * * MON-FRI") ctx.waitUntil(push.morning().then((r) => console.log("morning", JSON.stringify(r))));
+    else if (event.cron === "0 17 * * SUN") ctx.waitUntil(push.weekly().then((r) => console.log("weekly", JSON.stringify(r))));
     else {
       ctx.waitUntil(push.check().then((r) => console.log("push check", JSON.stringify(r))));
       ctx.waitUntil(guard(env).then((r) => console.log("guard", JSON.stringify(r))).catch((e) => console.log("guard err", String(e))));
