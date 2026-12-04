@@ -4,7 +4,8 @@
 import { DurableObject } from "cloudflare:workers";
 import { Push } from "./push.js";
 import { handleFomo } from "./fomo.js";
-export { Push };
+import { MemeRadar } from "./memes.js";
+export { Push, MemeRadar };
 
 const MAX_MESSAGES = 12;
 const MAX_CHARS = 2000;
@@ -390,6 +391,22 @@ export default {
     if (url.pathname === "/" && req.method === "GET") return json({ ok: true, provider: env.PROVIDER, model: env.MODEL }, 200, c.headers);
 
     /* ----- Fomo: memecoin rizikos skeneris (svetainė ir signalų botas) ----- */
+    /* ----- Memecoin radaras: ką tik į biržą patekę token'ai + sąžininga įspėjimų statistika ----- */
+    if (url.pathname === "/memes" && req.method === "GET") {
+      const k = (req.headers.get("X-Bot-Key") || "").trim();
+      const bot = env.BOT_KEY_HASH && /^[0-9a-f]{64}$/.test(k) && (await sha256hex(k)) === env.BOT_KEY_HASH;
+      if (!c.ok && !bot) return json({ error: "Užklausa ne iš InvestAI svetainės." }, 403, c.headers);
+      const key = new Request("https://memes.cache/view");
+      let body = null;
+      const hit = await caches.default.match(key);
+      if (hit) body = await hit.text();
+      else {
+        body = JSON.stringify(await env.MEMES.get(env.MEMES.idFromName("radar")).view());
+        ctx.waitUntil(caches.default.put(key, new Response(body, { headers: { "Cache-Control": "max-age=20" } })));
+      }
+      return new Response(body, { headers: { ...c.headers, "Content-Type": "application/json; charset=utf-8" } });
+    }
+
     if (req.method === "GET") {
       const fr = await handleFomo(req, env, url, c, ctx, { json, sha256hex, today });
       if (fr) return fr;
@@ -404,23 +421,41 @@ export default {
       const lim = await env.LIMITER.get(env.LIMITER.idFromName("bot-" + today())).take("bot", cap, cap);
       if (!lim.ok) return json({ error: "limit" }, 429, {});
       let b; try { b = await req.json(); } catch { return json({ error: "bad" }, 400, {}); }
-      const facts = JSON.stringify((b && b.facts) || {}).slice(0, 6000);
-      const schema = { type: "object", additionalProperties: false, required: ["kodel", "rizika", "kam"],
-        properties: { kodel: { type: "string" }, rizika: { type: "string" }, kam: { type: "string" } } };
-      const sys = "Tu esi atsargus akcijų analitikas. Remdamasis TIK pateiktais duomenimis (nieko neišgalvok, nenaudok atminties apie kainas), parašyk lietuviškai: " +
-        "kodel – 2–3 sakiniai, kodėl kandidatas gali kilti (paminėk konkrečius skaičius); rizika – 2 sakiniai, kas gali nepavykti; " +
-        "kam – vienas sakinys, kokiam investuotojui ir kokiam laikotarpiui tinka. Be įžangų, be pažadų, be „investavimo rekomendacijos“ formuluočių.";
+      const kind = (b && b.kind) || "thesis";
+      const facts = JSON.stringify((b && b.facts) || {}).slice(0, kind === "briefing" ? 9000 : 6000);
+      const S = (props) => ({ type: "object", additionalProperties: false, required: Object.keys(props), properties: props });
+      const str = { type: "string" };
+      const KINDS = {
+        thesis: [S({ kodel: str, rizika: str, kam: str }),
+          "Tu esi atsargus akcijų analitikas. Remdamasis TIK pateiktais duomenimis (nieko neišgalvok, nenaudok atminties apie kainas), parašyk lietuviškai: " +
+          "kodel – 2–3 sakiniai, kodėl kandidatas gali kilti (paminėk konkrečius skaičius); rizika – 2 sakiniai, kas gali nepavykti; " +
+          "kam – vienas sakinys, kokiam investuotojui ir kokiam laikotarpiui tinka. Be įžangų, be pažadų, be „investavimo rekomendacijos“ formuluočių."],
+        debate: [S({ bull: str, bear: str, verdict: str, kpi1: str, kpi2: str, kpi3: str }),
+          "Surenk ilgalaikės investicijos debatą lietuviškai, remdamasis TIK pateiktais SEC ataskaitų ir kainų duomenimis (nieko neišgalvok). " +
+          "bull – optimisto argumentai (3 sakiniai, su skaičiais: kas turi įvykti, kad akcija pakiltų 5–10 kartų); " +
+          "bear – skeptiko argumentai (3 sakiniai: kodėl gali nepavykti, kas jau įkainota); " +
+          "verdict – neutralaus teisėjo išvada 1–2 sakiniais (kuri pusė stipresnė ir kodėl, be patarimų pirkti); " +
+          "kpi1, kpi2, kpi3 – trys išmatuojami kriterijai, kuriuos reikia tikrinti kas ketvirtį, kad tezė galiotų (pvz. „Pajamų augimas > 30 % per metus“)."],
+        briefing: [S({ antraste: str, tekstas: str, stebeti: str }),
+          "Tu esi asmeninio investuotojo rytinio briefingo rengėjas. Remdamasis TIK pateiktais duomenimis (rinkos režimas, boto signalai, įvykiai, treniruočių sąskaita, multibagger radaras), " +
+          "parašyk lietuviškai: antraste – viena taikli eilutė apie šiandienos situaciją; tekstas – 4–6 sakiniai: kas svarbiausia, ką reiškia skaičiai, kur didžiausia rizika; " +
+          "stebeti – 2–3 konkretūs dalykai, kuriuos verta stebėti šiandien (atskirk kabliataškiais). Jokių pirkimo patarimų, jokių išgalvotų faktų."],
+      };
+      const kname = KINDS[kind] ? kind : "thesis";
+      const [schema, sys] = KINDS[kname];
       try {
         const r = await fetch("https://api.openai.com/v1/chat/completions", {
           method: "POST", headers: { Authorization: `Bearer ${env.OPENAI_API_KEY}`, "Content-Type": "application/json" },
           body: JSON.stringify({ model: env.MODEL || "gpt-6-luna", reasoning_effort: "low", max_completion_tokens: 1200,
-            response_format: { type: "json_schema", json_schema: { name: "thesis", strict: true, schema } },
+            response_format: { type: "json_schema", json_schema: { name: kname, strict: true, schema } },
             messages: [{ role: "developer", content: sys }, { role: "user", content: facts }] }),
         });
         if (!r.ok) { await env.LIMITER.get(env.LIMITER.idFromName("bot-" + today())).refund("bot"); return json({ error: "ai " + r.status }, 502, {}); }
         const j = await r.json();
         const out = JSON.parse(j.choices[0].message.content);
-        return json({ kodel: String(out.kodel || "").slice(0, 700), rizika: String(out.rizika || "").slice(0, 500), kam: String(out.kam || "").slice(0, 300) }, 200, {});
+        const clip = {};
+        for (const k of Object.keys(schema.properties)) clip[k] = String(out[k] || "").slice(0, 900);
+        return json(clip, 200, {});
       } catch (e) { return json({ error: "ai" }, 502, {}); }
     }
     if (!c.ok) return json({ error: "Užklausa ne iš InvestAI svetainės." }, 403, c.headers);
@@ -577,6 +612,11 @@ export default {
     return json({ error: "Nerasta." }, 404, c.headers);
   },
   async scheduled(event, env, ctx) {
+    if (event.cron === "* * * * *") {
+      // Memecoin radaras – kas minutę, visą parą
+      ctx.waitUntil(env.MEMES.get(env.MEMES.idFromName("radar")).tick().then((r) => console.log("memes", JSON.stringify(r))).catch((e) => console.log("memes err", String(e))));
+      return;
+    }
     const push = env.PUSH.get(env.PUSH.idFromName("push"));
     if (event.cron === "0 6 * * 1-5") ctx.waitUntil(push.morning().then((r) => console.log("morning", JSON.stringify(r))));
     else if (event.cron === "0 17 * * 0") ctx.waitUntil(push.weekly().then((r) => console.log("weekly", JSON.stringify(r))));

@@ -14,6 +14,7 @@ PAGES = {
     "aktyvas": "Aktyvai – InvestAI",
     "portfelis": "Mano portfelis – InvestAI",
     "signalai": "Signalai – InvestAI",
+    "radaras": "Multibagger radaras – InvestAI",
     "fomo": "Fomo – memecoin rizikos skeneris – InvestAI",
     "premium": "Premium – InvestAI",
     "archyvas": "Archyvas – InvestAI",
