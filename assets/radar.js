@@ -40,7 +40,7 @@ const RADAR = (() => {
     ].join("");
   }
   function probBadge(a) {
-    return `<div class="mb-prob"><b>${Math.round(a.score || 0)}</b><small>balas / 100</small><em>reitingas, ne tikimybė</em></div>`;
+    return `<div class="mb-prob"><b>${Math.round(a.score || 0)}</b><small>balas / 100</small><em>ne tikimybė</em></div>`;
   }
   function cardHTML(a, i, key) {
     const ask = `Išanalizuok ${a.ticker} (${a.name}) kaip galimą ilgalaikį multibagger kandidatą. Mano radaras: ${BR[key].title}, balas ${a.score}/100. Priežastys: ${(a.why || []).join("; ")}. Kapitalizacija ${big(a.mcap)}. Kas turi įvykti, kad ji pakiltų 5–10 kartų, kokios didžiausios rizikos ir ką stebėti kas ketvirtį?`;
@@ -78,14 +78,14 @@ const RADAR = (() => {
         <p>Modelio patikimumas šiuo metu tikrinamas iš naujo (griežtesnis testas be duomenų nutekėjimo). Kol jis nebaigtas, reitingą vertink tik kaip idėjų sąrašą, ne kaip prognozę.</p>${impHTML}</section>`;
     }
     const n2 = (x) => (x == null ? "–" : x.toFixed(2).replace(".", ","));
-    const ciTxt = (c) => (c ? ` (${P0(c[0], 0)}–${P0(c[1], 0)})` : "");
+    const ciTxt = (c) => (c ? ` (95 % intervalas ${P0(c[0], 0)}–${P0(c[1], 0)})` : "");
     const base = v.gbm.base || 0, top = Math.max(base * 4, v.gbm.p_at_30 || 0, (v.size_only || {}).p_at_30 || 0, 0.01);
     const bar = (lab, x) => `<li><span>${lab}</span><span class="mb-pb"><i style="width:${Math.min(100, (x || 0) / top * 100)}%"></i><em style="left:${Math.min(100, base / top * 100)}%"></em></span><b>${P0(x)}</b></li>`;
     const h = v.holdout_2022, dec = h && h.decision;
     const verdict = dec ? (dec.model_adds_value_beyond_size
-      ? "2022 m. kontroliniame teste (iš anksto užregistruotos taisyklės) modelis <b>pranoko</b> paprastą „mažiausių įmonių“ taisyklę."
-      : "2022 m. kontroliniame teste (iš anksto užregistruotos taisyklės) modelis <b>nepranoko</b> paprastos „mažiausių įmonių“ taisyklės.")
-      : ((v.gbm.auc || 0) - ((v.size_only || {}).auc || 0) > 0.02 ? "Modelis šiek tiek geresnis už paprastą dydžio taisyklę." : "Modelis <b>nėra geresnis</b> už paprastą taisyklę „rinkis mažiausias įmones“.");
+      ? "2022 m. kontroliniame teste (iš anksto užregistruotos taisyklės) modelis pranoko paprastą „mažiausių įmonių“ taisyklę."
+      : "2022 m. kontroliniame teste (iš anksto užregistruotos taisyklės) modelis nepranoko paprastos „mažiausių įmonių“ taisyklės.")
+      : ((v.gbm.auc || 0) - ((v.size_only || {}).auc || 0) > 0.02 ? "Modelis šiek tiek geresnis už paprastą dydžio taisyklę." : "Modelis nėra geresnis už paprastą taisyklę „rinkis mažiausias įmones“.");
     const unp = v.unpriced_share ? Object.values(v.unpriced_share).map((x) => x.unpriced_share).filter((x) => x != null) : [];
     const unpTxt = unp.length ? `${P0(Math.min(...unp), 0)}–${P0(Math.max(...unp), 0)}` : "dalies";
     return `<section class="card mb-proof">
@@ -93,7 +93,7 @@ const RADAR = (() => {
       <p>Griežtas testas: kiekvieniems 2017–2021 m. modelis mokėsi tik iš tų metų, kurių 3 metų rezultatas jau buvo žinomas (3 m. „embargo“), ir buvo lyginamas su paprastomis taisyklėmis. Kokia dalis top 30 akcijų po 3 metų pakilo 3×:</p>
       <ul class="mb-bars">${bar("Modelis (GBM)", v.gbm.p_at_30)}${v.logit ? bar("Logistinė regresija", v.logit.p_at_30) : ""}${bar("Tik mažiausios įmonės", (v.size_only || {}).p_at_30)}${v.random ? bar("Atsitiktinė atranka", v.random.p_at_30_mean) : ""}${bar("Visos akcijos (bazė)", base)}</ul>
       <p class="mb-legend"><span><i></i> Top 30 kasmet</span><span><em></em> Bazė</span></p>
-      <p class="mb-lift">${verdict} AUC: modelis ${n2(v.gbm.auc)}, tik dydis ${n2((v.size_only || {}).auc)}, atsitiktinai ~0,50. Modelio top 30 3× dalis${ciTxt(v.gbm.p_at_30_ci95)}.</p>
+      <p class="mb-lift">${verdict} AUC: modelis ${n2(v.gbm.auc)}, tik dydis ${n2((v.size_only || {}).auc)}, atsitiktinai ~0,50. Modelio top 30 3× dalis – ${P0(v.gbm.p_at_30)}${ciTxt(v.gbm.p_at_30_ci95)}.</p>
       ${h && h.gbm ? `<p class="mb-lift">2022 m. kontrolinis testas (2022-12 → 2025-12): modelio AUC ${n2(h.gbm.auc)}, tik dydžio ${n2((h.size || {}).auc)}; top 30 3× – ${P0(h.gbm.p_at_30)} (bazė ${P0(h.gbm.base)}).</p>` : ""}
       ${impHTML}
       <p class="sig-note">Svarbu: balas – tik vieta reitinge, ne tikimybė (tikimybės patikrintos ir nėra patikimos). Teste yra tik įmonės, kurių kainų istoriją turime; ${unpTxt} tuo metu biržoje buvusių tinkamų įmonių kainų neturime (dažniausiai vėliau įsigytos ar bankrutavusios), todėl tikri rezultatai gali būti prastesni. Modelis kurtas matant 2017–2021 m. rezultatus. Tai ne investavimo rekomendacija.</p>
