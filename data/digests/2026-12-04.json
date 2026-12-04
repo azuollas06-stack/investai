@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-04",
+ "weekday": "penktadienis",
+ "title": "JAV prarado 6 tūkst. darbo vietų; OpenAI žinia smukdo lustus",
+ "lead": "Lapkritį JAV darbo vietų skaičius netikėtai sumažėjo 6 tūkst., nedarbas – 4,0 %. WSJ pranešimas, kad OpenAI pajamos ≈ 20 % atsilieka nuo vidinio tikslo, ir žinia apie galimai vėluosiančią Nvidia ataskaitą smukdo lustų akcijas: SOX ≈ −6 %, Nvidia ≈ −7 %, Nasdaq ≈ −1,5 %.",
+ "generated_at": "2026-12-04T17:35:00+02:00",
+ "prices_available": false,
+ "sections": [
+  {
+   "id": "rinka",
+   "title": "Rinkos nuotaika",
+   "items": [
+    {
+     "headline": "JAV darbo rinka: −6 tūkst. darbo vietų lapkritį, nedarbas – 4,0 %",
+     "tags": [
+      "makro",
+      "FED"
+     ],
+     "text": "BLS duomenimis, lapkritį ne žemės ūkio sektoriuje darbo vietų skaičius beveik nepasikeitė – −6 tūkst. (ekonomistų lūkestis ≈ +90 tūkst.). Rugsėjo ir spalio duomenys kartu sumažinti 78 tūkst. (spalis – iki +144 tūkst., rugsėjis – iki +3 tūkst.). Nedarbo lygis – 4,0 % (prieš metus – 4,5 %). Vidutinis valandinis darbo užmokestis per mėnesį +0,2 % iki 38,10 $, per metus +3,0 %. Daugėjo darbo vietų sveikatos priežiūroje (+17 tūkst.) ir pramonėje (+13 tūkst.), mažėjo transporte ir sandėliavime (−13 tūkst.).",
+     "why": "Bloomberg duomenimis, rinkos kainose vis tiek visiškai įskaičiuotas 0,25 p. p. FED palūkanų kėlimas gruodžio 9 d., bet kitais metais tikimasi mažiau kėlimų nei prieš duomenis. Interactive Brokers strategas Steve'as Sosnickas mano, kad duomenys blogi, bet ne tiek, kad sustabdytų FED. Yahoo Finance pažymi, kad nedarbas sumažėjo ir dėl mažėjusio aktyvumo darbo rinkoje.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "JAV Darbo statistikos biuras (BLS): lapkričio užimtumo ataskaita",
+       "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+       "type": "primary",
+       "published": "2026-12-04T13:30:00+00:00"
+      },
+      {
+       "name": "Bloomberg (per swissinfo): rinkų apžvalga po darbo rinkos duomenų",
+       "url": "https://www.swissinfo.ch/eng/stocks-slide,-treasuries-climb-on-weak-jobs-data:-markets-wrap/92485213",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: rinkos gruodžio 4 d. (tiesiogiai)",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "JAV akcijos: Nasdaq ≈ −1,5 %, lustų indeksas ≈ −6 %, Dow kyla",
+     "tags": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "SOXX"
+     ],
+     "text": "Ketvirtadienį S&P 500 uždarė 7 405,98, Nasdaq Composite – 24 773,02, lustų indeksas SOX pakilo 3,9 %. Penktadienį ≈ 9:40 Niujorko laiku Dow buvo +0,22 % (51 267), S&P 500 – −0,77 % (7 349), Nasdaq Composite – −1,48 % (24 407), Nasdaq-100 – −1,74 %, o SOX – −5,96 % (9 406). 10 metų JAV obligacijų pajamingumas nukrito ≈ 5 b. p. iki ≈ 5,03 %, WTI nafta pigo ≈ 2 % iki ≈ 82,6 $, VIX – ≈ 20.",
+     "why": "J Safra Sarasin strategas Wolfas von Rotbergas sako, kad rinkai sunku suderinti ilgalaikį DI potencialą su duomenimis, rodančiais, jog brangesnis finansavimas ir atsiliekančios DI pajamos gali sulėtinti investicijas. Dideli indeksų svyravimai per dieną dar gali keistis – tai pirmųjų prekybos minučių duomenys.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "JBizNews: JAV rinkos atidarymas po darbo rinkos ataskaitos",
+       "url": "https://jbiznews.com/stocks-open-mostly-lower-after-november-jobs-report-dow-jones-industrial-average-0-22-s-chip-stocks-drop-5-96/",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Bloomberg (per swissinfo): rinkų apžvalga po darbo rinkos duomenų",
+       "url": "https://www.swissinfo.ch/eng/stocks-slide,-treasuries-climb-on-weak-jobs-data:-markets-wrap/92485213",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: rinkos gruodžio 4 d. (tiesiogiai)",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Europa: technologijos krenta, gynybinės akcijos laiko STOXX 600",
+     "tags": [
+      "STOXX600",
+      "ASML"
+     ],
+     "text": "Reuters duomenimis, ryte STOXX 600 buvo −0,25 % (654,91), technologijų sektorius – −1,24 %; vėliau Bloomberg ir GuruFocus duomenimis indeksas kilo ≈ 0,2–0,4 % ir siekė septintos kilimo sesijos iš eilės. ASML ryte krito ≈ 4,4 %, vėliau – ≈ 1,4 %; ASM International – daugiau nei 4,5 %, Soitec – daugiau nei 6,5 %. Swiss Re smuko 5,3 %, nes 2027 m. pelno prognozė nepasiekė lūkesčių. Kilo gynybinės akcijos: Unilever ≈ +2 %, AstraZeneca +1,8 %, Nestlé ≈ +1,4 %. Vokietijos 10 m. obligacijų pajamingumas nukrito 6 b. p. iki 3,24 %.",
+     "why": "Investuotojai iš DI susijusių akcijų perkelia lėšas į mažiau ciklines bendroves (maisto, farmacijos). Pietų Korėjos Kospi naktį krito ≈ 5 %, SoftBank (OpenAI investuotoja) – 7 %, todėl Azijos lustų gamintojai nukentėjo labiausiai.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Reuters (per KFGO): Europos akcijos ryte",
+       "url": "https://kfgo.com/2026/12/04/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain/",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "GuruFocus: ASML ir Europos lustų akcijos krenta",
+       "url": "https://www.gurufocus.com/news/9239998/asml-leads-european-chip-selloff-as-ai-concerns-lift-defensive-stocks",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Bloomberg (per swissinfo): rinkų apžvalga po darbo rinkos duomenų",
+       "url": "https://www.swissinfo.ch/eng/stocks-slide,-treasuries-climb-on-weak-jobs-data:-markets-wrap/92485213",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Forbes: DI akcijos krenta po pranešimo apie OpenAI pajamas",
+       "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Kriptovaliutos: bitkoinas trumpam žemiau 51 tūkst. $",
+     "tags": [
+      "BTC",
+      "ETH",
+      "MSTR",
+      "COIN"
+     ],
+     "text": "Penktadienio rytą bitkoinas trumpam nukrito žemiau 51 tūkst. $, vėliau dalį nuostolių atsiėmė; Bloomberg duomenimis, jis krito ≈ 3,2–3,5 % iki žemiausio lygio per beveik trejus metus, eteris – ≈ 2,7 %. Strategy, Coinbase ir Circle akcijos ankstyvoje prekyboje krito 3–5 %.",
+     "why": "Bloomberg kritimą sieja su tęsiamu nerimu dėl kvantinių kompiuterių ir šifravimo saugumo po gruodžio 2 d. NSA įspėjimo.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "TokenPost: bitkoinas trumpam žemiau 51 tūkst. $",
+       "url": "https://www.tokenpost.com/news/investing/68361",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Bloomberg (per swissinfo): rinkų apžvalga po darbo rinkos duomenų",
+       "url": "https://www.swissinfo.ch/eng/stocks-slide,-treasuries-climb-on-weak-jobs-data:-markets-wrap/92485213",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imones",
+   "title": "Įmonių naujienos",
+   "items": [
+    {
+     "headline": "WSJ: OpenAI pajamos ≈ 20 % mažesnės už vidinį tikslą – DI akcijos krenta",
+     "tags": [
+      "NVDA",
+      "AMD",
+      "CRWV",
+      "NBIS",
+      "MU",
+      "AVGO",
+      "ANT"
+     ],
+     "text": "WSJ duomenimis (anoniminiai šaltiniai), OpenAI lapkričio pabaigoje metinis pajamų tempas buvo ≈ 50 mlrd. $ – beveik toks pat kaip prieš du mėnesius ir ≈ 20 % mažesnis už bendrovės vidinį IV ketvirčio tikslą. OpenAI komentaro nepateikė. Prieš prekybą CoreWeave krito ≈ 7,5 %, Nebius – ≈ 7 %, ARM – ≈ 7,3 %, AMD – ≈ 5,7 %, Broadcom – ≈ 4,5 %, Micron – ≈ 3,6 %, Anthropic – ≈ 2,6–3 %.",
+     "why": "Deutsche Bank analitikas Jimas Reidas rytinį išpardavimą sieja būtent su šiuo WSJ pranešimu. Bloomberg strategas Venas Ramas mano, kad DI gali būti revoliucinis, bet pinigų iš jo bus gauta vėliau nei tikėtasi. Kita vertus, tai vienas pranešimas, paremtas anoniminiais šaltiniais, o OpenAI jo nepatvirtino.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Forbes: DI akcijos krenta po pranešimo apie OpenAI pajamas",
+       "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "The Boston Report: OpenAI atsilieka nuo IV ketv. tikslo (WSJ, CNBC, Reuters duomenys)",
+       "url": "https://thebostonreport.com/2026/12/04/openai-q4-revenue-target-ai-stocks",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: rinkos gruodžio 4 d. (tiesiogiai)",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia ≈ −7 %: Semafor – bendrovė gali vėluoti pateikti 10-Q ataskaitą",
+     "tags": [
+      "NVDA"
+     ],
+     "text": "Semafor žurnalistas Rohanas Goswami, remdamasis šaltiniais, pranešė, kad Nvidia, kaip tikimasi, vėluos pateikti ketvirčio ataskaitą 10-Q, kurią turėjo pateikti penktadienį. Oficialaus Nvidia komentaro nebuvo; anksčiau šią savaitę finansų vadovė Colette Kress sakė, kad ataskaita beveik baigta. Akcija, ketvirtadienį uždariusi 150,57 $ (−0,76 %), penktadienį prieš prekybą smuko ≈ 7 % iki ≈ 140 $.",
+     "why": "investingLive ir IBTimes rašo, kad bendrovė atlieka papildomą darbą su rizikos atskleidimais, susijusiais su vadovo J. Huang klausymais Kongrese; tiksli vėlavimo priežastis nežinoma. Gruodžio 9 d. J. Huang turėtų liudyti Atstovų rūmuose.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "investingLive: Nvidia krenta po Semafor pranešimo apie 10-Q",
+       "url": "https://investinglive.com/stocks/nvidia-shares-tumble-on-a-report-they-will-delay-10-q-filing/",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "IBTimes: Nvidia akcija krenta dėl galimo ataskaitos vėlavimo",
+       "url": "https://www.ibtimes.com/nvidia-stock-falls-after-possible-sec-filing-delay-3810517",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Bloomberg (per swissinfo): rinkų apžvalga po darbo rinkos duomenų",
+       "url": "https://www.swissinfo.ch/eng/stocks-slide,-treasuries-climb-on-weak-jobs-data:-markets-wrap/92485213",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic bus įtraukta į Nasdaq-100 nuo gruodžio 21 d.",
+     "tags": [
+      "ANT",
+      "QQQ"
+     ],
+     "text": "Gruodžio 3 d. Nasdaq paskelbė, kad Anthropic (ANT) pagal „greito įtraukimo“ taisyklę prisijungs prie Nasdaq-100 indekso prieš prekybos pradžią gruodžio 21 d.; visi metinės peržiūros pokyčiai bus paskelbti gruodžio 11 d. Ketvirtadienį akcija uždarė +8 % (121,04 $), šeštą sesiją iš eilės kildama; penktadienį prieš prekybą ji buvo ≈ 2,6–5 % žemiau. J.P. Morgan vertinimu, indeksų fondai turės nupirkti akcijų už ≈ 12,7 mlrd. $.",
+     "why": "Indeksų fondų pirkimai yra mechaninė paklausa, tačiau nedidelė laisvai prekiaujamų akcijų dalis riboja svorį indekse. Turinį rengia Claude (Anthropic modelis), todėl pateikiami tik faktai; abiejų pusių nuomonės – skiltyje „Naujienos ir įvykiai“.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Nasdaq (per Yahoo Finance): Anthropic įtraukiama į Nasdaq-100",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html",
+       "type": "primary",
+       "published": "2026-12-03T00:00:00+00:00"
+      },
+      {
+       "name": "Disruption Banking: kodėl Anthropic akcija krito po įtraukimo žinios",
+       "url": "https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Forbes: DI akcijos krenta po pranešimo apie OpenAI pajamas",
+       "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/",
+       "type": "media",
+       "published": "2026-12-04T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Baltija: LHV supirko 70 tūkst. savų akcijų; Akola – vadovo sandoris",
+     "tags": [
+      "LHV1T",
+      "AKO1L",
+      "TAL1T"
+     ],
+     "text": "LHV Group lapkričio 30 – gruodžio 2 d. įsigijo 70 172 savas akcijas vidutiniškai po ≈ 3,14–3,15 € (pagal 2025 m. kovo 26 d. akcininkų susirinkimo sprendimą). Akola group gruodžio 4 d. gavo vadovaujančias pareigas einančio asmens pranešimą apie sandorius bendrovės akcijomis (detalės – pranešimo priede). Tallink Grupp paskelbė 2027 m. finansinį kalendorių. Didesnių Baltijos indeksų pokyčių šaltiniuose nerasta.",
+     "why": "Savų akcijų supirkimas ir vadovų sandoriai – informacija, kurią investuotojai stebi kaip bendrovių ir jų vadovų veiksmus; patys savaime jie nieko nesako apie kainos kryptį.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "LHV Group: savų akcijų įsigijimo sandoriai",
+       "url": "https://www.globenewswire.com/news-release/2026/12/04/3415579/0/en/lhv-group-s-own-share-acquisition-transactions.html",
+       "type": "primary",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Akola group: pranešimas apie vadovų sandorius",
+       "url": "https://www.globenewswire.com/news-release/2026/12/04/3415375/0/lt/ab-akola-group-prane%C5%A1imas-apie-vadovaujan%C4%8Di%C5%B3-asmen%C5%B3-sandorius-bendrov%C4%97s-akcijomis.html",
+       "type": "primary",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Tallink Grupp: 2027 m. finansinis kalendorius",
+       "url": "https://www.globenewswire.com/news-release/2026/12/03/3414461/0/en/as-tallink-grupp-financial-calendar-for-2027.html",
+       "type": "primary",
+       "published": "2026-12-03T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-08",
+   "text": "Baigiasi Artea banko savų akcijų supirkimas",
+   "url": "https://www.globenewswire.com/news-release/2026/11/26/3410810/0/lt/patikslinimas-ab-artea-banko-valdybos-sprendimas-d%C4%97l-sav%C5%B3-akcij%C5%B3-%C4%AFsigijimo.html"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "FED palūkanų sprendimas; Broadcom IV ketv. rezultatai; J. Huang liudijimas Atstovų rūmuose",
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Ignitis grupės neeilinis akcininkų susirinkimas (dividendai)",
+   "url": "https://www.globenewswire.com/news-release/2026/11/11/3400468/0/en/ignitis-group-s-updated-financial-calendar-2026.html"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Nasdaq-100 metinės peržiūros rezultatai",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Invalda INVL dividendų (2 €) ex-data",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412610/0/lt/invalda-invl-akcinink%C5%B3-susirinkimas-pritar%C4%97-dividend%C5%B3-paskyrimui.html"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Pirmasis Anthropic lock-up palengvinimas; baigiasi Tewox obligacijų siūlymas",
+   "url": "https://247wallst.com/investing/2026/12/02/anthropics-cfo-sold-75-million-of-stock-just-8-days-after-the-ipo/"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "DelfinGroup dividendų ex-data; baigiasi KRS obligacijų siūlymas",
+   "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=b2ff0fcc34df4b42e3499efc6850c8003&lang=en"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "ECB palūkanų sprendimas",
+   "url": "https://www.financecalendar.com/event/ecb-rate-decision-december-2026/"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Anthropic įtraukiama į Nasdaq-100",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html"
+  }
+ ]
+}

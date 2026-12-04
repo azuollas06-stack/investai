@@ -1,22 +1,13 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
   {
-   "date": "2026-12-03",
-   "kind": "company",
-   "title": "Vieši J. Huang klausymai Senato bankininkystės komitete",
-   "symbols": [
-    "NASDAQ:NVDA"
-   ],
-   "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-  },
-  {
    "date": "2026-12-04",
    "kind": "macro",
-   "title": "JAV lapkričio darbo rinkos duomenys (NFP)",
+   "title": "JAV lapkričio darbo rinkos duomenys (NFP): −6 tūkst., nedarbas 4,0 %",
    "symbols": [],
-   "url": "https://stockanalysis.com/news/bitcoin-worst-month-since-2022-november-2026/"
+   "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
   },
   {
    "date": "2026-12-09",
@@ -51,6 +42,15 @@
     "OMXVSE:IGN1L"
    ],
    "url": "https://www.globenewswire.com/news-release/2026/11/11/3400468/0/en/ignitis-group-s-updated-financial-calendar-2026.html"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "company",
+   "title": "Nasdaq-100 metinės peržiūros rezultatai (įtraukimai ir pašalinimai)",
+   "symbols": [
+    "NASDAQ:ANT"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html"
   },
   {
    "date": "2026-12-14",
@@ -101,6 +101,15 @@
    "url": "https://www.financecalendar.com/event/ecb-rate-decision-december-2026/"
   },
   {
+   "date": "2026-12-21",
+   "kind": "company",
+   "title": "Anthropic įtraukiama į Nasdaq-100 (prieš prekybą)",
+   "symbols": [
+    "NASDAQ:ANT"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html"
+  },
+  {
    "date": "2026-12-23",
    "kind": "macro",
    "title": "JAV lapkričio PCE infliacijos duomenys",
@@ -125,6 +134,216 @@
   }
  ],
  "stories": [
+  {
+   "id": "openai-pajamos-di-akcijos",
+   "date": "2026-12-04",
+   "kind": "company",
+   "title": "WSJ: OpenAI pajamos atsilieka nuo tikslo – lustų ir DI akcijos krenta",
+   "symbols": [
+    "NASDAQ:NVDA",
+    "NASDAQ:AMD",
+    "NASDAQ:CRWV",
+    "NASDAQ:NBIS",
+    "NASDAQ:MU",
+    "NASDAQ:AVGO",
+    "NASDAQ:ANT"
+   ],
+   "lead": "Gruodžio 4 d. WSJ, remdamasis anoniminiais šaltiniais, pranešė, kad OpenAI pajamų augimas sustojo ir atsilieka nuo vidinio tikslo. Žinia smukdė DI infrastruktūros ir lustų akcijas Azijoje, Europoje ir JAV.",
+   "facts": [
+    "Lapkričio pabaigoje OpenAI metinis pajamų tempas – ≈ 50 mlrd. $, beveik toks pat kaip prieš du mėnesius ir ≈ 20 % mažesnis už vidinį IV ketv. tikslą; OpenAI nekomentavo.",
+    "Prieš JAV prekybą CoreWeave krito ≈ 7,5 %, ARM – ≈ 7,3 %, Nebius – ≈ 7 %, AMD – ≈ 5,7 %, Broadcom – ≈ 4,5 %, Nvidia – ≈ 4 %, Micron – ≈ 3,6 %, Anthropic – ≈ 2,6–3 %.",
+    "Pietų Korėjos Kospi naktį krito ≈ 5 %, SoftBank – 7 %, Nikkei 225 – 2,7 %.",
+    "Po atidarymo lustų indeksas SOX buvo ≈ −6 %, Nasdaq-100 – ≈ −1,7 %.",
+    "FT duomenimis, OpenAI svarsto biržos listingą 2027 m.; ChatGPT reklamos pajamų tempas neseniai pasiekė 3 mlrd. $."
+   ],
+   "pro": [
+    {
+     "who": "The Boston Report (komentaras)",
+     "text": "Primena, kad tai vienas anoniminiais šaltiniais paremtas pranešimas, o ne galutinis verdiktas DI verslui.",
+     "source": "The Boston Report"
+    },
+    {
+     "who": "Billas Gatesas",
+     "text": "Laiške Kongresui teigia, kad DI netrukus daugumą užduočių atliks gerokai geriau už žmones, ir ragina tai laikyti prioritetu.",
+     "source": "Yahoo Finance"
+    }
+   ],
+   "con": [
+    {
+     "who": "Wolfas von Rotbergas, J Safra Sarasin",
+     "text": "Rinkai sunku suderinti ilgalaikį DI potencialą su ženklais, kad investicijos gali lėtėti dėl brangesnio finansavimo ir atsiliekančių pajamų.",
+     "source": "Bloomberg"
+    },
+    {
+     "who": "Venas Ramas, Bloomberg strategas",
+     "text": "DI gali būti revoliucinis, bet uždirbti iš jo pavyks vėliau nei tikėtasi.",
+     "source": "Bloomberg"
+    }
+   ],
+   "disclosure": "Istorijoje minima Anthropic – OpenAI konkurentė. InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Forbes: DI akcijos krenta po pranešimo apie OpenAI pajamas",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/",
+     "published": "2026-12-04"
+    },
+    {
+     "name": "The Boston Report: OpenAI atsilieka nuo IV ketv. tikslo",
+     "url": "https://thebostonreport.com/2026/12/04/openai-q4-revenue-target-ai-stocks",
+     "published": "2026-12-04"
+    },
+    {
+     "name": "Bloomberg (per swissinfo): rinkų apžvalga",
+     "url": "https://www.swissinfo.ch/eng/stocks-slide,-treasuries-climb-on-weak-jobs-data:-markets-wrap/92485213",
+     "published": "2026-12-04"
+    },
+    {
+     "name": "Yahoo Finance: rinkos gruodžio 4 d. (tiesiogiai)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+     "published": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-huang-kongresas",
+   "date": "2026-12-04",
+   "kind": "company",
+   "title": "Nvidia: po J. Huang liudijimo – žinia apie galimai vėluojančią 10-Q ataskaitą",
+   "symbols": [
+    "NASDAQ:NVDA"
+   ],
+   "lead": "Po gruodžio 3 d. J. Huang liudijimo Senate akcija uždarė −0,76 % (150,57 $). Gruodžio 4 d. Semafor pranešė, kad Nvidia, kaip tikimasi, vėluos pateikti ketvirčio ataskaitą 10-Q, ir akcija prieš prekybą smuko ≈ 7 %.",
+   "facts": [
+    "Semafor žurnalistas R. Goswami, remdamasis šaltiniais, pranešė apie numatomą 10-Q vėlavimą; ataskaita turėjo būti pateikta gruodžio 4 d., oficialaus Nvidia komentaro nebuvo.",
+    "Anksčiau šią savaitę finansų vadovė C. Kress sakė, kad ataskaita beveik baigta ir bus pateikta laiku.",
+    "investingLive ir IBTimes rašo apie papildomą darbą su rizikos atskleidimais, susijusiais su J. Huang skandalu; tiksli priežastis nežinoma.",
+    "Parengtose pastabose Senatui J. Huang teigė, kad Nvidia nepardavinėjo lustų klientams, kurie juos nukreipė į Kiniją.",
+    "Atstovų rūmų komitetas prašo J. Huang liudyti gruodžio 9 d."
+   ],
+   "pro": [
+    {
+     "who": "Nvidia",
+     "text": "Teigia plečianti nacionalinio saugumo ir eksporto kontrolės programas bei samdanti naujų atitikties pareigūnų.",
+     "source": "AP"
+    },
+    {
+     "who": "Donaldas Trumpas",
+     "text": "Sakė, kad J. Huang turėtų „grįžti prie darbo“; administracija valdybai patvirtino neturinti teisinių pretenzijų J. Huang.",
+     "source": "AP / CBS News"
+    }
+   ],
+   "con": [
+    {
+     "who": "Johnas Kennedy, senatorius (R)",
+     "text": "Sako, kad tai rimta, nes rizikuojama nacionaliniu saugumu, ir tikisi sąžiningų, pilnų atsakymų.",
+     "source": "CBS News"
+    },
+    {
+     "who": "Brianas Mastas, Užsienio reikalų komiteto pirmininkas",
+     "text": "J. Huang rodė „sąmoningą aklumą“ nacionalinio saugumo rizikoms.",
+     "source": "CBS News / AP"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "investingLive: Nvidia ir Semafor pranešimas apie 10-Q",
+     "url": "https://investinglive.com/stocks/nvidia-shares-tumble-on-a-report-they-will-delay-10-q-filing/",
+     "published": "2026-12-04"
+    },
+    {
+     "name": "IBTimes: Nvidia akcija krenta dėl galimo ataskaitos vėlavimo",
+     "url": "https://www.ibtimes.com/nvidia-stock-falls-after-possible-sec-filing-delay-3810517",
+     "published": "2026-12-04"
+    },
+    {
+     "name": "Bloomberg (per swissinfo): rinkų apžvalga",
+     "url": "https://www.swissinfo.ch/eng/stocks-slide,-treasuries-climb-on-weak-jobs-data:-markets-wrap/92485213",
+     "published": "2026-12-04"
+    },
+    {
+     "name": "JAV Senato bankininkystės komitetas: klausymai dėl eksporto kontrolės",
+     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "CBS News: J. Huang klausymai Senate (tiesiogiai)",
+     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+     "published": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-nasdaq100",
+   "date": "2026-12-04",
+   "kind": "company",
+   "title": "Anthropic įtraukiama į Nasdaq-100 nuo gruodžio 21 d.",
+   "symbols": [
+    "NASDAQ:ANT"
+   ],
+   "lead": "Gruodžio 3 d. Nasdaq paskelbė, kad Claude kūrėja Anthropic pagal „greito įtraukimo“ taisyklę prisijungs prie Nasdaq-100 indekso gruodžio 21 d. Akcija ketvirtadienį pakilo 8 %, penktadienį prieš prekybą krito kartu su DI sektoriumi.",
+   "facts": [
+    "Įtraukimas įsigalios prieš prekybą gruodžio 21 d.; visi metinės peržiūros pokyčiai bus paskelbti gruodžio 11 d.",
+    "Nasdaq „greito įtraukimo“ taisyklės (nuo 2026 m. gegužės) leidžia didelėms naujoms bendrovėms patekti į indeksą jau po 15 prekybos dienų; taip įtraukta ir SpaceX.",
+    "Gruodžio 3 d. akcija uždarė +8 % (121,04 $), šeštą sesiją iš eilės kildama; IPO kaina – 83 $, lapkričio 25 d. žemuma – 73,85 $.",
+    "Gruodžio 4 d. prieš prekybą kaina buvo ≈ 115–119 $ (≈ −2,6–5 %).",
+    "Gruodžio 15 d. – pirmasis lock-up palengvinimas (iki 174 mln. A ir 129 mln. N klasės akcijų); lapkričio 27 d. finansų vadovas pardavė 830 tūkst. akcijų (≈ 75 mln. $)."
+   ],
+   "pro": [
+    {
+     "who": "J.P. Morgan",
+     "text": "Skaičiuoja, kad indeksų fondai turės nupirkti akcijų už ≈ 12,7 mlrd. $ – daugiausiai tarp šių metų įtraukimų.",
+     "source": "Disruption Banking"
+    },
+    {
+     "who": "Canaccord Genuity",
+     "text": "Reitingas „pirkti“, tikslinė kaina 135 $; bendrovę laiko didele verslo DI platforma.",
+     "source": "Tech Funding News"
+    }
+   ],
+   "con": [
+    {
+     "who": "Disruption Banking (autorius)",
+     "text": "Penktadienio kritimą sieja su pelno fiksavimu po kilimo ir primena, kad SpaceX įtraukimo dieną krito beveik 7 %; maža laisvai prekiaujamų akcijų dalis riboja svorį indekse.",
+     "source": "Disruption Banking"
+    },
+    {
+     "who": "Aswath Damodaran, NYU Stern",
+     "text": "Diskontuotų pinigų srautų modelyje akcijos vertę įvertino 76 $; mini skaičiavimo kaštus ir reguliavimo riziką.",
+     "source": "24/7 Wall St."
+    }
+   ],
+   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Nasdaq (per Yahoo Finance): Anthropic įtraukiama į Nasdaq-100",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "Disruption Banking: Anthropic akcija po įtraukimo žinios",
+     "url": "https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/",
+     "published": "2026-12-04"
+    },
+    {
+     "name": "Forbes: DI akcijos krenta po pranešimo apie OpenAI pajamas",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/",
+     "published": "2026-12-04"
+    },
+    {
+     "name": "Tech Funding News: analitikų vertinimai",
+     "url": "https://techfundingnews.com/anthropic-stock-drops-below-83-ipo-price-as-canaccord-wedbush-and-oppenheimer-stay-bullish/",
+     "published": "2026-11-25"
+    },
+    {
+     "name": "24/7 Wall St.: A. Damodarano vertinimas",
+     "url": "https://247wallst.com/investing/2026/11/20/anthropic-shares-are-tumbling-heres-what-nyus-dean-of-valuation-says-its-really-worth/",
+     "published": "2026-11-20"
+    }
+   ]
+  },
   {
    "id": "nsa-postkvantinis-sifravimas",
    "date": "2026-12-03",
@@ -217,133 +436,6 @@
    ]
   },
   {
-   "id": "salesforce-iii-ketv",
-   "date": "2026-12-03",
-   "kind": "earnings",
-   "title": "Salesforce: rekordinis ketvirtis, bet akcija krenta ≈ 9 % dėl prognozės",
-   "symbols": [
-    "NYSE:CRM"
-   ],
-   "lead": "Salesforce III fin. ketvirčio pajamos ir pelnas viršijo lūkesčius, tačiau IV ketvirčio prognozė buvo žemesnė nei tikėjosi analitikai. Akcija po valandų prekybos krito ≈ 10–11 %.",
-   "facts": [
-    "Pajamos – 11,6 mlrd. $ (+13 %, iš jų 470 mln. $ – Informatica), koreguotas EPS – 4,14 $ (lūkestis ≈ 3,45 $).",
-    "cRPO – 33,6 mlrd. $ (+14 %); vadovybė IV ketvirčiui tikisi ≈ 10 % cRPO augimo (pastoviomis valiutomis).",
-    "IV ketv. prognozė: 12,14–12,29 mlrd. $ pajamų ir 3,39–3,41 $ EPS (sutarimas – 12,34 mlrd. $ ir ≈ 3,55 $).",
-    "Metinė pajamų prognozė – 46,25–46,40 mlrd. $ (vidurkis padidintas 75 mln. $); 2030 fin. m. tikslas – 63 mlrd. $.",
-    "DI produktų užsakymai +180 %; klientų su > 10 mln. $ naujais užsakymais – +167 %."
-   ],
-   "pro": [
-    {
-     "who": "Marcas Benioffas, Salesforce vadovas",
-     "text": "Ketvirtį vadina geriausiu bendrovės istorijoje.",
-     "source": "BigGo Finance"
-    },
-    {
-     "who": "Robin Washington, Salesforce finansų vadovė",
-     "text": "Teigia, kad DI didina platformos vertę, o augimas ne lėtėja, o greitėja.",
-     "source": "BigGo Finance"
-    }
-   ],
-   "con": [
-    {
-     "who": "Newsquawk",
-     "text": "Kritimą sieja su silpnesne prognoze, užsakymais ir laisvuoju pinigų srautu bei nerimu dėl DI keliamos konkurencijos.",
-     "source": "Newsquawk"
-    },
-    {
-     "who": "Brentas Thillas, Jefferies",
-     "text": "Konferenciniame pokalbyje klausė, kodėl cRPO augimas lėtėja nuo 15 % iki ≈ 10 %; vadovybė nurodė Informatica palyginimo bazę ir atnaujinimų laiką.",
-     "source": "BigGo Finance"
-    }
-   ],
-   "status": "primary",
-   "sources": [
-    {
-     "name": "Salesforce: III fin. ketv. rezultatai (SEC 8-K priedas)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
-     "published": "2026-12-02"
-    },
-    {
-     "name": "BigGo Finance: Salesforce rezultatų konferencinis pokalbis",
-     "url": "https://finance.biggo.com/news/US_CRM_2026-12-02",
-     "published": "2026-12-02"
-    },
-    {
-     "name": "Investing.com (per Yahoo): kas judina rinkas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html",
-     "published": "2026-12-03"
-    },
-    {
-     "name": "Newsquawk: Europos rinkų atidarymo apžvalga",
-     "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026",
-     "published": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "id": "nvidia-huang-kongresas",
-   "date": "2026-12-03",
-   "kind": "company",
-   "title": "J. Huang liudija Senate; Nvidia akcija krenta antrą dieną",
-   "symbols": [
-    "NASDAQ:NVDA"
-   ],
-   "lead": "Gruodžio 3 d. Nvidia vadovas Jensenas Huangas viešai liudija Senato bankininkystės komitete apie eksporto kontrolę ir galimą lustų nukreipimą į Kiniją. Akcija trečiadienį krito 3,16 %, ketvirtadienį po atidarymo – ≈ 3,3 %.",
-   "facts": [
-    "Parengtose pastabose J. Huang teigia, kad Nvidia nepardavinėjo lustų klientams, kurie juos nukreipė į Kiniją, ir įsipareigoja stabdyti kontrabandą.",
-    "CBS duomenimis, jis taip pat teigs netikėjęs, kad Megaspeed vadovė Alice Huang yra Kinijos žvalgybos agentė.",
-    "Trečiadienį akcija krito 3,16 % po generalinio patarėjo T. Teterio parodymų; ketvirtadienį 9:33 Niujorko laiku – 146,76 $ (−3,3 %).",
-    "Praėjusį mėnesį J. Huang atsistatydino, bet po 11 dienų valdyba jį grąžino; Atstovų rūmų komitetas prašo jo liudyti gruodžio 9 d."
-   ],
-   "pro": [
-    {
-     "who": "Nvidia",
-     "text": "Teigia plečianti nacionalinio saugumo ir eksporto kontrolės programas bei samdanti naujų atitikties pareigūnų.",
-     "source": "AP"
-    },
-    {
-     "who": "Donaldas Trumpas",
-     "text": "Sakė, kad J. Huang turėtų „grįžti prie darbo“; administracija valdybai patvirtino neturinti teisinių pretenzijų J. Huang.",
-     "source": "AP / CBS News"
-    }
-   ],
-   "con": [
-    {
-     "who": "Johnas Kennedy, senatorius (R)",
-     "text": "Sako, kad tai rimta, nes rizikuojama nacionaliniu saugumu, ir tikisi sąžiningų, pilnų atsakymų.",
-     "source": "CBS News"
-    },
-    {
-     "who": "Brianas Mastas, Užsienio reikalų komiteto pirmininkas",
-     "text": "J. Huang rodė „sąmoningą aklumą“ nacionalinio saugumo rizikoms.",
-     "source": "CBS News / AP"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "JAV Senato bankininkystės komitetas: klausymai dėl eksporto kontrolės",
-     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
-     "published": "2026-12-03"
-    },
-    {
-     "name": "CBS News: J. Huang klausymai Senate (tiesiogiai)",
-     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
-     "published": "2026-12-03"
-    },
-    {
-     "name": "Yahoo Finance: rinkos gruodžio 3 d. (tiesiogiai)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
-     "published": "2026-12-03"
-    },
-    {
-     "name": "Investing.com (per Yahoo): kas judina rinkas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html",
-     "published": "2026-12-03"
-    }
-   ]
-  },
-  {
    "id": "buffett-mirtis",
    "date": "2026-12-02",
    "kind": "company",
@@ -404,86 +496,6 @@
      "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
      "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
      "published": "2026-12-02"
-    }
-   ]
-  },
-  {
-   "id": "anthropic-ipo",
-   "date": "2026-12-02",
-   "kind": "ipo",
-   "title": "Anthropic: keturios kilimo sesijos iš eilės; finansų vadovas pardavė akcijų už ≈ 75 mln. $",
-   "symbols": [
-    "NASDAQ:ANT"
-   ],
-   "lead": "Claude kūrėjos Anthropic akcija gruodžio 1 d. pakilo 4,05 % iki 110,76 $ – aukščiausio uždarymo nuo listingo (IPO kaina – 83 $). Tą pačią dieną paskelbtas Form 4 parodė, kad finansų vadovas lapkričio 27 d. pardavė dalį akcijų.",
-   "facts": [
-    "Gruodžio 1 d. uždarymas – 110,76 $ (intervalas 101,40–113,16 $), ≈ 50 % virš lapkričio 25 d. žemumos (73,85 $); po valandų prekybos – 108,63 $.",
-    "Krishna Rao lapkričio 27 d. pasinaudojo opcionais (1,299 $) ir pardavė 830 000 akcijų vidutiniškai po ≈ 90,60 $ (≈ 75 mln. $); 10b5-1 plano žyma nepažymėta. Jam lieka 2 016 100 akcijų ir ≈ 11,1 mln. opcionų.",
-    "Dario ir Daniela Amodei per IPO pardavė po 3 378 378 akcijas.",
-    "Prospekto duomenimis, per 9 mėn. pajamos – 33,2 mlrd. $, veiklos pinigų srautas – +6,6 mlrd. $, veiklos nuostolis – 1,3 mlrd. $.",
-    "Gruodžio 15 d. pardavimui gali tapti prieinama iki 174 mln. A ir 129 mln. N klasės akcijų; kiti palengvinimai – sausio 5 ir 19 d., vasario 2 d."
-   ],
-   "pro": [
-    {
-     "who": "Motley Fool autorius",
-     "text": "Kilimą sieja su sparčiu pajamų augimu ir teigiamu pinigų srautu; Motley Fool turi Anthropic akcijų.",
-     "source": "Motley Fool"
-    },
-    {
-     "who": "Canaccord Genuity",
-     "text": "Reitingas „pirkti“, tikslinė kaina 135 $; bendrovę laiko didele verslo DI platforma.",
-     "source": "Tech Funding News"
-    },
-    {
-     "who": "24/7 Wall St.",
-     "text": "Finansų vadovo pardavimą vertina kaip nedidelį ir prospekto leidžiamą sandorį, mažai ką sakantį apie perspektyvas.",
-     "source": "24/7 Wall St."
-    }
-   ],
-   "con": [
-    {
-     "who": "24/7 Wall St.",
-     "text": "Mano, kad gruodžio 15 d. akcijų išlaisvinimas kainą gali paveikti labiau nei vadovo pardavimas.",
-     "source": "24/7 Wall St."
-    },
-    {
-     "who": "Aswath Damodaran, NYU Stern",
-     "text": "Diskontuotų pinigų srautų modelyje akcijos vertę įvertino 76 $; mini skaičiavimo kaštus ir reguliavimo riziką.",
-     "source": "24/7 Wall St."
-    },
-    {
-     "who": "Motley Fool (rizikų skyrius)",
-     "text": "Primena, kad teigiamas pinigų srautas dar nereiškia pelningumo – veiklos nuostolis išlieka.",
-     "source": "Motley Fool"
-    }
-   ],
-   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
-   "status": "media",
-   "sources": [
-    {
-     "name": "24/7 Wall St.: finansų vadovo akcijų pardavimas",
-     "url": "https://247wallst.com/investing/2026/12/02/anthropics-cfo-sold-75-million-of-stock-just-8-days-after-the-ipo/",
-     "published": "2026-12-02"
-    },
-    {
-     "name": "Motley Fool: Anthropic kyla 4 dienas iš eilės",
-     "url": "https://www.fool.com/investing/2026/12/02/anthropic-stock-has-risen-4-days-in-a-row-here-s-the-growth-behind-it/",
-     "published": "2026-12-02"
-    },
-    {
-     "name": "FinanceFeeds: Anthropic akcijų pardavimo apribojimų (lock-up) datos",
-     "url": "https://financefeeds.com/anthropic-ipo-lock-up-insider-selling-dates/",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "Tech Funding News: analitikų vertinimai po kritimo žemiau IPO kainos",
-     "url": "https://techfundingnews.com/anthropic-stock-drops-below-83-ipo-price-as-canaccord-wedbush-and-oppenheimer-stay-bullish/",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "24/7 Wall St.: A. Damodarano vertinimas",
-     "url": "https://247wallst.com/investing/2026/11/20/anthropic-shares-are-tumbling-heres-what-nyus-dean-of-valuation-says-its-really-worth/",
-     "published": "2026-11-20"
     }
    ]
   }
