@@ -8,7 +8,7 @@ const RADAR = (() => {
   const big = (v) => (v >= 1e12 ? `$${(v / 1e12).toFixed(2).replace(".", ",")} trln.` : v >= 1e9 ? `$${(v / 1e9).toFixed(2).replace(".", ",")} mlrd.` : `$${Math.round(v / 1e6)} mln.`);
   const money = (v) => (v >= 1 ? `$${v.toLocaleString("lt-LT", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}` : `$${Number(v.toPrecision(3))}`);
   const BR = {
-    model: { ico: "🤖", title: "Modelis", sub: "Modelis išmoko iš 16 000 istorinių atvejų (2012–2021), kurie rodikliai pirmavo 3× kilimams. Rodoma tikimybė pakilti 3× per 3 metus." },
+    model: { ico: "🤖", title: "Modelis", sub: "Modelio reitingas: balas 0–100 rodo vietą tarp visų peržiūrėtų įmonių (100 – aukščiausiai). Tai NE tikimybė pakilti – patikrinta, kad tikimybės nekalibruotos." },
     growth: { ico: "🚀", title: "Hiperaugimas", sub: "Nvidia 2016 profilis: pajamų augimas greitėja, marža kyla, akcija stipresnė už rinką" },
     value: { ico: "💎", title: "Vertės kompaunderiai", sub: "Yartseva (2025) profilis: maža, pelninga, pigi pagal pinigų srautą, investicijos atsiperka" },
   };
@@ -40,9 +40,7 @@ const RADAR = (() => {
     ].join("");
   }
   function probBadge(a) {
-    const base = D.stats && D.stats.model && (D.stats.model.walk_forward || {})[D.stats.model.chosen];
-    const b = base ? base.base : null;
-    return `<div class="mb-prob"><b>${Math.round((a.prob || 0) * 100)}%</b><small>3× per 3 m.</small>${b ? `<em>×${((a.prob || 0) / b).toFixed(1).replace(".", ",")} vs bazė</em>` : ""}</div>`;
+    return `<div class="mb-prob"><b>${Math.round(a.score || 0)}</b><small>balas / 100</small><em>ne tikimybė</em></div>`;
   }
   function cardHTML(a, i, key) {
     const ask = `Išanalizuok ${a.ticker} (${a.name}) kaip galimą ilgalaikį multibagger kandidatą. Mano radaras: ${BR[key].title}, balas ${a.score}/100. Priežastys: ${(a.why || []).join("; ")}. Kapitalizacija ${big(a.mcap)}. Kas turi įvykti, kad ji pakiltų 5–10 kartų, kokios didžiausios rizikos ir ką stebėti kas ketvirtį?`;
@@ -70,19 +68,35 @@ const RADAR = (() => {
     rs12: "Stiprumas vs rinka", fcf_yield: "Pinigų srauto pajamingumas", dist_low: "Atstumas nuo 12 mėn. žemumos", gm: "Bendroji marža",
     rev_g: "Pajamų augimas (12 mėn.)", accel: "Augimo akceleracija", dilution: "Naujų akcijų leidimas", ebitda_g: "EBITDA augimas", g1: "Pajamų augimas (prieš ketvirtį)" };
   function modelStats(st) {
-    const m = st && st.model, w = m && (m.walk_forward || {})[m.chosen];
-    if (!w) return `<p class="sig-note">Modelis dar mokosi.</p>`;
-    const bar = (lab, v, base) => `<li><span>${lab}</span><span class="mb-pb"><i style="width:${Math.min(100, v / Math.max(base * 4, v) * 100)}%"></i><em style="left:${Math.min(100, base / Math.max(base * 4, v) * 100)}%"></em></span><b>${P0(v)}</b></li>`;
-    const imp = (m.importance || []).filter(([, v]) => v > 0).slice(0, 6);
-    const mx = Math.max(...imp.map(([, v]) => v), 0.001);
+    const v = D && D.validation;
+    const m = st && st.model;
+    const imp = ((m && m.importance) || []).filter(([, x]) => x > 0).slice(0, 6);
+    const mx = Math.max(...imp.map(([, x]) => x), 0.001);
+    const impHTML = imp.length ? `<h3 class="mb-h4">Ką modelis išmoko svarbiausia</h3><ul class="mb-imp">${imp.map(([k, x]) => `<li><span>${esc(FEAT_LT[k] || k)}</span><span class="mb-pb"><i style="width:${x / mx * 100}%"></i></span></li>`).join("")}</ul>` : "";
+    if (!v || !v.gbm || v.gbm.auc == null) {
+      return `<section class="card mb-proof"><h3>Ar modelis tikrai ką nors nuspėja?</h3>
+        <p>Modelio patikimumas šiuo metu tikrinamas iš naujo (griežtesnis testas be duomenų nutekėjimo). Kol jis nebaigtas, reitingą vertink tik kaip idėjų sąrašą, ne kaip prognozę.</p>${impHTML}</section>`;
+    }
+    const n2 = (x) => (x == null ? "–" : x.toFixed(2).replace(".", ","));
+    const ciTxt = (c) => (c ? ` (95 % intervalas ${P0(c[0], 0)}–${P0(c[1], 0)})` : "");
+    const base = v.gbm.base || 0, top = Math.max(base * 4, v.gbm.p_at_30 || 0, (v.size_only || {}).p_at_30 || 0, 0.01);
+    const bar = (lab, x) => `<li><span>${lab}</span><span class="mb-pb"><i style="width:${Math.min(100, (x || 0) / top * 100)}%"></i><em style="left:${Math.min(100, base / top * 100)}%"></em></span><b>${P0(x)}</b></li>`;
+    const h = v.holdout_2022, dec = h && h.decision;
+    const verdict = dec ? (dec.model_adds_value_beyond_size
+      ? "2022 m. kontroliniame teste (iš anksto užregistruotos taisyklės) modelis pranoko paprastą „mažiausių įmonių“ taisyklę."
+      : "2022 m. kontroliniame teste (iš anksto užregistruotos taisyklės) modelis nepranoko paprastos „mažiausių įmonių“ taisyklės.")
+      : ((v.gbm.auc || 0) - ((v.size_only || {}).auc || 0) > 0.02 ? "Modelis šiek tiek geresnis už paprastą dydžio taisyklę." : "Modelis nėra geresnis už paprastą taisyklę „rinkis mažiausias įmones“.");
+    const unp = v.unpriced_share ? Object.values(v.unpriced_share).map((x) => x.unpriced_share).filter((x) => x != null) : [];
+    const unpTxt = unp.length ? `${P0(Math.min(...unp), 0)}–${P0(Math.max(...unp), 0)}` : "dalies";
     return `<section class="card mb-proof">
       <h3>Ar modelis tikrai ką nors nuspėja?</h3>
-      <p>Sąžiningas testas: modelis mokėsi tik iš ankstesnių metų ir buvo tikrinamas su 2017–2021 m., kurių jis <b>nematė</b>. Kiek akcijų po 3 metų buvo pakilusios 3×:</p>
-      <ul class="mb-bars">${bar("Modelio top 30 kas metus", w.top30, w.base)}${bar("Modelio top 10 %", w.top10pct, w.base)}${bar("Visos akcijos", w.base, w.base)}</ul>
-      <p class="mb-legend"><span><i></i> Modelio pasirinktos</span><span><em></em> Bazė (atsitiktinė akcija)</span></p>
-      <p class="mb-lift">Top 30 akcijų pakilo 3× <b>${(w.lift30 || 0).toFixed(1).replace(".", ",")} karto dažniau</b> nei atsitiktinė akcija (${(w.n || 0).toLocaleString("lt-LT")} patikrintų atvejų, AUC ${(w.auc || 0).toFixed(2).replace(".", ",")}).</p>
-      ${imp.length ? `<h3 class="mb-h4">Ką modelis išmoko svarbiausia</h3><ul class="mb-imp">${imp.map(([k, v]) => `<li><span>${esc(FEAT_LT[k] || k)}</span><span class="mb-pb"><i style="width:${v / mx * 100}%"></i></span></li>`).join("")}</ul>` : ""}
-      <p class="sig-note">Sąžiningai: ~80 % net geriausių kandidatų 3× nepakyla, todėl prasminga tik plati krepšelio strategija. Kainų istorijoje trūksta iš biržos išbrauktų įmonių – tikri rezultatai būtų kiek prastesni.</p>
+      <p>Griežtas testas: kiekvieniems 2017–2021 m. modelis mokėsi tik iš tų metų, kurių 3 metų rezultatas jau buvo žinomas (3 m. „embargo“), ir buvo lyginamas su paprastomis taisyklėmis. Kokia dalis top 30 akcijų po 3 metų pakilo 3×:</p>
+      <ul class="mb-bars">${bar("Modelis (GBM)", v.gbm.p_at_30)}${v.logit ? bar("Logistinė regresija", v.logit.p_at_30) : ""}${bar("Tik mažiausios įmonės", (v.size_only || {}).p_at_30)}${v.random ? bar("Atsitiktinė atranka", v.random.p_at_30_mean) : ""}${bar("Visos akcijos (bazė)", base)}</ul>
+      <p class="mb-legend"><span><i></i> Top 30 kasmet</span><span><em></em> Bazė</span></p>
+      <p class="mb-lift">${verdict} AUC: modelis ${n2(v.gbm.auc)}, tik dydis ${n2((v.size_only || {}).auc)}, atsitiktinai ~0,50. Modelio top 30 3× dalis – ${P0(v.gbm.p_at_30)}${ciTxt(v.gbm.p_at_30_ci95)}.</p>
+      ${h && h.gbm ? `<p class="mb-lift">2022 m. kontrolinis testas (2022-12 → 2025-12): modelio AUC ${n2(h.gbm.auc)}, tik dydžio ${n2((h.size || {}).auc)}; top 30 3× – ${P0(h.gbm.p_at_30)} (bazė ${P0(h.gbm.base)}).</p>` : ""}
+      ${impHTML}
+      <p class="sig-note">Svarbu: balas – tik vieta reitinge, ne tikimybė (tikimybės patikrintos ir nėra patikimos). Teste yra tik įmonės, kurių kainų istoriją turime; ${unpTxt} tuo metu biržoje buvusių tinkamų įmonių kainų neturime (dažniausiai vėliau įsigytos ar bankrutavusios), todėl tikri rezultatai gali būti prastesni. Modelis kurtas matant 2017–2021 m. rezultatus. Tai ne investavimo rekomendacija.</p>
     </section>`;
   }
   function statsHTML(st, key) {
@@ -107,7 +121,7 @@ const RADAR = (() => {
       ${lift ? `<p class="mb-lift">${lift >= 1.15 ? `3× tikimybė <b>${lift.toFixed(1).replace(".", ",")} karto</b> didesnė nei atsitiktinės akcijos` : `3× tikimybė <b>tokia pati kaip bazės</b> – ši šaka randa ne raketas, o ${t.lost_half_3y < b.lost_half_3y ? "saugesnes akcijas (rečiau krenta per pusę)" : "kitokio profilio akcijas"}`} (${t.n || 0} atvejų).</p>` : ""}
       <details class="mb-buckets"><summary>Pagal balą</summary><table><thead><tr><th>Balas</th><th>Atvejų</th><th>3× per 3 m.</th><th>10× per 5 m.</th></tr></thead><tbody>
         ${Object.entries(bk).map(([k, v]) => `<tr><td>${k}</td><td>${v.n || 0}</td><td>${P0(v.x3_3y)}</td><td>${P0(v.max10x_5y)}</td></tr>`).join("")}</tbody></table></details>
-      <p class="sig-note">Sąžiningai: kainų istorijoje trūksta iš biržos išbrauktų įmonių, todėl tikri rezultatai būtų kiek prastesni. Net geriausi kandidatai dažniausiai 10× netampa – laimi platus krepšelis ir kantrybė.</p>
+      <p class="sig-note">Svarbu: šiame teste yra tik iki šiol išlikusios įmonės (vėliau bankrutavusių ar išbrauktų kainų neturime), todėl rezultatai gali būti gerokai per geri. Net geriausi kandidatai dažniausiai 10× netampa.</p>
     </section>`;
   }
   function render() {
