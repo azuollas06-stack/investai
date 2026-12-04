@@ -2995,3 +2995,6 @@ html.ia-lock { overflow: hidden; }
 .pl-toast { background: #0f2a3d; color: #fff; }
 body:has(#v-start:not([hidden])) .pf-fab { display: none; }
 @media (max-width: 680px) { .pl-toast { bottom: calc(150px + env(safe-area-inset-bottom)); } }
+/* Antraštės AI mygtukas neturi paveldėti AI lango antraštės (.ai-head) atitraukimų – kitaip iPhone su „iškirpte“ jis nuslysta žemyn */
+.head-actions .ai-head { display: inline-grid; place-items: center; padding: 0; gap: 0; }
+.head-actions .ai-head[hidden] { display: none; }
