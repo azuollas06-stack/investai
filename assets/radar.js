@@ -174,7 +174,7 @@ const RADAR = (() => {
       <div class="mb-top"><div class="mb-prob"><b>${pc(a.score)}</b><small>balas / 100</small><em>ne tikimybė</em></div>
         <div class="mb-id"><b>${esc(a.ticker || "")}</b><small>${esc(a.name || "")}${a.sector ? " · " + esc(a.sector) : ""}</small><small>${a.price ? money(a.price) + " · " : ""}${big(a.mcap)}</small></div>
         ${spark(a.hist)}</div>
-      <p class="v3-vs">${esc(e.vs_size_baseline || "")} · tarp panašaus dydžio įmonių – ${pc(e.peer_percentile_same_size)}-asis procentilis${a.pct_5x != null ? ` · 5× reitingas ${pc(a.pct_5x)}` : ""}${a.pct_10x != null ? ` · 10× reitingas ${pc(a.pct_10x)}` : ""}</p>
+      <p class="v3-vs">${esc(e.vs_size_baseline || "")} · tarp panašaus dydžio įmonių – ${pc(e.peer_percentile_same_size)}-asis procentilis${a.pct_5x != null && V3OK.y5x36 ? ` · 5× reitingas ${pc(a.pct_5x)}` : ""}${a.pct_10x != null && V3OK.y10x60 ? ` · 10× reitingas ${pc(a.pct_10x)}` : ""}</p>
       ${compBars(a.components)}
       <div class="mb-chips">
         ${chip("Pajamos (12 mėn.)", P(a.rev_g), a.rev_g == null ? null : a.rev_g > 0.15)}
@@ -193,7 +193,11 @@ const RADAR = (() => {
       <p class="mb-data">Duomenų kokybė ${pc((a.components || {}).data_quality)}/100 · finansiniai duomenys iki ${esc(a.data_end || "–")}${a.stale ? " (pasenę)" : ""}.</p>
     </article>`;
   }
+  let V3OK = {};
   function renderV3(D3) {
+    // 5×/10× reitingai rodomi tik jei tų modelių patikros AUC > 0,5 (kitaip jie blogesni už atsitiktinumą)
+    const ms = (D3.validation && D3.validation.model_status) || {};
+    V3OK = Object.fromEntries(Object.entries(ms).map(([t, v]) => [t, (v.auc_model || 0) > 0.5]));
     const root = $("#mb-root"), c = D3.candidates || [];
     root.innerHTML = `<p class="sig-scan"><span class="pulse-dot"></span><span>V3 reitingas: <b>${(D3.n_universe || 0).toLocaleString("lt-LT")}</b> JAV biržos įmonių · duomenys ${esc(D3.date || "")} · atnaujinta ${SIG.ago(D3.generated_at)}</span></p>
       ${v3Status(D3.validation)}
