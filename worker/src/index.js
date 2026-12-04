@@ -5,6 +5,7 @@ import { DurableObject } from "cloudflare:workers";
 import { Push } from "./push.js";
 import { handleFomo } from "./fomo.js";
 import { MemeRadar } from "./memes.js";
+import { handleBroker } from "./brokers.js";
 export { Push, MemeRadar };
 
 const MAX_MESSAGES = 12;
@@ -391,6 +392,9 @@ export default {
     if (url.pathname === "/" && req.method === "GET") return json({ ok: true, provider: env.PROVIDER, model: env.MODEL }, 200, c.headers);
 
     /* ----- Fomo: memecoin rizikos skeneris (svetainė ir signalų botas) ----- */
+    /* ----- Gyvas portfelio prijungimas (Trading 212 / Binance / Interactive Brokers) – raktai nesaugomi ----- */
+    if (url.pathname === "/broker" && req.method === "POST") return handleBroker(req, env, c, { json, today });
+
     /* ----- Memecoin radaras: ką tik į biržą patekę token'ai + sąžininga įspėjimų statistika ----- */
     if (url.pathname === "/memes" && req.method === "GET") {
       const k = (req.headers.get("X-Bot-Key") || "").trim();

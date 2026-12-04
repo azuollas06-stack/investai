@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>try{var d=document.documentElement,t=localStorage.getItem("investai.theme");if(t!=="dark"&&t!=="light")t="light";d.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="light"?"#f3f5f9":"#0a1930";try{localStorage.removeItem("investai.style")}catch(e){}}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=182bcf62">
+<link rel="stylesheet" href="assets/style.css?v=4d9e2862">
 <script src="assets/viz.js?v=6bbfcc39" defer></script>
 <script src="assets/app.js?v=7595ff98" defer></script>
 <script src="assets/glossary.js?v=470a6839" defer></script>
@@ -47,6 +47,10 @@
     <div class="progress" id="progress" hidden>
       <div class="progress-bar"><span></span></div>
       <p id="progress-text">Ruošiama…</p>
+    </div>
+    <div class="pl-start">
+      <button type="button" class="pl-sbtn" data-pl="connect"><span class="pl-mi live">⚡</span><span><b>Prijungti brokerį gyvai</b><small>Trading 212, Binance, Interactive Brokers – atsinaujina pats</small></span></button>
+      <button type="button" class="pl-sbtn" data-pl="buy"><span class="pl-mi up">＋</span><span><b>Pridėti pirkimą</b><small>Kiekis, kaina ir data – tinka bet kuriam bankui</small></span></button>
     </div>
     <div class="csv-opt">
       <div><b>Turi brokerio CSV failą?</b><span>Tiksliausia: kiekiai, pirkimo kainos ir dividendai</span></div>
@@ -163,7 +167,7 @@
 
     <div class="ptab" data-panel="positions" hidden>
     <section class="pf-section">
-      <h2>Tavo pozicijos</h2>
+      <div class="sec-head"><h2>Tavo pozicijos</h2><button type="button" class="btn small" data-pl="menu">＋ Pirkau / pardaviau</button></div>
       <div class="pos-grid" id="r-cards"></div>
     </section>
 
@@ -329,6 +333,7 @@
 <script src="assets/pf-ai.js?v=42047ad0" defer></script>
 <script src="assets/strategy.js?v=577fee4a" defer></script>
 <script src="assets/pf-insights.js?v=71f40392" defer></script>
-<script src="assets/portfolio.js?v=12f5f203" defer></script>
+<script src="assets/portfolio.js?v=5e8c7eb5" defer></script>
+<script src="assets/pf-live.js?v=9f10601d" defer></script>
 </body>
 </html>

@@ -149,6 +149,7 @@ function renderResult() {
   renderTable(a);
   renderRules(a);
   renderToday(a);
+  if (typeof PFLIVE !== "undefined") PFLIVE.render();
   animateNext = false;
 }
 function countUp(el, to, fmt) {
@@ -1476,6 +1477,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   }
   load();
   if (state.holdings.length) renderResult(); else show("start");
+  if (typeof PFLIVE !== "undefined") PFLIVE.init();
   // Strategija – skiltyje „Kas toliau“
   const toStg = () => { showPTab("next"); setTimeout(() => { const el = $("#strategija"); if (el) el.scrollIntoView({ block: "start" }); }, 250); };
   document.addEventListener("click", (e) => { const a = e.target.closest('[data-goto-stg], a[href="#strategija"]'); if (a && state.holdings.length) { e.preventDefault(); toStg(); } });
