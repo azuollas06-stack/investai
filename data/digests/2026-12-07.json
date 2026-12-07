@@ -1,0 +1,327 @@
+{
+ "date": "2026-12-07",
+ "weekday": "pirmadienis",
+ "title": "Tesla −12 % be SpaceX sandorio, Nvidia vėl krenta; Vestas −15 %",
+ "lead": "Tesla ir SpaceX nutraukė susijungimo derybas – Tesla akcija ≈ −12 %. Nvidia toliau krenta dėl vėluojančios 10-Q ataskaitos, Micron ≈ −9 % po Bernstein reitingo sumažinimo, Nasdaq ≈ −1,3 %. Europoje Vestas smuko ≈ 15 % po turbinos mentės lūžio; Baltijoje nuo šiandien veikia bendras reguliuojamas akcijų sąrašas.",
+ "generated_at": "2026-12-07T17:05:00+02:00",
+ "prices_available": false,
+ "sections": [
+  {
+   "id": "rinka",
+   "title": "Rinkos nuotaika",
+   "items": [
+    {
+     "headline": "JAV: technologijos vėl krenta, Nasdaq ≈ −1,3 % prieš FED sprendimą",
+     "tags": [
+      "QQQ",
+      "SPY",
+      "DIA"
+     ],
+     "text": "Penktadienį S&P 500 uždarė 7 297,07 (≈ −1 %), Nasdaq Composite – 24 186,78 (≈ −2 %), Dow – 50 760,79 (≈ −0,8 %); technologijų sektorius krito ≈ 4 %, o sveikatos priežiūra (+2 %) ir būtiniausios prekės (+1 %) kilo. Pirmadienį po atidarymo Nasdaq-100 vienu metu buvo ≈ −2 % – daugiausia dėl Tesla ir Nvidia; kiti sektoriai nedaug kilo. 10 m. JAV obligacijų pajamingumas – ≈ 5,0 %, VIX – ≈ 23. Nuo gruodžio 6 d. Nasdaq ir kitos biržos pradėjo naktinę prekybos sesiją (21:00–4:00 Niujorko laiku).",
+     "why": "CME FedWatch duomenimis, rinka beveik neabejoja, kad gruodžio 9 d. FED pakels palūkanas 0,25 p. p. iki 4,00–4,25 %; Saxo duomenimis, iki 2027 m. birželio įkainota iki 0,75 p. p. kėlimų. Ketvirtadienį – lapkričio infliacijos (CPI) duomenys.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "24/7 Wall St.: rinkos atidarymas gruodžio 7 d.",
+       "url": "https://247wallst.com/investing/2026/12/07/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-5/",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "Oninvest: Nvidia ir Tesla tempia žemyn Nasdaq-100",
+       "url": "https://en.oninvest.com/article/nvidia-shares-plummeted-8-tesla-shares-13-they-dragged-down-the-nasdaq-100-index",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: rinkos gruodžio 7 d. (tiesiogiai)",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "Saxo: Market Quick Take, gruodžio 7 d.",
+       "url": "https://www.home.saxo/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Europa: STOXX 600 beveik nejuda; Vestas ≈ −15 %, RENK ≈ −5 %",
+     "tags": [
+      "STOXX600",
+      "VWS",
+      "R3NK"
+     ],
+     "text": "Ryte STOXX 600 buvo +0,11 % (657,33): bankai kilo 0,6 % (Banco BPM +2,6 %, Société Générale +2 %), gynybos sektorius krito 0,9 %, pramonė – 0,3 %. Vestas smuko ≈ 15 % po turbinos mentės lūžio Nyderlandų jūros vėjo parke. RENK krito ≈ 5 %, nes J.P. Morgan sumažino reitingą iki „neutral“. Genmab −5,2 % dėl atidedamo paraiškos FDA teikimo, Infineon −1,5 %, STMicro −2 %. Eurostat patvirtino: euro zonos III ketv. BVP +0,4 % per ketvirtį ir +1,3 % per metus, užimtumas per ketvirtį nepakito.",
+     "why": "IG analitikas Chrisas Beauchampas sako, kad palanki metų pabaigos sezoniškumo įtaka grumiasi su vis nepalankesne makroekonomine aplinka. ECB valdybos narys Emmanuelis Moulinas sekmadienį sakė, kad šį mėnesį greičiausiai reikės dar vieno, bet „saikingo“ palūkanų kėlimo (ECB sprendimas – gruodžio 17 d.).",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Reuters (per WTBX): Europos akcijos gruodžio 7 d.",
+       "url": "https://wtbx.com/2026/12/07/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus/",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "Reuters (per Yahoo Finance): Europos rinkų atidarymas",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-edge-lower-tech-082525154.html",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "FinScans: euro zonos III ketv. BVP patvirtintas",
+       "url": "https://finscans.com/news/2026/12/07/eurozone-gdp-confirmed-at-13-annual-growth-in-third-quarter",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Bitkoinas savaitgalį trumpam < 42 tūkst. $, pirmadienį – ≈ 47 tūkst. $",
+     "tags": [
+      "BTC",
+      "ETH",
+      "MSTR",
+      "COIN"
+     ],
+     "text": "Penktadienį bitkoinas trumpam nukrito žemiau 42 tūkst. $ – žemiausiai nuo 2024 m. pradžios; Strategy tą dieną krito 9,2 %, Coinbase – 6,2 %, iš bitkoino ETF ketvirtadienį ištraukta ≈ 716 mln. $. Pirmadienio rytą bitkoinas buvo ≈ 47 tūkst. $ (+1,6 %), eteris – ≈ 1 470 $. Savaitgalį OpenAI ir Anthropic paskelbė bendrą pareiškimą, kad jų modelių rastos kriptografijos silpnybės nėra tiesioginė grėsmė visuomenei.",
+     "why": "Deutsche Bank analitikai kritimą sieja su keturiais veiksniais: griežtesnės FED politikos lūkesčiais, rekordiniais ETF lėšų nutekėjimais, DI akcijų išpardavimu ir baime dėl DI bei kvantinių kompiuterių grėsmės kriptografijai; jų žodžiais, kriptovaliutos įžengė į „naują ir nežinomą teritoriją“.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Saxo: Market Quick Take, gruodžio 7 d.",
+       "url": "https://www.home.saxo/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: rinkos gruodžio 7 d. (tiesiogiai)",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "CyberScoop: OpenAI ir Anthropic bendras pareiškimas dėl kriptografijos",
+       "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+       "type": "media",
+       "published": "2026-12-06T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Baltija: nuo šiandien – vienas reguliuojamas akcijų sąrašas ir švelnesni reikalavimai",
+     "tags": [
+      "Nasdaq Baltic",
+      "obligacijos"
+     ],
+     "text": "Nuo gruodžio 7 d. Nasdaq Baltic Oficialusis ir Papildomasis prekybos sąrašai sujungti į vieną reguliuojamą akcijų rinką (First North veikia toliau). Minimali laisvai prekiaujamų akcijų dalis sumažinta nuo 25 % iki 10 %, minimali įmonės vertė – nuo 4 mln. € iki 1 mln. €, panaikintas 200 tūkst. € minimalus obligacijų emisijos dydis. Šią savaitę baigiasi keli vieši siūlymai: Urbo banko obligacijų (gruodžio 8 d.), Liepojos kopų obligacijų (gruodžio 9 d.) ir INDEXO akcijų (gruodžio 10 d.).",
+     "why": "Pokyčiai susiję su ES listingo aktu ir turėtų palengvinti mažesnių įmonių bei mažesnių obligacijų emisijų patekimą į reguliuojamą rinką. Investuotojams tai reiškia daugiau mažų emitentų – ir didesnį poreikį patiems vertinti jų riziką.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Nasdaq Baltic: reguliuojama rinka tampa prieinamesnė",
+       "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=b4988c976399a4c756f16c581d3af4554&lang=en",
+       "type": "primary",
+       "published": "2026-12-04T00:00:00+00:00"
+      },
+      {
+       "name": "Nasdaq Baltic: pradinis puslapis (vieši siūlymai)",
+       "url": "https://nasdaqbaltic.com/",
+       "type": "primary",
+       "published": "2026-12-07T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imones",
+   "title": "Įmonių naujienos",
+   "items": [
+    {
+     "headline": "Tesla ir SpaceX nutraukė susijungimo derybas – Tesla ≈ −12 %",
+     "tags": [
+      "TSLA",
+      "SPCX"
+     ],
+     "text": "Pirmadienį prieš prekybą paskelbtoje 8-K ataskaitoje Tesla nurodė, kad abiejų bendrovių specialieji komitetai nesutarė dėl sąlygų, be kita ko – dėl vertinimo; Tesla komitetas paleistas, patarėjų sutartys nutrauktos. SpaceX nurodė nesutarusi dėl kainos ir kitų sąlygų ir tęs savarankišką strategiją. 9:42 Niujorko laiku Tesla akcija buvo 362,26 $ (−11,8 % nuo 410,65 $) – didžiausias dienos kritimas nuo liepos 23 d.; SpaceX svyravo nuo ≈ −4 % iki ≈ +2–4 %.",
+     "why": "Nuo spalio, kai E. Muskas viešai parėmė idėją, Tesla akcija buvo pakilusi ≈ 14 %, tad dalis kainos galėjo atspindėti sandorio lūkesčius. Yorkville Ives analitikas Danas Ivesas sako, kad problema visada buvo kaina, sandoris „kol kas atšauktas“, bet ateityje dar įmanomas.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Unusual Whales: Tesla krenta po derybų su SpaceX pabaigos",
+       "url": "https://unusualwhales.com/news/tesla-stock-falls-spacex-merger-talks-end-2026-12-07",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: Tesla ir SpaceX nutraukė derybas",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-shares-fall-8-merger-134829975.html",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "Teslarati: Tesla ir SpaceX oficialiai nutraukė derybas",
+       "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia: vėluojanti 10-Q dėl vidaus kontrolės trūkumų; Citi mažina tikslą",
+     "tags": [
+      "NVDA"
+     ],
+     "text": "Gruodžio 4 d. Nvidia pateikė SEC pranešimą NT 10-Q: ketvirčio ataskaita vėluos, nes nustatyti esminiai vidaus kontrolės trūkumai, susiję su valdybos tyrimu dėl J. Huang santykių (pradėtas lapkričio 8 d.); bendrovė ketina ataskaitą pateikti per 5 dienų pratęsimą ir teigia, kad ankstesnės finansinės ataskaitos dėl to neiškraipytos. Penktadienį akcija krito ≈ 7,8 % iki 138,81 $, pirmadienį po atidarymo – iki ≈ 8 %. Citi analitikas Atifas Malikas sumažino tikslinę kainą nuo 240 $ iki 190 $, palikdamas „pirkti“ reitingą.",
+     "why": "A. Malikas rašo, kad „valdysena kol kas svarbiau už fundamentalius rodiklius“, ir mažina 2028 m. prognozes dėl galimų griežtesnių lustų eksporto per Pietryčių Aziją apribojimų. D. Ivesas sako, kad akcija liks „baudos aikštelėje“, kol situacija paaiškės.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Dealroom: Nvidia atidėjo 10-Q ir nurodė vidaus kontrolės trūkumus (Form NT 10-Q)",
+       "url": "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/",
+       "type": "media",
+       "published": "2026-12-06T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: Citi 20 % sumažino Nvidia tikslinę kainą",
+       "url": "https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "Oninvest: Nvidia ir Tesla tempia žemyn Nasdaq-100",
+       "url": "https://en.oninvest.com/article/nvidia-shares-plummeted-8-tesla-shares-13-they-dragged-down-the-nasdaq-100-index",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Micron ≈ −9 %: Bernstein mano, kad atminties kainos artėja prie piko",
+     "tags": [
+      "MU"
+     ],
+     "text": "Bernstein analitikas Markas Li sumažino Micron reitingą nuo „outperform“ iki „market-perform“ ir tikslinę kainą – nuo 1 300 $ iki 760 $. 9:47 Niujorko laiku akcija buvo 662,54 $ (−8,9 % nuo 727,08 $). Nuo metų pradžios ji vis dar ≈ +132 %, bet ≈ 47 % žemiau 52 savaičių aukštumos (1 255 $). Rezultatai – gruodžio 17 d.",
+     "why": "M. Li tikisi, kad atminties kainos pasieks piką ir normalizuosis, o įprastinės DRAM kainos ir apimtys 2027 m. bus mažiau palankios nei HBM. Priešinga nuomonė – gruodžio 3 d. Goldman Sachs pakėlė reitingą iki „pirkti“, tikėdamasis įtemptos DRAM pasiūlos 2027 m.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Unusual Whales: Bernstein pažemino Micron reitingą",
+       "url": "https://unusualwhales.com/news/micron-stock-falls-bernstein-downgrade-memory-price-peak-2026-12-07",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "Stocktwits: Goldman Sachs pakėlė Micron reitingą (gruodžio 3 d.)",
+       "url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-upgraded-by-goldman-sachs-after-pullback-analyst-sees-tight-dram-supply-supporting-2027-outlook/cN55oBRR9qx",
+       "type": "media",
+       "published": "2026-12-03T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "CoreWeave pritraukia 3 mlrd. $ akcijomis ir garantais",
+     "tags": [
+      "CRWV"
+     ],
+     "text": "CoreWeave įkainojo 3 mlrd. $ emisiją: 7 mln. A klasės akcijų ir išankstinio finansavimo garantai 43 mln. akcijų po 60 $ (≈ 25 % virš gruodžio 4 d. uždarymo kainos) bei papildomi garantai 50 mln. akcijų, kuriuos galima realizuoti po 95 $. Sandoris turėtų būti užbaigtas gruodžio 9 d. Penktadienį akcija krito 12,2 %, pirmadienį vienu metu – ≈ 6,5 %.",
+     "why": "Nauja emisija ir garantai didina akcijų skaičių (praskiedimas), nors kaina nustatyta su premija. Pranešime pirkėjai neįvardyti.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "CoreWeave: 3 mlrd. $ akcijų emisijos kainodara",
+       "url": "https://6ix.com/news/coreweave-announces-the-pricing-of-a-dollar30-billion-equity-offering",
+       "type": "primary",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "Oninvest: Nvidia ir Tesla tempia žemyn Nasdaq-100",
+       "url": "https://en.oninvest.com/article/nvidia-shares-plummeted-8-tesla-shares-13-they-dragged-down-the-nasdaq-100-index",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "Saxo: Market Quick Take, gruodžio 7 d.",
+       "url": "https://www.home.saxo/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic ≈ −3 % prieš prekybą po D. Amodei pasisakymo apie DI lėtinimą",
+     "tags": [
+      "ANT"
+     ],
+     "text": "Sekmadienį Anthropic vadovas Dario Amodei socialiniuose tinkluose pakartojo remiąs koordinuotą tarptautinį DI plėtros sulėtinimą, bet tik jei jis būtų pasaulinis, patikrinamas ir apimtų Kiniją – tokios galimybės tikimybę jis pats vadina „labai maža“; vienašališkai stabdyti nesiūlo. Pirmadienį prieš prekybą akcija krito ≈ 3 %; ankstesnę savaitę ji buvo pakilusi daugiau nei 30 %. Savaitgalį Anthropic ir OpenAI bendrame pareiškime teigė, kad jų rastos kriptografijos silpnybės nėra tiesioginė grėsmė.",
+     "why": "Turinį rengia Claude (Anthropic modelis), todėl čia pateikiami tik faktai be vertinimo; abiejų pusių nuomonės – skiltyje „Naujienos ir įvykiai“.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Yahoo Finance: Anthropic akcija −3 % po D. Amodei pasisakymo",
+       "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-fall-3-ceo-112147084.html",
+       "type": "media",
+       "published": "2026-12-07T00:00:00+00:00"
+      },
+      {
+       "name": "CyberScoop: OpenAI ir Anthropic bendras pareiškimas dėl kriptografijos",
+       "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+       "type": "media",
+       "published": "2026-12-06T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-08",
+   "text": "Baigiasi Artea banko savų akcijų supirkimas ir Urbo banko obligacijų siūlymas",
+   "url": "https://nasdaqbaltic.com/"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "FED sprendimas; Broadcom ir Adobe rezultatai; Nvidia 10-Q pratęsimo terminas",
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "JAV lapkričio CPI; Ignitis grupės neeilinis akcininkų susirinkimas",
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Nasdaq-100 metinės peržiūros rezultatai",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Invalda INVL dividendų (2 €) ex-data",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412610/0/lt/invalda-invl-akcinink%C5%B3-susirinkimas-pritar%C4%97-dividend%C5%B3-paskyrimui.html"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Pirmasis Anthropic lock-up palengvinimas; baigiasi Tewox obligacijų siūlymas",
+   "url": "https://247wallst.com/investing/2026/12/02/anthropics-cfo-sold-75-million-of-stock-just-8-days-after-the-ipo/"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "DelfinGroup dividendų ex-data; baigiasi KRS obligacijų siūlymas",
+   "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=b2ff0fcc34df4b42e3499efc6850c8003&lang=en"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "ECB palūkanų sprendimas; Micron rezultatai",
+   "url": "https://www.financecalendar.com/event/ecb-rate-decision-december-2026/"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Anthropic įtraukiama į Nasdaq-100",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html"
+  }
+ ]
+}

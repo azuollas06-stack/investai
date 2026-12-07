@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-07",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
   {
-   "date": "2026-12-04",
-   "kind": "macro",
-   "title": "JAV lapkričio darbo rinkos duomenys (NFP): −6 tūkst., nedarbas 4,0 %",
+   "date": "2026-12-08",
+   "kind": "bonds",
+   "title": "Baigiasi Urbo banko obligacijų viešas siūlymas",
    "symbols": [],
-   "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+   "url": "https://nasdaqbaltic.com/"
   },
   {
    "date": "2026-12-09",
@@ -28,11 +28,11 @@
   {
    "date": "2026-12-09",
    "kind": "company",
-   "title": "Atstovų rūmų komitetas prašo J. Huang liudyti",
+   "title": "Nvidia 10-Q ataskaitos pratęsimo terminas (NT 10-Q)",
    "symbols": [
     "NASDAQ:NVDA"
    ],
-   "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---3rd-december-2026"
+   "url": "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/"
   },
   {
    "date": "2026-12-10",
@@ -42,6 +42,13 @@
     "OMXVSE:IGN1L"
    ],
    "url": "https://www.globenewswire.com/news-release/2026/11/11/3400468/0/en/ignitis-group-s-updated-financial-calendar-2026.html"
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "macro",
+   "title": "JAV lapkričio vartotojų kainų indeksas (CPI)",
+   "symbols": [],
+   "url": "https://www.home.saxo/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
   },
   {
    "date": "2026-12-11",
@@ -101,6 +108,15 @@
    "url": "https://www.financecalendar.com/event/ecb-rate-decision-december-2026/"
   },
   {
+   "date": "2026-12-17",
+   "kind": "earnings",
+   "title": "Micron ketvirčio rezultatai",
+   "symbols": [
+    "NASDAQ:MU"
+   ],
+   "url": "https://unusualwhales.com/news/micron-stock-falls-bernstein-downgrade-memory-price-peak-2026-12-07"
+  },
+  {
    "date": "2026-12-21",
    "kind": "company",
    "title": "Anthropic įtraukiama į Nasdaq-100 (prieš prekybą)",
@@ -108,32 +124,194 @@
     "NASDAQ:ANT"
    ],
    "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html"
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "macro",
-   "title": "JAV lapkričio PCE infliacijos duomenys",
-   "symbols": [],
-   "url": "https://trendandticker.com/news/markets/capital-markets/2026-11-25/pce-inflation-october-3-8-percent-gdp-revised-4-3"
-  },
-  {
-   "date": "2027-01-05",
-   "kind": "macro",
-   "title": "Baigiasi viešų pastabų dėl JAV Section 301 muitų pasiūlymo terminas (klausymai – nuo sausio 25 d.)",
-   "symbols": [],
-   "url": "https://eualive.net/u-s-proposes-new-section-301-tariffs-on-eu-and-13-other-partners-over-manufacturing-overcapacity/"
-  },
-  {
-   "date": "2027-02-28",
-   "kind": "company",
-   "title": "Vėliausia FDA sprendimo data dėl Vertex vaisto povetacicept",
-   "symbols": [
-    "NASDAQ:VRTX"
-   ],
-   "url": "https://optionsoracle.substack.com/p/the-chips-bounce-back-nasdaq-futures"
   }
  ],
  "stories": [
+  {
+   "id": "tesla-spacex-derybos",
+   "date": "2026-12-07",
+   "kind": "company",
+   "title": "Tesla ir SpaceX nutraukė susijungimo derybas – Tesla ≈ −12 %",
+   "symbols": [
+    "NASDAQ:TSLA"
+   ],
+   "lead": "Gruodžio 7 d. Tesla 8-K ataskaitoje paskelbė, kad derybos su SpaceX dėl susijungimo nutrauktos, nes nesutarta dėl sąlygų, įskaitant vertinimą. Tesla akcija po atidarymo krito ≈ 12 %.",
+   "facts": [
+    "Abiejų bendrovių specialieji komitetai svarstė, be kita ko, susijungimą akcijomis; bendra vertė būtų siekusi ≈ 3,5 trln. $.",
+    "Tesla komitetas paleistas, patarėjų sutartys nutrauktos; SpaceX tęs savarankišką strategiją.",
+    "9:42 Niujorko laiku Tesla – 362,26 $ (−11,8 %), didžiausias dienos kritimas nuo liepos 23 d.; nuo spalio iki derybų pabaigos akcija buvo pakilusi ≈ 14 %.",
+    "Gruodžio 3 d. akcininkų susirinkime valdybos pirmininkė R. Denholm sakė, kad pažanga yra, bet susitarimo nėra.",
+    "Bendrovės kartu vysto Terafab lustų gamybos projektą Teksase."
+   ],
+   "pro": [
+    {
+     "who": "Danas Ivesas, Yorkville Ives",
+     "text": "Sandoris kol kas atšauktas, bet ateityje dar gali įvykti; esminis klausimas buvo kaina.",
+     "source": "Unusual Whales / Teslarati"
+    },
+    {
+     "who": "Elonas Muskas (spalį)",
+     "text": "Matė „daug prasmės“ jungti bendroves dėl augančios DI, robotikos ir infrastruktūros sankirtos.",
+     "source": "Yahoo Finance"
+    }
+   ],
+   "con": [
+    {
+     "who": "Dalis analitikų (neįvardyti)",
+     "text": "Abejojo, ar sandoris SpaceX akcininkams buvo pakankamai vertingas, turint omenyje aukštą Tesla vertinimą pelno atžvilgiu.",
+     "source": "Yahoo Finance"
+    },
+    {
+     "who": "Fox Business",
+     "text": "Net susitarus dėl kainos, sujungtą bendrovę greičiausiai tikrintų JAV nacionalinio saugumo ir kitų šalių reguliuotojai.",
+     "source": "Unusual Whales"
+    }
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Unusual Whales: Tesla krenta po derybų su SpaceX pabaigos",
+     "url": "https://unusualwhales.com/news/tesla-stock-falls-spacex-merger-talks-end-2026-12-07",
+     "published": "2026-12-07"
+    },
+    {
+     "name": "Yahoo Finance: Tesla ir SpaceX nutraukė derybas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-shares-fall-8-merger-134829975.html",
+     "published": "2026-12-07"
+    },
+    {
+     "name": "Teslarati: Tesla ir SpaceX oficialiai nutraukė derybas",
+     "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
+     "published": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-nt-10q",
+   "date": "2026-12-07",
+   "kind": "company",
+   "title": "Nvidia vėluoja su 10-Q dėl vidaus kontrolės trūkumų",
+   "symbols": [
+    "NASDAQ:NVDA"
+   ],
+   "lead": "Gruodžio 4 d. Nvidia pateikė SEC pranešimą NT 10-Q – ketvirčio ataskaita vėluos dėl esminių vidaus kontrolės trūkumų, susijusių su J. Huang tyrimu. Akcija penktadienį krito ≈ 7,8 %, pirmadienį – dar iki ≈ 8 %.",
+   "facts": [
+    "Trūkumai susiję su valdybos tyrimu (nuo lapkričio 8 d.) dėl J. Huang santykių su buvusia Megaspeed International vadove ir galimų eksporto kontrolės pažeidimų.",
+    "Nvidia teigia, kad vadovybė nenustatė tinkamo „tono iš viršaus“, o pranešimai į vidinę liniją nebuvo perduoti toliau; ankstesnės finansinės ataskaitos neiškraipytos.",
+    "Ankstesnis vadovybės ir PwC vertinimas dėl vidaus kontrolės nebelaikomas patikimu; ataskaita žadama per 5 dienų pratęsimą.",
+    "Penktadienį rinkos vertė sumažėjo ≈ 280 mlrd. $ (uždarymas 138,81 $).",
+    "Citi sumažino tikslinę kainą nuo 240 $ iki 190 $, palikdama „pirkti“ reitingą."
+   ],
+   "pro": [
+    {
+     "who": "Atifas Malikas, Citi",
+     "text": "Reitingą „pirkti“ palieka; mano, kad valdysena kol kas nustelbia fundamentalius rodiklius, t. y. problema laikina.",
+     "source": "Yahoo Finance"
+    },
+    {
+     "who": "Nvidia",
+     "text": "Teigia, kad trūkumai neiškraipė ankstesnių finansinių ataskaitų.",
+     "source": "Dealroom (NT 10-Q)"
+    }
+   ],
+   "con": [
+    {
+     "who": "Danas Ivesas, Yorkville Ives",
+     "text": "Akcija liks „baudos aikštelėje“, kol situacija neišsispręs.",
+     "source": "Yahoo Finance"
+    },
+    {
+     "who": "Atifas Malikas, Citi",
+     "text": "Mažina 2028 m. pardavimų ir pelno prognozes dėl galimų griežtesnių eksporto per Pietryčių Aziją apribojimų.",
+     "source": "Yahoo Finance"
+    }
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Dealroom: Nvidia atidėjo 10-Q ir nurodė vidaus kontrolės trūkumus (Form NT 10-Q)",
+     "url": "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/",
+     "published": "2026-12-06"
+    },
+    {
+     "name": "Yahoo Finance: Citi 20 % sumažino Nvidia tikslinę kainą",
+     "url": "https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html",
+     "published": "2026-12-07"
+    },
+    {
+     "name": "Oninvest: Nvidia ir Tesla tempia žemyn Nasdaq-100",
+     "url": "https://en.oninvest.com/article/nvidia-shares-plummeted-8-tesla-shares-13-they-dragged-down-the-nasdaq-100-index",
+     "published": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-openai-kriptografija",
+   "date": "2026-12-07",
+   "kind": "macro",
+   "title": "OpenAI ir Anthropic: rastos kriptografijos silpnybės – ne tiesioginė grėsmė",
+   "symbols": [
+    "NASDAQ:ANT",
+    "BITSTAMP:BTCUSD",
+    "BITSTAMP:ETHUSD",
+    "NASDAQ:MSTR"
+   ],
+   "lead": "Savaitgalį OpenAI ir Anthropic bendrai pareiškė, kad jų tyrėjai, testuodami neišleistus modelius, nepriklausomai rado kriptografijos silpnybių, bet jos nėra tiesioginė grėsmė visuomenei. Bitkoinas penktadienį buvo nukritęs žemiau 42 tūkst. $, pirmadienį – ≈ 47 tūkst. $; Anthropic akcija prieš prekybą ≈ −3 %.",
+   "facts": [
+    "Abi bendrovės apie atradimus pranešė JAV vyriausybei; teigia, kad silpnybės slypi matematikoje ir „visada egzistavo“, o NIST postkvantiniai standartai nepaveikti.",
+    "Anthropic paskelbtas darbas aprašo teorines silpnybes dviejuose postkvantiniuose algoritmuose (vienas jų – ML-KEM); antrasis atradimas, susijęs su dabar naudojamais standartais, neviešas.",
+    "Bendrovės savo perėjimą prie postkvantinės kriptografijos paspartino iki 2027 m. pirmojo pusmečio ir pasisakė prieš JAV DI bendrovių kriptografijos tyrimų ribojimą; Reuters gruodžio 6 d. pranešė, kad NSA svarsto tokius ribojimus.",
+    "Sekmadienį D. Amodei pakartojo remiąs tik pasaulinį, patikrinamą DI plėtros sulėtinimą; ankstesnę savaitę Anthropic akcija buvo pakilusi daugiau nei 30 %."
+   ],
+   "pro": [
+    {
+     "who": "OpenAI ir Anthropic (bendras pareiškimas)",
+     "text": "Silpnybės nėra tiesioginė grėsmė, o NIST postkvantiniai standartai lieka nepaveikti.",
+     "source": "CyberScoop"
+    },
+    {
+     "who": "NSA (per CyberScoop)",
+     "text": "Neskelbė apie atsisakymą ML-KEM savo pereinamajame plane; pareigūnai teigia, kad tiesioginės grėsmės nėra.",
+     "source": "CyberScoop"
+    }
+   ],
+   "con": [
+    {
+     "who": "Deutsche Bank analitikai",
+     "text": "Kriptovaliutos įžengė į „naują ir nežinomą teritoriją“: spaudžia FED, ETF nutekėjimai, DI išpardavimas ir kriptografijos grėsmės baimė.",
+     "source": "Yahoo Finance"
+    },
+    {
+     "who": "CyberScoop",
+     "text": "Nei bendrovės, nei vyriausybė nepasakė, ar neviešas atradimas tik susilpnina, ar visiškai pažeidžia dabar naudojamus standartus.",
+     "source": "CyberScoop"
+    }
+   ],
+   "disclosure": "Istorija tiesiogiai susijusi su Anthropic. InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "CyberScoop: OpenAI ir Anthropic bendras pareiškimas dėl kriptografijos",
+     "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+     "published": "2026-12-06"
+    },
+    {
+     "name": "Yahoo Finance: Anthropic akcija −3 % po D. Amodei pasisakymo",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-fall-3-ceo-112147084.html",
+     "published": "2026-12-07"
+    },
+    {
+     "name": "Yahoo Finance: rinkos gruodžio 7 d. (tiesiogiai)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
+     "published": "2026-12-07"
+    },
+    {
+     "name": "Saxo: Market Quick Take, gruodžio 7 d.",
+     "url": "https://www.home.saxo/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
+     "published": "2026-12-07"
+    }
+   ]
+  },
   {
    "id": "openai-pajamos-di-akcijos",
    "date": "2026-12-04",
@@ -206,75 +384,6 @@
    ]
   },
   {
-   "id": "nvidia-huang-kongresas",
-   "date": "2026-12-04",
-   "kind": "company",
-   "title": "Nvidia: po J. Huang liudijimo – žinia apie galimai vėluojančią 10-Q ataskaitą",
-   "symbols": [
-    "NASDAQ:NVDA"
-   ],
-   "lead": "Po gruodžio 3 d. J. Huang liudijimo Senate akcija uždarė −0,76 % (150,57 $). Gruodžio 4 d. Semafor pranešė, kad Nvidia, kaip tikimasi, vėluos pateikti ketvirčio ataskaitą 10-Q, ir akcija prieš prekybą smuko ≈ 7 %.",
-   "facts": [
-    "Semafor žurnalistas R. Goswami, remdamasis šaltiniais, pranešė apie numatomą 10-Q vėlavimą; ataskaita turėjo būti pateikta gruodžio 4 d., oficialaus Nvidia komentaro nebuvo.",
-    "Anksčiau šią savaitę finansų vadovė C. Kress sakė, kad ataskaita beveik baigta ir bus pateikta laiku.",
-    "investingLive ir IBTimes rašo apie papildomą darbą su rizikos atskleidimais, susijusiais su J. Huang skandalu; tiksli priežastis nežinoma.",
-    "Parengtose pastabose Senatui J. Huang teigė, kad Nvidia nepardavinėjo lustų klientams, kurie juos nukreipė į Kiniją.",
-    "Atstovų rūmų komitetas prašo J. Huang liudyti gruodžio 9 d."
-   ],
-   "pro": [
-    {
-     "who": "Nvidia",
-     "text": "Teigia plečianti nacionalinio saugumo ir eksporto kontrolės programas bei samdanti naujų atitikties pareigūnų.",
-     "source": "AP"
-    },
-    {
-     "who": "Donaldas Trumpas",
-     "text": "Sakė, kad J. Huang turėtų „grįžti prie darbo“; administracija valdybai patvirtino neturinti teisinių pretenzijų J. Huang.",
-     "source": "AP / CBS News"
-    }
-   ],
-   "con": [
-    {
-     "who": "Johnas Kennedy, senatorius (R)",
-     "text": "Sako, kad tai rimta, nes rizikuojama nacionaliniu saugumu, ir tikisi sąžiningų, pilnų atsakymų.",
-     "source": "CBS News"
-    },
-    {
-     "who": "Brianas Mastas, Užsienio reikalų komiteto pirmininkas",
-     "text": "J. Huang rodė „sąmoningą aklumą“ nacionalinio saugumo rizikoms.",
-     "source": "CBS News / AP"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "investingLive: Nvidia ir Semafor pranešimas apie 10-Q",
-     "url": "https://investinglive.com/stocks/nvidia-shares-tumble-on-a-report-they-will-delay-10-q-filing/",
-     "published": "2026-12-04"
-    },
-    {
-     "name": "IBTimes: Nvidia akcija krenta dėl galimo ataskaitos vėlavimo",
-     "url": "https://www.ibtimes.com/nvidia-stock-falls-after-possible-sec-filing-delay-3810517",
-     "published": "2026-12-04"
-    },
-    {
-     "name": "Bloomberg (per swissinfo): rinkų apžvalga",
-     "url": "https://www.swissinfo.ch/eng/stocks-slide,-treasuries-climb-on-weak-jobs-data:-markets-wrap/92485213",
-     "published": "2026-12-04"
-    },
-    {
-     "name": "JAV Senato bankininkystės komitetas: klausymai dėl eksporto kontrolės",
-     "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
-     "published": "2026-12-03"
-    },
-    {
-     "name": "CBS News: J. Huang klausymai Senate (tiesiogiai)",
-     "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
-     "published": "2026-12-03"
-    }
-   ]
-  },
-  {
    "id": "anthropic-nasdaq100",
    "date": "2026-12-04",
    "kind": "company",
@@ -341,161 +450,6 @@
      "name": "24/7 Wall St.: A. Damodarano vertinimas",
      "url": "https://247wallst.com/investing/2026/11/20/anthropic-shares-are-tumbling-heres-what-nyus-dean-of-valuation-says-its-really-worth/",
      "published": "2026-11-20"
-    }
-   ]
-  },
-  {
-   "id": "nsa-postkvantinis-sifravimas",
-   "date": "2026-12-03",
-   "kind": "macro",
-   "title": "NSA ragina skubiai keisti šifravimą – bitkoinas krenta, kibernetinis saugumas kyla",
-   "symbols": [
-    "BITSTAMP:BTCUSD",
-    "BITSTAMP:ETHUSD",
-    "NASDAQ:MSTR",
-    "NASDAQ:COIN",
-    "NASDAQ:CRWD",
-    "NASDAQ:PANW",
-    "NYSE:NET"
-   ],
-   "lead": "Gruodžio 2 d. NSA paragino nacionalinio saugumo sistemas nedelsiant pereiti prie postkvantinės kriptografijos, nurodydama pažangiųjų DI bendrovių atradimus. Kitą rytą bitkoinas nukrito ≈ 12 % iki žemiausio lygio nuo 2024 m. rugpjūčio, o kibernetinio saugumo akcijos pakilo 7–13 %.",
-   "facts": [
-    "NSA, CISA ir ONCD teigia, kad naujausi atradimai nėra tiesioginė plataus masto grėsmė naudojamai kriptografijai, bet ragina inventorizuoti pažeidžiamus algoritmus ir diegti CNSA 2.0 standartus.",
-    "Lapkričio 30 d. Anthropic paskelbė teorinius darbus apie ML-KEM ir ML-DSA standartų matematiką; 21 kriptografo grupė įvertino, kad ataka praktiškai neįgyvendinama (> 2^1000 kvantinių operacijų). NSA bendrovių neįvardijo.",
-    "Bitkoinas nukrito iki ≈ 52 tūkst. $ (trumpam < 51 tūkst. $), eteris – ≈ 9–11 %; per 4 val. likviduota > 1 mlrd. $ pozicijų.",
-    "Strategy prieš prekybą smuko ≈ 16–17 %, Coinbase ≈ 10–12 %; Palo Alto Networks +8,4 %, Cloudflare +8,1 %, CrowdStrike +7,2 %.",
-    "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI ir Oracle parėmė NSA raginimą pereiti prie NIST postkvantinių standartų."
-   ],
-   "pro": [
-    {
-     "who": "Ourielis Ohayonas, eToro",
-     "text": "Rizika reali, bet sprendžiama, todėl perspėja nuo aklo pardavinėjimo.",
-     "source": "Bloomberg (per swissinfo)"
-    },
-    {
-     "who": "Cryptography Incident Review Group (21 kriptografas)",
-     "text": "Ataka toli gražu nepažeidžia NIST standartų – jos mastą pavadino „galaktiniu“; siūlo perėjimą spartinti, o ne stabdyti.",
-     "source": "Decrypt"
-    },
-    {
-     "who": "Scott Aaronson, kvantinės kompiuterijos mokslininkas",
-     "text": "Rezultatas nesukels artimos grėsmės naudojamoms šifravimo sistemoms.",
-     "source": "BetaNews"
-    }
-   ],
-   "con": [
-    {
-     "who": "Matthew Prince'as, Cloudflare vadovas",
-     "text": "Sako gavęs informacijos apie „didelį dalyką“, nesusijusį su Anthropic darbais, ir ragina RSA bei elipsinių kreivių šifravimą laikyti rizikingu.",
-     "source": "Decrypt"
-    },
-    {
-     "who": "Joachimas Klementas, Panmure Liberum",
-     "text": "Kriptovaliutų investuotojai baiminasi, kad DI padedami įsilaužėliai galėtų lengviau pavogti monetas.",
-     "source": "Bloomberg (per swissinfo)"
-    },
-    {
-     "who": "Vitalikas Buterinas, Ethereum įkūrėjas",
-     "text": "Kritikuoja, kaip buvo atskleisti praėjusios savaitės atradimai, ir sako, kad rezultatus reikėjo skelbti atvirai.",
-     "source": "Decrypt"
-    }
-   ],
-   "disclosure": "Istorijoje minimi Anthropic tyrimai. InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
-   "status": "primary",
-   "sources": [
-    {
-     "name": "NSA: raginimas nedelsiant pereiti prie postkvantinės kriptografijos",
-     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-     "published": "2026-12-02"
-    },
-    {
-     "name": "Decrypt: bitkoinas krenta po NSA įspėjimo",
-     "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-     "published": "2026-12-03"
-    },
-    {
-     "name": "Bloomberg (per swissinfo): rinkų apžvalga",
-     "url": "https://www.swissinfo.ch/eng/stocks-fall-as-bitcoin-rout-spurs-flight-from-risk:-markets-wrap/92478783",
-     "published": "2026-12-03"
-    },
-    {
-     "name": "BetaNews: Anthropic gardelių kriptografijos tyrimai",
-     "url": "https://betanews.com/article/anthropic-claude-lattice-cryptography-papers/",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "The Block: Strategy ir Coinbase akcijos smunka",
-     "url": "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656",
-     "published": "2026-12-03"
-    },
-    {
-     "name": "StockTitan: prekyba prieš atidarymą gruodžio 3 d.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026",
-     "published": "2026-12-03"
-    }
-   ]
-  },
-  {
-   "id": "buffett-mirtis",
-   "date": "2026-12-02",
-   "kind": "company",
-   "title": "Mirė Warrenas Buffettas – kas toliau Berkshire Hathaway?",
-   "symbols": [
-    "NYSE:BRK.B",
-    "NYSE:BRK.A"
-   ],
-   "lead": "Berkshire Hathaway gruodžio 1 d. pranešė, kad mirė jos garbės pirmininkas, 96 metų Warrenas Buffettas. Vadovavimas perduotas anksčiau, todėl akcijos reakcija kol kas siekia apie 1 %.",
-   "facts": [
-    "Generalinis direktorius nuo 2026 m. sausio 1 d. – Gregas Abelis, valdybos pirmininkas nuo rugsėjo – Howardas Buffettas.",
-    "Pranešime nurodyta, kad savo Berkshire akcijas W. Buffettas patikėjo vaikams Susie, Howardui ir Peteriui; po lapkričio dovanojimo jis turėjo 182 140 A klasės akcijų.",
-    "Outlook India: likusios akcijos iki 2034 m. pabaigos atiteks šeimos fondams; viena A akcija konvertuojama į 1 500 B akcijų, todėl šeimos balsų kontrolė mažės.",
-    "BRK.B po valandų prekybos krito ≈ 0,9 % (569,10 $), trečiadienį prieš prekybą – ≈ 1 %; Berkshire turi apie 373 mlrd. $ pinigų ir nemoka dividendų."
-   ],
-   "pro": [
-    {
-     "who": "Howardas Buffettas, Berkshire valdybos pirmininkas",
-     "text": "Pakartojo tėvo žodžius, kad bendrovė yra „puikiose rankose“.",
-     "source": "Business Wire"
-    },
-    {
-     "who": "Reuters",
-     "text": "Pažymi, kad G. Abelis aktyviau nei W. Buffettas naudoja pinigų atsargas – Berkshire vėl superka savas akcijas.",
-     "source": "Outlook India"
-    }
-   ],
-   "con": [
-    {
-     "who": "Judith Murphy, Startup Fortune",
-     "text": "Mano, kad G. Abelis pasitikėjimą, kurį turėjo W. Buffettas, dar turės užsitarnauti, o pirmasis išbandymas bus pinigų atsargų panaudojimas.",
-     "source": "Startup Fortune"
-    },
-    {
-     "who": "Outlook India",
-     "text": "Atkreipia dėmesį, kad fondams konvertuojant ir parduodant akcijas rinkoje ilgainiui atsiras daugiau B klasės akcijų.",
-     "source": "Outlook India"
-    }
-   ],
-   "status": "primary",
-   "sources": [
-    {
-     "name": "Berkshire Hathaway: pranešimas apie W. Buffetto mirtį",
-     "url": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "Outlook India: kas bus su Berkshire",
-     "url": "https://www.outlookindia.com/international/what-happens-to-berkshire-hathaway-after-warren-buffett-death-greg-abel-howard-buffett-cash-pile-shares-voting-control",
-     "published": "2026-12-02"
-    },
-    {
-     "name": "Startup Fortune: Berkshire akcija beveik nejudėjo",
-     "url": "https://startupfortune.com/berkshire-hathaway-shares-barely-move-after-warren-buffetts-death-at-96/",
-     "published": "2026-12-02"
-    },
-    {
-     "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
-     "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
-     "published": "2026-12-02"
     }
    ]
   }
