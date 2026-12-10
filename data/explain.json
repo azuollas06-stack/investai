@@ -1,34 +1,35 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-10",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-12-07",
-   "direction": "down",
-   "move": "≈ −7,8 % gruodžio 4 d. (138,81 $); gruodžio 7 d. po atidarymo – iki ≈ −8 %",
-   "headline": "NT 10-Q: ataskaita vėluoja dėl vidaus kontrolės trūkumų; Citi mažina tikslą",
+   "date": "2026-12-10",
+   "direction": "mixed",
+   "move": "+2,28 % gruodžio 9 d.; gruodžio 10 d. dienos eigoje ≈ −1,3 %",
+   "headline": "Pateikta vėluojanti 10-Q: tyrimai, galimos baudos, J. Huango alga – 1 $",
    "points": [
-    "Gruodžio 4 d. Nvidia pateikė SEC pranešimą NT 10-Q – nustatyti esminiai vidaus kontrolės trūkumai, susiję su valdybos tyrimu dėl J. Huang santykių; ataskaitą žada pateikti per 5 dienų pratęsimą.",
-    "Bendrovė teigia, kad ankstesnės finansinės ataskaitos dėl to neiškraipytos; penktadienį rinkos vertė sumažėjo ≈ 280 mlrd. $.",
-    "Gruodžio 7 d. Citi analitikas A. Malikas sumažino tikslinę kainą nuo 240 $ iki 190 $ (reitingas „pirkti“ paliktas) dėl valdysenos ir eksporto apribojimų rizikos."
+    "10-Q pateikta gruodžio 9 d. – paskutinę pratęsto termino dieną; vidaus kontrolės trūkumai anksčiau paskelbtų ataskaitų klaidų nesukėlė.",
+    "SEC, teisingumo ir prekybos departamentai bei kelios valstijos tiria Megaspeed, eksporto kontrolę ir vadovų elgesį; dėl kai kurių pristatymų Taivane galimos reikšmingos baudos.",
+    "J. Huangas neteko ≈ 189 mln. $ vertės neišdirbtų akcijų, bazinė alga sumažinta iki 1 $; nuo lapkričio 9 d. pateikti 8 akcininkų ieškiniai.",
+    "Gruodžio 10 d. J. Huangas liudija uždarame Atstovų rūmų žvalgybos komiteto posėdyje."
    ],
-   "context": "Gruodžio 9 d. – 10-Q pratęsimo terminas, J. Huang liudijimas Atstovų rūmuose ir FED sprendimas.",
+   "context": "Stifel teigė peržiūrėtų palankų vertinimą, jei tyrimas paliestų pajamų pripažinimą ar tiekimą pagrindiniams klientams.",
    "status": "primary",
    "sources": [
     {
-     "name": "Dealroom: Nvidia atidėjo 10-Q ir nurodė vidaus kontrolės trūkumus (Form NT 10-Q)",
-     "url": "https://dealroom.co/news/179071-nvidia-delays-its-quarterly-filing-and-flags-material-weaknesses-in-inte/",
-     "published": "2026-12-06"
+     "name": "SEC: Nvidia 10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+     "published": "2026-12-09"
     },
     {
-     "name": "Yahoo Finance: Citi 20 % sumažino Nvidia tikslinę kainą",
-     "url": "https://ca.finance.yahoo.com/news/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html",
-     "published": "2026-12-07"
+     "name": "Fortune: kas paaiškėjo iš 10-Q",
+     "url": "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/",
+     "published": "2026-12-09"
     },
     {
-     "name": "Oninvest: Nvidia ir Tesla tempia žemyn Nasdaq-100",
-     "url": "https://en.oninvest.com/article/nvidia-shares-plummeted-8-tesla-shares-13-they-dragged-down-the-nasdaq-100-index",
-     "published": "2026-12-07"
+     "name": "Investing.com: akcijos reakcija",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
+     "published": "2026-12-10"
     }
    ]
   },
@@ -63,41 +64,6 @@
     }
    ]
   },
-  "NYSE:IONQ": {
-   "date": "2026-11-17",
-   "direction": "down",
-   "move": "≈ −28 % nuo spalio akcijų emisijos (40 $)",
-   "headline": "Finansų direktoriaus pasitraukimas ir naujos akcijos rinkoje",
-   "points": [
-    "Lapkričio 13 d. akcija krito 6,4 % iki 28,88 $, kai bendrovė paskelbė, kad finansų direktorius Inder Singh pasitraukia nedelsiant.",
-    "Spalį IonQ pardavė naujų akcijų po 40 $, o lapkritį už akcijas įsigijo saugumo bendrovę Elisity (~1,3 mlrd. $). Buvusiems Elisity savininkams leista parduoti iki 34,6 mln. gautų akcijų – tai gali didinti pardavimo spaudimą.",
-    "Verslas tuo metu sparčiai auga: trečiojo ketvirčio pajamos išaugo 336 %, palyginti su praėjusiais metais."
-   ],
-   "context": "Kvantinių kompiuterių bendrovių akcijos istoriškai labai svyruoja – dideli šuoliai abiem kryptimis joms įprasti.",
-   "status": "primary",
-   "sources": [
-    {
-     "name": "IonQ prospekto priedas (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526461012/ionq-20261113.htm",
-     "published": "2026-11-13"
-    },
-    {
-     "name": "IonQ 10-Q ataskaita (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449829/ionq-20260930.htm",
-     "published": "2026-11-03"
-    },
-    {
-     "name": "IonQ Q3 pranešimas (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001824920/000119312526449779/ionq-ex99_1.htm",
-     "published": "2026-11-03"
-    },
-    {
-     "name": "Gotrade: CFO pasitraukimas",
-     "url": "https://www.heygotrade.com/en/news/ionq-ionq-stock-news-november-16-2026/",
-     "published": "2026-11-16"
-    }
-   ]
-  },
   "NASDAQ:RKLB": {
    "date": "2026-11-30",
    "direction": "up",
@@ -124,53 +90,33 @@
    ]
   },
   "BITSTAMP:BTCUSD": {
-   "date": "2026-12-07",
+   "date": "2026-12-10",
    "direction": "mixed",
-   "move": "Gruodžio 4 d. trumpam < 42 tūkst. $; gruodžio 7 d. ryte ≈ 47 tūkst. $ (+1,6 %)",
-   "headline": "Žemiausia kaina nuo 2024 m. pradžios, pirmadienį – nedidelis atšokimas",
+   "move": "+5,5–6,3 % gruodžio 9 d. (virš 50 tūkst. $), gruodžio 10 d. ≈ −4–5 % (< 48 tūkst. $)",
+   "headline": "Po FED kėlimo ir signalų apie tolesnius kėlimus – vėl žemiau 48 tūkst. $",
    "points": [
-    "Penktadienį bitkoinas trumpam nukrito žemiau 42 tūkst. $; iš bitkoino ETF ketvirtadienį ištraukta ≈ 716 mln. $.",
-    "Deutsche Bank kritimą sieja su griežtesne FED politika, ETF nutekėjimais, DI akcijų išpardavimu ir kriptografijos grėsmės baime.",
-    "Gruodžio 5–6 d. OpenAI ir Anthropic paskelbė, kad jų rastos kriptografijos silpnybės nėra tiesioginė grėsmė ir neveikia NIST postkvantinių standartų."
+    "Gruodžio 9 d. FED pakėlė palūkanas iki 4,00–4,25 % ir prognozuoja dar ≈ 0,5 p. p. kėlimų 2027 m.",
+    "Gruodžio 10 d. bitkoinas krito iki ≈ 47,9 tūkst. $; eteris – ≈ −2,4 % (≈ 1 466 $).",
+    "Spot bitkoino ETF pirmadienį–trečiadienį pritraukė 809 mln. $, lapkritį – rekordiniai 6,2 mlrd. $ ištraukimai.",
+    "Kripto akcijos (Coinbase, Robinhood, Strategy) prieš prekybą krito kartu su bitkoinu."
    ],
-   "context": "Gruodžio 9 d. – FED sprendimas.",
+   "context": "Bitget analitikas Lewisas Huangas sako, kad pats kėlimas jau buvo įkainotas.",
    "status": "media",
    "sources": [
     {
-     "name": "Saxo: Market Quick Take, gruodžio 7 d.",
-     "url": "https://www.home.saxo/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
-     "published": "2026-12-07"
+     "name": "Quartz: bitkoinas krenta po FED",
+     "url": "https://qz.com/bitcoin-falls-fed-rate-hikes-nscale-anthropic-121026",
+     "published": "2026-12-10"
     },
     {
-     "name": "Yahoo Finance: rinkos gruodžio 7 d. (tiesiogiai)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html",
-     "published": "2026-12-07"
+     "name": "Bloomberg (per Swissinfo): rinkų apžvalga",
+     "url": "https://www.swissinfo.ch/eng/stocks-fall-as-cpi-does-little-to-ease-fed-wagers:-markets-wrap/92516573",
+     "published": "2026-12-10"
     },
     {
-     "name": "CyberScoop: OpenAI ir Anthropic bendras pareiškimas dėl kriptografijos",
-     "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
-     "published": "2026-12-06"
-    }
-   ]
-  },
-  "OMXVSE:AKO1L": {
-   "date": "2026-11-18",
-   "direction": "mixed",
-   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: ketvirčio rezultatai",
-   "headline": "Pajamos augo, bet pelnas krito dėl grūdų maržų ir pieno kainų",
-   "points": [
-    "Lapkričio 18 d. paskelbti 3 mėn. (2026/27 finansinių metų) rezultatai: pajamos – 420,4 mln. € (+6,7 %), parduota 880,9 tūkst. t produkcijos (+11,3 %).",
-    "EBITDA sumažėjo 18 % iki 29,7 mln. €, grynasis pelnas – 40 % iki 11,7 mln. €.",
-    "Grūdų prekybos bendrasis pelnas sumažėjo 51 %, pieno pardavimo kainos – beveik 29 %; paukštininkystės pajamos išaugo iki ~90 mln. €.",
-    "Vadovybės teigimu, pieno kainos nuo rugpjūčio pradėjo atsigauti; dėl sezoniškumo ketvirčio rezultatai neatspindi viso metų."
-   ],
-   "context": "Investuotojų webinaras – lapkričio 19 d.; strategija „Akola 2030“ bus pristatyta 2027 m. vasarį.",
-   "status": "unverified",
-   "sources": [
-    {
-     "name": "Akola Group: 3 mėn. rezultatai",
-     "url": "https://www.globenewswire.com/news-release/2026/11/18/3405390/0/en/akola-group-generated-eur-30-million-ebitda-in-3-months-of-fy-2026-2027.html",
-     "published": "2026-11-18"
+     "name": "Yahoo Finance: rinkos gruodžio 9 d.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-9-220941671.html",
+     "published": "2026-12-09"
     }
    ]
   },
@@ -330,28 +276,34 @@
    ]
   },
   "NASDAQ:ANT": {
-   "date": "2026-12-07",
-   "direction": "down",
-   "move": "≈ −3 % prieš prekybą gruodžio 7 d. (ankstesnę savaitę – daugiau nei +30 %)",
-   "headline": "D. Amodei pakartojo remiąs tik pasaulinį, patikrinamą DI lėtinimą",
+   "date": "2026-12-10",
+   "direction": "mixed",
+   "move": "+1,43 % gruodžio 9 d. (118,47 $), ≈ +0,8 % prieš prekybą gruodžio 10 d.",
+   "headline": "Nscale sustabdė Anthropic skirto duomenų centro statybas; Rosenblatt pradėjo vertinti",
    "points": [
-    "Sekmadienį D. Amodei rašė, kad remtų tik pasaulinį, patikrinamą ir Kiniją apimantį DI plėtros sulėtinimą, nors tokios galimybės tikimybę vadina „labai maža“; vienašališkai stabdyti nesiūlo.",
-    "Jis siūlo griežtesnį reguliavimą, puslaidininkių eksporto kontrolę ir modelių distiliavimo ribojimus.",
-    "Savaitgalį Anthropic ir OpenAI bendrame pareiškime teigė, kad jų rastos kriptografijos silpnybės nėra tiesioginė grėsmė visuomenei."
+    "Gruodžio 9 d. Nscale laikinai sustabdė 45 mlrd. $ sutartimi Anthropic išnuomoto Monarch centro statybas, kol bus gautas finansavimas (tikimasi 2027 m. I ketv.).",
+    "Sutartis leidžia Anthropic pasitraukti, jei Nscale nesilaikys pajėgumų terminų; Anthropic komentaro šaltiniuose nėra.",
+    "Rosenblatt gruodžio 9 d. pradėjo vertinti akciją su reitingu „pirkti“ ir 145 $ tiksline kaina.",
+    "Gruodžio 15 d. pardavimui gali tapti prieinama ≈ 303 mln. akcijų – 22V Research vertinimu, laisvai prekiaujamų akcijų skaičius padidėtų ≈ 21 %."
    ],
    "context": "Gruodžio 15 d. – pirmasis lock-up palengvinimas; gruodžio 21 d. – įtraukimas į Nasdaq-100.",
    "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
    "status": "media",
    "sources": [
     {
-     "name": "Yahoo Finance: Anthropic akcija −3 % po D. Amodei pasisakymo",
-     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-fall-3-ceo-112147084.html",
-     "published": "2026-12-07"
+     "name": "MarketScreener: Nscale ir ANT kaina",
+     "url": "https://www.marketscreener.com/quote/stock/ANTHROPIC-PBC-209670355/news/Nscale-suspends-construction-of-Anthropic-computing-campus-over-lack-of-secured-financing-54917701/",
+     "published": "2026-12-10"
     },
     {
-     "name": "CyberScoop: OpenAI ir Anthropic bendras pareiškimas dėl kriptografijos",
-     "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
-     "published": "2026-12-06"
+     "name": "Yahoo Finance: Rosenblatt pradeda vertinti ANT",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ant-approaches-50-gains-since-081440732.html",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "Yahoo Finance: rinkos gruodžio 10 d.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
+     "published": "2026-12-10"
     }
    ]
   },
@@ -440,26 +392,25 @@
    ]
   },
   "EURONEXT:ASML": {
-   "date": "2026-12-04",
+   "date": "2026-12-10",
    "direction": "down",
-   "move": "≈ −4,4 % gruodžio 4 d. ryte, vėliau ≈ −1,4 %",
-   "headline": "Europos lustų akcijos krenta dėl abejonių DI investicijų grąža",
+   "move": "≈ −1,2 % gruodžio 10 d. ryte",
+   "headline": "Įspėjo apie JAV įstatymo projektą, galintį riboti pardavimus Kinijai",
    "points": [
-    "Reuters duomenimis, ASML ryte krito 4,4 %; agentūra mini ir patikslintą restruktūrizacijos planą (gali būti atleista mažiau darbuotojų nei planuota).",
-    "GuruFocus kritimą sieja su WSJ pranešimu apie OpenAI pajamas; ASM International krito daugiau nei 4,5 %, Soitec – daugiau nei 6,5 %.",
-    "Europos technologijų sektorius ryte buvo −1,24 %, o STOXX 600 vėliau kilo dėl gynybinių akcijų."
+    "Gruodžio 9 d. ASML įspėjo, kad JAV Kongrese svarstomas įstatymas, galintis dar labiau apriboti kai kurios lustų gamybos įrangos pardavimus Kinijai, gali turėti „nenumatytų pasekmių“.",
+    "Gruodžio 10 d. Europos technologijų sektorius krito ≈ 1,1 % po FED signalų apie tolesnius kėlimus."
    ],
    "status": "media",
    "sources": [
     {
-     "name": "Reuters (per KFGO): Europos akcijos ryte",
-     "url": "https://kfgo.com/2026/12/04/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain/",
-     "published": "2026-12-04"
+     "name": "Reuters (per KFGO): Europos akcijos gruodžio 10 d.",
+     "url": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
+     "published": "2026-12-10"
     },
     {
-     "name": "GuruFocus: ASML ir Europos lustų akcijos krenta",
-     "url": "https://www.gurufocus.com/news/9239998/asml-leads-european-chip-selloff-as-ai-concerns-lift-defensive-stocks",
-     "published": "2026-12-04"
+     "name": "Benzinga: rinkų suvestinė",
+     "url": "https://www.benzinga.com/markets/market-summary/26/12/64032953/dow-tumbles-500-points-us-inflation-rate-holds-at-3-7",
+     "published": "2026-12-10"
     }
    ]
   },
@@ -488,28 +439,28 @@
    ]
   },
   "NASDAQ:MU": {
-   "date": "2026-12-07",
-   "direction": "down",
-   "move": "−8,9 % gruodžio 7 d. (662,54 $ 9:47 Niujorko laiku; ankstesnis uždarymas – 727,08 $)",
-   "headline": "Bernstein pažemino reitingą: atminties kainos artėja prie piko",
+   "date": "2026-12-10",
+   "direction": "up",
+   "move": "+11,1 % gruodžio 9 d. (739,08 $)",
+   "headline": "Baigėsi CHIPS Act apribojimas – galima naudoti 35 mlrd. $ supirkimo programą",
    "points": [
-    "Bernstein analitikas M. Li sumažino reitingą nuo „outperform“ iki „market-perform“, tikslinę kainą – nuo 1 300 $ iki 760 $.",
-    "Jo argumentas: atminties ciklas krypsta į normalizaciją, įprastinės DRAM perspektyvos 2027 m. prastesnės nei HBM.",
-    "Gruodžio 3 d. Goldman Sachs, priešingai, pakėlė reitingą iki „pirkti“ (tikslas 1 100 $), tikėdamasis įtemptos DRAM pasiūlos 2027 m.",
-    "Nuo metų pradžios akcija ≈ +132 %, bet ≈ 47 % žemiau 52 sav. aukštumos (1 255 $)."
+    "Gruodžio 9 d. baigėsi dvejų metų apribojimas didelės apimties savų akcijų supirkimui, susijęs su ≈ 6,2 mlrd. $ CHIPS Act finansavimu.",
+    "Spalį valdyba padidino supirkimo programą iki daugiau nei 35 mlrd. $; finansų vadovas apie šį terminą užsiminė dar rugsėjį.",
+    "Prekybos apimtis – 48,4 mln. akcijų, ≈ 58 % daugiau nei 3 mėn. vidurkis.",
+    "RBC sumažino tikslinę kainą nuo 1 500 iki 1 000 $ (reitingas nepakeistas), Bernstein pirmadienį pažemino reitingą iki „market perform“."
    ],
-   "context": "Rezultatai – gruodžio 17 d.",
+   "context": "Gruodžio 7 d. akcija krito ≈ 9 % po Bernstein reitingo sumažinimo; ketvirčio rezultatai – gruodžio 17 d.",
    "status": "media",
    "sources": [
     {
-     "name": "Unusual Whales: Bernstein pažemino Micron reitingą",
-     "url": "https://unusualwhales.com/news/micron-stock-falls-bernstein-downgrade-memory-price-peak-2026-12-07",
-     "published": "2026-12-07"
+     "name": "Yahoo Finance: Micron +10 % – 35 mlrd. $ supirkimas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-jumps-10-35-billion-184716562.html",
+     "published": "2026-12-09"
     },
     {
-     "name": "Stocktwits: Goldman Sachs pakėlė Micron reitingą (gruodžio 3 d.)",
-     "url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-upgraded-by-goldman-sachs-after-pullback-analyst-sees-tight-dram-supply-supporting-2027-outlook/cN55oBRR9qx",
-     "published": "2026-12-03"
+     "name": "Yahoo Finance: rinkos gruodžio 9 d.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-9-220941671.html",
+     "published": "2026-12-09"
     }
    ]
   },
@@ -1180,21 +1131,33 @@
    ]
   },
   "NASDAQ:AVGO": {
-   "date": "2026-12-04",
-   "direction": "down",
-   "move": "≈ −4,5 % prieš prekybą gruodžio 4 d.",
-   "headline": "Krenta kartu su lustų sektoriumi prieš gruodžio 9 d. rezultatus",
+   "date": "2026-12-10",
+   "direction": "up",
+   "move": "+1,39 % gruodžio 9 d. (316,37 $), ≈ +1–1,5 % prieš prekybą gruodžio 10 d. (≈ 321 $)",
+   "headline": "IV ketv. rezultatai ir I ketv. prognozė viršijo lūkesčius",
    "points": [
-    "WSJ pranešimas: OpenAI lapkričio pabaigoje metinis pajamų tempas ≈ 50 mlrd. $ – ≈ 20 % mažesnis už vidinį IV ketv. tikslą (OpenAI nekomentavo).",
-    "Reuters (cituojamas The Boston Report) duomenimis, Broadcom prieš prekybą krito ≈ 4,5 %, Intel – ≈ 5,8 %."
+    "IV fin. ketv. pajamos – 35,44 mlrd. $ (+97 %), koreguotas EPS – 3,91 $; analitikai tikėjosi ≈ 34,89 mlrd. $ pajamų.",
+    "DI puslaidininkių pajamos – 22,3 mlrd. $ (+245 %); I ketv. prognozė – ≈ 38,7 mlrd. $ pajamų, iš jų 26 mlrd. $ DI.",
+    "Dividendas padidintas iki 0,72 $ (+11 %), paskelbtas 20 mlrd. $ savų akcijų supirkimas.",
+    "Garantijos dviejų DI klientų pajėgumų nuomai turėtų išaugti iki ≈ 50 mlrd. $ (dabar 1,5 mlrd. $); vadovybė tikimybę, kad jų prireiks, vadina minimalia."
    ],
-   "context": "Broadcom IV ketv. rezultatai – gruodžio 9 d.",
-   "status": "unverified",
+   "context": "Dividendų įrašo data – gruodžio 21 d., išmokėjimas – gruodžio 31 d. Iki gruodžio 9 d. akcija nuo metų pradžios buvo ≈ −8 %.",
+   "status": "primary",
    "sources": [
     {
-     "name": "The Boston Report: OpenAI atsilieka nuo IV ketv. tikslo",
-     "url": "https://thebostonreport.com/2026/12/04/openai-q4-revenue-target-ai-stocks",
-     "published": "2026-12-04"
+     "name": "Broadcom: IV ketv. rezultatai",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html",
+     "published": "2026-12-09"
+    },
+    {
+     "name": "Yahoo Finance: akcija po rezultatų",
+     "url": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "Yahoo Finance: analitikų reakcijos",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/absolutely-crushes-analysts-laud-broadcom-023813442.html",
+     "published": "2026-12-10"
     }
    ]
   },
@@ -1219,6 +1182,59 @@
      "name": "Reuters (per WTBX): Europos akcijos gruodžio 7 d.",
      "url": "https://wtbx.com/2026/12/07/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus/",
      "published": "2026-12-07"
+    }
+   ]
+  },
+  "NASDAQ:ADBE": {
+   "date": "2026-12-10",
+   "direction": "down",
+   "move": "≈ −5,7 % gruodžio 9 d.; po valandų prekybos ≈ −5,6 % (196,55 $), gruodžio 10 d. prieš prekybą ≈ −6,5 %",
+   "headline": "2027 fin. m. pajamų prognozė ≈ 1 mlrd. $ mažesnė už lūkesčius",
+   "points": [
+    "IV fin. ketv. pajamos – 6,87 mlrd. $ (+11 %; lūkesčiai 6,83 mlrd. $), koreguotas EPS – 6,38 $ (lūkesčiai 6,33 $).",
+    "2027 fin. m. pajamų prognozė – 27,9–28,1 mlrd. $, analitikų vidurkis – 29,05 mlrd. $."
+   ],
+   "context": "Lapkritį akcija turėjo prasčiausią lapkričio mėnesį nuo 2008 m. (24/7 Wall St.).",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Stock Analysis: Adobe prognozė nesiekia lūkesčių",
+     "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/",
+     "published": "2026-12-09"
+    },
+    {
+     "name": "MyAllies: judintojai prieš prekybą",
+     "url": "https://news.apps.myallies.com/story/207678/premarket-market-movers-broadcom-beats-earnings-adobe-slumps-on-weak-guidance",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "24/7 Wall St.: Adobe lapkritis",
+     "url": "https://247wallst.com/investing/2026/12/01/adobe-adbe-stock-just-had-its-worst-november-since-2008-buy-the-dip-before-earnings/",
+     "published": "2026-12-01"
+    }
+   ]
+  },
+  "OMXVSE:IGN1L": {
+   "date": "2026-12-10",
+   "direction": "mixed",
+   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: dividendai",
+   "headline": "Akcininkai patvirtino 0,40 € dividendus; ex-data – gruodžio 23 d.",
+   "points": [
+    "Gruodžio 10 d. neeilinis akcininkų susirinkimas patvirtino 0,40 € akcijai (≈ 28,96 mln. €) dividendus už 9 mėn. iki rugsėjo 30 d.",
+    "Ex-data – gruodžio 23 d., teisių apskaitos diena – gruodžio 28 d., išmokėjimas – 2027 m. sausio 7 d.",
+    "Patvirtinti nauji įstatai: valdyba didinama nuo 5 iki 6 narių."
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Ignitis grupė: susirinkimo sprendimai",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419260/0/lt/ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "Ignitis grupė: visuotiniai susirinkimai",
+     "url": "https://ignitisgrupe.lt/en/general-meetings",
+     "published": "2026-12-10"
     }
    ]
   }

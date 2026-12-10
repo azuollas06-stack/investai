@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-10",
+ "weekday": "ketvirtadienis",
+ "title": "FED pakėlė palūkanas iki 4,00–4,25 %; Broadcom viršijo lūkesčius",
+ "lead": "FED vienbalsiai pakėlė palūkanas 0,25 p. p. ir prognozuoja dar kėlimų 2027 m.; lapkričio infliacija JAV – 3,7 %, Dow ≈ −1,3 %. Broadcom pajamos beveik padvigubėjo, Nvidia pateikė vėluojančią 10-Q ataskaitą, Nscale sustabdė Anthropic duomenų centro statybas, Ignitis akcininkai patvirtino 0,40 € dividendus.",
+ "generated_at": "2026-12-10T17:05:00+02:00",
+ "prices_available": false,
+ "sections": [
+  {
+   "id": "rinka",
+   "title": "Rinkos nuotaika",
+   "items": [
+    {
+     "headline": "FED pakėlė palūkanas 0,25 p. p. iki 4,00–4,25 % ir žada daugiau",
+     "tags": [
+      "SPY",
+      "QQQ"
+     ],
+     "text": "Gruodžio 9 d. FED vienbalsiai (12:0) pakėlė bazinių palūkanų intervalą iki 4,00–4,25 % – tai antras kėlimas per tris mėnesius. Narių prognozių mediana 2027 m. pabaigai – 4,6 % (rugsėjį buvo 4,1 %); 17 iš 18 narių tikisi aukštesnių palūkanų nei dabar. FED pirmininkas Kevinas Warshas sakė, kad tendencijos rodė, jog „reikėjo tolesnių veiksmų“, o darbo rinką apibūdino kaip artimą visiškam užimtumui. Bent dešimt JAV bankų pakėlė bazinę (prime) palūkanų normą iki 7,25 %.",
+     "why": "Didesnės palūkanos brangina skolinimąsi įmonėms ir namų ūkiams; tai ypač jautru skola besiremiančioms DI infrastruktūros bendrovėms. LSEG duomenimis, prekiautojai iki 2027 m. pabaigos tikisi dar ≈ 0,5 p. p. kėlimų. ECB sprendimas – gruodžio 17 d.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "StockTitan: FED sprendimas gruodžio 9 d.",
+       "url": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026",
+       "type": "media",
+       "published": "2026-12-09T00:00:00+00:00"
+      },
+      {
+       "name": "Al Jazeera: FED pakėlė palūkanas paskutiniame metų posėdyje",
+       "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+       "type": "media",
+       "published": "2026-12-09T00:00:00+00:00"
+      },
+      {
+       "name": "Reuters (per KFGO): Europos akcijos po FED sprendimo",
+       "url": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "JAV infliacija lapkritį – 3,7 %, Dow ≈ −1,3 %, bitkoinas < 48 tūkst. $",
+     "tags": [
+      "DIA",
+      "SPY",
+      "QQQ",
+      "BTC"
+     ],
+     "text": "Lapkričio vartotojų kainos JAV per mėnesį sumažėjo 0,1 % (dėl pigesnės naftos), metinė infliacija liko 3,7 %; branduolinė (be maisto ir energijos) – +0,2 % per mėnesį ir 2,9 % per metus. Visi skaičiai atitiko ekonomistų lūkesčius. Pirminių nedarbo pašalpų prašymų – 193 tūkst. (+12 tūkst.). Trečiadienį S&P 500 uždarė 7 258,07 (beveik nepakito), Nasdaq – 24 063,38 (+0,16 %). Ketvirtadienį apie 10 val. Niujorko laiku Dow buvo ≈ −1,3 % (≈ 50 044), S&P 500 ≈ −0,4 %, Nasdaq – apie nulį; 10 m. obligacijų pajamingumas ≈ 4,94–4,98 %, VIX ≈ 20. Bitkoinas, trečiadienį pakilęs ≈ 5,5–6 % virš 50 tūkst. $, ketvirtadienį krito ≈ 4–5 % iki ≈ 48 tūkst. $; eteris ≈ −2,4 % (≈ 1 466 $).",
+     "why": "Goldman Sachs Asset Management atstovė Lindsay Rosner mano, kad atkakli infliacija palieka sausio kėlimą „ant stalo“; Regan Capital atstovas Skyleris Weinandas atkreipia dėmesį, kad infliacija rodo vėsimo ženklų. Bitget analitikas Lewisas Huangas sako, kad pats kėlimas jau buvo įkainotas.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "StockTitan: lapkričio CPI ataskaita",
+       "url": "https://stocktitan.net/articles/november-2026-cpi-inflation-report",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: rinkos gruodžio 10 d. (tiesiogiai)",
+       "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      },
+      {
+       "name": "Bloomberg (per Swissinfo): rinkų apžvalga po CPI",
+       "url": "https://www.swissinfo.ch/eng/stocks-fall-as-cpi-does-little-to-ease-fed-wagers:-markets-wrap/92516573",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: rinkos gruodžio 9 d.",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-9-220941671.html",
+       "type": "media",
+       "published": "2026-12-09T00:00:00+00:00"
+      },
+      {
+       "name": "Quartz: bitkoinas krenta po FED signalų",
+       "url": "https://qz.com/bitcoin-falls-fed-rate-hikes-nscale-anthropic-121026",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Europa: STOXX 600 krenta, technologijos −1,1 %, ASML −1,2 %",
+     "tags": [
+      "STOXX600",
+      "ASML"
+     ],
+     "text": "Ryte STOXX 600 buvo ≈ −0,3 % (654,22), vėliau – ≈ −0,4–0,7 %; DAX ≈ −0,4 %, CAC 40 ≈ −0,2 %. Labiausiai krito technologijų sektorius (−1,1 %), sveikatos priežiūra (−0,6 %) ir bankai (−0,5 %). ASML krito ≈ 1,2 % – bendrovė trečiadienį įspėjo, kad JAV Kongrese svarstomas įstatymas, galintis dar labiau apriboti jos įrangos pardavimus Kinijai, gali turėti „nenumatytų pasekmių“. Vokietijos infliacija lapkritį patvirtinta – 2,7 %. Euras atpigo ≈ 0,4 % iki 1,085 $.",
+     "why": "Europos rinkas veikia FED signalai ir JAV technologijų sektoriaus nuotaikos; ECB sprendimas – gruodžio 17 d.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Reuters (per KFGO): Europos akcijos gruodžio 10 d.",
+       "url": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      },
+      {
+       "name": "Benzinga: rinkų suvestinė gruodžio 10 d.",
+       "url": "https://www.benzinga.com/markets/market-summary/26/12/64032953/dow-tumbles-500-points-us-inflation-rate-holds-at-3-7",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imones",
+   "title": "Įmonių naujienos",
+   "items": [
+    {
+     "headline": "Broadcom: pajamos +97 %, DI lustų pajamos +245 %, prognozė viršija lūkesčius",
+     "tags": [
+      "AVGO"
+     ],
+     "text": "IV fin. ketvirtį Broadcom pajamos siekė 35,44 mlrd. $ (+97 %; analitikai tikėjosi ≈ 34,89 mlrd. $), koreguotas EPS – 3,91 $ (+101 %), DI puslaidininkių pajamos – 22,3 mlrd. $ (+245 %). I ketv. prognozė – ≈ 38,7 mlrd. $ pajamų (lūkesčiai ≈ 36,98 mlrd. $), iš jų DI – 26 mlrd. $. Ketvirčio dividendas padidintas 11 % iki 0,72 $ (įrašo data – gruodžio 21 d.), paskelbtas naujas 20 mlrd. $ savų akcijų supirkimas. Bendrovės garantijos dviejų DI klientų skaičiavimo pajėgumų nuomai iki 2027 fin. m. pabaigos turėtų išaugti iki ≈ 50 mlrd. $ (dabar 1,5 mlrd. $). Akcija prieš prekybą ketvirtadienį – ≈ +1–1,5 % (≈ 321 $).",
+     "why": "Analitikas Patrickas Moorheadas (Moor Insights) rezultatus vadina labai stipriais, Gary Blackas (The Future Fund) mano, kad jie gali sumažinti DI akcijų pardavimų spaudimą. Kita vertus, Yahoo Finance primena, kad po trijų iš keturių pastarųjų lūkesčius viršijusių ataskaitų akcija krito, o investuotojams vis dar rūpi, kaip finansuojamos DI investicijos.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Broadcom: IV ketv. ir 2026 fin. m. rezultatai",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html",
+       "type": "primary",
+       "published": "2026-12-09T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: Broadcom akcija po rezultatų",
+       "url": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: analitikų reakcijos ir 50 mlrd. $ garantijos",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/absolutely-crushes-analysts-laud-broadcom-023813442.html",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia pateikė vėluojančią 10-Q: J. Huango alga – 1 $, įspėja apie galimas baudas",
+     "tags": [
+      "NVDA"
+     ],
+     "text": "Paskutinę pratęsto termino dieną (gruodžio 9 d.) Nvidia pateikė ketvirčio ataskaitą SEC. Joje nurodyti vidaus kontrolės trūkumai (anksčiau paskelbtų finansinių ataskaitų klaidų jie nesukėlė), JAV teisingumo departamento, SEC, Prekybos departamento ir kelių valstijų tyrimai dėl Megaspeed, eksporto kontrolės ir vadovų elgesio, peržiūrimi tam tikri kontroliuojamų produktų pristatymai Taivane – galimos baudos gali būti reikšmingos. Jensenas Huangas neteko ≈ 189 mln. $ vertės neišdirbtų akcijų, jo bazinė alga sumažinta iki 1 $; nuo lapkričio 9 d. pateikti 8 akcininkų ieškiniai. Akcija trečiadienį pakilo 2,28 %, ketvirtadienį prekyba svyravo apie ≈ −1 %. Ketvirtadienį J. Huangas liudija uždarame Atstovų rūmų žvalgybos komiteto posėdyje.",
+     "why": "Laiku (su pratęsimu) pateikta ataskaita leidžia išvengti Nasdaq įspėjimo, tačiau tyrimų rezultatai ir galimų baudų dydis kol kas nežinomi. Stifel teigė peržiūrėtų savo palankų vertinimą, jei tyrimas paliestų pajamų pripažinimą ar galimybę tiekti pagrindiniams klientams.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "SEC: Nvidia 10-Q (ketvirtis iki spalio 25 d.)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+       "type": "primary",
+       "published": "2026-12-09T00:00:00+00:00"
+      },
+      {
+       "name": "Fortune: kas paaiškėjo iš Nvidia 10-Q",
+       "url": "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/",
+       "type": "media",
+       "published": "2026-12-09T00:00:00+00:00"
+      },
+      {
+       "name": "Investing.com: Nvidia 10-Q ir akcijos reakcija",
+       "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Micron +11 % dėl akcijų supirkimo; Adobe ≈ −6 % dėl silpnos prognozės",
+     "tags": [
+      "MU",
+      "ADBE"
+     ],
+     "text": "Gruodžio 9 d. Micron akcija pakilo 11,1 % iki 739,08 $: baigėsi dvejų metų apribojimas didelės apimties supirkimams, susijęs su ≈ 6,2 mlrd. $ CHIPS Act finansavimu, todėl bendrovė gali naudoti daugiau nei 35 mlrd. $ supirkimo programą. Adobe IV ketv. pajamos (6,87 mlrd. $, +11 %) ir koreguotas EPS (6,38 $) viršijo lūkesčius, bet 2027 fin. m. pajamų prognozė (27,9–28,1 mlrd. $) ≈ 1 mlrd. $ mažesnė už analitikų vidurkį (29,05 mlrd. $); akcija po valandų prekybos – ≈ −5,6 % (196,55 $), ketvirtadienį prieš prekybą – ≈ −6,5 %.",
+     "why": "Micron atveju RBC sumažino tikslinę kainą iki 1 000 $, bet paliko teigiamą reitingą, o Bernstein pirmadienį pažemino reitingą, perspėdamas apie ciklo piko riziką. Adobe atveju investuotojai daugiausia vertina ateities prognozę, o ne praėjusio ketvirčio rezultatus.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Yahoo Finance: Micron +10 % – prasideda 35 mlrd. $ supirkimas",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/micron-jumps-10-35-billion-184716562.html",
+       "type": "media",
+       "published": "2026-12-09T00:00:00+00:00"
+      },
+      {
+       "name": "Stock Analysis: Adobe prognozė nesiekia lūkesčių",
+       "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/",
+       "type": "media",
+       "published": "2026-12-09T00:00:00+00:00"
+      },
+      {
+       "name": "MyAllies: rinkos judintojai prieš prekybą",
+       "url": "https://news.apps.myallies.com/story/207678/premarket-market-movers-broadcom-beats-earnings-adobe-slumps-on-weak-guidance",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nscale sustabdė Anthropic skirto duomenų centro statybas dėl finansavimo",
+     "tags": [
+      "ANT",
+      "CRWV",
+      "NBIS",
+      "ORCL"
+     ],
+     "text": "Britų bendrovė Nscale (tarp investuotojų – Nvidia) gruodžio 9 d. vakare pranešė laikinai stabdanti Monarch duomenų centro Vakarų Virdžinijoje statybas, nes visas finansavimas dar negautas; jį tikimasi užbaigti 2027 m. I ketv. Rugpjūtį Anthropic sutiko šešerius metus nuomotis šio centro pajėgumus už ≈ 45 mlrd. $; sutartis leidžia Anthropic pasitraukti, jei terminai nebus įvykdyti. Bloomberg duomenimis, projektui reikia bent 30 mlrd. $. Nscale taip pat atsisakė 1,65 mlrd. $ Anyscale įsigijimo, o IPO atidėjo į 2027 m. Po valandų prekybos CoreWeave krito ≈ 2,2 %, Nebius ≈ 2,5 %; Anthropic akcija trečiadienį uždarė 118,47 $ (+1,43 %), ketvirtadienį prieš prekybą buvo ≈ +0,8 %.",
+     "why": "Tai dar vienas ženklas, kad DI infrastruktūros finansavimas brangsta ir lėtėja. Turinį rengia Claude (Anthropic modelis), todėl pateikiami tik faktai be savo vertinimo; abiejų pusių nuomonės – skiltyje „Naujienos ir įvykiai“.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "SiliconRepublic: Nscale stabdo statybas",
+       "url": "https://www.siliconrepublic.com/business/nscale-halts-data-centre-build-for-anthropic-amid-cash-troubles",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      },
+      {
+       "name": "MarketScreener: Nscale ir Anthropic akcija",
+       "url": "https://www.marketscreener.com/quote/stock/ANTHROPIC-PBC-209670355/news/Nscale-suspends-construction-of-Anthropic-computing-campus-over-lack-of-secured-financing-54917701/",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: neocloud akcijos krenta",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html",
+       "type": "media",
+       "published": "2026-12-10T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Ignitis: 0,40 € dividendai, ex-data – gruodžio 23 d.; Artea supirko 3 mln. akcijų",
+     "tags": [
+      "IGN1L",
+      "ROE1L",
+      "dividendai"
+     ],
+     "text": "Gruodžio 10 d. Ignitis grupės neeilinis akcininkų susirinkimas patvirtino 0,40 € akcijai (iš viso ≈ 28,96 mln. €) dividendus už devynis mėnesius iki rugsėjo 30 d. Ex-data – gruodžio 23 d., teisių apskaitos diena – gruodžio 28 d., išmokėjimas – 2027 m. sausio 7 d. Taip pat patvirtinti nauji įstatai: valdyba didinama nuo 5 iki 6 narių. Artea bankas lapkričio 30 – gruodžio 8 d. įsigijo 3 mln. savų akcijų už 2,55 mln. € (vidutiniškai ≈ 0,85 €); jas planuojama skirti darbuotojams.",
+     "why": "Norint gauti Ignitis dividendus, akcijas reikia turėti iki ex-datos (pirkti ne vėliau kaip gruodžio 22 d.).",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Ignitis grupė: neeilinio akcininkų susirinkimo sprendimai",
+       "url": "https://www.globenewswire.com/news-release/2026/12/10/3419260/0/lt/ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html",
+       "type": "primary",
+       "published": "2026-12-10T00:00:00+00:00"
+      },
+      {
+       "name": "Artea bankas: įsigijo savų akcijų",
+       "url": "https://www.globenewswire.com/news-release/2026/12/09/3418237/0/lt/ab-artea-bankas-%C4%AFsigijo-sav%C5%B3-akcij%C5%B3.html",
+       "type": "primary",
+       "published": "2026-12-09T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obligacijos",
+   "title": "Obligacijos",
+   "items": [
+    {
+     "headline": "Tewox atšaukė trečiosios obligacijų dalies viešą siūlymą",
+     "tags": [
+      "Tewox",
+      "obligacijos"
+     ],
+     "text": "Gruodžio 10 d. Tewox pranešė atšaukianti gruodžio 1 d. pradėtą trečiosios obligacijų dalies (ISIN LT0000138281) viešą siūlymą. Priežastis – neapibrėžtumas finansų rinkose; bendrovė planuoja stiprinti nuosavą kapitalą pritraukdama naujų akcininkų investicijų.",
+     "why": "Platinimas turėjo baigtis gruodžio 15 d.; bendrovė grįžimą į obligacijų rinką atideda.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Tewox: pranešimas dėl trečiosios obligacijų dalies",
+       "url": "https://www.globenewswire.com/news-release/2026/12/10/3418858/0/en/notice-regarding-the-offering-of-the-third-tranche-of-ab-tewox-bonds.html",
+       "type": "primary",
+       "published": "2026-12-10T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-11",
+   "text": "Nasdaq-100 metinės peržiūros rezultatai",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Oracle II fin. ketvirčio rezultatai; Invalda INVL dividendų ex-data",
+   "url": "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Pirmasis Anthropic akcijų lock-up palengvinimas (≈ 303 mln. akcijų)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "ECB palūkanų sprendimas; Micron rezultatai",
+   "url": "https://www.financecalendar.com/event/ecb-rate-decision-december-2026/"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Anthropic įtraukiama į Nasdaq-100; Broadcom dividendų įrašo data",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Ignitis grupės dividendų (0,40 €) ex-data",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419260/0/lt/ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Ignitis grupės dividendų išmokėjimas",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419260/0/lt/ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  }
+ ]
+}
