@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-11",
+ "weekday": "penktadienis",
+ "title": "Dow −1 587 p. dėl DI finansavimo baimių; penktadienį – atokvėpis",
+ "lead": "Ketvirtadienį JAV indeksai krito ≈ 3 % – investuotojus gąsdino DI infrastruktūros finansavimas ir tolesni FED kėlimai; Nvidia −5,5 %, Caterpillar −7,8 %. Penktadienį Azija ir Europa smuko paskui, JAV rinka atsidarė beveik be pokyčių, nafta pigo ≈ 5–6 %. Dell krito, Nvidia keičiant pardavimo modelį, GameStop – dėl milžiniškos emisijos; Grigeo neteko gamyklos Ukrainoje.",
+ "generated_at": "2026-12-11T17:05:00+02:00",
+ "prices_available": false,
+ "sections": [
+  {
+   "id": "rinka",
+   "title": "Rinkos nuotaika",
+   "items": [
+    {
+     "headline": "Ketvirtadienio išpardavimas: Dow −1 587 p., S&P 500 −2,9 %, Nasdaq −3 %",
+     "tags": [
+      "DIA",
+      "SPY",
+      "QQQ",
+      "NVDA",
+      "CAT"
+     ],
+     "text": "Gruodžio 10 d. Dow Jones krito 1 586,58 punkto (−3,13 %) iki 49 148,59 – tai blogiausia diena nuo lapkričio pradžios; S&P 500 −2,91 % (7 046,57), Nasdaq Composite −3,03 % (23 334,34). Krito beveik 95 % S&P 500 bendrovių. Nvidia nukrito ≈ 5,5 %, Alphabet −3,7 %, Microsoft −3,6 %, Apple −3,1 %, Caterpillar ≈ −7,8 %; Nebius −9,9 %, CoreWeave −6,4 %. Lustų fondas smuko ≈ 5,1 %, VIX pakilo ≈ 26,5 % iki 26,23, o KBW bankų indeksas įžengė į „meškų“ rinką (≥ 20 % žemiau piko). Priežastimis įvardijamos abejonės dėl DI infrastruktūros finansavimo (Nscale sustabdė Anthropic skirto duomenų centro statybas, Nvidia 10-Q įspėjo apie partnerių finansavimo sunkumus) ir FED signalai apie dar du kėlimus 2027 m. Prezidentas D. Trumpas kritiką dėl kritimo nukreipė į FED.",
+     "why": "Lazard strategas Ronas Temple'as tai vadina „perkalibravimu“ – DI lūkesčiai buvo per aukšti. Ed Yardeni pastebi, kad jei DI projektai negauna finansavimo, tai skolintojų nepasitikėjimo ženklas. Morgan Stanley ir Barclays dabar tikisi bent dviejų kėlimų kitąmet.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Fox Business (per Yahoo Finance): Dow krito ≈ 1 587 p.",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-over-1-500-195240205.html",
+       "type": "media",
+       "published": "2026-12-10T20:00:00+00:00"
+      },
+      {
+       "name": "AP (per KDRV): akcijos krenta – palūkanos ir DI",
+       "url": "https://www.kdrv.com/news/social/stocks-slide-as-rate-hike-reality-collides-with-ai-worries/article_9a219596-3d6a-5f3b-9d73-bfa120f44e7d.html",
+       "type": "media",
+       "published": "2026-12-10T21:30:00+00:00"
+      },
+      {
+       "name": "Saxo: opcionų apžvalga, gruodžio 11 d.",
+       "url": "https://www.home.saxo/en-mena/content/articles/options/stocks-fall-as-one-and-the-curve-inverts---options-brief---11-december-2026-11122026",
+       "type": "media",
+       "published": "2026-12-11T04:00:00+00:00"
+      },
+      {
+       "name": "Nacionale: Dow ateities sandoriai po kritimo",
+       "url": "https://www.nacionale.com/en/articles/are-dow-futures-down-today-december-11-after-thursday-1587-point-drop",
+       "type": "media",
+       "published": "2026-12-11T11:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Penktadienis: Kospi −5,4 %, STOXX 600 −1,2–1,6 %, JAV – apie nulį",
+     "tags": [
+      "SPY",
+      "QQQ",
+      "STOXX600",
+      "MU",
+      "AVGO",
+      "BTC"
+     ],
+     "text": "Azijoje Kospi krito ≈ 5,4 % (labiausiai SK Hynix ir Samsung), Nikkei ≈ 3,8 %. Europoje STOXX 600 ryte buvo −1,6 % (637,56), vėliau ≈ −1,2–1,3 %; DAX ≈ −2,1 %, energetikos sektorius −2,6 %. JAV rinka atsidarė beveik nepakitusi: apie 9:48 Niujorko laiku S&P 500 ≈ 7 039 (−0,1 %) – tik keli punktai virš korekcijos ribos (≈ 7 037, t. y. 10 % žemiau spalio 6 d. rekordo); lustų indeksas +1,2 %, Micron ≈ +3,5 %, Broadcom ≈ +3,3 %, Nvidia ≈ −0,6 %. 10 m. JAV obligacijų pajamingumas ≈ 4,88–4,89 %, VIX ≈ 25. Bitkoinas nukrito iki ≈ 45,7–46,8 tūkst. $; savaitės uždarymas žemiau 46 492 $ reikštų rekordinį 10-tą savaitinį kritimą iš eilės.",
+     "why": "Panmure Liberum atstovo Marko Tayloro nuomone, atšokimas labiau primena pardavėjų nuovargį; Julius Baer strategas Mathieu Racheteris mato paguodą tame, kad tolesni kėlimai jau įkainoti. ECB sprendimas – gruodžio 17 d.; Reuters duomenimis, plačiai tikimasi kėlimo 0,25 p. p. Vėliau penktadienį kalbės FED valdytojai Ch. Walleris ir L. Cook.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Reuters (per Euronext): JAV ateities sandoriai, Azija ir Europa",
+       "url": "https://live.euronext.com/en/financial-news/us-futures-bounce-ai-selloff-knocks-asia-and-europe",
+       "type": "media",
+       "published": "2026-12-11T09:00:00+00:00"
+      },
+      {
+       "name": "Reuters (per WHBL): Europos akcijos – savaitės nuostolis",
+       "url": "https://whbl.com/2026/12/11/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh/",
+       "type": "media",
+       "published": "2026-12-11T08:07:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: Europos akcijos – dviejų savaičių žemuma",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html",
+       "type": "media",
+       "published": "2026-12-11T08:43:00+00:00"
+      },
+      {
+       "name": "The Company Chronicle: S&P 500 ties korekcijos riba",
+       "url": "https://thecompanychronicle.com/story/sp500-open-correction-line-oil-airlines-december-11-2026",
+       "type": "media",
+       "published": "2026-12-11T14:49:00+00:00"
+      },
+      {
+       "name": "Bloomberg (per Swissinfo): rinkų apžvalga gruodžio 11 d.",
+       "url": "https://www.swissinfo.ch/eng/selloff-in-tech-stocks-stalls-as-oil-prices-sink:-markets-wrap/92524393",
+       "type": "media",
+       "published": "2026-12-11T13:03:00+00:00"
+      },
+      {
+       "name": "Binance Square: bitkoinas artėja prie 10 savaičių kritimo rekordo",
+       "url": "https://www.binance.com/en/square/post/12-11-2026-bitcoin-news-bitcoin-nears-record-10th-straight-weekly-loss-as-price-hovers-just-above-46-492-397716806448900",
+       "type": "media",
+       "published": "2026-12-11T12:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nafta −5–6 %: Brent žemiausia nuo rugpjūčio, aviakompanijos kyla",
+     "tags": [
+      "XOM",
+      "CVX",
+      "nafta"
+     ],
+     "text": "Brent nafta penktadienį atpigo daugiau nei 5 % iki ≈ 84,6 $ už barelį – žemiausio lygio nuo rugpjūčio; WTI – ≈ 77 $ (−6 %). Gruodžio 10 d. JAV Atstovų rūmai nedidele persvara pritarė rezoliucijai sustabdyti karą su Iranu, jei Kongresas jo neautorizuos, o Izraelyje buvęs kariuomenės vadas Gadi Eisenkotas pakeitė Benjaminą Netanyahu premjero poste. JAV energetikos sektorius krito ≈ 4,3 %, o United akcijos kilo ≈ 6,5 %, American ≈ 5,8 %, Delta ≈ 4,7 %.",
+     "why": "Phillip Nova analitikė Priyanka Sachdeva sako, kad rinka įkainoja „taikos galimybę, o ne pačią taiką“. Pigesnė nafta mažina infliacijos spaudimą ir aviakompanijų sąnaudas, bet spaudžia naftos bendrovių pajamas.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Reuters (per Yahoo Finance): nafta pinga po JAV Atstovų rūmų balsavimo",
+       "url": "https://finance.yahoo.com/energy/articles/oil-falls-us-house-vote-021031005.html",
+       "type": "media",
+       "published": "2026-12-11T02:10:00+00:00"
+      },
+      {
+       "name": "The Company Chronicle: S&P 500 ties korekcijos riba",
+       "url": "https://thecompanychronicle.com/story/sp500-open-correction-line-oil-airlines-december-11-2026",
+       "type": "media",
+       "published": "2026-12-11T14:49:00+00:00"
+      },
+      {
+       "name": "Reuters (per Euronext): JAV ateities sandoriai, Azija ir Europa",
+       "url": "https://live.euronext.com/en/financial-news/us-futures-bounce-ai-selloff-knocks-asia-and-europe",
+       "type": "media",
+       "published": "2026-12-11T09:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imones",
+   "title": "Įmonių naujienos",
+   "items": [
+    {
+     "headline": "Nvidia pati valdys regioniniams debesims tiekiamas DI sistemas; Dell ≈ −7–9 %",
+     "tags": [
+      "NVDA",
+      "DELL"
+     ],
+     "text": "Uždarame JAV Atstovų rūmų žvalgybos komiteto posėdyje gruodžio 10 d. Jensenas Huangas pareiškė, kad Nvidia nebeparduos lustų regioniniams debesijos tiekėjams per serverių gamintojus – vietoj to tieks visas DI sistemas, kurios liks Nvidia nuosavybe. Tiekėjai turės atskleisti galutinius klientus, gauti reikalingas Prekybos departamento licencijas ir leisti periodiškai tikrinti įrangą; pirmiausia tai taikoma Vera Rubin platformai. Nvidia akcija gruodžio 10 d. uždarė 125,57 $ (≈ −5,5 %) – tik 4 centais virš lygio prieš J. Huango grąžinimą lapkričio 23 d. ir ≈ 47 % žemiau spalio piko. Dell penktadienį krito ≈ 7–9 %.",
+     "why": "Yahoo Finance pažymi, kad pokytis taikomas regioniniams tiekėjams, o ne visiems Dell klientams, ir rekordinio ≈ 132 mlrd. $ Dell DI užsakymų portfelio, regis, nepaveikia; investuotojai vis dėlto baiminasi, kad Nvidia gali apeiti serverių gamintojus.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Tech Times: Nvidia akcija ir J. Huango liudijimas",
+       "url": "https://www.techtimes.com/articles/332501/20261211/nvidia-stock-erases-reinstatement-gains-jensen-huang-says-nvidia-will-own-regional-cloud-ai-systems.htm",
+       "type": "media",
+       "published": "2026-12-11T00:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: Dell krenta dėl Nvidia modelio pokyčio",
+       "url": "https://finance.yahoo.com/technology/ai/articles/dell-falls-nvidia-changes-ai-132252952.html",
+       "type": "media",
+       "published": "2026-12-11T13:22:00+00:00"
+      },
+      {
+       "name": "Crypto Briefing: Dell −8 % po Nvidia sprendimo",
+       "url": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
+       "type": "media",
+       "published": "2026-12-11T00:00:00+00:00"
+      },
+      {
+       "name": "The Company Chronicle: S&P 500 ties korekcijos riba",
+       "url": "https://thecompanychronicle.com/story/sp500-open-correction-line-oil-airlines-december-11-2026",
+       "type": "media",
+       "published": "2026-12-11T14:49:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "GameStop ketina išleisti iki 600 mln. naujų akcijų – akcija ≈ −13–16 %",
+     "tags": [
+      "GME"
+     ],
+     "text": "GameStop pateikė dokumentus parduoti iki 600 mln. naujų A klasės akcijų rinkoje palaipsniui (at-the-market), tarpininkas – Jefferies. Gruodžio 3 d. bendrovė turėjo ≈ 505 mln. akcijų, tad pardavus visas jų skaičius daugiau nei padvigubėtų (≈ 1,1 mlrd.). Lėšos skirtos bendriems tikslams, tarp jų – galimai daliai grynųjų galimam eBay įsigijimui (privalomo susitarimo nėra). Akcija ketvirtadienį uždarė 25,22 $, po valandų prekybos krito ≈ 13–14 %, penktadienį prieš prekybą – ≈ 16 %. Tą pačią savaitę GameStop paskelbė rekordinį III ketv. veiklos pelną (≈ 164 mln. $) ir pardavė visus ≈ 3 858 bitkoinus už ≈ 329 mln. $.",
+     "why": "Didelė emisija skaido esamų akcininkų dalį (dilution); InvestingLive pažymi, kad tokiu būdu naujos akcijos gali būti pardavinėjamos per kiekvieną kainos šuolį.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "StockAnalysis: GameStop 600 mln. akcijų emisija",
+       "url": "https://stockanalysis.com/news/gamestop-600-million-share-offering-ebay-bid/",
+       "type": "media",
+       "published": "2026-12-11T00:00:00+00:00"
+      },
+      {
+       "name": "InvestingLive: GameStop savaitė – pelnas, bitkoinas, emisija",
+       "url": "https://investinglive.com/stocks/gamestop-s-big-week-record-profit-bitcoin-exit-and-a-plan-to-double-its-share-count/",
+       "type": "media",
+       "published": "2026-12-11T00:00:00+00:00"
+      },
+      {
+       "name": "Blockonomi: Dell, GameStop ir Planet Labs prieš prekybą",
+       "url": "https://blockonomi.com/premarket-movers-dell-gamestop-and-planet-labs-shares-drop-before-the-bell/",
+       "type": "media",
+       "published": "2026-12-11T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Costco: pardavimai +12,6 %, pelnas pakilo dėl vienkartinių mokesčių naudų; Planet Labs ≈ −14 %",
+     "tags": [
+      "COST",
+      "PL"
+     ],
+     "text": "Costco I fin. ketv. (iki lapkričio 22 d.) pajamos – 75,77 mlrd. $ (+12,6 %), daugiau nei tikėtasi; palyginamieji pardavimai +11,0 % (be degalų ir valiutų – +7,7 %). Pelnas vienai akcijai – 5,66 $, be 0,73 $ vienkartinių mokesčių naudų ir IEEPA muitų grąžinimų – 4,93 $ (atitiko lūkesčius); mokančių narių – 84,6 mln. (+4 %). Akcija ketvirtadienį krito 1,4 %, po valandų prekybos +0,2 %. Planet Labs III fin. ketv. pajamos išaugo 32 % iki 107,1 mln. $, bet IV ketv. prognozė (113–118 mln. $) mažesnė už lūkesčius (≈ 123,5 mln. $) – akcija prieš prekybą krito ≈ 14–17 %.",
+     "why": "Costco pelno šuolį daugiausia lėmė vienkartiniai veiksniai, todėl rinka žiūri į „švarų“ pelną. Planet Labs atveju investuotojus labiau nei praėjęs ketvirtis paveikė silpnesnė ateities prognozė.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Costco: 8-K, I fin. ketv. rezultatai (SEC)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000181/costex9918-k121026.htm",
+       "type": "primary",
+       "published": "2026-12-10T21:15:00+00:00"
+      },
+      {
+       "name": "StockAnalysis: Costco I fin. ketv. 2027",
+       "url": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/",
+       "type": "media",
+       "published": "2026-12-10T21:50:00+00:00"
+      },
+      {
+       "name": "Planet: III fin. ketv. rezultatai (pranešimas per Yahoo Finance)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/planet-reports-financial-results-third-210500080.html",
+       "type": "primary",
+       "published": "2026-12-10T21:05:00+00:00"
+      },
+      {
+       "name": "Blockonomi: Dell, GameStop ir Planet Labs prieš prekybą",
+       "url": "https://blockonomi.com/premarket-movers-dell-gamestop-and-planet-labs-shares-drop-before-the-bell/",
+       "type": "media",
+       "published": "2026-12-11T00:00:00+00:00"
+      },
+      {
+       "name": "StreetInsider: judėjimai prieš prekybą",
+       "url": "https://www.streetinsider.com/General+News/Premarket+movers:+Planet+Labs,+RH+slide+on+weak+outlooks;+Nvidia+rebounds/27464885.html",
+       "type": "media",
+       "published": "2026-12-11T12:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Grigeo: per ataką Ukrainoje sunaikinta Mena Pak gamykla, veikla stabdoma",
+     "tags": [
+      "GRG1L"
+     ],
+     "text": "Gruodžio 10 d. naktį per raketų ir dronų ataką visiškai sunaikinta Grigeo Group dukterinės bendrovės AT „Mena Pak“ gofruoto kartono gamykla Ukrainoje; darbuotojai nenukentėjo. Grupė stabdo šios bendrovės veiklą, darbuotojai bus atleisti su 6 mėn. išeitinėmis. 2025 m. Mena Pak pardavimai siekė ≈ 4,56 mln. € (≈ 1,9 % grupės), EBITDA – ≈ 0,49 mln. € (≈ 1,6 %); investicijos balansinė vertė prieš ataką – ≈ 1,6 mln. €.",
+     "why": "Įmonės teigimu, galimą investicijos vertės sumažėjimą ji įvertins rengdama 2026 m. finansines ataskaitas. Kainos pokytis šaltiniuose nenurodytas.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Grigeo Group: dėl grupės bendrovės Ukrainoje veiklos sustabdymo",
+       "url": "https://www.globenewswire.com/news-release/2026/12/10/3418853/0/lt/d%C4%97l-grup%C4%97s-bendrov%C4%97s-ukrainoje-veiklos-sustabdymo.html",
+       "type": "primary",
+       "published": "2026-12-10T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Ignitis patikslino dividendų datas; LHV per savaitę supirko 37,6 tūkst. akcijų",
+     "tags": [
+      "IGN1L",
+      "LHV1T",
+      "dividendai"
+     ],
+     "text": "Ignitis grupė paskelbė korekciją: 0,40 € dividendų (iš viso ≈ 28,96 mln. €) teisių įrašo data – 2026 m. gruodžio 28 d., ex-data – gruodžio 23 d., išmokėjimas – 2027 m. sausio 7 d.; taip pat ištaisyta laiko juosta ir laikotarpio formuluotė. Susirinkimas patvirtino ir naujus įstatus – valdyba didinama nuo 5 iki 6 narių. LHV Group gruodžio 4–9 d. Talino biržoje įsigijo iš viso 37 635 savų akcijų už ≈ 3,11–3,15 € vidutine kaina.",
+     "why": "Norint gauti Ignitis dividendus, akcijas reikia turėti iki ex-datos (gruodžio 23 d.) pradžios.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Ignitis grupė: neeilinio susirinkimo sprendimų korekcija",
+       "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html",
+       "type": "primary",
+       "published": "2026-12-11T00:00:00+00:00"
+      },
+      {
+       "name": "LHV Group: savų akcijų įsigijimo sandoriai",
+       "url": "https://www.globenewswire.com/news-release/2026/12/11/3419972/0/en/lhv-group-s-own-share-acquisition-transactions.html",
+       "type": "primary",
+       "published": "2026-12-11T00:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-11",
+   "text": "Nasdaq-100 metinės peržiūros rezultatai (po JAV prekybos)",
+   "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Oracle II fin. ketvirčio rezultatai; Invalda INVL dividendų ex-data",
+   "url": "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Pirmasis Anthropic akcijų lock-up palengvinimas (≈ 303 mln. akcijų)",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "ECB palūkanų sprendimas; Micron rezultatai",
+   "url": "https://www.financecalendar.com/event/ecb-rate-decision-december-2026/"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Nasdaq-100 perbalansavimo sandoriai (uždarymo aukcionas)",
+   "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Anthropic įtraukiama į Nasdaq-100 (prieš prekybą)",
+   "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Ignitis grupės dividendų (0,40 €) ex-data",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Antrasis Anthropic lock-up palengvinimas (≈ 303 mln. akcijų)",
+   "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Ignitis grupės dividendų išmokėjimas",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  }
+ ]
+}

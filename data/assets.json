@@ -1347,6 +1347,13 @@
      "type": "Akcija",
      "sector": "Technologijos",
      "country": "JAV"
+    },
+    {
+     "s": "NYSE:GME",
+     "n": "GameStop",
+     "type": "Akcija",
+     "sector": "Nebūtinos vartojimo prekės",
+     "country": "JAV"
     }
    ]
   },
@@ -2414,6 +2421,13 @@
      "type": "Akcija",
      "sector": "Finansai",
      "country": "Latvija"
+    },
+    {
+     "s": "OMXVSE:GRG1L",
+     "n": "Grigeo Group",
+     "type": "Akcija",
+     "sector": "Medžiagos",
+     "country": "Lietuva"
     }
    ]
   }

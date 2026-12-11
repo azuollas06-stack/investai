@@ -1,34 +1,322 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-12-10",
-   "direction": "mixed",
-   "move": "+2,28 % gruodžio 9 d.; gruodžio 10 d. dienos eigoje ≈ −1,3 %",
-   "headline": "Pateikta vėluojanti 10-Q: tyrimai, galimos baudos, J. Huango alga – 1 $",
+   "date": "2026-12-11",
+   "direction": "down",
+   "move": "≈ −5,5 % gruodžio 10 d. (125,57 $); gruodžio 11 d. ryte ≈ −0,6–0,7 %",
+   "headline": "Grįžo į lygį prieš J. Huango grąžinimą: finansavimo rizikos ir naujas pardavimo modelis",
    "points": [
-    "10-Q pateikta gruodžio 9 d. – paskutinę pratęsto termino dieną; vidaus kontrolės trūkumai anksčiau paskelbtų ataskaitų klaidų nesukėlė.",
-    "SEC, teisingumo ir prekybos departamentai bei kelios valstijos tiria Megaspeed, eksporto kontrolę ir vadovų elgesį; dėl kai kurių pristatymų Taivane galimos reikšmingos baudos.",
-    "J. Huangas neteko ≈ 189 mln. $ vertės neišdirbtų akcijų, bazinė alga sumažinta iki 1 $; nuo lapkričio 9 d. pateikti 8 akcininkų ieškiniai.",
-    "Gruodžio 10 d. J. Huangas liudija uždarame Atstovų rūmų žvalgybos komiteto posėdyje."
+    "Gruodžio 10 d. akcija uždarė 125,57 $ – vos 4 centais virš lapkričio 23 d. uždarymo (125,53 $) ir ≈ 47 % žemiau spalio piko.",
+    "Vėluojančioje 10-Q (pateikta gruodžio 9 d.) Nvidia įspėjo apie duomenų centrų partnerių finansavimo sunkumus, tyrimus ir galimas reikšmingas baudas.",
+    "Gruodžio 10 d. J. Huangas Kongreso komitetui pranešė, kad regioniniams debesijos tiekėjams Nvidia tieks savo nuosavybėje liekančias DI sistemas, o ne lustus per serverių gamintojus.",
+    "Tą pačią dieną Nscale sustabdė Anthropic skirto duomenų centro statybas – tai prisidėjo prie visos DI grandinės kritimo."
    ],
-   "context": "Stifel teigė peržiūrėtų palankų vertinimą, jei tyrimas paliestų pajamų pripažinimą ar tiekimą pagrindiniams klientams.",
+   "context": "Tyrimai (SEC, DOJ, Prekybos departamentas) tęsiasi; Gartner vertinimu, paveikta galėtų būti 5–7 mlrd. $ ketvirčio pajamų.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Tech Times: Nvidia akcija ir J. Huango liudijimas",
+     "url": "https://www.techtimes.com/articles/332501/20261211/nvidia-stock-erases-reinstatement-gains-jensen-huang-says-nvidia-will-own-regional-cloud-ai-systems.htm",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Fox Business (per Yahoo Finance): Dow krito ≈ 1 587 p.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-over-1-500-195240205.html",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "Saxo: opcionų apžvalga, gruodžio 11 d.",
+     "url": "https://www.home.saxo/en-mena/content/articles/options/stocks-fall-as-one-and-the-curve-inverts---options-brief---11-december-2026-11122026",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Yahoo Finance: Dell krenta dėl Nvidia modelio pokyčio",
+     "url": "https://finance.yahoo.com/technology/ai/articles/dell-falls-nvidia-changes-ai-132252952.html",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  "NYSE:CAT": {
+   "date": "2026-12-11",
+   "direction": "down",
+   "move": "−7,8 % gruodžio 10 d. (530,20 $)",
+   "headline": "Krito kartu su DI infrastruktūros akcijomis po Nscale pauzės",
+   "points": [
+    "Caterpillar buvo vienas didžiausių Dow kritimo (−1 587 p.) „vilkikų“ – jis turi antrą pagal dydį svorį indekse.",
+    "Elektros generavimo įranga III ketv. sudarė ≈ 3,42 mlrd. $ iš 20,7 mlrd. $ pardavimų (≈ 16,5 %) ir augo 30 % – didelė dalis susijusi su duomenų centrais.",
+    "Trefis (per Yahoo Finance) nerado su pačia Caterpillar susijusios naujienos; kritimas sietas su Nscale sprendimą stabdyti DI duomenų centro statybas."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Yahoo Finance: Caterpillar ≈ −8 % dėl DI pauzės",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stock-falls-nearly-8-110040027.html",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "AP (per KDRV): akcijos krenta – palūkanos ir DI",
+     "url": "https://www.kdrv.com/news/social/stocks-slide-as-rate-hike-reality-collides-with-ai-worries/article_9a219596-3d6a-5f3b-9d73-bfa120f44e7d.html",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "Nacionale: Dow ateities sandoriai po kritimo",
+     "url": "https://www.nacionale.com/en/articles/are-dow-futures-down-today-december-11-after-thursday-1587-point-drop",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  "NYSE:DELL": {
+   "date": "2026-12-11",
+   "direction": "down",
+   "move": "≈ −7–9 % gruodžio 11 d. (prieš prekybą ≈ −5–7 %)",
+   "headline": "Nvidia pati valdys regioniniams debesims tiekiamas DI sistemas",
+   "points": [
+    "WSJ duomenimis, J. Huangas gruodžio 10 d. Kongresui pranešė, kad Nvidia regioniniams debesijos tiekėjams tieks savo nuosavybėje liekančias sistemas, o ne parduos lustus per serverių gamintojus, tokius kaip Dell.",
+    "Pokytis pirmiausia taikomas Vera Rubin platformai ir regioniniams tiekėjams, ne didiesiems JAV debesijos milžinams.",
+    "Dell DI užsakymų portfelis neseniai siekė rekordinius ≈ 132,3 mlrd. $; Crypto Briefing teigimu, esamų užsakymų pokytis, regis, nepaveikia."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Yahoo Finance: Dell krenta dėl Nvidia modelio pokyčio",
+     "url": "https://finance.yahoo.com/technology/ai/articles/dell-falls-nvidia-changes-ai-132252952.html",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Crypto Briefing: Dell −8 % po Nvidia sprendimo",
+     "url": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Blockonomi: Dell, GameStop ir Planet Labs prieš prekybą",
+     "url": "https://blockonomi.com/premarket-movers-dell-gamestop-and-planet-labs-shares-drop-before-the-bell/",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "The Company Chronicle: S&P 500 ties korekcijos riba",
+     "url": "https://thecompanychronicle.com/story/sp500-open-correction-line-oil-airlines-december-11-2026",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  "NASDAQ:ANT": {
+   "date": "2026-12-11",
+   "direction": "down",
+   "move": "−1,92 % gruodžio 10 d. (116,20 $); nakties prekyboje ≈ −2,4 %",
+   "headline": "Krito kartu su DI sektoriumi po Nscale pauzės; artėja lock-up pabaiga",
+   "points": [
+    "Gruodžio 10 d. akcija uždarė 116,20 $ (−1,92 %), kai visa rinka krito ≈ 3 %; nakties prekyboje – ≈ 113,82 $.",
+    "Nscale sustabdė Monarch duomenų centro (45 mlrd. $ sutartis su Anthropic) statybas, kol bus užbaigtas finansavimas (tikimasi 2027 m. I ketv.).",
+    "Gruodžio 15 d. pardavimui gali tapti prieinama iki 303 mln. akcijų, sausio 5 d. – dar ≈ 303 mln.",
+    "Gruodžio 21 d. akcija įtraukiama į Nasdaq-100; indeksų fondų sandoriai koncentruojami gruodžio 18 d. uždarymo aukcione."
+   ],
+   "context": "Lock-up pabaigos istoriškai dažnai sutampa su IPO akcijų kainų spaudimu (Benzinga).",
+   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Benzinga: Anthropic akcija nakties prekyboje",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Seoul Economic Daily: Nasdaq-100 peržiūros sąrašas",
+     "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins",
+     "published": "2026-12-10"
+    }
+   ]
+  },
+  "BITSTAMP:BTCUSD": {
+   "date": "2026-12-11",
+   "direction": "down",
+   "move": "≈ 45,7–46,8 tūkst. $ gruodžio 11 d. (≈ −1,5–4,5 % per parą)",
+   "headline": "Arti rekordinio 10-ties savaičių kritimo iš eilės",
+   "points": [
+    "Gruodžio 10 d. bitkoinas nuo ≈ 48,85 tūkst. $ nukrito iki ≈ 46,4 tūkst. $; penktadienį jis svyravo ≈ 45,7–46,8 tūkst. $.",
+    "Sekmadienio uždarymas žemiau 46 492 $ reikštų 10-tą savaitinį kritimą iš eilės – daugiau nei 2022 m. gegužės rekordas (9 savaitės); per šią seriją prarasta ≈ 46 %.",
+    "Šaltiniai sieja kritimą su technologijų akcijų išpardavimu, aukšta infliacija ir FED kėlimais bei kvantinio šifravimo baimėmis po NSA įspėjimo."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Binance Square: bitkoinas artėja prie 10 savaičių kritimo rekordo",
+     "url": "https://www.binance.com/en/square/post/12-11-2026-bitcoin-news-bitcoin-nears-record-10th-straight-weekly-loss-as-price-hovers-just-above-46-492-397716806448900",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Bloomberg (per Swissinfo): rinkų apžvalga gruodžio 11 d.",
+     "url": "https://www.swissinfo.ch/eng/selloff-in-tech-stocks-stalls-as-oil-prices-sink:-markets-wrap/92524393",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Yahoo Finance: rinkos gruodžio 11 d. (tiesiogiai)",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  "NYSE:PL": {
+   "date": "2026-12-11",
+   "direction": "down",
+   "move": "≈ −14–17 % prieš prekybą gruodžio 11 d.",
+   "headline": "Pajamos +32 %, bet IV ketv. prognozė – žemiau lūkesčių",
+   "points": [
+    "III fin. ketv. (iki spalio 31 d.) pajamos – 107,1 mln. $ (+32 %), koreguotas pelnas – 0,01 $ akcijai; užsakymų portfelis – ≈ 778 mln. $.",
+    "IV ketv. pajamų prognozė – 113–118 mln. $, analitikai tikėjosi ≈ 123,5 mln. $; visų fin. metų prognozė – 430–435 mln. $.",
+    "Prieš prekybą akcija buvo smukusi iki ≈ −16,7 %."
+   ],
    "status": "primary",
    "sources": [
     {
-     "name": "SEC: Nvidia 10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
-     "published": "2026-12-09"
+     "name": "Planet: III fin. ketv. rezultatai (pranešimas per Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/planet-reports-financial-results-third-210500080.html",
+     "published": "2026-12-10"
     },
     {
-     "name": "Fortune: kas paaiškėjo iš 10-Q",
-     "url": "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/",
-     "published": "2026-12-09"
+     "name": "Blockonomi: Dell, GameStop ir Planet Labs prieš prekybą",
+     "url": "https://blockonomi.com/premarket-movers-dell-gamestop-and-planet-labs-shares-drop-before-the-bell/",
+     "published": "2026-12-11"
     },
     {
-     "name": "Investing.com: akcijos reakcija",
-     "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
+     "name": "StreetInsider: judėjimai prieš prekybą",
+     "url": "https://www.streetinsider.com/General+News/Premarket+movers:+Planet+Labs,+RH+slide+on+weak+outlooks;+Nvidia+rebounds/27464885.html",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  "NYSE:GME": {
+   "date": "2026-12-11",
+   "direction": "down",
+   "move": "≈ −13–14 % po valandų prekybos gruodžio 10 d. (nuo 25,22 $), ≈ −16 % prieš prekybą gruodžio 11 d.",
+   "headline": "Planuoja išleisti iki 600 mln. naujų akcijų",
+   "points": [
+    "Bendrovė pateikė dokumentus palaipsniui parduoti iki 600 mln. naujų akcijų (at-the-market), kai dabar jų yra ≈ 505 mln.; tarpininkas – Jefferies.",
+    "Lėšos – bendriems tikslams, galimai ir galimam eBay įsigijimui (privalomo susitarimo nėra).",
+    "Tą pačią savaitę paskelbtas rekordinis III ketv. veiklos pelnas (≈ 164 mln. $) ir visų ≈ 3 858 bitkoinų pardavimas už ≈ 329 mln. $."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "StockAnalysis: GameStop 600 mln. akcijų emisija",
+     "url": "https://stockanalysis.com/news/gamestop-600-million-share-offering-ebay-bid/",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "InvestingLive: GameStop savaitė – pelnas, bitkoinas, emisija",
+     "url": "https://investinglive.com/stocks/gamestop-s-big-week-record-profit-bitcoin-exit-and-a-plan-to-double-its-share-count/",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Blockonomi: Dell, GameStop ir Planet Labs prieš prekybą",
+     "url": "https://blockonomi.com/premarket-movers-dell-gamestop-and-planet-labs-shares-drop-before-the-bell/",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  "NASDAQ:COST": {
+   "date": "2026-12-11",
+   "direction": "mixed",
+   "move": "−1,4 % gruodžio 10 d. (rinka −2,9 %), po valandų prekybos +0,2 %",
+   "headline": "I fin. ketv. pajamos viršijo lūkesčius; pelnas pakilo dėl vienkartinių naudų",
+   "points": [
+    "Pajamos – 75,77 mlrd. $ (+12,6 %), lūkesčiai – ≈ 75,02 mlrd. $; palyginamieji pardavimai +11,0 % (be degalų ir valiutų +7,7 %).",
+    "Pelnas vienai akcijai – 5,66 $; be 0,73 $ vienkartinių mokesčių naudų ir IEEPA muitų grąžinimų – 4,93 $ (atitiko lūkesčius).",
+    "Mokančių narių – 84,6 mln. (+4 %), narystės atnaujinimo rodiklis JAV ir Kanadoje – 92,4 %."
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Costco: 8-K, I fin. ketv. rezultatai (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000909832/000090983226000181/costex9918-k121026.htm",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "StockAnalysis: Costco I fin. ketv. 2027",
+     "url": "https://stockanalysis.com/news/costco-q1-fy2027-earnings/",
+     "published": "2026-12-10"
+    }
+   ]
+  },
+  "NASDAQ:NBIS": {
+   "date": "2026-12-11",
+   "direction": "down",
+   "move": "−9,9 % gruodžio 10 d.; nakties prekyboje ≈ −3,1 % (87,41 $)",
+   "headline": "DI infrastruktūros (neocloud) akcijos krenta dėl finansavimo baimių",
+   "points": [
+    "Gruodžio 10 d. Nebius krito 9,9 %, kai Nscale sustabdė Anthropic skirto duomenų centro statybas dėl neužbaigto finansavimo.",
+    "Nvidia 10-Q įspėjo, kad duomenų centrų partneriams sunku gauti finansavimą.",
+    "Seoul Economic Daily duomenimis, analitikai tikisi, kad Nebius liks Nasdaq-100 indekse."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "AP (per KDRV): akcijos krenta – palūkanos ir DI",
+     "url": "https://www.kdrv.com/news/social/stocks-slide-as-rate-hike-reality-collides-with-ai-worries/article_9a219596-3d6a-5f3b-9d73-bfa120f44e7d.html",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "Benzinga: Anthropic akcija nakties prekyboje",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Seoul Economic Daily: Nasdaq-100 peržiūros sąrašas",
+     "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins",
+     "published": "2026-12-10"
+    }
+   ]
+  },
+  "NASDAQ:CRWV": {
+   "date": "2026-12-11",
+   "direction": "down",
+   "move": "−6,4 % gruodžio 10 d.; nakties prekyboje ≈ −3,2 % (42,52 $)",
+   "headline": "Krenta dėl DI finansavimo baimių; gali būti pašalinta iš Nasdaq-100",
+   "points": [
+    "Gruodžio 10 d. CoreWeave krito 6,4 % kartu su kitomis DI infrastruktūros bendrovėmis po Nscale pauzės.",
+    "Penktadienį akcija, iš pradžių kilusi prieš prekybą, po atidarymo smarkiai krito (Invezz).",
+    "Seoul Economic Daily teigimu, analitikai CoreWeave laiko tikėtina kandidate būti pašalintai iš Nasdaq-100 dėl nepakankamos kapitalizacijos; sąrašas skelbiamas gruodžio 11 d. vakare."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "AP (per KDRV): akcijos krenta – palūkanos ir DI",
+     "url": "https://www.kdrv.com/news/social/stocks-slide-as-rate-hike-reality-collides-with-ai-worries/article_9a219596-3d6a-5f3b-9d73-bfa120f44e7d.html",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "Invezz: Wall Street atidarymas gruodžio 11 d.",
+     "url": "https://invezz.com/news/2026/12/11/wall-street-opens-mixed-as-nasdaq-edges-up-with-ai-stocks-aiming-to-rebound/",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Benzinga: Anthropic akcija nakties prekyboje",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Seoul Economic Daily: Nasdaq-100 peržiūros sąrašas",
+     "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins",
+     "published": "2026-12-10"
+    }
+   ]
+  },
+  "OMXVSE:GRG1L": {
+   "date": "2026-12-11",
+   "direction": "down",
+   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: sunaikinta gamykla Ukrainoje",
+   "headline": "Per ataką sunaikinta Mena Pak gamykla, veikla stabdoma",
+   "points": [
+    "Gruodžio 10 d. naktį per raketų ir dronų ataką visiškai sunaikinta dukterinės AT „Mena Pak“ gofruoto kartono gamykla; žmonės nenukentėjo.",
+    "Mena Pak 2025 m. pardavimai – ≈ 4,56 mln. € (≈ 1,9 % grupės), EBITDA – ≈ 0,49 mln. € (≈ 1,6 %).",
+    "Investicijos balansinė vertė prieš ataką – ≈ 1,6 mln. €; jos galimą sumažėjimą grupė vertins rengdama 2026 m. ataskaitas."
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Grigeo Group: dėl grupės bendrovės Ukrainoje veiklos sustabdymo",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3418853/0/lt/d%C4%97l-grup%C4%97s-bendrov%C4%97s-ukrainoje-veiklos-sustabdymo.html",
      "published": "2026-12-10"
     }
    ]
@@ -86,67 +374,6 @@
      "name": "Current Logic: rinka lapkričio 27 d.",
      "url": "https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026",
      "published": "2026-11-27"
-    }
-   ]
-  },
-  "BITSTAMP:BTCUSD": {
-   "date": "2026-12-10",
-   "direction": "mixed",
-   "move": "+5,5–6,3 % gruodžio 9 d. (virš 50 tūkst. $), gruodžio 10 d. ≈ −4–5 % (< 48 tūkst. $)",
-   "headline": "Po FED kėlimo ir signalų apie tolesnius kėlimus – vėl žemiau 48 tūkst. $",
-   "points": [
-    "Gruodžio 9 d. FED pakėlė palūkanas iki 4,00–4,25 % ir prognozuoja dar ≈ 0,5 p. p. kėlimų 2027 m.",
-    "Gruodžio 10 d. bitkoinas krito iki ≈ 47,9 tūkst. $; eteris – ≈ −2,4 % (≈ 1 466 $).",
-    "Spot bitkoino ETF pirmadienį–trečiadienį pritraukė 809 mln. $, lapkritį – rekordiniai 6,2 mlrd. $ ištraukimai.",
-    "Kripto akcijos (Coinbase, Robinhood, Strategy) prieš prekybą krito kartu su bitkoinu."
-   ],
-   "context": "Bitget analitikas Lewisas Huangas sako, kad pats kėlimas jau buvo įkainotas.",
-   "status": "media",
-   "sources": [
-    {
-     "name": "Quartz: bitkoinas krenta po FED",
-     "url": "https://qz.com/bitcoin-falls-fed-rate-hikes-nscale-anthropic-121026",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Bloomberg (per Swissinfo): rinkų apžvalga",
-     "url": "https://www.swissinfo.ch/eng/stocks-fall-as-cpi-does-little-to-ease-fed-wagers:-markets-wrap/92516573",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Yahoo Finance: rinkos gruodžio 9 d.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-9-220941671.html",
-     "published": "2026-12-09"
-    }
-   ]
-  },
-  "NYSE:UNH": {
-   "date": "2026-11-19",
-   "direction": "down",
-   "move": "≈ −15 % per dvi dienas (lapkričio 17–18 d.)",
-   "headline": "CMS pasiūlė susigrąžinti Medicare Advantage permokas nuo 2018 m.",
-   "points": [
-    "CMS pasiūlė auditų rezultatus ekstrapoliuoti atgal iki 2018 m.; pramonei tai vertinama ~9 mlrd. $ per mokėjimo metus.",
-    "Lapkričio 17 d. akcija nukrito ~5 %, lapkričio 18 d. – 10,2 % (iki 349,91 $); Humana krito 13 %.",
-    "CMS įmokos sudarė 44 % UnitedHealth 2025 m. pajamų; savo galimos sumos bendrovė nenurodė."
-   ],
-   "context": "Komentarus dėl pasiūlymo galima teikti iki 2027 m. sausio 19 d.",
-   "status": "media",
-   "sources": [
-    {
-     "name": "TIKR: CMS CRUSH pasiūlymas",
-     "url": "https://www.tikr.com/blog/unitedhealth-sinks-5-on-medicare-advantage-audit-plan-as-cms-moves-to-crush-medical-fraud",
-     "published": "2026-11-17"
-    },
-    {
-     "name": "Investopedia / Yahoo: lapkričio 18 d. rinkos",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-125812319.html",
-     "published": "2026-11-18"
-    },
-    {
-     "name": "FinChannel: UNH −10,21 %",
-     "url": "https://finchannel.com/unitedhealth-stock-drops-10-as-medicare-audit-proposal-unsettles-insurers/142214/american-business-trends/2026/11/",
-     "published": "2026-11-18"
     }
    ]
   },
@@ -208,49 +435,6 @@
     }
    ]
   },
-  "NASDAQ:ZS": {
-   "date": "2026-11-19",
-   "direction": "up",
-   "move": "+6,8 % lapkričio 18 d.",
-   "headline": "Kibernetinio saugumo sektoriaus šuolis po Palo Alto rezultatų",
-   "points": [
-    "Palo Alto Networks pakėlė metinę prognozę – tai pakėlė viso sektoriaus akcijas.",
-    "Reuters duomenimis, po prekybos Zscaler kilo dar apie 3 %.",
-    "Savų Zscaler naujienų šaltiniuose nerasta."
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "TradingKey: rezultatai ir Applied Compute",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262312701-palo-alto-networks-raises-outlook-applied-compute-deal-panw-389-93-november-19-2026-tradingkey",
-     "published": "2026-11-19"
-    },
-    {
-     "name": "Reuters / Investing.com: sektoriaus šuolis",
-     "url": "https://www.investing.com/news/stock-market-news/palo-altos-raised-sales-forecast-powers-cybersecurity-stock-rally-5038632",
-     "published": "2026-11-19"
-    }
-   ]
-  },
-  "OMXVSE:KNF1L": {
-   "date": "2026-11-19",
-   "direction": "mixed",
-   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: 9 mėn. rezultatai",
-   "headline": "9 mėn. grynasis pelnas +22 %, SGD terminalo apimtys +20 %",
-   "points": [
-    "Pajamos – 82,1 mln. € (+7 %), EBITDA – 43,2 mln. € (+6 %), grynasis pelnas – 16,1 mln. € (+22 %).",
-    "Klaipėdos SGD terminalo apimtys – 28,5 TWh (+20 %), panaudojimas 78 %.",
-    "Naftos produktų krova +4 % iki 2,8 mln. t, bet segmento EBITDA −3 % dėl brangesnių dujų, taršos leidimų ir elektros."
-   ],
-   "status": "primary",
-   "sources": [
-    {
-     "name": "KN Energies: 9 mėn. finansinė informacija",
-     "url": "https://www.globenewswire.com/news-release/2026/11/19/3406300/0/en/ab-kn-energies-unaudited-financial-information-for-the-nine-months-of-2026-with-growing-terminal-activity-volumes-ebitda-increased-by-6-to-eur-43-2-million.html",
-     "published": "2026-11-19"
-    }
-   ]
-  },
   "NASDAQ:AMD": {
    "date": "2026-12-04",
    "direction": "down",
@@ -272,38 +456,6 @@
      "name": "Yahoo Finance: rinkos gruodžio 4 d. (tiesiogiai)",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
      "published": "2026-12-04"
-    }
-   ]
-  },
-  "NASDAQ:ANT": {
-   "date": "2026-12-10",
-   "direction": "mixed",
-   "move": "+1,43 % gruodžio 9 d. (118,47 $), ≈ +0,8 % prieš prekybą gruodžio 10 d.",
-   "headline": "Nscale sustabdė Anthropic skirto duomenų centro statybas; Rosenblatt pradėjo vertinti",
-   "points": [
-    "Gruodžio 9 d. Nscale laikinai sustabdė 45 mlrd. $ sutartimi Anthropic išnuomoto Monarch centro statybas, kol bus gautas finansavimas (tikimasi 2027 m. I ketv.).",
-    "Sutartis leidžia Anthropic pasitraukti, jei Nscale nesilaikys pajėgumų terminų; Anthropic komentaro šaltiniuose nėra.",
-    "Rosenblatt gruodžio 9 d. pradėjo vertinti akciją su reitingu „pirkti“ ir 145 $ tiksline kaina.",
-    "Gruodžio 15 d. pardavimui gali tapti prieinama ≈ 303 mln. akcijų – 22V Research vertinimu, laisvai prekiaujamų akcijų skaičius padidėtų ≈ 21 %."
-   ],
-   "context": "Gruodžio 15 d. – pirmasis lock-up palengvinimas; gruodžio 21 d. – įtraukimas į Nasdaq-100.",
-   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
-   "status": "media",
-   "sources": [
-    {
-     "name": "MarketScreener: Nscale ir ANT kaina",
-     "url": "https://www.marketscreener.com/quote/stock/ANTHROPIC-PBC-209670355/news/Nscale-suspends-construction-of-Anthropic-computing-campus-over-lack-of-secured-financing-54917701/",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Yahoo Finance: Rosenblatt pradeda vertinti ANT",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ant-approaches-50-gains-since-081440732.html",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Yahoo Finance: rinkos gruodžio 10 d.",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
-     "published": "2026-12-10"
     }
    ]
   },
@@ -335,59 +487,6 @@
      "name": "JournalArta: JAV rinkų atidarymas lapkričio 20 d.",
      "url": "https://journalarta.com/en/2026/11/20/stock-market-today-dow-rises-0-39-while-nasdaq-drops-1-39-at-open/",
      "published": "2026-11-20"
-    }
-   ]
-  },
-  "NASDAQ:NBIS": {
-   "date": "2026-12-04",
-   "direction": "down",
-   "move": "≈ −7 % prieš prekybą gruodžio 4 d.",
-   "headline": "DI infrastruktūros (neocloud) akcijos krenta po pranešimo apie OpenAI pajamas",
-   "points": [
-    "WSJ pranešimas: OpenAI lapkričio pabaigoje metinis pajamų tempas ≈ 50 mlrd. $ – ≈ 20 % mažesnis už vidinį IV ketv. tikslą (OpenAI nekomentavo).",
-    "Prieš prekybą Nebius krito ≈ 7 %, CoreWeave – ≈ 7,5 %.",
-    "Nasdaq Composite nuo spalio pradžios nukritęs daugiau nei 10 %."
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "The Boston Report: OpenAI atsilieka nuo IV ketv. tikslo",
-     "url": "https://thebostonreport.com/2026/12/04/openai-q4-revenue-target-ai-stocks",
-     "published": "2026-12-04"
-    },
-    {
-     "name": "Forbes: DI akcijos krenta po pranešimo apie OpenAI pajamas",
-     "url": "https://www.forbes.com/sites/siladityaray/2026/12/04/ai-stocks-slide-and-nasdaq-futures-fall-after-report-of-openais-revenue-woes/",
-     "published": "2026-12-04"
-    }
-   ]
-  },
-  "NASDAQ:CRWV": {
-   "date": "2026-12-07",
-   "direction": "down",
-   "move": "−12,2 % gruodžio 4 d.; gruodžio 7 d. vienu metu ≈ −6,5 %",
-   "headline": "3 mlrd. $ akcijų ir garantų emisija po DI akcijų išpardavimo",
-   "points": [
-    "CoreWeave įkainojo 3 mlrd. $ emisiją po 60 $ (7 mln. akcijų + išankstinio finansavimo garantai 43 mln. akcijų), ≈ 25 % virš gruodžio 4 d. kainos.",
-    "Papildomi garantai 50 mln. akcijų, realizuojami po 95 $; užbaigimas – gruodžio 9 d., 60 d. lock-up vadovams.",
-    "Penktadienį akcija krito kartu su DI infrastruktūros akcijomis po WSJ pranešimo apie OpenAI pajamas."
-   ],
-   "status": "primary",
-   "sources": [
-    {
-     "name": "CoreWeave: 3 mlrd. $ akcijų emisijos kainodara",
-     "url": "https://6ix.com/news/coreweave-announces-the-pricing-of-a-dollar30-billion-equity-offering",
-     "published": "2026-12-07"
-    },
-    {
-     "name": "Oninvest: Nvidia ir Tesla tempia žemyn Nasdaq-100",
-     "url": "https://en.oninvest.com/article/nvidia-shares-plummeted-8-tesla-shares-13-they-dragged-down-the-nasdaq-100-index",
-     "published": "2026-12-07"
-    },
-    {
-     "name": "Saxo: Market Quick Take, gruodžio 7 d.",
-     "url": "https://www.home.saxo/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
-     "published": "2026-12-07"
     }
    ]
   },
@@ -517,35 +616,6 @@
     }
    ],
    "context": "Sandoriui dar reikia Insmed akcininkų ir reguliuotojų pritarimo."
-  },
-  "NYSE:DELL": {
-   "date": "2026-11-26",
-   "direction": "mixed",
-   "move": "≈ −11 % lapkričio 24 d., +0,6 % lapkričio 25 d. (≈ 297 $)",
-   "headline": "Po rekordinių DI užsakymų akcija stabilizavosi",
-   "points": [
-    "Q3 (2027 fin. m.) pajamos – 54,9 mlrd. $ (+103 %), DI užsakymų portfelis – 132,3 mlrd. $, metinė pajamų prognozė pakelta iki 202 mlrd. $.",
-    "Lapkričio 25 d. prieš prekybą akcija buvo apie 7 % žemiau, tačiau dieną baigė +0,6 %.",
-    "Rinkoje išlieka abejonių dėl DI infrastruktūros išlaidų finansavimo – tai šaltiniai nurodo kaip bendrą sektoriaus spaudimą."
-   ],
-   "status": "primary",
-   "sources": [
-    {
-     "name": "Dell: Q3 FY2027 rezultatai (SEC 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm",
-     "published": "2026-11-24"
-    },
-    {
-     "name": "Stock Titan: rinka lapkričio 25 d.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "Analytics Insight: Nvidia, Dell ir Anthropic krenta prieš prekybą",
-     "url": "https://www.analyticsinsight.net/stocks/us-stock-market-nvidia-dell-anthropic-slide-as-ai-spending-fears-grow",
-     "published": "2026-11-25"
-    }
-   ]
   },
   "NYSE:DE": {
    "date": "2026-11-26",

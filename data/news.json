@@ -1,40 +1,22 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
   {
-   "date": "2026-12-10",
-   "kind": "company",
-   "title": "Ignitis grupės neeilinis akcininkų susirinkimas – patvirtinti 0,40 € dividendai",
-   "symbols": [
-    "OMXVSE:IGN1L"
-   ],
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419260/0/lt/ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
-  },
-  {
-   "date": "2026-12-10",
-   "kind": "macro",
-   "title": "JAV lapkričio CPI: 3,7 % per metus, branduolinė – 2,9 %",
-   "symbols": [],
-   "url": "https://stocktitan.net/articles/november-2026-cpi-inflation-report"
-  },
-  {
-   "date": "2026-12-10",
-   "kind": "earnings",
-   "title": "Costco ketvirčio rezultatai (po prekybos)",
-   "symbols": [
-    "NASDAQ:COST"
-   ],
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
-  },
-  {
    "date": "2026-12-11",
    "kind": "company",
-   "title": "Nasdaq-100 metinės peržiūros rezultatai (įtraukimai ir pašalinimai)",
+   "title": "Nasdaq-100 metinės peržiūros rezultatai (skelbiami po JAV prekybos)",
    "symbols": [
     "NASDAQ:ANT"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html"
+   "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins"
+  },
+  {
+   "date": "2026-12-11",
+   "kind": "bonds",
+   "title": "Urbo banko 7,5 % subordinuotųjų obligacijų (3,735 mln. €) įtraukimas į Nasdaq Vilnius skolos sąrašą",
+   "symbols": [],
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419130/0/en/uab-urbo-bankas-has-completed-the-first-stage-of-its-bond-issue-placed-bonds-with-a-nominal-value-of-eur-3-735-million.html"
   },
   {
    "date": "2026-12-14",
@@ -96,6 +78,16 @@
    "url": "https://unusualwhales.com/news/micron-stock-falls-bernstein-downgrade-memory-price-peak-2026-12-07"
   },
   {
+   "date": "2026-12-18",
+   "kind": "company",
+   "title": "Nasdaq-100 perbalansavimo sandoriai (uždarymo aukcionas)",
+   "symbols": [
+    "NASDAQ:QQQ",
+    "NASDAQ:ANT"
+   ],
+   "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins"
+  },
+  {
    "date": "2026-12-21",
    "kind": "company",
    "title": "Anthropic įtraukiama į Nasdaq-100 (prieš prekybą)",
@@ -111,10 +103,186 @@
    "symbols": [
     "OMXVSE:IGN1L"
    ],
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419260/0/lt/ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  },
+  {
+   "date": "2026-12-28",
+   "kind": "dividend",
+   "title": "Ignitis grupės dividendų teisių įrašo data",
+   "symbols": [
+    "OMXVSE:IGN1L"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "company",
+   "title": "Antrasis Anthropic akcijų lock-up palengvinimas – dar ≈ 303 mln. akcijų",
+   "symbols": [
+    "NASDAQ:ANT"
+   ],
+   "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause"
+  },
+  {
+   "date": "2027-01-07",
+   "kind": "dividend",
+   "title": "Ignitis grupės dividendų (0,40 €) išmokėjimas",
+   "symbols": [
+    "OMXVSE:IGN1L"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
   }
  ],
  "stories": [
+  {
+   "id": "ai-finansavimo-isspardavimas-2026-12-10",
+   "date": "2026-12-11",
+   "kind": "macro",
+   "title": "Dow −1 587 p.: DI finansavimo ir FED baimės sukėlė didžiausią kritimą per kelias savaites",
+   "symbols": [
+    "AMEX:SPY",
+    "NASDAQ:QQQ",
+    "AMEX:DIA",
+    "NASDAQ:NVDA",
+    "NYSE:CAT"
+   ],
+   "lead": "Gruodžio 10 d. visi trys pagrindiniai JAV indeksai krito ≈ 3 %, nes investuotojai suabejojo, ar DI infrastruktūros statybos gaus finansavimą, ir įvertino FED signalus apie tolesnius kėlimus. Penktadienį išpardavimas persimetė į Aziją ir Europą, o JAV rinka atsidarė beveik be pokyčių.",
+   "facts": [
+    "Dow −1 586,58 p. (−3,13 %) iki 49 148,59, S&P 500 −2,91 % (7 046,57), Nasdaq −3,03 % (23 334,34); krito beveik 95 % S&P 500 bendrovių.",
+    "Nvidia ≈ −5,5 %, Caterpillar −7,8 %, Nebius −9,9 %, CoreWeave −6,4 %; VIX pakilo iki 26,23, KBW bankų indeksas – „meškų“ rinkoje.",
+    "Postūmiai: Nscale sustabdė Anthropic skirto duomenų centro statybas, Nvidia 10-Q įspėjo apie partnerių finansavimo sunkumus, FED prognozuoja du kėlimus 2027 m., lapkričio infliacija – 3,7 %.",
+    "Gruodžio 11 d.: Kospi ≈ −5,4 %, Nikkei ≈ −3,8 %, STOXX 600 ≈ −1,2–1,6 %; S&P 500 ryte ≈ 7 039 – vos virš korekcijos ribos (≈ 7 037).",
+    "Brent nafta penktadienį atpigo daugiau nei 5 % iki žemiausio lygio nuo rugpjūčio."
+   ],
+   "pro": [
+    {
+     "who": "Mathieu Racheteris (Julius Baer)",
+     "text": "Paguodą mato tame, kad tolesni kėlimai jau įkainoti; atskiria likvidumo sąlygas nuo įmonių rodiklių ir tikisi, kad 2027 m. pelno augimas sulėtės, bet liks virš istorinio vidurkio.",
+     "source": "Bloomberg (per Swissinfo)"
+    },
+    {
+     "who": "Kaidi Meng (Vanda Research)",
+     "text": "Taktiškai pardavimai atrodo vis labiau perdėti, nors pirkėjams dar trūksta įsitikinimo.",
+     "source": "Bloomberg (per Swissinfo)"
+    }
+   ],
+   "con": [
+    {
+     "who": "Ronas Temple'as (Lazard Asset Management)",
+     "text": "DI plėtros lūkesčiai buvo per aukšti pajamoms, maržoms ir akcijų kainoms – rinka „perkalibruojama“.",
+     "source": "Reuters (per Fox Business)"
+    },
+    {
+     "who": "Michaelis Hartnettas (Bank of America)",
+     "text": "Rizikingesnius aktyvus siūlo svarstyti tik tada, kai centriniai bankai pereis nuo kėlimų prie mažinimų ir fiksuos didelius lėšų nutekėjimus iš akcijų.",
+     "source": "Bloomberg (per Swissinfo)"
+    },
+    {
+     "who": "Edas Yardeni (Yardeni Research)",
+     "text": "Jei DI projektai negauna finansavimo, tai aiškus skolintojų nepasitikėjimo signalas.",
+     "source": "AP (per KDRV)"
+    }
+   ],
+   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Fox Business (per Yahoo Finance): Dow krito ≈ 1 587 p.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-over-1-500-195240205.html",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "AP (per KDRV): akcijos krenta – palūkanos ir DI",
+     "url": "https://www.kdrv.com/news/social/stocks-slide-as-rate-hike-reality-collides-with-ai-worries/article_9a219596-3d6a-5f3b-9d73-bfa120f44e7d.html",
+     "published": "2026-12-10"
+    },
+    {
+     "name": "Saxo: opcionų apžvalga, gruodžio 11 d.",
+     "url": "https://www.home.saxo/en-mena/content/articles/options/stocks-fall-as-one-and-the-curve-inverts---options-brief---11-december-2026-11122026",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Bloomberg (per Swissinfo): rinkų apžvalga gruodžio 11 d.",
+     "url": "https://www.swissinfo.ch/eng/selloff-in-tech-stocks-stalls-as-oil-prices-sink:-markets-wrap/92524393",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Reuters (per Euronext): JAV ateities sandoriai, Azija ir Europa",
+     "url": "https://live.euronext.com/en/financial-news/us-futures-bounce-ai-selloff-knocks-asia-and-europe",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "The Company Chronicle: S&P 500 ties korekcijos riba",
+     "url": "https://thecompanychronicle.com/story/sp500-open-correction-line-oil-airlines-december-11-2026",
+     "published": "2026-12-11"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-regioniniai-debesys",
+   "date": "2026-12-11",
+   "kind": "company",
+   "title": "Nvidia pati valdys regioniniams debesims tiekiamas DI sistemas; Dell krenta",
+   "symbols": [
+    "NASDAQ:NVDA",
+    "NYSE:DELL"
+   ],
+   "lead": "Uždarame Kongreso posėdyje J. Huangas pranešė, kad Nvidia regioniniams debesijos tiekėjams nebeparduos lustų per serverių gamintojus, o tieks savo nuosavybėje liekančias sistemas. Tai pristatoma kaip eksporto taisyklių laikymosi priemonė; Dell akcija penktadienį krito ≈ 7–9 %.",
+   "facts": [
+    "Tiekėjai turės atskleisti galutinius klientus, gauti Prekybos departamento licencijas ir leisti periodiškai tikrinti įrangą; Nvidia seks lustų buvimo vietą.",
+    "Pirmiausia taikoma Vera Rubin platformai ir regioniniams tiekėjams, ne didiesiems JAV debesijos milžinams.",
+    "Nvidia akcija gruodžio 10 d. uždarė 125,57 $ (≈ −5,5 %) – vos virš lygio prieš J. Huango grąžinimą (125,53 $) ir ≈ 47 % žemiau spalio piko.",
+    "Gruodžio 9 d. pateiktoje 10-Q Nvidia nurodė mažiausiai aštuonis akcininkų ieškinius, SEC, DOJ ir Prekybos departamento tyrimus bei galimas reikšmingas baudas.",
+    "Dell DI užsakymų portfelis neseniai siekė rekordinius ≈ 132,3 mlrd. $."
+   ],
+   "pro": [
+    {
+     "who": "Jensenas Huangas (Nvidia vadovas)",
+     "text": "Naują modelį vadina „ištisinio atitikties užtikrinimo“ verslu ir teigia, kad jis būtų užkirtęs kelią lustų nukreipimui per Megaspeed.",
+     "source": "Tech Times"
+    },
+    {
+     "who": "Yahoo Finance apžvalga",
+     "text": "Pokytis taikomas tik regioniniams debesijos tiekėjams, todėl nebūtinai kelia grėsmę platesniam Dell DI serverių verslui.",
+     "source": "Yahoo Finance"
+    }
+   ],
+   "con": [
+    {
+     "who": "Investuotojai (pagal Crypto Briefing)",
+     "text": "Baiminasi, kad Nvidia gali apeiti tokius serverių gamintojus kaip Dell ir perimti didesnę tiekimo grandinės dalį.",
+     "source": "Crypto Briefing"
+    },
+    {
+     "who": "Kongresmenas Jimas Himesas",
+     "text": "Situaciją dėl lustų nukreipimo pavadino kontržvalgybos „katastrofa“; kongresmenas Patas Fallonas pareiškė, kad Huangas neturėtų likti vadovu.",
+     "source": "Tech Times"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Tech Times: Nvidia akcija ir J. Huango liudijimas",
+     "url": "https://www.techtimes.com/articles/332501/20261211/nvidia-stock-erases-reinstatement-gains-jensen-huang-says-nvidia-will-own-regional-cloud-ai-systems.htm",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Yahoo Finance: Dell krenta dėl Nvidia modelio pokyčio",
+     "url": "https://finance.yahoo.com/technology/ai/articles/dell-falls-nvidia-changes-ai-132252952.html",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Crypto Briefing: Dell −8 % po Nvidia sprendimo",
+     "url": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Blockonomi: Dell, GameStop ir Planet Labs prieš prekybą",
+     "url": "https://blockonomi.com/premarket-movers-dell-gamestop-and-planet-labs-shares-drop-before-the-bell/",
+     "published": "2026-12-11"
+    }
+   ]
+  },
   {
    "id": "nscale-anthropic-monarch",
    "date": "2026-12-10",
@@ -131,7 +299,8 @@
     "Bloomberg duomenimis, projektui užbaigti reikia bent 30 mlrd. $; Nscale finansavimą tikisi užbaigti 2027 m. I ketv. ir tada atnaujinti darbus.",
     "Pirmasis 2 GW etapas planuotas 2028 m. I pusmetį; Nscale taip pat atsisakė 1,65 mlrd. $ Anyscale įsigijimo ir IPO atidėjo į 2027 m.",
     "Po valandų prekybos CoreWeave krito ≈ 2,2 %, Nebius ≈ 2,5 %, IREN ≈ 3,2 %; Anthropic akcija gruodžio 9 d. uždarė 118,47 $ (+1,43 %), gruodžio 10 d. prieš prekybą – ≈ +0,8 %.",
-    "Anthropic komentaro šaltiniuose nėra."
+    "Anthropic komentaro šaltiniuose nėra.",
+    "Gruodžio 10 d. Anthropic akcija uždarė 116,20 $ (−1,92 %), Caterpillar krito 7,8 %, Nscale remianti Aker ASA – 7,5 %; nakties prekyboje ANT ≈ 113,82 $."
    ],
    "pro": [
     {
@@ -194,6 +363,21 @@
      "name": "Stocktwits: S. Eismano įspėjimas",
      "url": "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta",
      "published": "2026-12-06"
+    },
+    {
+     "name": "Benzinga: Anthropic akcija nakties prekyboje",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Yahoo Finance: Europos akcijos – dviejų savaičių žemuma",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Yahoo Finance: Caterpillar ≈ −8 % dėl DI pauzės",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stock-falls-nearly-8-110040027.html",
+     "published": "2026-12-11"
     }
    ]
   },
@@ -313,118 +497,6 @@
      "name": "Yahoo Finance: analitikų reakcijos",
      "url": "https://finance.yahoo.com/markets/stocks/articles/absolutely-crushes-analysts-laud-broadcom-023813442.html",
      "published": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": "nvidia-10q-pateikta",
-   "date": "2026-12-09",
-   "kind": "company",
-   "title": "Nvidia pateikė vėluojančią 10-Q: tyrimai, galimos baudos, alga – 1 $",
-   "symbols": [
-    "NASDAQ:NVDA"
-   ],
-   "lead": "Paskutinę pratęsto termino dieną Nvidia pateikė ketvirčio ataskaitą SEC. Joje atskleisti vidaus kontrolės trūkumai, valdžios institucijų tyrimai ir galimos reikšmingos baudos.",
-   "facts": [
-    "Ataskaita pateikta gruodžio 9 d., 22 dienos po rezultatų paskelbimo; su pratęsimu ji laikoma pateikta laiku.",
-    "Tyrimus vykdo SEC, teisingumo ir prekybos departamentai bei kelios valstijos (Megaspeed, eksporto kontrolė, vadovų elgesys); peržiūrimi kai kurie kontroliuojamų produktų pristatymai Taivane.",
-    "J. Huangas neteko ≈ 189 mln. $ vertės neišdirbtų akcijų, jo bazinė alga – 1 $ iki 2028 fin. m.; nuo lapkričio 9 d. – 8 akcininkų ieškiniai.",
-    "Akcija gruodžio 9 d. +2,28 %, gruodžio 10 d. prekyba svyravo ≈ −1 %."
-   ],
-   "pro": [
-    {
-     "who": "Nvidia valdyba (per 10-Q)",
-     "text": "Per išorės teisininkus gavo patikinimą, kad vyriausybė neturi įrodymų, jog J. Huangas pažeidė įstatymus; kontrolės trūkumai ankstesnių ataskaitų klaidų nesukėlė.",
-     "source": "Fortune"
-    }
-   ],
-   "con": [
-    {
-     "who": "Stifel",
-     "text": "Peržiūrėtų palankų vertinimą, jei tyrimas paliestų pajamų pripažinimą ar tiekimą pagrindiniams klientams.",
-     "source": "Investing.com"
-    },
-    {
-     "who": "Fortune (apžvalga)",
-     "text": "Atkreipia dėmesį, kad grand jury šaukimą dėl Megaspeed Nvidia gavo dar 2025 m. gruodį – beveik metais anksčiau nei pradėtas valdybos tyrimas.",
-     "source": "Fortune"
-    }
-   ],
-   "status": "primary",
-   "sources": [
-    {
-     "name": "SEC: Nvidia 10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
-     "published": "2026-12-09"
-    },
-    {
-     "name": "Fortune: kas paaiškėjo iš 10-Q",
-     "url": "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/",
-     "published": "2026-12-09"
-    },
-    {
-     "name": "Investing.com: akcijos reakcija",
-     "url": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
-     "published": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": "tesla-spacex-derybos",
-   "date": "2026-12-07",
-   "kind": "company",
-   "title": "Tesla ir SpaceX nutraukė susijungimo derybas – Tesla ≈ −12 %",
-   "symbols": [
-    "NASDAQ:TSLA"
-   ],
-   "lead": "Gruodžio 7 d. Tesla 8-K ataskaitoje paskelbė, kad derybos su SpaceX dėl susijungimo nutrauktos, nes nesutarta dėl sąlygų, įskaitant vertinimą. Tesla akcija po atidarymo krito ≈ 12 %.",
-   "facts": [
-    "Abiejų bendrovių specialieji komitetai svarstė, be kita ko, susijungimą akcijomis; bendra vertė būtų siekusi ≈ 3,5 trln. $.",
-    "Tesla komitetas paleistas, patarėjų sutartys nutrauktos; SpaceX tęs savarankišką strategiją.",
-    "9:42 Niujorko laiku Tesla – 362,26 $ (−11,8 %), didžiausias dienos kritimas nuo liepos 23 d.; nuo spalio iki derybų pabaigos akcija buvo pakilusi ≈ 14 %.",
-    "Gruodžio 3 d. akcininkų susirinkime valdybos pirmininkė R. Denholm sakė, kad pažanga yra, bet susitarimo nėra.",
-    "Bendrovės kartu vysto Terafab lustų gamybos projektą Teksase."
-   ],
-   "pro": [
-    {
-     "who": "Danas Ivesas, Yorkville Ives",
-     "text": "Sandoris kol kas atšauktas, bet ateityje dar gali įvykti; esminis klausimas buvo kaina.",
-     "source": "Unusual Whales / Teslarati"
-    },
-    {
-     "who": "Elonas Muskas (spalį)",
-     "text": "Matė „daug prasmės“ jungti bendroves dėl augančios DI, robotikos ir infrastruktūros sankirtos.",
-     "source": "Yahoo Finance"
-    }
-   ],
-   "con": [
-    {
-     "who": "Dalis analitikų (neįvardyti)",
-     "text": "Abejojo, ar sandoris SpaceX akcininkams buvo pakankamai vertingas, turint omenyje aukštą Tesla vertinimą pelno atžvilgiu.",
-     "source": "Yahoo Finance"
-    },
-    {
-     "who": "Fox Business",
-     "text": "Net susitarus dėl kainos, sujungtą bendrovę greičiausiai tikrintų JAV nacionalinio saugumo ir kitų šalių reguliuotojai.",
-     "source": "Unusual Whales"
-    }
-   ],
-   "status": "primary",
-   "sources": [
-    {
-     "name": "Unusual Whales: Tesla krenta po derybų su SpaceX pabaigos",
-     "url": "https://unusualwhales.com/news/tesla-stock-falls-spacex-merger-talks-end-2026-12-07",
-     "published": "2026-12-07"
-    },
-    {
-     "name": "Yahoo Finance: Tesla ir SpaceX nutraukė derybas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-shares-fall-8-merger-134829975.html",
-     "published": "2026-12-07"
-    },
-    {
-     "name": "Teslarati: Tesla ir SpaceX oficialiai nutraukė derybas",
-     "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
-     "published": "2026-12-07"
     }
    ]
   }
