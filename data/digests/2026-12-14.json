@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-14",
+ "weekday": "pirmadienis",
+ "title": "Atokvėpis po blogos savaitės; Anthropic lock-up, Oracle ir BMS smūgis",
+ "lead": "Po savaitės, kai S&P 500 krito 3,2 %, pirmadienį JAV ir Azijos akcijos šiek tiek atsigavo, o Europa laukia ECB kėlimo ketvirtadienį. Bitkoinas nutraukė 9 savaičių kritimą. Anthropic akcija pinga prieš antradienį baigiantis pirmajam lock-up laikotarpiui, Bristol Myers krito ≈ 8–9 % po nesėkmingo tyrimo, Oracle rezultatai – po prekybos, Puma smuko ≈ 11–12 %.",
+ "generated_at": "2026-12-14T17:05:00+02:00",
+ "prices_available": false,
+ "sections": [
+  {
+   "id": "rinka",
+   "title": "Rinkos nuotaika",
+   "items": [
+    {
+     "headline": "Penktadienį – atokvėpis, per savaitę S&P 500 −3,2 %; pirmadienį nedidelis atšokimas",
+     "tags": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "STOXX600"
+     ],
+     "text": "Gruodžio 11 d. S&P 500 pakilo 0,3 % iki 7 066,17, Nasdaq Composite +1,1 % (23 587,96), Dow −0,3 % (48 993,88). Per savaitę S&P 500 neteko 3,2 %, Dow – 3,5 %, Nasdaq – 2,5 %, Russell 2000 – 4,6 %. Pirmadienį Nikkei pakilo 1,9 %, Kospi – 1,3 %; STOXX 600 ryte ≈ +0,1 % (644,47) – kilo bankai (Commerzbank, Société Générale > +1 %) ir automobilių gamintojai (BMW ≈ +2 %). JAV prekybos pradžioje S&P 500 ≈ +0,5 %, Nasdaq ≈ +0,6 %, Dow – beveik be pokyčio; 10 m. obligacijų pajamingumas – 4,87 % (mėnesio pradžioje buvo 5,08 %). Brent nafta pabrango 0,5 % iki 85,18 $ po penktadienio ≈ 6 % kritimo; IEA 2027 m. naftos perteklių dabar vertina 2,5 mln. barelių per dieną (anksčiau – 3,8 mln.).",
+     "why": "Šią savaitę – centrinių bankų savaitė: ECB ketvirtadienį, Reuters ir RTTNews duomenimis, plačiai tikimasi kėlimo 0,25 p. p. (iki 2,75 %); Anglijos bankas sprendžia gruodžio 17 d. – Danske tikisi palūkanų nekeitimo (4,00 %), bet nurodo kėlimo riziką; Investing.com rašo, kad kėlimo tikimasi ir iš Japonijos banko. JAV skelbs gamintojų kainas (antradienį) ir mažmeninę prekybą (trečiadienį). Floridoje prasideda G20 susitikimas.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "AP (per La Nación): JAV indeksai penktadienį",
+       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/",
+       "type": "media",
+       "published": "2026-12-11T21:30:00+00:00"
+      },
+      {
+       "name": "AP (per BNN Bloomberg): pasaulio akcijos pirmadienį",
+       "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street",
+       "type": "media",
+       "published": "2026-12-14T14:57:00+00:00"
+      },
+      {
+       "name": "Reuters (per WTVB): Europos akcijos atsidarė aukščiau, Puma krenta",
+       "url": "https://wtvbam.com/2026/12/14/european-shares-open-higher-on-strength-in-banks-autos-puma-falls/",
+       "type": "media",
+       "published": "2026-12-14T08:32:00+00:00"
+      },
+      {
+       "name": "RTTNews (per finanzen.at): Europos akcijos atsargiai kyla",
+       "url": "https://finanzen.at/nachrichten/aktien/european-shares-edge-higher-in-cautious-trade;-puma-shares-plunge-12percent-1036839852",
+       "type": "media",
+       "published": "2026-12-14T09:12:00+00:00"
+      },
+      {
+       "name": "Investing.com: kas judina rinkas pirmadienį",
+       "url": "https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685",
+       "type": "media",
+       "published": "2026-12-14T08:13:00+00:00"
+      },
+      {
+       "name": "FXStreet (Danske): Anglijos bankas gruodžio 17 d.",
+       "url": "https://www.fxstreet.com/analysis/bank-of-england-a-pause-before-further-tightening-202612111430",
+       "type": "media",
+       "published": "2026-12-11T14:30:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Bitkoinas nutraukė 9 savaičių kritimą: savaitė uždaryta ≈ 47 568 $",
+     "tags": [
+      "BTC"
+     ],
+     "text": "Savaitė baigta ≈ 47 568 $ (atidaryta ≈ 46 409 $) – tai pirmasis savaitės prieaugis per 10 savaičių (≈ +2,5–3 %), todėl rekordinis 10 savaičių kritimas iš eilės neįvyko. Gruodžio 7–11 d. JAV bitkoino ETF pritraukė ≈ 571 mln. $ – baigėsi šešių savaičių nutekėjimas, per kurį išėjo daugiau nei 6 mlrd. $. 30 dienų numanomas kintamumas nukrito žemiau 70 % (buvo arti rekordinių 150 %), prekybos apimtys sumažėjo 45 %.",
+     "why": "Markusas Thielenas (10x Research) mano, kad didžiausi gruodžio pardavimai baigėsi, bet atšokimas vyksta mažėjant apimtims – pardavėjai pasitraukė, o ne atėjo aktyvūs pirkėjai. Ryanas McMillinas (Merkle Tree Capital) įspėja, kad atšokimas, kurį daugiausia lemia trumpųjų pozicijų uždarymas, gali išblėsti.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "CoinCentral: pirmasis savaitės prieaugis per 10 savaičių",
+       "url": "https://coincentral.com/bitcoin-btc-price-first-weekly-gain-in-10-weeks-arrives-with-571-million-etf-inflows/",
+       "type": "media",
+       "published": "2026-12-14T06:00:00+00:00"
+      },
+      {
+       "name": "KuCoin News: bitkoinas nutraukė 9 savaičių kritimą",
+       "url": "https://www.kucoin.com/news/flash/bitcoin-ends-9-week-losing-streak-with-2-54-weekly-gain",
+       "type": "media",
+       "published": "2026-12-14T01:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imones",
+   "title": "Įmonių naujienos",
+   "items": [
+    {
+     "headline": "Anthropic: antradienį baigiasi pirmasis lock-up, bankai pradėjo vertinimus",
+     "tags": [
+      "ANT",
+      "QQQ"
+     ],
+     "text": "Nuo gruodžio 15 d. parduoti bus galima iki 303 mln. Anthropic akcijų (≈ 2,2 % visų; ≈ 35–37 mlrd. $ vertės); dar ≈ 303 mln. – nuo sausio 5 d. Penktadienį akcija uždarė 121,64 $ (IPO kaina – 83 $), pirmadienį prieš prekybą buvo ≈ −3,5–3,9 % (≈ 116,90–117,40 $). Pasibaigus tylos laikotarpiui, Morgan Stanley, J.P. Morgan, Citigroup ir TD Cowen pradėjo vertinti „pirkti“ atitikmeniu, BMO – „outperform“ su 150 $ tiksline kaina; visi jie buvo IPO platintojai. Barclays atsargesnis. Penktadienį OpenAI išleido modelį GPT-6.3 Astra. Gruodžio 21 d. Anthropic įtraukiama į Nasdaq-100.",
+     "why": "Lock-up pabaiga padidina parduoti galimų akcijų pasiūlą, todėl ji dažnai lydima kainos svyravimų. Turinį rengia Claude (Anthropic modelis), todėl pateikiami tik faktai be savo vertinimo; abiejų pusių nuomonės – skiltyje „Naujienos ir įvykiai“.",
+     "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Reuters (per Business Recorder): Anthropic krenta prieš lock-up pabaigą",
+       "url": "https://www.brecorder.com/news/40453565/anthropic-falls-as-lockup-expiry-overshadows-bullish-wall-street-calls",
+       "type": "media",
+       "published": "2026-12-14T14:18:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: BMO pradėjo vertinti Anthropic",
+       "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-decline-ahead-major-105933720.html",
+       "type": "media",
+       "published": "2026-12-14T10:59:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: Anthropic ir OpenAI GPT-6.3 Astra",
+       "url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html",
+       "type": "media",
+       "published": "2026-12-14T13:04:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Bristol Myers ir J&J vaistas milvexian neįvykdė insulto tyrimo tikslo",
+     "tags": [
+      "BMY",
+      "JNJ"
+     ],
+     "text": "Bristol Myers Squibb ir Johnson & Johnson pirmadienį paskelbė, kad eksperimentinis kraujo skystiklis milvexian vėlyvosios stadijos tyrime su neseniai insultą ar mikroinsultą patyrusiais pacientais nepasiekė pagrindinio tikslo – pakartotinių insultų skaičius sumažėjo tik skaitine prasme, pranašumas prieš placebą neįrodytas. Prieš prekybą BMY krito daugiau nei 8 %, J&J – ≈ 1,5 %.",
+     "why": "STAT pažymi, kad tai jau ne pirma šio vaisto nesėkmė svarbiame tyrime, o milvexian buvo laikomas vienu iš BMS augimo vaistų.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Reuters (per BNN Bloomberg): milvexian neįvykdė tikslo",
+       "url": "https://www.bnnbloomberg.ca/business/international/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/",
+       "type": "media",
+       "published": "2026-12-14T12:44:00+00:00"
+      },
+      {
+       "name": "STAT: BMS ir J&J kraujo skystiklis vėl nepasiteisino",
+       "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/",
+       "type": "media",
+       "published": "2026-12-14T12:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Oracle rezultatai – po prekybos; akcija ryte ≈ +4,6 %, Micron ≈ +4,4 %",
+     "tags": [
+      "ORCL",
+      "MU"
+     ],
+     "text": "Oracle II finansinio ketvirčio rezultatus skelbs pirmadienį po JAV prekybos. Analitikų vidutinis lūkestis – 1,88 $ koreguoto pelno akcijai ir 21,31 mlrd. $ pajamų (≈ +33 %). Nuo ankstesnės ataskaitos akcija buvo nukritusi ≈ 42 %; praėjusį ketvirtį laisvieji pinigų srautai buvo ≈ −5 mlrd. $, kapitalo išlaidos – ≈ 28 mlrd. $. Investing.com duomenimis, Oracle kredito įsipareigojimų neįvykdymo apsikeitimo sandorių (CDS) kaina šį mėnesį pasiekė rekordą. Pirmadienio ryte Oracle ≈ +4,6 %, Micron ≈ +4,4 % (rezultatai – ketvirtadienį).",
+     "why": "Oracle tapo DI infrastruktūros finansavimo baimių simboliu, todėl investuotojai stebės pinigų srautus ir užsakymų (RPO) konvertavimą į pajamas. Morningstar teigiamu scenarijumi laiko OCI debesies augimą, neigiamu – vieną labiausiai įsiskolinusių balansų tarp jų vertinamų programinės įrangos įmonių.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "AP (per BNN Bloomberg): pasaulio akcijos pirmadienį",
+       "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street",
+       "type": "media",
+       "published": "2026-12-14T14:57:00+00:00"
+      },
+      {
+       "name": "Finviz: Oracle prieš II ketv. rezultatus",
+       "url": "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
+       "type": "media",
+       "published": "2026-12-08T12:00:00+00:00"
+      },
+      {
+       "name": "Morningstar: į ką žiūrėti Oracle rezultatuose",
+       "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries",
+       "type": "media",
+       "published": "2026-12-11T12:00:00+00:00"
+      },
+      {
+       "name": "Investing.com: kas judina rinkas pirmadienį",
+       "url": "https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685",
+       "type": "media",
+       "published": "2026-12-14T08:13:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Puma ≈ −11–12 %: JAV licencijos partneris nemoka, nuostolis didės",
+     "tags": [
+      "PUM"
+     ],
+     "text": "Penktadienio vakarą Puma pranešė, kad JAV ir Kanados licencijos partneris United Legwear šiuo metu negali vykdyti mokėjimo įsipareigojimų, todėl nurašoma ≈ 30 mln. € gautinų sumų. Dėl to 2026 m. veiklos nuostolis bus didesnis už anksčiau prognozuotą 80–130 mln. € intervalą; poveikis bus jaučiamas ir 2027 m., bet jo dydžio Puma dar neįvertino. Pirmadienį akcija Frankfurte krito ≈ 11–12 %.",
+     "why": "2025 m. Puma licencinių ir komisinių pajamų gavo 92,4 mln. €, todėl partnerio problemos paveikia ir būsimas pajamas, ne tik vienkartinį nurašymą.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Reuters (per Euronext): Puma įspėja apie didesnį nuostolį",
+       "url": "https://live.euronext.com/en/financial-news/puma-warns-bigger-operating-loss-us-licensing-partner-impairment",
+       "type": "media",
+       "published": "2026-12-11T18:00:00+00:00"
+      },
+      {
+       "name": "Reuters (per WTVB): Europos akcijos atsidarė aukščiau, Puma krenta",
+       "url": "https://wtvbam.com/2026/12/14/european-shares-open-higher-on-strength-in-banks-autos-puma-falls/",
+       "type": "media",
+       "published": "2026-12-14T08:32:00+00:00"
+      },
+      {
+       "name": "RTTNews (per finanzen.at): Europos akcijos atsargiai kyla",
+       "url": "https://finanzen.at/nachrichten/aktien/european-shares-edge-higher-in-cautious-trade;-puma-shares-plunge-12percent-1036839852",
+       "type": "media",
+       "published": "2026-12-14T09:12:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nasdaq-100: CoreWeave iškrenta, GM, Hilton, Kimberly-Clark ir Medline – įtraukiamos",
+     "tags": [
+      "CRWV",
+      "GM",
+      "ANT",
+      "QQQ"
+     ],
+     "text": "Penktadienį po prekybos Nasdaq paskelbė metinę Nasdaq-100 peržiūrą: nuo gruodžio 21 d. (prieš prekybą) įtraukiamos General Motors, Hilton, Kimberly-Clark ir Medline, o pašalinamos Alnylam, CoreWeave, DexCom, Microchip Technology ir Old Dominion Freight Line. Anthropic įtraukiama tą pačią dieną pagal pagreitinto įtraukimo taisyklę (paskelbta gruodžio 3 d.). Indekso fondų perbalansavimo sandoriai – gruodžio 18 d. uždarymo aukcione.",
+     "why": "Įtraukimas ar pašalinimas iš indekso priverčia jį sekančius fondus pirkti ar parduoti akcijas, todėl perbalansavimo dieną dažnai išauga prekybos apimtys.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Nasdaq pranešimas: Nasdaq-100 metinė peržiūra",
+       "url": "https://stockhouse.com/news/press-releases/2026/12/11/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index-xae",
+       "type": "primary",
+       "published": "2026-12-11T21:00:00+00:00"
+      },
+      {
+       "name": "StockTitan: Nasdaq-100 metinė peržiūra",
+       "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed",
+       "type": "media",
+       "published": "2026-12-12T00:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Baltijos įmonės: KN Energies ir Baltic Horizon 2027 m. kalendoriai, Infortar supirkimas",
+     "tags": [
+      "KNF1L",
+      "INF1T",
+      "Baltic Horizon"
+     ],
+     "text": "KN Energies 12 mėn. rezultatus skelbs 2027 m. vasario 25 d., audituotas ataskaitas – balandžio 2 d., eilinį akcininkų susirinkimą planuoja balandžio 30 d. Baltic Horizon Fund 12 mėn. rezultatus skelbs vasario 17 d., investuotojų susirinkimas – birželio 2 d. Infortar gruodžio 8–11 d. Talino biržoje įsigijo 776 savas akcijas po 65,57–66,68 €.",
+     "why": "Finansinių kalendorių datos padeda planuoti, kada laukti naujos informacijos apie turimas įmones. Pirmadienį reikšmingesnių Baltijos įmonių pranešimų nerasta.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "KN Energies: 2027 m. finansinės informacijos kalendorius",
+       "url": "https://www.globenewswire.com/news-release/2026/12/14/3420724/0/lt/ab-kn-energies-2027-m-finansin%C4%97s-informacijos-skelbimo-kalendorius.html",
+       "type": "primary",
+       "published": "2026-12-14T08:00:00+02:00"
+      },
+      {
+       "name": "Baltic Horizon Fund: 2027 m. finansinis kalendorius",
+       "url": "https://www.globenewswire.com/news-release/2026/12/14/3420797/0/en/baltic-horizon-fund-financial-calendar-for-2027.html",
+       "type": "primary",
+       "published": "2026-12-14T09:00:00+02:00"
+      },
+      {
+       "name": "Infortar: savų akcijų įsigijimo sandoriai",
+       "url": "https://www.globenewswire.com/news-release/2026/12/14/3420413/0/en/aktsiaselts-infortar-own-share-acquisition-transactions.html",
+       "type": "primary",
+       "published": "2026-12-14T09:00:00+02:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-15",
+   "text": "Pirmasis Anthropic lock-up palengvinimas (≈ 303 mln. akcijų); JAV gamintojų kainos (PPI)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-decline-ahead-major-105933720.html"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "JAV mažmeninė prekyba; DelfinGroup dividendų ex-data; baigiasi KRS ir Zakaras Capital obligacijų siūlymai",
+   "url": "https://nasdaqbaltic.com/"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "ECB ir Anglijos banko sprendimai; Micron ir Nike rezultatai",
+   "url": "https://finanzen.at/nachrichten/aktien/european-shares-edge-higher-in-cautious-trade;-puma-shares-plunge-12percent-1036839852"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Nasdaq-100 perbalansavimo sandoriai (uždarymo aukcionas)",
+   "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Anthropic, GM, Hilton, Kimberly-Clark ir Medline įtraukiamos į Nasdaq-100",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/11/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index-xae"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Ignitis grupės dividendų (0,40 €) ex-data",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Antrasis Anthropic lock-up palengvinimas (≈ 303 mln. akcijų)",
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Ignitis grupės dividendų išmokėjimas",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  }
+ ]
+}

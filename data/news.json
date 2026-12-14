@@ -1,22 +1,15 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
   {
-   "date": "2026-12-11",
-   "kind": "company",
-   "title": "Nasdaq-100 metinės peržiūros rezultatai (skelbiami po JAV prekybos)",
+   "date": "2026-12-14",
+   "kind": "earnings",
+   "title": "Oracle II fin. ketvirčio rezultatai (po JAV prekybos)",
    "symbols": [
-    "NASDAQ:ANT"
+    "NYSE:ORCL"
    ],
-   "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins"
-  },
-  {
-   "date": "2026-12-11",
-   "kind": "bonds",
-   "title": "Urbo banko 7,5 % subordinuotųjų obligacijų (3,735 mln. €) įtraukimas į Nasdaq Vilnius skolos sąrašą",
-   "symbols": [],
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419130/0/en/uab-urbo-bankas-has-completed-the-first-stage-of-its-bond-issue-placed-bonds-with-a-nominal-value-of-eur-3-735-million.html"
+   "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street"
   },
   {
    "date": "2026-12-14",
@@ -28,22 +21,27 @@
    "url": "https://www.globenewswire.com/news-release/2026/12/01/3412610/0/lt/invalda-invl-akcinink%C5%B3-susirinkimas-pritar%C4%97-dividend%C5%B3-paskyrimui.html"
   },
   {
-   "date": "2026-12-14",
-   "kind": "earnings",
-   "title": "Oracle II fin. ketvirčio rezultatai",
-   "symbols": [
-    "NYSE:ORCL"
-   ],
-   "url": "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta"
-  },
-  {
    "date": "2026-12-15",
    "kind": "company",
-   "title": "Pirmasis Anthropic akcijų pardavimo apribojimų (lock-up) palengvinimas – iki 303 mln. akcijų",
+   "title": "Pirmasis Anthropic akcijų lock-up palengvinimas – iki 303 mln. akcijų",
    "symbols": [
     "NASDAQ:ANT"
    ],
-   "url": "https://financefeeds.com/anthropic-ipo-lock-up-insider-selling-dates/"
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-decline-ahead-major-105933720.html"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "macro",
+   "title": "JAV gamintojų kainų indeksas (PPI)",
+   "symbols": [],
+   "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "macro",
+   "title": "JAV mažmeninės prekybos duomenys",
+   "symbols": [],
+   "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street"
   },
   {
    "date": "2026-12-16",
@@ -57,25 +55,26 @@
   {
    "date": "2026-12-16",
    "kind": "bonds",
-   "title": "Baigiasi UAB KRS obligacijų (9,25 %) viešas siūlymas",
+   "title": "Baigiasi KRS (9,25 %) ir Zakaras Capital (8,5 %) obligacijų vieši siūlymai",
    "symbols": [],
-   "url": "https://view.news.eu.nasdaq.com/view?amp=&amp=&id=b2ff0fcc34df4b42e3499efc6850c8003&lang=en"
+   "url": "https://nasdaqbaltic.com/"
   },
   {
    "date": "2026-12-17",
    "kind": "macro",
-   "title": "ECB palūkanų sprendimas",
+   "title": "ECB (tikimasi +0,25 p. p. iki 2,75 %) ir Anglijos banko sprendimai",
    "symbols": [],
-   "url": "https://www.financecalendar.com/event/ecb-rate-decision-december-2026/"
+   "url": "https://finanzen.at/nachrichten/aktien/european-shares-edge-higher-in-cautious-trade;-puma-shares-plunge-12percent-1036839852"
   },
   {
    "date": "2026-12-17",
    "kind": "earnings",
-   "title": "Micron ketvirčio rezultatai",
+   "title": "Micron ir Nike ketvirčio rezultatai",
    "symbols": [
-    "NASDAQ:MU"
+    "NASDAQ:MU",
+    "NYSE:NKE"
    ],
-   "url": "https://unusualwhales.com/news/micron-stock-falls-bernstein-downgrade-memory-price-peak-2026-12-07"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html"
   },
   {
    "date": "2026-12-18",
@@ -83,32 +82,26 @@
    "title": "Nasdaq-100 perbalansavimo sandoriai (uždarymo aukcionas)",
    "symbols": [
     "NASDAQ:QQQ",
-    "NASDAQ:ANT"
+    "NASDAQ:ANT",
+    "NASDAQ:CRWV"
    ],
-   "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins"
+   "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
   },
   {
    "date": "2026-12-21",
    "kind": "company",
-   "title": "Anthropic įtraukiama į Nasdaq-100 (prieš prekybą)",
+   "title": "Anthropic, GM, Hilton, Kimberly-Clark ir Medline įtraukiamos į Nasdaq-100; CoreWeave ir kt. pašalinamos",
    "symbols": [
-    "NASDAQ:ANT"
+    "NASDAQ:ANT",
+    "NYSE:GM",
+    "NASDAQ:CRWV"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-join-nasdaq-100-010000958.html"
+   "url": "https://stockhouse.com/news/press-releases/2026/12/11/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index-xae"
   },
   {
    "date": "2026-12-23",
    "kind": "dividend",
    "title": "Ignitis grupės dividendų (0,40 €) ex-data",
-   "symbols": [
-    "OMXVSE:IGN1L"
-   ],
-   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
-  },
-  {
-   "date": "2026-12-28",
-   "kind": "dividend",
-   "title": "Ignitis grupės dividendų teisių įrašo data",
    "symbols": [
     "OMXVSE:IGN1L"
    ],
@@ -121,7 +114,7 @@
    "symbols": [
     "NASDAQ:ANT"
    ],
-   "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause"
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html"
   },
   {
    "date": "2027-01-07",
@@ -134,6 +127,174 @@
   }
  ],
  "stories": [
+  {
+   "id": "anthropic-lockup-analitikai-2026-12-14",
+   "date": "2026-12-14",
+   "kind": "company",
+   "title": "Anthropic: baigiasi pirmasis lock-up, IPO platintojai pradėjo vertinimus",
+   "symbols": [
+    "NASDAQ:ANT",
+    "NASDAQ:QQQ"
+   ],
+   "lead": "Nuo gruodžio 15 d. Anthropic ankstyvieji investuotojai galės parduoti iki 303 mln. akcijų. Pirmadienį akcija prieš prekybą pigo ≈ 3,5–3,9 %, nors keli IPO platinę bankai, pasibaigus tylos laikotarpiui, pradėjo vertinimą teigiamais reitingais.",
+   "facts": [
+    "Iki 303 mln. akcijų (≈ 2,2 % visų; 174 mln. A klasės ir 129 mln. N klasės) – ≈ 35–37 mlrd. $ vertės; dar ≈ 303 mln. – nuo 2027 m. sausio 5 d.; didžiausi akcininkai, įskaitant įkūrėjus, apriboti iki 2027 m. pabaigos.",
+    "Penktadienio uždarymas – 121,64 $ (IPO kaina – 83 $); pirmadienį prieš prekybą ≈ 116,90–117,40 $.",
+    "Morgan Stanley, J.P. Morgan, Citigroup ir TD Cowen – „pirkti“ atitikmuo; BMO – „outperform“, tikslinė kaina 150 $. Visi šie bankai buvo tarp IPO platintojų.",
+    "Penktadienį OpenAI išleido GPT-6.3 Astra; Artificial Analysis indekse jis vienu tašku atsilieka nuo Claude Fable 5.2, bet užduočiai kainuoja ≈ ketvirtadalį.",
+    "Reuters praėjusią savaitę rašė, kad penkių JAV valstijų finansų pareigūnai ragino indeksų sudarytojus atidėti Anthropic įtraukimą; į Nasdaq-100 ji įtraukiama gruodžio 21 d."
+   ],
+   "pro": [
+    {
+     "who": "Morgan Stanley",
+     "text": "Anthropic laiko savo pagrindiniu pasirinkimu, nurodydamas didžiausius tarp konkurentų dedikuotus skaičiavimo pajėgumus.",
+     "source": "Reuters (per Business Recorder)"
+    },
+    {
+     "who": "BMO Capital Markets",
+     "text": "Prognozuoja ≈ 81 % metinį pajamų augimą iki 2031 m. ir vertina žinių darbuotojų rinką ≈ 40 trln. $; atskleidžia buvęs IPO platintoju.",
+     "source": "Yahoo Finance; Investing.com"
+    }
+   ],
+   "con": [
+    {
+     "who": "Barclays",
+     "text": "Įspėja, kad lėtesnis įmonių pritaikymas, duomenų centrų plėtros vėlavimai ir stiprėjanti konkurencija gali slėgti pelningumą.",
+     "source": "Reuters (per Business Recorder)"
+    },
+    {
+     "who": "Nic Puckrin (Coin Bureau)",
+     "text": "Kai akcijų pasiūla buvo ribota, kilti buvo lengviau; prieš lock-up pabaigą dalis investuotojų natūraliai fiksuoja pelną.",
+     "source": "Reuters (per Business Recorder)"
+    }
+   ],
+   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Reuters (per Business Recorder): Anthropic krenta prieš lock-up pabaigą",
+     "url": "https://www.brecorder.com/news/40453565/anthropic-falls-as-lockup-expiry-overshadows-bullish-wall-street-calls",
+     "published": "2026-12-14"
+    },
+    {
+     "name": "Yahoo Finance: BMO pradėjo vertinti Anthropic",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-decline-ahead-major-105933720.html",
+     "published": "2026-12-14"
+    },
+    {
+     "name": "Yahoo Finance: Anthropic ir OpenAI GPT-6.3 Astra",
+     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html",
+     "published": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "oracle-ii-ketv-2027fm",
+   "date": "2026-12-14",
+   "kind": "earnings",
+   "title": "Oracle rezultatai – DI finansavimo baimių išbandymas",
+   "symbols": [
+    "NYSE:ORCL"
+   ],
+   "lead": "Oracle II finansinio ketvirčio rezultatus skelbia gruodžio 14 d. po JAV prekybos. Akcija nuo ankstesnės ataskaitos buvo nukritusi ≈ 42 %, o investuotojai stebi pinigų srautus ir skolą.",
+   "facts": [
+    "Lūkesčiai: 1,88 $ koreguoto pelno akcijai, 21,31 mlrd. $ pajamų (≈ +33 %); visiems metams – 8,13 $ ir 90,5 mlrd. $.",
+    "Praėjusį ketvirtį laisvieji pinigų srautai – ≈ −5 mlrd. $, kapitalo išlaidos – ≈ 28 mlrd. $.",
+    "OpenAI yra užsakiusi daugiau nei 300 mlrd. $ OCI pajėgumų, kuriuos planuojama tiekti nuo 2027 m.",
+    "Oracle teigia, kad plėtrai užbaigti reikia tik ≈ 20 mlrd. $ naujo išorinio finansavimo (10 mlrd. skolos, 10 mlrd. nuosavo kapitalo).",
+    "Pirmadienio ryte akcija ≈ +4,6 %."
+   ],
+   "pro": [
+    {
+     "who": "Morningstar",
+     "text": "Teigiamame scenarijuje OCI debesies plėtra išlaiko klientus ir augina pajamas, o Oracle duomenų bazės išlaiko lyderystę; skolos ir EBITDA santykį tikisi sumažėsiant žemiau 2x iki 2030 fin. m.",
+     "source": "Morningstar"
+    }
+   ],
+   "con": [
+    {
+     "who": "Morningstar",
+     "text": "Neigiamame scenarijuje DI paklausa gali nuvilti, o tiekimo vėlavimai – sulėtinti pajamas; balansą vadina vienu labiausiai įsiskolinusių tarp vertinamų programinės įrangos įmonių.",
+     "source": "Morningstar"
+    },
+    {
+     "who": "Earnings Whispers",
+     "text": "Nuotaikos prieš ataskaitą pasikeitė nuo šiek tiek optimistinių į šiek tiek pesimistines.",
+     "source": "Finviz"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Finviz: Oracle prieš II ketv. rezultatus",
+     "url": "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
+     "published": "2026-12-08"
+    },
+    {
+     "name": "Morningstar: į ką žiūrėti Oracle rezultatuose",
+     "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "AP (per BNN Bloomberg): pasaulio akcijos pirmadienį",
+     "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street",
+     "published": "2026-12-14"
+    },
+    {
+     "name": "Investing.com: kas judina rinkas pirmadienį",
+     "url": "https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685",
+     "published": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "id": "bitkoinas-9-savaiciu-pabaiga",
+   "date": "2026-12-14",
+   "kind": "macro",
+   "title": "Bitkoinas nutraukė 9 savaičių kritimą",
+   "symbols": [
+    "BITSTAMP:BTCUSD"
+   ],
+   "lead": "Sekmadienį bitkoinas savaitę uždarė ≈ 47 568 $ – pirmą kartą per 10 savaičių aukščiau nei atidarė. Į JAV bitkoino ETF vėl grįžo pinigai.",
+   "facts": [
+    "Savaitė: ≈ 46 409 $ → ≈ 47 568 $ (≈ +2,5–3 %).",
+    "Gruodžio 7–11 d. ETF įplaukos – ≈ 571 mln. $, nutraukusios šešių savaičių nutekėjimą (> 6 mlrd. $).",
+    "30 d. numanomas kintamumas – žemiau 70 % (buvo arti 150 %), prekybos apimtys −45 %.",
+    "Per 9 savaičių kritimą kaina buvo smukusi ≈ 46 %."
+   ],
+   "pro": [
+    {
+     "who": "Markusas Thielenas (10x Research)",
+     "text": "Kapituliacijos fazė, jo vertinimu, baigėsi; dugno scenarijus galioja, kol kaina laikosi virš ≈ 40 864 $.",
+     "source": "CoinCentral"
+    }
+   ],
+   "con": [
+    {
+     "who": "Ryanas McMillinas (Merkle Tree Capital)",
+     "text": "Atšokimas, kurį daugiausia lemia trumpųjų pozicijų uždarymas, gali išblėsti; laukia stabilių ETF įplaukų.",
+     "source": "CoinCentral"
+    },
+    {
+     "who": "Markusas Thielenas (10x Research)",
+     "text": "Taip pat pažymi, kad kyla mažėjant apimtims – pardavėjai pasitraukė, bet aktyvių pirkėjų neatsirado.",
+     "source": "CoinCentral"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "CoinCentral: pirmasis savaitės prieaugis per 10 savaičių",
+     "url": "https://coincentral.com/bitcoin-btc-price-first-weekly-gain-in-10-weeks-arrives-with-571-million-etf-inflows/",
+     "published": "2026-12-14"
+    },
+    {
+     "name": "KuCoin News: bitkoinas nutraukė 9 savaičių kritimą",
+     "url": "https://www.kucoin.com/news/flash/bitcoin-ends-9-week-losing-streak-with-2-54-weekly-gain",
+     "published": "2026-12-14"
+    }
+   ]
+  },
   {
    "id": "ai-finansavimo-isspardavimas-2026-12-10",
    "date": "2026-12-11",
@@ -219,169 +380,6 @@
    ]
   },
   {
-   "id": "nvidia-regioniniai-debesys",
-   "date": "2026-12-11",
-   "kind": "company",
-   "title": "Nvidia pati valdys regioniniams debesims tiekiamas DI sistemas; Dell krenta",
-   "symbols": [
-    "NASDAQ:NVDA",
-    "NYSE:DELL"
-   ],
-   "lead": "Uždarame Kongreso posėdyje J. Huangas pranešė, kad Nvidia regioniniams debesijos tiekėjams nebeparduos lustų per serverių gamintojus, o tieks savo nuosavybėje liekančias sistemas. Tai pristatoma kaip eksporto taisyklių laikymosi priemonė; Dell akcija penktadienį krito ≈ 7–9 %.",
-   "facts": [
-    "Tiekėjai turės atskleisti galutinius klientus, gauti Prekybos departamento licencijas ir leisti periodiškai tikrinti įrangą; Nvidia seks lustų buvimo vietą.",
-    "Pirmiausia taikoma Vera Rubin platformai ir regioniniams tiekėjams, ne didiesiems JAV debesijos milžinams.",
-    "Nvidia akcija gruodžio 10 d. uždarė 125,57 $ (≈ −5,5 %) – vos virš lygio prieš J. Huango grąžinimą (125,53 $) ir ≈ 47 % žemiau spalio piko.",
-    "Gruodžio 9 d. pateiktoje 10-Q Nvidia nurodė mažiausiai aštuonis akcininkų ieškinius, SEC, DOJ ir Prekybos departamento tyrimus bei galimas reikšmingas baudas.",
-    "Dell DI užsakymų portfelis neseniai siekė rekordinius ≈ 132,3 mlrd. $."
-   ],
-   "pro": [
-    {
-     "who": "Jensenas Huangas (Nvidia vadovas)",
-     "text": "Naują modelį vadina „ištisinio atitikties užtikrinimo“ verslu ir teigia, kad jis būtų užkirtęs kelią lustų nukreipimui per Megaspeed.",
-     "source": "Tech Times"
-    },
-    {
-     "who": "Yahoo Finance apžvalga",
-     "text": "Pokytis taikomas tik regioniniams debesijos tiekėjams, todėl nebūtinai kelia grėsmę platesniam Dell DI serverių verslui.",
-     "source": "Yahoo Finance"
-    }
-   ],
-   "con": [
-    {
-     "who": "Investuotojai (pagal Crypto Briefing)",
-     "text": "Baiminasi, kad Nvidia gali apeiti tokius serverių gamintojus kaip Dell ir perimti didesnę tiekimo grandinės dalį.",
-     "source": "Crypto Briefing"
-    },
-    {
-     "who": "Kongresmenas Jimas Himesas",
-     "text": "Situaciją dėl lustų nukreipimo pavadino kontržvalgybos „katastrofa“; kongresmenas Patas Fallonas pareiškė, kad Huangas neturėtų likti vadovu.",
-     "source": "Tech Times"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Tech Times: Nvidia akcija ir J. Huango liudijimas",
-     "url": "https://www.techtimes.com/articles/332501/20261211/nvidia-stock-erases-reinstatement-gains-jensen-huang-says-nvidia-will-own-regional-cloud-ai-systems.htm",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Yahoo Finance: Dell krenta dėl Nvidia modelio pokyčio",
-     "url": "https://finance.yahoo.com/technology/ai/articles/dell-falls-nvidia-changes-ai-132252952.html",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Crypto Briefing: Dell −8 % po Nvidia sprendimo",
-     "url": "https://cryptobriefing.com/dell-shares-fall-nvidia-ai-system-ownership/",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Blockonomi: Dell, GameStop ir Planet Labs prieš prekybą",
-     "url": "https://blockonomi.com/premarket-movers-dell-gamestop-and-planet-labs-shares-drop-before-the-bell/",
-     "published": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "id": "nscale-anthropic-monarch",
-   "date": "2026-12-10",
-   "kind": "company",
-   "title": "Nscale sustabdė 45 mlrd. $ vertės Anthropic duomenų centro statybas",
-   "symbols": [
-    "NASDAQ:ANT",
-    "NASDAQ:CRWV",
-    "NASDAQ:NBIS"
-   ],
-   "lead": "Britų DI infrastruktūros bendrovė Nscale gruodžio 9 d. vakare laikinai sustabdė Monarch duomenų centro Vakarų Virdžinijoje statybas, nes nespėjo užbaigti finansavimo. Šį centrą rugpjūtį šešeriems metams išsinuomojo Anthropic.",
-   "facts": [
-    "Anthropic sutartis su Nscale – ≈ 45 mlrd. $ per šešerius metus; ji leidžia Anthropic pasitraukti, jei pajėgumų terminai nebus įvykdyti.",
-    "Bloomberg duomenimis, projektui užbaigti reikia bent 30 mlrd. $; Nscale finansavimą tikisi užbaigti 2027 m. I ketv. ir tada atnaujinti darbus.",
-    "Pirmasis 2 GW etapas planuotas 2028 m. I pusmetį; Nscale taip pat atsisakė 1,65 mlrd. $ Anyscale įsigijimo ir IPO atidėjo į 2027 m.",
-    "Po valandų prekybos CoreWeave krito ≈ 2,2 %, Nebius ≈ 2,5 %, IREN ≈ 3,2 %; Anthropic akcija gruodžio 9 d. uždarė 118,47 $ (+1,43 %), gruodžio 10 d. prieš prekybą – ≈ +0,8 %.",
-    "Anthropic komentaro šaltiniuose nėra.",
-    "Gruodžio 10 d. Anthropic akcija uždarė 116,20 $ (−1,92 %), Caterpillar krito 7,8 %, Nscale remianti Aker ASA – 7,5 %; nakties prekyboje ANT ≈ 113,82 $."
-   ],
-   "pro": [
-    {
-     "who": "Rosenblatt",
-     "text": "Gruodžio 9 d. pradėjo vertinti ANT su „pirkti“ reitingu ir 145 $ tiksline kaina; mano, kad investuotojai nepakankamai įvertina Claude augimo tvarumą ir maržų gerėjimą.",
-     "source": "Yahoo Finance"
-    },
-    {
-     "who": "Nscale atstovas",
-     "text": "Teigia, kad statybos bus atnaujintos ir paspartintos, kai tik bus užbaigtas projekto finansavimas.",
-     "source": "DCD"
-    }
-   ],
-   "con": [
-    {
-     "who": "Elonas Muskas (xAI ir SpaceX vadovas, Anthropic konkurentas)",
-     "text": "Socialiniame tinkle X rašė, kad DI infrastruktūros skolų krizė „jau čia“, ypač bendrovėms be investicinio reitingo.",
-     "source": "Disruption Banking"
-    },
-    {
-     "who": "Steve'as Eismanas",
-     "text": "Anksčiau įspėjo, kad bendri OpenAI ir Anthropic skaičiavimo įsipareigojimai (≈ 2 trln. $) gali perduoti įtampą visai DI tiekimo grandinei.",
-     "source": "Stocktwits"
-    }
-   ],
-   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
-   "status": "media",
-   "sources": [
-    {
-     "name": "SiliconRepublic: Nscale stabdo statybas",
-     "url": "https://www.siliconrepublic.com/business/nscale-halts-data-centre-build-for-anthropic-amid-cash-troubles",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "DCD: Nscale ir Anyscale, Monarch pauzė",
-     "url": "https://datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "MarketScreener: Nscale ir ANT kaina",
-     "url": "https://www.marketscreener.com/quote/stock/ANTHROPIC-PBC-209670355/news/Nscale-suspends-construction-of-Anthropic-computing-campus-over-lack-of-secured-financing-54917701/",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Yahoo Finance: neocloud akcijos krenta",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/neocloud-stocks-fall-hours-nscale-060531425.html",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Yahoo Finance: Rosenblatt pradeda vertinti ANT",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/ant-approaches-50-gains-since-081440732.html",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Disruption Banking: E. Musko komentaras",
-     "url": "https://www.disruptionbanking.com/2026/12/10/elon-musk-warns-of-ai-debt-crisis-as-nscale-pauses-45bn-anthropic-compute-work/",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Stocktwits: S. Eismano įspėjimas",
-     "url": "https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta",
-     "published": "2026-12-06"
-    },
-    {
-     "name": "Benzinga: Anthropic akcija nakties prekyboje",
-     "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Yahoo Finance: Europos akcijos – dviejų savaičių žemuma",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Yahoo Finance: Caterpillar ≈ −8 % dėl DI pauzės",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-stock-falls-nearly-8-110040027.html",
-     "published": "2026-12-11"
-    }
-   ]
-  },
-  {
    "id": "fed-kelimas-2026-12",
    "date": "2026-12-10",
    "kind": "macro",
@@ -438,64 +436,6 @@
     {
      "name": "Yahoo Finance: rinkos gruodžio 10 d.",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html",
-     "published": "2026-12-10"
-    }
-   ]
-  },
-  {
-   "id": "broadcom-iv-ketv-2026",
-   "date": "2026-12-09",
-   "kind": "earnings",
-   "title": "Broadcom: pajamos beveik padvigubėjo, DI lustų pajamos +245 %",
-   "symbols": [
-    "NASDAQ:AVGO"
-   ],
-   "lead": "Gruodžio 9 d. Broadcom paskelbė IV fin. ketvirčio rezultatus ir I ketvirčio prognozę, viršijusius analitikų lūkesčius; akcija prieš prekybą kilo ≈ 1–1,5 %.",
-   "facts": [
-    "Pajamos – 35,44 mlrd. $ (+97 %), koreguotas EPS – 3,91 $; 2026 fin. m. pajamos – 106,5 mlrd. $ (+67 %).",
-    "DI puslaidininkių pajamos – 22,3 mlrd. $; I ketv. prognozė – ≈ 38,7 mlrd. $, iš jų 26 mlrd. $ DI.",
-    "Dividendas – 0,72 $ (+11 %), naujas 20 mlrd. $ supirkimas.",
-    "Garantijos dviejų DI klientų pajėgumų nuomai turėtų išaugti iki ≈ 50 mlrd. $ iki 2027 fin. m. pabaigos (dabar 1,5 mlrd. $)."
-   ],
-   "pro": [
-    {
-     "who": "Patrickas Moorheadas, Moor Insights & Strategy",
-     "text": "Rezultatus vadina labai stipriais: paklausa viršija pasiūlą, o Broadcom lustai laimi didžiųjų DI laboratorijų užsakymus.",
-     "source": "Yahoo Finance"
-    },
-    {
-     "who": "Gary Blackas, The Future Fund",
-     "text": "Mano, kad rezultatai gali sumažinti DI akcijų pardavimų spaudimą.",
-     "source": "Yahoo Finance"
-    }
-   ],
-   "con": [
-    {
-     "who": "Yahoo Finance (apžvalga)",
-     "text": "Primena, kad po trijų iš keturių pastarųjų lūkesčius viršijusių ataskaitų akcija krito, o rinkai vis dar trūksta įrodymų dėl DI investicijų tvarumo ir finansavimo.",
-     "source": "Yahoo Finance"
-    },
-    {
-     "who": "Yahoo Finance (analitikų apžvalga)",
-     "text": "Daug dėmesio sulaukė augančios ≈ 50 mlrd. $ garantijos klientų nuomai; vadovybė tikimybę, kad jų prireiks, vadina minimalia.",
-     "source": "Yahoo Finance"
-    }
-   ],
-   "status": "primary",
-   "sources": [
-    {
-     "name": "Broadcom: IV ketv. rezultatai",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html",
-     "published": "2026-12-09"
-    },
-    {
-     "name": "Yahoo Finance: akcija po rezultatų",
-     "url": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Yahoo Finance: analitikų reakcijos",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/absolutely-crushes-analysts-laud-broadcom-023813442.html",
      "published": "2026-12-10"
     }
    ]

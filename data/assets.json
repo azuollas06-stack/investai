@@ -1850,6 +1850,13 @@
      "type": "Akcija",
      "sector": "Pramonė (vėjo energetika)",
      "country": "Danija"
+    },
+    {
+     "s": "XETR:PUM",
+     "n": "Puma",
+     "type": "Akcija",
+     "sector": "Nebūtinos vartojimo prekės",
+     "country": "Vokietija"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
@@ -102,58 +102,57 @@
    ]
   },
   "NASDAQ:ANT": {
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "direction": "down",
-   "move": "−1,92 % gruodžio 10 d. (116,20 $); nakties prekyboje ≈ −2,4 %",
-   "headline": "Krito kartu su DI sektoriumi po Nscale pauzės; artėja lock-up pabaiga",
+   "move": "≈ −3,5–3,9 % prieš prekybą gruodžio 14 d. (≈ 116,90–117,40 $; penktadienio uždarymas – 121,64 $)",
+   "headline": "Pinga prieš pirmojo lock-up laikotarpio pabaigą",
    "points": [
-    "Gruodžio 10 d. akcija uždarė 116,20 $ (−1,92 %), kai visa rinka krito ≈ 3 %; nakties prekyboje – ≈ 113,82 $.",
-    "Nscale sustabdė Monarch duomenų centro (45 mlrd. $ sutartis su Anthropic) statybas, kol bus užbaigtas finansavimas (tikimasi 2027 m. I ketv.).",
-    "Gruodžio 15 d. pardavimui gali tapti prieinama iki 303 mln. akcijų, sausio 5 d. – dar ≈ 303 mln.",
-    "Gruodžio 21 d. akcija įtraukiama į Nasdaq-100; indeksų fondų sandoriai koncentruojami gruodžio 18 d. uždarymo aukcione."
+    "Nuo gruodžio 15 d. parduoti bus galima iki 303 mln. akcijų (≈ 2,2 % visų, ≈ 35–37 mlrd. $); dar tiek pat – nuo sausio 5 d.",
+    "Morgan Stanley, J.P. Morgan, Citigroup ir TD Cowen pradėjo vertinti „pirkti“ atitikmeniu, BMO – „outperform“ su 150 $ tiksline kaina; visi buvo IPO platintojai. Barclays atsargesnis.",
+    "Penktadienį OpenAI išleido GPT-6.3 Astra; Artificial Analysis indekse jis vienu tašku atsilieka nuo Claude Fable 5.2, bet užduočiai atlikti kainuoja ≈ ketvirtadalį."
    ],
-   "context": "Lock-up pabaigos istoriškai dažnai sutampa su IPO akcijų kainų spaudimu (Benzinga).",
-   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+   "context": "Turinį rengia Claude (Anthropic modelis) – pateikiami tik šaltinių faktai be vertinimo. Gruodžio 21 d. Anthropic įtraukiama į Nasdaq-100.",
    "status": "media",
    "sources": [
     {
-     "name": "Benzinga: Anthropic akcija nakties prekyboje",
-     "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause",
-     "published": "2026-12-11"
+     "name": "Reuters (per Business Recorder): Anthropic krenta prieš lock-up pabaigą",
+     "url": "https://www.brecorder.com/news/40453565/anthropic-falls-as-lockup-expiry-overshadows-bullish-wall-street-calls",
+     "published": "2026-12-14"
     },
     {
-     "name": "Seoul Economic Daily: Nasdaq-100 peržiūros sąrašas",
-     "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins",
-     "published": "2026-12-10"
+     "name": "Yahoo Finance: BMO pradėjo vertinti Anthropic",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-decline-ahead-major-105933720.html",
+     "published": "2026-12-14"
+    },
+    {
+     "name": "Yahoo Finance: Anthropic ir OpenAI GPT-6.3 Astra",
+     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html",
+     "published": "2026-12-14"
     }
    ]
   },
   "BITSTAMP:BTCUSD": {
-   "date": "2026-12-11",
-   "direction": "down",
-   "move": "≈ 45,7–46,8 tūkst. $ gruodžio 11 d. (≈ −1,5–4,5 % per parą)",
-   "headline": "Arti rekordinio 10-ties savaičių kritimo iš eilės",
+   "date": "2026-12-14",
+   "direction": "up",
+   "move": "Savaitė uždaryta ≈ 47 568 $ (≈ +2,5–3 %) – pirmasis savaitės prieaugis per 10 savaičių",
+   "headline": "Nutraukė 9 savaičių kritimą; grįžo pinigai į ETF",
    "points": [
-    "Gruodžio 10 d. bitkoinas nuo ≈ 48,85 tūkst. $ nukrito iki ≈ 46,4 tūkst. $; penktadienį jis svyravo ≈ 45,7–46,8 tūkst. $.",
-    "Sekmadienio uždarymas žemiau 46 492 $ reikštų 10-tą savaitinį kritimą iš eilės – daugiau nei 2022 m. gegužės rekordas (9 savaitės); per šią seriją prarasta ≈ 46 %.",
-    "Šaltiniai sieja kritimą su technologijų akcijų išpardavimu, aukšta infliacija ir FED kėlimais bei kvantinio šifravimo baimėmis po NSA įspėjimo."
+    "Rekordinis 10-asis savaitės kritimas iš eilės neįvyko – savaitė atidaryta ≈ 46 409 $, uždaryta ≈ 47 568 $.",
+    "Gruodžio 7–11 d. JAV bitkoino ETF pritraukė ≈ 571 mln. $, nutraukdami šešių savaičių nutekėjimą (> 6 mlrd. $).",
+    "30 d. numanomas kintamumas nukrito žemiau 70 % nuo beveik 150 %, prekybos apimtys sumažėjo 45 %."
    ],
+   "context": "Per 9 savaičių kritimą bitkoinas buvo netekęs ≈ 46 %.",
    "status": "media",
    "sources": [
     {
-     "name": "Binance Square: bitkoinas artėja prie 10 savaičių kritimo rekordo",
-     "url": "https://www.binance.com/en/square/post/12-11-2026-bitcoin-news-bitcoin-nears-record-10th-straight-weekly-loss-as-price-hovers-just-above-46-492-397716806448900",
-     "published": "2026-12-11"
+     "name": "CoinCentral: pirmasis savaitės prieaugis per 10 savaičių",
+     "url": "https://coincentral.com/bitcoin-btc-price-first-weekly-gain-in-10-weeks-arrives-with-571-million-etf-inflows/",
+     "published": "2026-12-14"
     },
     {
-     "name": "Bloomberg (per Swissinfo): rinkų apžvalga gruodžio 11 d.",
-     "url": "https://www.swissinfo.ch/eng/selloff-in-tech-stocks-stalls-as-oil-prices-sink:-markets-wrap/92524393",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Yahoo Finance: rinkos gruodžio 11 d. (tiesiogiai)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
-     "published": "2026-12-11"
+     "name": "KuCoin News: bitkoinas nutraukė 9 savaičių kritimą",
+     "url": "https://www.kucoin.com/news/flash/bitcoin-ends-9-week-losing-streak-with-2-54-weekly-gain",
+     "published": "2026-12-14"
     }
    ]
   },
@@ -269,36 +268,27 @@
    ]
   },
   "NASDAQ:CRWV": {
-   "date": "2026-12-11",
-   "direction": "down",
-   "move": "−6,4 % gruodžio 10 d.; nakties prekyboje ≈ −3,2 % (42,52 $)",
-   "headline": "Krenta dėl DI finansavimo baimių; gali būti pašalinta iš Nasdaq-100",
+   "date": "2026-12-14",
+   "direction": "mixed",
+   "move": "Svarbi naujiena: šalinama iš Nasdaq-100 (pirmadienio pokytis šaltiniuose nenurodytas)",
+   "headline": "Pašalinama iš Nasdaq-100 nuo gruodžio 21 d.",
    "points": [
-    "Gruodžio 10 d. CoreWeave krito 6,4 % kartu su kitomis DI infrastruktūros bendrovėmis po Nscale pauzės.",
-    "Penktadienį akcija, iš pradžių kilusi prieš prekybą, po atidarymo smarkiai krito (Invezz).",
-    "Seoul Economic Daily teigimu, analitikai CoreWeave laiko tikėtina kandidate būti pašalintai iš Nasdaq-100 dėl nepakankamos kapitalizacijos; sąrašas skelbiamas gruodžio 11 d. vakare."
+    "Gruodžio 11 d. Nasdaq paskelbė, kad CoreWeave kartu su Alnylam, DexCom, Microchip ir Old Dominion bus pašalinta iš indekso.",
+    "Lapkričio 30 d. CoreWeave rinkos vertė, StockTitan skaičiavimu, buvo ≈ 26,7 mlrd. $.",
+    "Gruodžio 10 d. akcija buvo kritusi 6,4 % dėl DI finansavimo baimių."
    ],
+   "context": "Indeksą sekančių fondų sandoriai – gruodžio 18 d. uždarymo aukcione.",
    "status": "media",
    "sources": [
     {
-     "name": "AP (per KDRV): akcijos krenta – palūkanos ir DI",
-     "url": "https://www.kdrv.com/news/social/stocks-slide-as-rate-hike-reality-collides-with-ai-worries/article_9a219596-3d6a-5f3b-9d73-bfa120f44e7d.html",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Invezz: Wall Street atidarymas gruodžio 11 d.",
-     "url": "https://invezz.com/news/2026/12/11/wall-street-opens-mixed-as-nasdaq-edges-up-with-ai-stocks-aiming-to-rebound/",
+     "name": "Nasdaq pranešimas: Nasdaq-100 metinė peržiūra",
+     "url": "https://stockhouse.com/news/press-releases/2026/12/11/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index-xae",
      "published": "2026-12-11"
     },
     {
-     "name": "Benzinga: Anthropic akcija nakties prekyboje",
-     "url": "https://www.benzinga.com/markets/equities/26/12/64064447/anthropic-shares-drop-overnight-trading-nscale-data-center-pause",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Seoul Economic Daily: Nasdaq-100 peržiūros sąrašas",
-     "url": "https://en.sedaily.com/market/2026/12/10/nasdaq-100-reshuffle-list-due-dec-12-as-anthropic-joins",
-     "published": "2026-12-10"
+     "name": "StockTitan: Nasdaq-100 metinė peržiūra",
+     "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed",
+     "published": "2026-12-12"
     }
    ]
   },
@@ -459,37 +449,6 @@
     }
    ]
   },
-  "NASDAQ:PDD": {
-   "date": "2026-11-20",
-   "direction": "up",
-   "move": "+11 % lapkričio 19 d. (iki 86 $)",
-   "headline": "Pelnas viršijo lūkesčius dėl mažesnių rinkodaros išlaidų",
-   "points": [
-    "Q3 pajamos – 108,3 mlrd. juanių (+0,1 %), mažesnės už analitikų lūkesčius (~116 mlrd.).",
-    "Veiklos pelnas – 31,2 mlrd. juanių (prieš metus 25 mlrd.); rinkodaros išlaidos sumažėjo ~17 %.",
-    "Koreguotas pelnas vienai ADS – 21,04 juanio, analitikų vidurkis – 18,93.",
-    "Reklamos pajamos +12 %, sandorių paslaugų (įsk. Temu) −12 %."
-   ],
-   "context": "Vadovybė konkrečių ateities prognozių nepateikė ir kalba apie „strateginių investicijų etapą“.",
-   "status": "primary",
-   "sources": [
-    {
-     "name": "PDD Holdings (SEC 6-K): Q3 2026 rezultatai",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001737806/000110465926130116/tm2630261d1_ex99-1.htm",
-     "published": "2026-11-19"
-    },
-    {
-     "name": "Investing.com: PDD konferencinis pokalbis",
-     "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-pdd-beats-q3-2026-eps-revenue-misses-estimates-93CH-5039096",
-     "published": "2026-11-19"
-    },
-    {
-     "name": "JournalArta: JAV rinkų atidarymas lapkričio 20 d.",
-     "url": "https://journalarta.com/en/2026/11/20/stock-market-today-dow-rises-0-39-while-nasdaq-drops-1-39-at-open/",
-     "published": "2026-11-20"
-    }
-   ]
-  },
   "EURONEXT:ASML": {
    "date": "2026-12-10",
    "direction": "down",
@@ -538,28 +497,26 @@
    ]
   },
   "NASDAQ:MU": {
-   "date": "2026-12-10",
+   "date": "2026-12-14",
    "direction": "up",
-   "move": "+11,1 % gruodžio 9 d. (739,08 $)",
-   "headline": "Baigėsi CHIPS Act apribojimas – galima naudoti 35 mlrd. $ supirkimo programą",
+   "move": "≈ +4,4 % gruodžio 14 d. ryte",
+   "headline": "Kyla kartu su lustų sektoriumi prieš ketvirtadienio rezultatus",
    "points": [
-    "Gruodžio 9 d. baigėsi dvejų metų apribojimas didelės apimties savų akcijų supirkimui, susijęs su ≈ 6,2 mlrd. $ CHIPS Act finansavimu.",
-    "Spalį valdyba padidino supirkimo programą iki daugiau nei 35 mlrd. $; finansų vadovas apie šį terminą užsiminė dar rugsėjį.",
-    "Prekybos apimtis – 48,4 mln. akcijų, ≈ 58 % daugiau nei 3 mėn. vidurkis.",
-    "RBC sumažino tikslinę kainą nuo 1 500 iki 1 000 $ (reitingas nepakeistas), Bernstein pirmadienį pažemino reitingą iki „market perform“."
+    "Pirmadienį JAV technologijų akcijos tęsė penktadienio atsigavimą (Nasdaq penktadienį +1,1 %).",
+    "Micron ketvirčio rezultatus skelbs gruodžio 17 d."
    ],
-   "context": "Gruodžio 7 d. akcija krito ≈ 9 % po Bernstein reitingo sumažinimo; ketvirčio rezultatai – gruodžio 17 d.",
+   "context": "Atskiros naujienos apie Micron pirmadienį šaltiniuose nerasta – judėjo kartu su sektoriumi.",
    "status": "media",
    "sources": [
     {
-     "name": "Yahoo Finance: Micron +10 % – 35 mlrd. $ supirkimas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-jumps-10-35-billion-184716562.html",
-     "published": "2026-12-09"
+     "name": "AP (per BNN Bloomberg): pasaulio akcijos pirmadienį",
+     "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street",
+     "published": "2026-12-14"
     },
     {
-     "name": "Yahoo Finance: rinkos gruodžio 9 d.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-9-220941671.html",
-     "published": "2026-12-09"
+     "name": "AP (per La Nación): JAV indeksai penktadienį",
+     "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/",
+     "published": "2026-12-11"
     }
    ]
   },
@@ -694,22 +651,32 @@
    ]
   },
   "NYSE:ORCL": {
-   "date": "2026-12-07",
-   "direction": "down",
-   "move": "−9,4 % gruodžio 4 d.",
-   "headline": "Skolos baimės: 2036 m. obligacijų pajamingumas – rekordinis",
+   "date": "2026-12-14",
+   "direction": "up",
+   "move": "≈ +4,6 % gruodžio 14 d. ryte (prieš tai ≈ −42 % nuo ankstesnės ataskaitos)",
+   "headline": "Kyla prieš II fin. ketvirčio rezultatus, kurie skelbiami po prekybos",
    "points": [
-    "Saxo duomenimis, penktadienį Oracle akcija krito 9,4 % dėl susirūpinimo skola.",
-    "Oracle 2036 m. obligacijų pajamingumas pasiekė rekordinius 8,91 %.",
-    "Tą pačią dieną DI akcijas spaudė WSJ pranešimas, kad OpenAI (svarbus Oracle klientas) atsilieka nuo pajamų tikslo."
+    "Analitikų lūkestis – 1,88 $ koreguoto pelno akcijai ir 21,31 mlrd. $ pajamų (≈ +33 %).",
+    "Praėjusį ketvirtį laisvieji pinigų srautai – ≈ −5 mlrd. $, kapitalo išlaidos – ≈ 28 mlrd. $.",
+    "Investing.com duomenimis, Oracle CDS kaina šį mėnesį pasiekė rekordą, o akcija per metus neteko maždaug pusės vertės."
    ],
-   "status": "unverified",
-   "note": "Vienas pagrindinis šaltinis (Saxo); bendrovės komentaro nerasta.",
+   "context": "Rezultatai – gruodžio 14 d. po JAV prekybos.",
+   "status": "media",
    "sources": [
     {
-     "name": "Saxo: Market Quick Take, gruodžio 7 d.",
-     "url": "https://www.home.saxo/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026",
-     "published": "2026-12-07"
+     "name": "AP (per BNN Bloomberg): pasaulio akcijos pirmadienį",
+     "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street",
+     "published": "2026-12-14"
+    },
+    {
+     "name": "Finviz: Oracle prieš II ketv. rezultatus",
+     "url": "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
+     "published": "2026-12-08"
+    },
+    {
+     "name": "Investing.com: kas judina rinkas pirmadienį",
+     "url": "https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685",
+     "published": "2026-12-14"
     }
    ]
   },
@@ -1305,6 +1272,60 @@
      "name": "Ignitis grupė: visuotiniai susirinkimai",
      "url": "https://ignitisgrupe.lt/en/general-meetings",
      "published": "2026-12-10"
+    }
+   ]
+  },
+  "NYSE:BMY": {
+   "date": "2026-12-14",
+   "direction": "down",
+   "move": "≈ −8–9 % prieš prekybą gruodžio 14 d.",
+   "headline": "Vaistas milvexian neįvykdė pagrindinio insulto tyrimo tikslo",
+   "points": [
+    "Gruodžio 14 d. BMS ir J&J paskelbė, kad vėlyvosios stadijos tyrime milvexian nesumažino pakartotinių insultų statistiškai reikšmingai, palyginti su placebu.",
+    "Duomenys rodė tik skaitinį insultų sumažėjimą.",
+    "Prieš prekybą BMY krito daugiau nei 8 %, partnerė J&J – ≈ 1,5 %."
+   ],
+   "context": "STAT pažymi, kad tai ne pirmoji šio vaisto nesėkmė svarbiame tyrime.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Reuters (per BNN Bloomberg): milvexian neįvykdė tikslo",
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/",
+     "published": "2026-12-14"
+    },
+    {
+     "name": "STAT: BMS ir J&J kraujo skystiklis vėl nepasiteisino",
+     "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/",
+     "published": "2026-12-14"
+    }
+   ]
+  },
+  "XETR:PUM": {
+   "date": "2026-12-14",
+   "direction": "down",
+   "move": "≈ −11–12 % gruodžio 14 d.",
+   "headline": "JAV licencijos partneris nemoka – 2026 m. nuostolis bus didesnis",
+   "points": [
+    "Gruodžio 11 d. Puma pranešė nurašanti ≈ 30 mln. € United Legwear gautinų sumų.",
+    "2026 m. veiklos nuostolis viršys anksčiau prognozuotą 80–130 mln. € intervalą; poveikis bus ir 2027 m.",
+    "2025 m. licencinės ir komisinės pajamos siekė 92,4 mln. €."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Reuters (per Euronext): Puma įspėja apie didesnį nuostolį",
+     "url": "https://live.euronext.com/en/financial-news/puma-warns-bigger-operating-loss-us-licensing-partner-impairment",
+     "published": "2026-12-11"
+    },
+    {
+     "name": "Reuters (per WTVB): Europos akcijos atsidarė aukščiau, Puma krenta",
+     "url": "https://wtvbam.com/2026/12/14/european-shares-open-higher-on-strength-in-banks-autos-puma-falls/",
+     "published": "2026-12-14"
+    },
+    {
+     "name": "RTTNews (per finanzen.at): Europos akcijos atsargiai kyla",
+     "url": "https://finanzen.at/nachrichten/aktien/european-shares-edge-higher-in-cautious-trade;-puma-shares-plunge-12percent-1036839852",
+     "published": "2026-12-14"
     }
    ]
   }
