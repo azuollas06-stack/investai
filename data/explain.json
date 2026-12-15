@@ -1,40 +1,35 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-12-11",
-   "direction": "down",
-   "move": "≈ −5,5 % gruodžio 10 d. (125,57 $); gruodžio 11 d. ryte ≈ −0,6–0,7 %",
-   "headline": "Grįžo į lygį prieš J. Huango grąžinimą: finansavimo rizikos ir naujas pardavimo modelis",
+   "date": "2026-12-15",
+   "direction": "mixed",
+   "move": "≈ −0,9 % gruodžio 15 d. (≈ 122,6 $)",
+   "headline": "Pranešimai apie sustabdytas siuntas į Kiniją ir ilgesnius mokėjimo terminus",
    "points": [
-    "Gruodžio 10 d. akcija uždarė 125,57 $ – vos 4 centais virš lapkričio 23 d. uždarymo (125,53 $) ir ≈ 47 % žemiau spalio piko.",
-    "Vėluojančioje 10-Q (pateikta gruodžio 9 d.) Nvidia įspėjo apie duomenų centrų partnerių finansavimo sunkumus, tyrimus ir galimas reikšmingas baudas.",
-    "Gruodžio 10 d. J. Huangas Kongreso komitetui pranešė, kad regioniniams debesijos tiekėjams Nvidia tieks savo nuosavybėje liekančias DI sistemas, o ne lustus per serverių gamintojus.",
-    "Tą pačią dieną Nscale sustabdė Anthropic skirto duomenų centro statybas – tai prisidėjo prie visos DI grandinės kritimo."
+    "Reuters (anoniminiai šaltiniai): sustabdytos keturių Kinijai leidžiamų lustų (L20, RTX Pro 5000, RTX Pro 6000D ir kt.) siuntos.",
+    "FT: Amazon gavo iki 364 d., Meta – 90 d. sumokėti už lustus.",
+    "Gautinos sumos nuo sausio iki spalio daugiau nei padvigubėjo, apyvartos dienos – nuo 51 iki 64.",
+    "Kinijos ir Honkongo pajamos ketvirtį iki spalio 25 d. – 11,05 mlrd. $."
    ],
-   "context": "Tyrimai (SEC, DOJ, Prekybos departamentas) tęsiasi; Gartner vertinimu, paveikta galėtų būti 5–7 mlrd. $ ketvirčio pajamų.",
+   "context": "Nvidia iš karto nekomentavo. Gruodžio 17 d. Senate liudys JAV prekybos sekretorius.",
    "status": "media",
    "sources": [
     {
-     "name": "Tech Times: Nvidia akcija ir J. Huango liudijimas",
-     "url": "https://www.techtimes.com/articles/332501/20261211/nvidia-stock-erases-reinstatement-gains-jensen-huang-says-nvidia-will-own-regional-cloud-ai-systems.htm",
-     "published": "2026-12-11"
+     "name": "Reuters (per Euronext): Nvidia stabdo kelių lustų siuntas į Kiniją",
+     "url": "https://live.euronext.com/en/financial-news/exclusive-nvidia-halts-china-shipments-several-ai-chips-meet-us-export-rules-sources",
+     "published": "2026-12-15"
     },
     {
-     "name": "Fox Business (per Yahoo Finance): Dow krito ≈ 1 587 p.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-over-1-500-195240205.html",
-     "published": "2026-12-10"
+     "name": "Yahoo Finance (pagal FT): Nvidia ilgina mokėjimo terminus",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-extends-ai-chip-payment-105237085.html",
+     "published": "2026-12-15"
     },
     {
-     "name": "Saxo: opcionų apžvalga, gruodžio 11 d.",
-     "url": "https://www.home.saxo/en-mena/content/articles/options/stocks-fall-as-one-and-the-curve-inverts---options-brief---11-december-2026-11122026",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Yahoo Finance: Dell krenta dėl Nvidia modelio pokyčio",
-     "url": "https://finance.yahoo.com/technology/ai/articles/dell-falls-nvidia-changes-ai-132252952.html",
-     "published": "2026-12-11"
+     "name": "Reuters (per Investing.com): Wall Street atsidarė aukščiau dėl Oracle",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-oracle-results-rekindle-ai-trade-5087755",
+     "published": "2026-12-15"
     }
    ]
   },
@@ -102,57 +97,53 @@
    ]
   },
   "NASDAQ:ANT": {
-   "date": "2026-12-14",
-   "direction": "down",
-   "move": "≈ −3,5–3,9 % prieš prekybą gruodžio 14 d. (≈ 116,90–117,40 $; penktadienio uždarymas – 121,64 $)",
-   "headline": "Pinga prieš pirmojo lock-up laikotarpio pabaigą",
+   "date": "2026-12-15",
+   "direction": "up",
+   "move": "≈ +4,7 % gruodžio 15 d. (≈ 129 $; pirmadienio uždarymas – 123,21 $)",
+   "headline": "Kyla baigiantis pirmajam lock-up; nauja duomenų centro sutartis ir analitikų vertinimai",
    "points": [
-    "Nuo gruodžio 15 d. parduoti bus galima iki 303 mln. akcijų (≈ 2,2 % visų, ≈ 35–37 mlrd. $); dar tiek pat – nuo sausio 5 d.",
-    "Morgan Stanley, J.P. Morgan, Citigroup ir TD Cowen pradėjo vertinti „pirkti“ atitikmeniu, BMO – „outperform“ su 150 $ tiksline kaina; visi buvo IPO platintojai. Barclays atsargesnis.",
-    "Penktadienį OpenAI išleido GPT-6.3 Astra; Artificial Analysis indekse jis vienu tašku atsilieka nuo Claude Fable 5.2, bet užduočiai atlikti kainuoja ≈ ketvirtadalį."
+    "Nuo gruodžio 15 d. parduoti galima iki 303 mln. akcijų.",
+    "Invezz: 15 metų Macquarie Technology Sidnėjaus duomenų centro (55 MW) nuoma, vertė – > 3 mlrd. AUD.",
+    "Pirmadienį vertinimus pradėjo bent 9 bankai: tikslinės kainos – nuo 148 $ (Barclays, atsargesnis) iki 175 $ (Morgan Stanley)."
    ],
-   "context": "Turinį rengia Claude (Anthropic modelis) – pateikiami tik šaltinių faktai be vertinimo. Gruodžio 21 d. Anthropic įtraukiama į Nasdaq-100.",
+   "context": "Gruodžio 21 d. – įtraukimas į Nasdaq-100; sausio 5 d. – antrasis lock-up palengvinimas. Turinį rengia Claude (Anthropic modelis) – pateikiami tik faktai.",
    "status": "media",
    "sources": [
     {
-     "name": "Reuters (per Business Recorder): Anthropic krenta prieš lock-up pabaigą",
-     "url": "https://www.brecorder.com/news/40453565/anthropic-falls-as-lockup-expiry-overshadows-bullish-wall-street-calls",
-     "published": "2026-12-14"
+     "name": "Invezz: kodėl Anthropic kyla antradienį",
+     "url": "https://invezz.com/news/2026/12/15/why-anthropic-shares-are-up-in-premarket-trading-on-tuesday/",
+     "published": "2026-12-15"
     },
     {
-     "name": "Yahoo Finance: BMO pradėjo vertinti Anthropic",
-     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-decline-ahead-major-105933720.html",
-     "published": "2026-12-14"
-    },
-    {
-     "name": "Yahoo Finance: Anthropic ir OpenAI GPT-6.3 Astra",
-     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html",
-     "published": "2026-12-14"
+     "name": "Reuters (per Investing.com): Wall Street atsidarė aukščiau dėl Oracle",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-oracle-results-rekindle-ai-trade-5087755",
+     "published": "2026-12-15"
     }
    ]
   },
   "BITSTAMP:BTCUSD": {
-   "date": "2026-12-14",
-   "direction": "up",
-   "move": "Savaitė uždaryta ≈ 47 568 $ (≈ +2,5–3 %) – pirmasis savaitės prieaugis per 10 savaičių",
-   "headline": "Nutraukė 9 savaičių kritimą; grįžo pinigai į ETF",
+   "date": "2026-12-15",
+   "direction": "down",
+   "move": "≈ −4–5 % gruodžio 15 d. (≈ 44 600 $); nuo gruodžio 2 d. > −20 %",
+   "headline": "Rizikos vengimas, palūkanų lūkesčiai ir ETF nutekėjimas",
    "points": [
-    "Rekordinis 10-asis savaitės kritimas iš eilės neįvyko – savaitė atidaryta ≈ 46 409 $, uždaryta ≈ 47 568 $.",
-    "Gruodžio 7–11 d. JAV bitkoino ETF pritraukė ≈ 571 mln. $, nutraukdami šešių savaičių nutekėjimą (> 6 mlrd. $).",
-    "30 d. numanomas kintamumas nukrito žemiau 70 % nuo beveik 150 %, prekybos apimtys sumažėjo 45 %."
+    "Azijos prekyboje kaina nukrito iki ≈ 44 700 $, vėliau – ≈ 44 578 $.",
+    "Per parą likviduota ≈ 649 mln. $ sverto pozicijų.",
+    "JAV bitkoino ETF – nutekėjimas 24 iš 30 paskutinių prekybos dienų.",
+    "Rinkos dalyviai mini bendrą rizikos vengimą, metų pabaigos mokestinius pardavimus ir kvantinės grėsmės diskusijas."
    ],
-   "context": "Per 9 savaičių kritimą bitkoinas buvo netekęs ≈ 46 %.",
+   "context": "Šio mėnesio žemiausia vieta – ≈ 41 000 $.",
    "status": "media",
    "sources": [
     {
-     "name": "CoinCentral: pirmasis savaitės prieaugis per 10 savaičių",
-     "url": "https://coincentral.com/bitcoin-btc-price-first-weekly-gain-in-10-weeks-arrives-with-571-million-etf-inflows/",
-     "published": "2026-12-14"
+     "name": "Bloomberg (per Yahoo Finance): bitkoinas žemiau 45 000 $",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-45-000-050638150.html",
+     "published": "2026-12-15"
     },
     {
-     "name": "KuCoin News: bitkoinas nutraukė 9 savaičių kritimą",
-     "url": "https://www.kucoin.com/news/flash/bitcoin-ends-9-week-losing-streak-with-2-54-weekly-gain",
-     "published": "2026-12-14"
+     "name": "Investing.com (per Yahoo Finance): kas judina rinkas",
+     "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html",
+     "published": "2026-12-15"
     }
    ]
   },
@@ -651,32 +642,33 @@
    ]
   },
   "NYSE:ORCL": {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "direction": "up",
-   "move": "≈ +4,6 % gruodžio 14 d. ryte (prieš tai ≈ −42 % nuo ankstesnės ataskaitos)",
-   "headline": "Kyla prieš II fin. ketvirčio rezultatus, kurie skelbiami po prekybos",
+   "move": "≈ +9 % gruodžio 15 d. (≈ 107,7 $; pirmadienio uždarymas – 98,60 $)",
+   "headline": "II ketv. rezultatai viršijo lūkesčius, nors užsakymų portfelis sumažėjo",
    "points": [
-    "Analitikų lūkestis – 1,88 $ koreguoto pelno akcijai ir 21,31 mlrd. $ pajamų (≈ +33 %).",
-    "Praėjusį ketvirtį laisvieji pinigų srautai – ≈ −5 mlrd. $, kapitalo išlaidos – ≈ 28 mlrd. $.",
-    "Investing.com duomenimis, Oracle CDS kaina šį mėnesį pasiekė rekordą, o akcija per metus neteko maždaug pusės vertės."
+    "Pajamos +38 % iki 22,1 mlrd. $ (laukta 21,32 mlrd.), koreguotas EPS 2,04 $ (laukta 1,89 $); debesų infrastruktūra +146 %.",
+    "III ketv. pajamų augimo prognozė – 36–40 %.",
+    "RPO sumažėjo nuo 664 iki 638 mlrd. $ – dalis sutarčių išimta po naujos JAV taisyklės dėl nuotolinės prieigos prie lustų.",
+    "Kapitalo išlaidos 30,8 mlrd. $, laisvieji pinigų srautai ≈ −24,4 mlrd. $; keli bankai sumažino tikslines kainas."
    ],
-   "context": "Rezultatai – gruodžio 14 d. po JAV prekybos.",
-   "status": "media",
+   "context": "2027 fin. m. kapitalo išlaidos planuojamos 90–95 mlrd. $; vadovybė teigia, kad plėtra finansuota iki 2030 fin. m.",
+   "status": "primary",
    "sources": [
     {
-     "name": "AP (per BNN Bloomberg): pasaulio akcijos pirmadienį",
-     "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street",
+     "name": "Oracle 8-K: II fin. ketv. rezultatai (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
      "published": "2026-12-14"
     },
     {
-     "name": "Finviz: Oracle prieš II ketv. rezultatus",
-     "url": "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
-     "published": "2026-12-08"
+     "name": "24/7 Wall St.: Oracle užsakymų portfelis sumažėjo 26 mlrd. $",
+     "url": "https://247wallst.com/investing/2026/12/15/oracles-backlog-just-shrank-by-26-billion/",
+     "published": "2026-12-15"
     },
     {
-     "name": "Investing.com: kas judina rinkas pirmadienį",
-     "url": "https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685",
-     "published": "2026-12-14"
+     "name": "Reuters (per Investing.com): Wall Street atsidarė aukščiau dėl Oracle",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-oracle-results-rekindle-ai-trade-5087755",
+     "published": "2026-12-15"
     }
    ]
   },
@@ -803,33 +795,27 @@
    ]
   },
   "NASDAQ:TSLA": {
-   "date": "2026-12-07",
-   "direction": "down",
-   "move": "≈ −11,8 % gruodžio 7 d. (362,26 $ 9:42 Niujorko laiku; ankstesnis uždarymas – 410,65 $)",
-   "headline": "Tesla ir SpaceX nutraukė susijungimo derybas",
+   "date": "2026-12-15",
+   "direction": "up",
+   "move": "≈ +3,7 % gruodžio 15 d. (≈ 375,8 $)",
+   "headline": "ES šalys pritarė Tesla vairavimo asistento diegimui visoje ES",
    "points": [
-    "8-K ataskaitoje (gruodžio 7 d.) Tesla nurodė, kad specialieji komitetai nesutarė dėl sąlygų, be kita ko – dėl vertinimo; Tesla komitetas paleistas.",
-    "SpaceX nurodė nesutarusi dėl kainos ir kitų sąlygų ir tęs savarankišką strategiją.",
-    "Nuo spalio, kai E. Muskas viešai parėmė susijungimą, Tesla akcija buvo pakilusi ≈ 14 %; tai didžiausias dienos kritimas nuo liepos 23 d.",
-    "D. Ivesas (Yorkville Ives): sandoriui reikėjo Tesla vertinimo virš 475 $ akcijai; sandoris „kol kas atšauktas“."
+    "EK Techninis motorinių transporto priemonių komitetas pritarė, kad Nyderlandų reguliuotojas galėtų suteikti leidimą visoje ES.",
+    "Pranešama, kad pritarė Prancūzija ir Vokietija; diegimas – Komisijai paskelbus taisykles.",
+    "Sistema reikalauja vairuotojo dėmesio – tai ne visiškai autonominis vairavimas."
    ],
-   "context": "Kiti rezultatai – apie sausio 27 d.",
-   "status": "primary",
+   "context": "Gruodžio 7 d. akcija buvo smukusi ≈ 11,8 %.",
+   "status": "media",
    "sources": [
     {
-     "name": "Unusual Whales: Tesla krenta po derybų su SpaceX pabaigos",
-     "url": "https://unusualwhales.com/news/tesla-stock-falls-spacex-merger-talks-end-2026-12-07",
-     "published": "2026-12-07"
+     "name": "Invezz: kodėl Tesla kyla antradienį",
+     "url": "https://invezz.com/news/2026/12/15/why-is-tesla-stock-rising-in-premarket-trading-on-tuesday/",
+     "published": "2026-12-15"
     },
     {
-     "name": "Yahoo Finance: Tesla ir SpaceX nutraukė derybas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-shares-fall-8-merger-134829975.html",
-     "published": "2026-12-07"
-    },
-    {
-     "name": "Teslarati: Tesla ir SpaceX oficialiai nutraukė derybas",
-     "url": "https://www.teslarati.com/tesla-spacex-tsla-spcx-call-off-merger-talks-officially/",
-     "published": "2026-12-07"
+     "name": "Reuters (per Investing.com): Wall Street atsidarė aukščiau dėl Oracle",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-oracle-results-rekindle-ai-trade-5087755",
+     "published": "2026-12-15"
     }
    ]
   },
@@ -985,26 +971,21 @@
    ]
   },
   "BITSTAMP:ETHUSD": {
-   "date": "2026-12-03",
+   "date": "2026-12-15",
    "direction": "down",
-   "move": "≈ −9–11 % gruodžio 3 d. iki ≈ 1 510–1 530 $",
-   "headline": "Krito kartu su bitkoinu dėl postkvantinio šifravimo baimių",
+   "move": "≈ −4–5 % gruodžio 15 d. (≈ 1 380 $)",
+   "headline": "Krito kartu su bitkoinu bendro rizikos vengimo fone",
    "points": [
-    "Bloomberg duomenimis, eteris nukrito 8,8 % iki 1 511 $, Decrypt – ≈ 10 % iki ≈ 1 530 $.",
-    "Didžiosios kriptovaliutos ir altkoinai smuko 10–15 %; Solana ≈ −13 %.",
-    "Vitalikas Buterinas kritikavo praėjusios savaitės atradimų atskleidimo būdą, sakydamas, kad rezultatus reikėjo skelbti atvirai."
+    "Bloomberg: ether nukrito iki ≈ 1 380 $ (iki −4 %).",
+    "Kritimas vyko kartu su bitkoino smukimu žemiau 45 000 $ ir Azijos akcijų kritimu."
    ],
+   "context": "Atskiros, tik etheriui būdingos priežasties šaltiniuose nerasta.",
    "status": "media",
    "sources": [
     {
-     "name": "Bloomberg (per swissinfo): rinkų apžvalga",
-     "url": "https://www.swissinfo.ch/eng/stocks-fall-as-bitcoin-rout-spurs-flight-from-risk:-markets-wrap/92478783",
-     "published": "2026-12-03"
-    },
-    {
-     "name": "Decrypt: bitkoinas krenta po NSA įspėjimo",
-     "url": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-     "published": "2026-12-03"
+     "name": "Bloomberg (per Yahoo Finance): bitkoinas žemiau 45 000 $",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-45-000-050638150.html",
+     "published": "2026-12-15"
     }
    ]
   },
@@ -1301,31 +1282,75 @@
    ]
   },
   "XETR:PUM": {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "direction": "down",
-   "move": "≈ −11–12 % gruodžio 14 d.",
-   "headline": "JAV licencijos partneris nemoka – 2026 m. nuostolis bus didesnis",
+   "move": "−14,5 % gruodžio 14 d. (≈ 11 mėn. žemiausia vieta)",
+   "headline": "JAV licencijos partneris nemoka – Puma įspėjo apie didesnį nuostolį",
    "points": [
-    "Gruodžio 11 d. Puma pranešė nurašanti ≈ 30 mln. € United Legwear gautinų sumų.",
-    "2026 m. veiklos nuostolis viršys anksčiau prognozuotą 80–130 mln. € intervalą; poveikis bus ir 2027 m.",
-    "2025 m. licencinės ir komisinės pajamos siekė 92,4 mln. €."
+    "Partneris United Legwear negali vykdyti mokėjimų, nurašoma ≈ 30 mln. € gautinų sumų.",
+    "2026 m. veiklos nuostolis bus didesnis nei prognozuoti 80–130 mln. €.",
+    "Pirmadienį akcija baigė dieną −14,5 %."
    ],
    "status": "media",
    "sources": [
     {
+     "name": "Reuters (per Business Recorder): Europos akcijos pirmadienį",
+     "url": "https://www.brecorder.com/news/40453593/european-shares-edge-lower-as-miners-defence-stocks-drag",
+     "published": "2026-12-15"
+    },
+    {
      "name": "Reuters (per Euronext): Puma įspėja apie didesnį nuostolį",
      "url": "https://live.euronext.com/en/financial-news/puma-warns-bigger-operating-loss-us-licensing-partner-impairment",
      "published": "2026-12-11"
+    }
+   ]
+  },
+  "NYSE:PFE": {
+   "date": "2026-12-15",
+   "direction": "down",
+   "move": "≈ −4 % gruodžio 15 d. (pirmadienio uždarymas – 27,96 $)",
+   "headline": "2027 m. prognozė žemiau lūkesčių dėl patentų apsaugos pabaigos",
+   "points": [
+    "2027 m. pajamos – 58–61 mlrd. $ (konsensusas 60,82 mlrd.), EPS – 2,70–2,90 $ (konsensusas 2,95 $).",
+    "≈ 5 mlrd. $ neigiamas poveikis dėl baigiančios galioti patentinės apsaugos.",
+    "2026 m. prognozė (62–64 mlrd. $) patvirtinta."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Unusual Whales: Pfizer 2027 m. prognozė",
+     "url": "https://unusualwhales.com/news/pfizer-2027-guidance-adjusted-eps-below-estimates-2026-12-15",
+     "published": "2026-12-15"
     },
     {
-     "name": "Reuters (per WTVB): Europos akcijos atsidarė aukščiau, Puma krenta",
-     "url": "https://wtvbam.com/2026/12/14/european-shares-open-higher-on-strength-in-banks-autos-puma-falls/",
-     "published": "2026-12-14"
+     "name": "GuruFocus: Pfizer 2027 m. prognozė žemiau lūkesčių",
+     "url": "https://www.gurufocus.com/news/9256955/pfizer-pfe-guides-2027-below-estimates-as-loss-of-exclusivity-looms",
+     "published": "2026-12-15"
     },
     {
-     "name": "RTTNews (per finanzen.at): Europos akcijos atsargiai kyla",
-     "url": "https://finanzen.at/nachrichten/aktien/european-shares-edge-higher-in-cautious-trade;-puma-shares-plunge-12percent-1036839852",
-     "published": "2026-12-14"
+     "name": "Reuters (per Investing.com): Wall Street atsidarė aukščiau dėl Oracle",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-oracle-results-rekindle-ai-trade-5087755",
+     "published": "2026-12-15"
+    }
+   ]
+  },
+  "OMXTSE:LHV1T": {
+   "date": "2026-12-15",
+   "direction": "mixed",
+   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: lapkričio rezultatai",
+   "headline": "Lapkričio pelnas 11,6 mln. €, 11 mėn. – pagal planą",
+   "points": [
+    "Lapkričio grynasis pelnas – 11,6 mln. €, ROE – 17,3 %.",
+    "Grynosios palūkanų pajamos +39 % per metus, komisinės −19 %.",
+    "Indėliai 758 mln. € žemiau plano; LHV Bank UK – 0,1 mln. € nuostolis.",
+    "11 mėn. pelnas – 102,9 mln. € (−4 % per metus)."
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "LHV Group: 2026 m. lapkričio rezultatai",
+     "url": "https://globenewswire.com/news-release/2026/12/15/3421293/0/en/lhv-group-results-in-november-2026.html",
+     "published": "2026-12-15"
     }
    ]
   }

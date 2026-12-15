@@ -1,41 +1,7 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
-  {
-   "date": "2026-12-14",
-   "kind": "earnings",
-   "title": "Oracle II fin. ketvirčio rezultatai (po JAV prekybos)",
-   "symbols": [
-    "NYSE:ORCL"
-   ],
-   "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street"
-  },
-  {
-   "date": "2026-12-14",
-   "kind": "dividend",
-   "title": "Invalda INVL dividendų ex-data (2,00 € akcijai)",
-   "symbols": [
-    "OMXVSE:IVL1L"
-   ],
-   "url": "https://www.globenewswire.com/news-release/2026/12/01/3412610/0/lt/invalda-invl-akcinink%C5%B3-susirinkimas-pritar%C4%97-dividend%C5%B3-paskyrimui.html"
-  },
-  {
-   "date": "2026-12-15",
-   "kind": "company",
-   "title": "Pirmasis Anthropic akcijų lock-up palengvinimas – iki 303 mln. akcijų",
-   "symbols": [
-    "NASDAQ:ANT"
-   ],
-   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-decline-ahead-major-105933720.html"
-  },
-  {
-   "date": "2026-12-15",
-   "kind": "macro",
-   "title": "JAV gamintojų kainų indeksas (PPI)",
-   "symbols": [],
-   "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street"
-  },
   {
    "date": "2026-12-16",
    "kind": "macro",
@@ -75,6 +41,15 @@
     "NYSE:NKE"
    ],
    "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html"
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "macro",
+   "title": "JAV prekybos sekretoriaus H. Lutnicko liudijimas Senato bankininkystės komitete",
+   "symbols": [
+    "NASDAQ:NVDA"
+   ],
+   "url": "https://live.euronext.com/en/financial-news/exclusive-nvidia-halts-china-shipments-several-ai-chips-meet-us-export-rules-sources"
   },
   {
    "date": "2026-12-18",
@@ -128,170 +103,176 @@
  ],
  "stories": [
   {
-   "id": "anthropic-lockup-analitikai-2026-12-14",
-   "date": "2026-12-14",
+   "id": "anthropic-lockup-pradzia-2026-12-15",
+   "date": "2026-12-15",
    "kind": "company",
-   "title": "Anthropic: baigiasi pirmasis lock-up, IPO platintojai pradėjo vertinimus",
+   "title": "Anthropic: baigėsi pirmasis lock-up, akcija kyla",
    "symbols": [
     "NASDAQ:ANT",
     "NASDAQ:QQQ"
    ],
-   "lead": "Nuo gruodžio 15 d. Anthropic ankstyvieji investuotojai galės parduoti iki 303 mln. akcijų. Pirmadienį akcija prieš prekybą pigo ≈ 3,5–3,9 %, nors keli IPO platinę bankai, pasibaigus tylos laikotarpiui, pradėjo vertinimą teigiamais reitingais.",
+   "lead": "Nuo gruodžio 15 d. Anthropic ankstyvieji investuotojai gali parduoti iki 303 mln. akcijų. Antradienį akcija kilo – Invezz tai sieja su nauja duomenų centro sutartimi Australijoje ir pirmadienį pradėtais bankų vertinimais.",
    "facts": [
-    "Iki 303 mln. akcijų (≈ 2,2 % visų; 174 mln. A klasės ir 129 mln. N klasės) – ≈ 35–37 mlrd. $ vertės; dar ≈ 303 mln. – nuo 2027 m. sausio 5 d.; didžiausi akcininkai, įskaitant įkūrėjus, apriboti iki 2027 m. pabaigos.",
-    "Penktadienio uždarymas – 121,64 $ (IPO kaina – 83 $); pirmadienį prieš prekybą ≈ 116,90–117,40 $.",
-    "Morgan Stanley, J.P. Morgan, Citigroup ir TD Cowen – „pirkti“ atitikmuo; BMO – „outperform“, tikslinė kaina 150 $. Visi šie bankai buvo tarp IPO platintojų.",
-    "Penktadienį OpenAI išleido GPT-6.3 Astra; Artificial Analysis indekse jis vienu tašku atsilieka nuo Claude Fable 5.2, bet užduočiai kainuoja ≈ ketvirtadalį.",
-    "Reuters praėjusią savaitę rašė, kad penkių JAV valstijų finansų pareigūnai ragino indeksų sudarytojus atidėti Anthropic įtraukimą; į Nasdaq-100 ji įtraukiama gruodžio 21 d."
+    "Parduoti galima iki 303 mln. akcijų (≈ 2,2 % visų); antrasis palengvinimas – 2027 m. sausio 5 d.",
+    "Pirmadienio uždarymas – 123,21 $ (IPO kaina – 83 $); antradienį – ≈ 129 $ (≈ +4,7 %).",
+    "15 metų nuomos sutartis: Anthropic – vienintelis Macquarie Technology Sidnėjaus IC3 SuperWest (55 MW) nuomininkas, vertė – > 3 mlrd. AUD (≈ 1,9 mlrd. $).",
+    "Vertinimus pradėjo bent 9 bankai: Morgan Stanley – 175 $, Jefferies – 165 $, Goldman Sachs – 164 $, UBS – 160 $, Barclays – 148 $.",
+    "Gruodžio 21 d. įtraukiama į Nasdaq-100."
    ],
    "pro": [
     {
      "who": "Morgan Stanley",
-     "text": "Anthropic laiko savo pagrindiniu pasirinkimu, nurodydamas didžiausius tarp konkurentų dedikuotus skaičiavimo pajėgumus.",
-     "source": "Reuters (per Business Recorder)"
+     "text": "Anthropic laiko pagrindiniu pasirinkimu sektoriuje, nurodydamas didelius dedikuotus skaičiavimo pajėgumus; buvo IPO platintojas.",
+     "source": "Reuters (per Business Recorder); Invezz"
     },
     {
-     "who": "BMO Capital Markets",
-     "text": "Prognozuoja ≈ 81 % metinį pajamų augimą iki 2031 m. ir vertina žinių darbuotojų rinką ≈ 40 trln. $; atskleidžia buvęs IPO platintoju.",
-     "source": "Yahoo Finance; Investing.com"
+     "who": "Goldman Sachs, Jefferies, UBS",
+     "text": "Pradėjo vertinimą „pirkti“ atitikmeniu su 160–165 $ tikslinėmis kainomis.",
+     "source": "Invezz"
     }
    ],
    "con": [
     {
      "who": "Barclays",
-     "text": "Įspėja, kad lėtesnis įmonių pritaikymas, duomenų centrų plėtros vėlavimai ir stiprėjanti konkurencija gali slėgti pelningumą.",
-     "source": "Reuters (per Business Recorder)"
+     "text": "Įspėja, kad lėtesnis įmonių pritaikymas, duomenų centrų vėlavimai ir konkurencija gali slėgti pelningumą.",
+     "source": "Invezz; Reuters (per Business Recorder)"
     },
     {
-     "who": "Nic Puckrin (Coin Bureau)",
-     "text": "Kai akcijų pasiūla buvo ribota, kilti buvo lengviau; prieš lock-up pabaigą dalis investuotojų natūraliai fiksuoja pelną.",
-     "source": "Reuters (per Business Recorder)"
+     "who": "Invezz",
+     "text": "Pažymi, kad lock-up pabaiga padidina galimą pasiūlą, nors nebūtinai visi turėtojai parduos.",
+     "source": "Invezz"
     }
    ],
    "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
    "status": "media",
    "sources": [
     {
-     "name": "Reuters (per Business Recorder): Anthropic krenta prieš lock-up pabaigą",
+     "name": "Invezz: kodėl Anthropic kyla antradienį",
+     "url": "https://invezz.com/news/2026/12/15/why-anthropic-shares-are-up-in-premarket-trading-on-tuesday/",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Reuters (per Investing.com): Wall Street atsidarė aukščiau dėl Oracle",
+     "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-oracle-results-rekindle-ai-trade-5087755",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Reuters (per Business Recorder): Anthropic prieš lock-up pabaigą",
      "url": "https://www.brecorder.com/news/40453565/anthropic-falls-as-lockup-expiry-overshadows-bullish-wall-street-calls",
-     "published": "2026-12-14"
-    },
-    {
-     "name": "Yahoo Finance: BMO pradėjo vertinti Anthropic",
-     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-decline-ahead-major-105933720.html",
-     "published": "2026-12-14"
-    },
-    {
-     "name": "Yahoo Finance: Anthropic ir OpenAI GPT-6.3 Astra",
-     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html",
      "published": "2026-12-14"
     }
    ]
   },
   {
-   "id": "oracle-ii-ketv-2027fm",
-   "date": "2026-12-14",
+   "id": "oracle-ii-ketv-rezultatai-2026-12-15",
+   "date": "2026-12-15",
    "kind": "earnings",
-   "title": "Oracle rezultatai – DI finansavimo baimių išbandymas",
+   "title": "Oracle: rezultatai viršijo lūkesčius, bet užsakymų portfelis susitraukė",
    "symbols": [
     "NYSE:ORCL"
    ],
-   "lead": "Oracle II finansinio ketvirčio rezultatus skelbia gruodžio 14 d. po JAV prekybos. Akcija nuo ankstesnės ataskaitos buvo nukritusi ≈ 42 %, o investuotojai stebi pinigų srautus ir skolą.",
+   "lead": "Oracle II finansinio ketvirčio pajamos ir pelnas viršijo analitikų lūkesčius, o antradienį akcija brango ≈ 9 %. Tačiau likę vykdymo įsipareigojimai (RPO) pirmą kartą per ilgą laiką sumažėjo, o pinigų srautai išliko stipriai neigiami.",
    "facts": [
-    "Lūkesčiai: 1,88 $ koreguoto pelno akcijai, 21,31 mlrd. $ pajamų (≈ +33 %); visiems metams – 8,13 $ ir 90,5 mlrd. $.",
-    "Praėjusį ketvirtį laisvieji pinigų srautai – ≈ −5 mlrd. $, kapitalo išlaidos – ≈ 28 mlrd. $.",
-    "OpenAI yra užsakiusi daugiau nei 300 mlrd. $ OCI pajėgumų, kuriuos planuojama tiekti nuo 2027 m.",
-    "Oracle teigia, kad plėtrai užbaigti reikia tik ≈ 20 mlrd. $ naujo išorinio finansavimo (10 mlrd. skolos, 10 mlrd. nuosavo kapitalo).",
-    "Pirmadienio ryte akcija ≈ +4,6 %."
+    "Pajamos +38 % iki 22,1 mlrd. $ (laukta 21,32 mlrd.), koreguotas EPS – 2,04 $ (laukta 1,89 $); debesų pajamos +80 % iki 14,3 mlrd. $.",
+    "III ketv. pajamų augimo prognozė – 36–40 % (laukta ≈ 35,8 %).",
+    "RPO: 638 mlrd. $ (ankstesnį ketvirtį – 664 mlrd., laukta ≈ 692 mlrd.); finansų vadovė H. Maxson teigė, kad dalis sutarčių išimta po JAV taisyklės dėl nuotolinės prieigos prie lustų, o gruodžio pradžios naujos sutartys skirtumą padengė (jos į skaičių neįtrauktos).",
+    "Kapitalo išlaidos – 30,8 mlrd. $, laisvieji pinigų srautai – ≈ −24,4 mlrd. $, skola – ≈ 135 mlrd. $; 2027 fin. m. kapitalo išlaidos planuojamos 90–95 mlrd. $.",
+    "Tikslines kainas sumažino Citizens JMP (285→205 $), Baird (215→150 $), Piper Sandler (225→175 $), Stifel (200→160 $); Mizuho (250 $) ir Guggenheim (400 $) jas išlaikė."
    ],
    "pro": [
     {
-     "who": "Morningstar",
-     "text": "Teigiamame scenarijuje OCI debesies plėtra išlaiko klientus ir augina pajamas, o Oracle duomenų bazės išlaiko lyderystę; skolos ir EBITDA santykį tikisi sumažėsiant žemiau 2x iki 2030 fin. m.",
-     "source": "Morningstar"
+     "who": "Oracle vadovybė",
+     "text": "Teigia, kad infrastruktūros plėtra finansuota iki 2030 fin. m., o išimtas sutartis pakeitė naujos.",
+     "source": "24/7 Wall St.; ROIC.ai"
+    },
+    {
+     "who": "Mizuho, Guggenheim",
+     "text": "Išlaikė teigiamus reitingus ir tikslines kainas; dauguma bankų mažinimus vadino vertinimo koregavimu, ne požiūrio pasikeitimu.",
+     "source": "ROIC.ai"
     }
    ],
    "con": [
     {
-     "who": "Morningstar",
-     "text": "Neigiamame scenarijuje DI paklausa gali nuvilti, o tiekimo vėlavimai – sulėtinti pajamas; balansą vadina vienu labiausiai įsiskolinusių tarp vertinamų programinės įrangos įmonių.",
-     "source": "Morningstar"
+     "who": "Citizens JMP",
+     "text": "Sumažino tikslinę kainą, atsargiau vertindami Oracle investicijų poreikį ir finansinę padėtį.",
+     "source": "Finbold"
     },
     {
-     "who": "Earnings Whispers",
-     "text": "Nuotaikos prieš ataskaitą pasikeitė nuo šiek tiek optimistinių į šiek tiek pesimistines.",
-     "source": "Finviz"
+     "who": "Evercore ISI, Bank of America",
+     "text": "Klausė, ar išimtos sutartys buvo atšauktos ir kiek RPO sumažėjimo lėmė pajamų pripažinimas, o kiek – išimti kontraktai.",
+     "source": "Finbold"
     }
    ],
-   "status": "media",
+   "status": "primary",
    "sources": [
     {
-     "name": "Finviz: Oracle prieš II ketv. rezultatus",
-     "url": "https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report",
-     "published": "2026-12-08"
-    },
-    {
-     "name": "Morningstar: į ką žiūrėti Oracle rezultatuose",
-     "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "AP (per BNN Bloomberg): pasaulio akcijos pirmadienį",
-     "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street",
+     "name": "Oracle 8-K: II fin. ketv. rezultatai (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm",
      "published": "2026-12-14"
     },
     {
-     "name": "Investing.com: kas judina rinkas pirmadienį",
-     "url": "https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685",
-     "published": "2026-12-14"
+     "name": "24/7 Wall St.: Oracle užsakymų portfelis sumažėjo 26 mlrd. $",
+     "url": "https://247wallst.com/investing/2026/12/15/oracles-backlog-just-shrank-by-26-billion/",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "ROIC.ai: analitikai mažina Oracle tikslines kainas",
+     "url": "https://www.roic.ai/news/oracle-price-targets-slashed-by-wall-street-despite-q2-beat-as-backlog-concerns-mount-12-15-2026",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Finbold: analitikų vertinimai po Oracle rezultatų",
+     "url": "https://finbold.com/wall-street-analysts-update-oracle-stock-price-targets-after-earnings/",
+     "published": "2026-12-15"
     }
    ]
   },
   {
-   "id": "bitkoinas-9-savaiciu-pabaiga",
-   "date": "2026-12-14",
+   "id": "bitkoinas-zemiau-45000-2026-12-15",
+   "date": "2026-12-15",
    "kind": "macro",
-   "title": "Bitkoinas nutraukė 9 savaičių kritimą",
+   "title": "Bitkoinas vėl žemiau 45 000 $",
    "symbols": [
-    "BITSTAMP:BTCUSD"
+    "BITSTAMP:BTCUSD",
+    "BITSTAMP:ETHUSD"
    ],
-   "lead": "Sekmadienį bitkoinas savaitę uždarė ≈ 47 568 $ – pirmą kartą per 10 savaičių aukščiau nei atidarė. Į JAV bitkoino ETF vėl grįžo pinigai.",
+   "lead": "Po pirmojo per 10 savaičių savaitės prieaugio bitkoinas antradienį vėl nukrito žemiau 45 000 $. Nuo gruodžio 2 d. jis prarado daugiau nei 20 %.",
    "facts": [
-    "Savaitė: ≈ 46 409 $ → ≈ 47 568 $ (≈ +2,5–3 %).",
-    "Gruodžio 7–11 d. ETF įplaukos – ≈ 571 mln. $, nutraukusios šešių savaičių nutekėjimą (> 6 mlrd. $).",
-    "30 d. numanomas kintamumas – žemiau 70 % (buvo arti 150 %), prekybos apimtys −45 %.",
-    "Per 9 savaičių kritimą kaina buvo smukusi ≈ 46 %."
+    "Antradienį – ≈ 44 578–44 700 $ (≈ −4–5 %); mėnesio žemiausia vieta – ≈ 41 000 $.",
+    "Per parą likviduota ≈ 649 mln. $ sverto pozicijų.",
+    "JAV bitkoino ETF – nutekėjimas 24 iš 30 paskutinių prekybos dienų.",
+    "Ether – ≈ 1 380 $."
    ],
    "pro": [
     {
-     "who": "Markusas Thielenas (10x Research)",
-     "text": "Kapituliacijos fazė, jo vertinimu, baigėsi; dugno scenarijus galioja, kol kaina laikosi virš ≈ 40 864 $.",
-     "source": "CoinCentral"
+     "who": "Sean McNulty (AQC Tech)",
+     "text": "Kritimą sieja su bendru rizikingų turtų kritimu, o ne su kriptovaliutoms būdinga problema.",
+     "source": "Bloomberg (per Yahoo Finance)"
     }
    ],
    "con": [
     {
-     "who": "Ryanas McMillinas (Merkle Tree Capital)",
-     "text": "Atšokimas, kurį daugiausia lemia trumpųjų pozicijų uždarymas, gali išblėsti; laukia stabilių ETF įplaukų.",
-     "source": "CoinCentral"
+     "who": "Sean McNulty (AQC Tech)",
+     "text": "Iki kitų metų pradžios didesnio atsigavimo nesitiki – pirkėjų paklausa silpna.",
+     "source": "Bloomberg (per Yahoo Finance)"
     },
     {
-     "who": "Markusas Thielenas (10x Research)",
-     "text": "Taip pat pažymi, kad kyla mažėjant apimtims – pardavėjai pasitraukė, bet aktyvių pirkėjų neatsirado.",
-     "source": "CoinCentral"
+     "who": "Pratik Kala (Apollo Crypto)",
+     "text": "Mato plačius metų pabaigos mokestinius pardavimus.",
+     "source": "Bloomberg (per Yahoo Finance)"
     }
    ],
    "status": "media",
    "sources": [
     {
-     "name": "CoinCentral: pirmasis savaitės prieaugis per 10 savaičių",
-     "url": "https://coincentral.com/bitcoin-btc-price-first-weekly-gain-in-10-weeks-arrives-with-571-million-etf-inflows/",
-     "published": "2026-12-14"
+     "name": "Bloomberg (per Yahoo Finance): bitkoinas žemiau 45 000 $",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-45-000-050638150.html",
+     "published": "2026-12-15"
     },
     {
-     "name": "KuCoin News: bitkoinas nutraukė 9 savaičių kritimą",
-     "url": "https://www.kucoin.com/news/flash/bitcoin-ends-9-week-losing-streak-with-2-54-weekly-gain",
-     "published": "2026-12-14"
+     "name": "Investing.com (per Yahoo Finance): kas judina rinkas",
+     "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html",
+     "published": "2026-12-15"
     }
    ]
   },
