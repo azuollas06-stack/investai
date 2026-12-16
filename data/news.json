@@ -1,30 +1,7 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
-  {
-   "date": "2026-12-16",
-   "kind": "macro",
-   "title": "JAV mažmeninės prekybos duomenys",
-   "symbols": [],
-   "url": "https://bnnbloomberg.ca/markets/dow-jones/2026/12/14/world-shares-mostly-gain-after-ai-stocks-steady-on-wall-street"
-  },
-  {
-   "date": "2026-12-16",
-   "kind": "dividend",
-   "title": "DelfinGroup dividendų ex-data (0,0326 €)",
-   "symbols": [
-    "OMXRSE:DGR1R"
-   ],
-   "url": "https://kpiresearch.substack.com/p/baltic-stock-market-weekly-review-c45"
-  },
-  {
-   "date": "2026-12-16",
-   "kind": "bonds",
-   "title": "Baigiasi KRS (9,25 %) ir Zakaras Capital (8,5 %) obligacijų vieši siūlymai",
-   "symbols": [],
-   "url": "https://nasdaqbaltic.com/"
-  },
   {
    "date": "2026-12-17",
    "kind": "macro",
@@ -52,6 +29,13 @@
    "url": "https://live.euronext.com/en/financial-news/exclusive-nvidia-halts-china-shipments-several-ai-chips-meet-us-export-rules-sources"
   },
   {
+   "date": "2026-12-17",
+   "kind": "bonds",
+   "title": "Baigiasi Citadele banko obligacijų (6,25 %) siūlymas",
+   "symbols": [],
+   "url": "https://nasdaqbaltic.com/"
+  },
+  {
    "date": "2026-12-18",
    "kind": "company",
    "title": "Nasdaq-100 perbalansavimo sandoriai (uždarymo aukcionas)",
@@ -61,6 +45,13 @@
     "NASDAQ:CRWV"
    ],
    "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "macro",
+   "title": "Japonijos banko sprendimas",
+   "symbols": [],
+   "url": "https://stocknow.ai/en/breaking-news/vzdapzajyyms9hmqtt5fhvhs/newsquawk-daily-us-opening-news-16th-december-2026"
   },
   {
    "date": "2026-12-21",
@@ -99,47 +90,116 @@
     "OMXVSE:IGN1L"
    ],
    "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  },
+  {
+   "date": "2027-01-28",
+   "kind": "earnings",
+   "title": "Telia Lietuva 2026 m. 12 mėn. rezultatai",
+   "symbols": [
+    "OMXVSE:TEL1L"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422605/0/lt/telia-lietuva-veiklos-rezultat%C5%B3-skelbimo-2027-m-datos.html"
   }
  ],
  "stories": [
   {
-   "id": "anthropic-lockup-pradzia-2026-12-15",
-   "date": "2026-12-15",
+   "id": "nvidia-niujorko-tyrimas-2026-12-16",
+   "date": "2026-12-16",
    "kind": "company",
-   "title": "Anthropic: baigėsi pirmasis lock-up, akcija kyla",
+   "title": "Nvidia: Niujorko prokurorės tyrimas ir DI akcijų atšokimas",
    "symbols": [
-    "NASDAQ:ANT",
-    "NASDAQ:QQQ"
+    "NASDAQ:NVDA"
    ],
-   "lead": "Nuo gruodžio 15 d. Anthropic ankstyvieji investuotojai gali parduoti iki 303 mln. akcijų. Antradienį akcija kilo – Invezz tai sieja su nauja duomenų centro sutartimi Australijoje ir pirmadienį pradėtais bankų vertinimais.",
+   "lead": "WSJ praneša, kad Niujorko generalinė prokurorė tiria, ką Nvidia valdyba žinojo apie generalinio direktoriaus asmeninius santykius ir ryšius su klientu, įtariamu lustų kontrabanda į Kiniją. Tuo pat metu trečiadienį akcija atšoko kartu su visu DI sektoriumi.",
    "facts": [
-    "Parduoti galima iki 303 mln. akcijų (≈ 2,2 % visų); antrasis palengvinimas – 2027 m. sausio 5 d.",
-    "Pirmadienio uždarymas – 123,21 $ (IPO kaina – 83 $); antradienį – ≈ 129 $ (≈ +4,7 %).",
-    "15 metų nuomos sutartis: Anthropic – vienintelis Macquarie Technology Sidnėjaus IC3 SuperWest (55 MW) nuomininkas, vertė – > 3 mlrd. AUD (≈ 1,9 mlrd. $).",
-    "Vertinimus pradėjo bent 9 bankai: Morgan Stanley – 175 $, Jefferies – 165 $, Goldman Sachs – 164 $, UBS – 160 $, Barclays – 148 $.",
-    "Gruodžio 21 d. įtraukiama į Nasdaq-100."
+    "WSJ duomenimis, šaukimas bendrovei įteiktas lapkritį; Reuters pranešimo iš karto patvirtinti negalėjo.",
+    "Gruodžio 15 d. Reuters rašė apie sustabdytas kelių Kinijai skirtų lustų siuntas, FT – apie iki 364 d. mokėjimo terminą Amazon.",
+    "Naktinėje prekyboje gruodžio 16 d. akcija ≈ +1,3–1,6 %, AMD ir Marvell – > +2 %.",
+    "Investing.com: nuo spalio piko akcija nukritusi ≈ 50 %, rinkos vertė sumažėjo ≈ 2,9 trln. $.",
+    "Gruodžio 17 d. JAV prekybos sekretorius H. Lutnickas liudys Senato bankininkystės komitete."
    ],
    "pro": [
     {
-     "who": "Morgan Stanley",
-     "text": "Anthropic laiko pagrindiniu pasirinkimu sektoriuje, nurodydamas didelius dedikuotus skaičiavimo pajėgumus; buvo IPO platintojas.",
-     "source": "Reuters (per Business Recorder); Invezz"
-    },
-    {
-     "who": "Goldman Sachs, Jefferies, UBS",
-     "text": "Pradėjo vertinimą „pirkti“ atitikmeniu su 160–165 $ tikslinėmis kainomis.",
-     "source": "Invezz"
+     "who": "Citigroup (E. Sun, A. Malik)",
+     "text": "Klientų signalai rodo augimą iki 2028 m.; pagrindiniai debesų paslaugų klientai nelėtina užsakymų.",
+     "source": "Bloomberg"
     }
    ],
    "con": [
     {
-     "who": "Barclays",
-     "text": "Įspėja, kad lėtesnis įmonių pritaikymas, duomenų centrų vėlavimai ir konkurencija gali slėgti pelningumą.",
-     "source": "Invezz; Reuters (per Business Recorder)"
+     "who": "Bloomberg kalbinti rinkos dalyviai",
+     "text": "Dalis jų perspėja, kad atšokimas gali būti trumpalaikis, o vadovo klausimai ir eksporto ribojimai lieka rizika.",
+     "source": "Bloomberg"
     },
     {
-     "who": "Invezz",
-     "text": "Pažymi, kad lock-up pabaiga padidina galimą pasiūlą, nors nebūtinai visi turėtojai parduos.",
+     "who": "Investing.com (F. DeMatteo)",
+     "text": "Pažymi, kad Nvidia susiduria su vadovo veiklos patikrinimais ir eksporto apribojimais, o investuotojų dėmesys krypsta į DI programinės įrangos bendroves.",
+     "source": "Investing.com"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Reuters (per Yahoo): Niujorko generalinė prokurorė tiria Nvidia valdybą",
+     "url": "https://www.yahoo.com/news/articles/york-ag-probes-nvidia-boards-041031559.html",
+     "published": "2026-12-16"
+    },
+    {
+     "name": "Bloomberg (per Yahoo Finance): Anthropic veda DI akcijų atšokimą",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-leads-ai-stock-rebound-050453640.html",
+     "published": "2026-12-16"
+    },
+    {
+     "name": "Investing.com (per Yahoo Finance): Anthropic rinka",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-market-just-living-143138850.html",
+     "published": "2026-12-16"
+    },
+    {
+     "name": "Stocktwits (per Yahoo Finance): Nvidia, tyrimas ir H. Lutnickas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-huang-faces-fresh-scrutiny-072721837.html",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-rekordas-2026-12-16",
+   "date": "2026-12-16",
+   "kind": "company",
+   "title": "Anthropic: rekordas nepaisant lock-up pabaigos",
+   "symbols": [
+    "NASDAQ:ANT",
+    "NASDAQ:QQQ"
+   ],
+   "lead": "Pirmąją lock-up pabaigos dieną Anthropic akcija kilo 4,9 %, o trečiadienį prieš prekybą pasiekė rekordą. Bloomberg ir Invezz augimą sieja su gandais apie naują modelį, kurių bendrovė nepatvirtino, ir su analitikų vertinimais.",
+   "facts": [
+    "Gruodžio 15 d. uždarymas – 129,22 $ (+4,9 %); gruodžio 16 d. prieš prekybą – rekordinis 133,75 $ (IPO kaina – 83 $).",
+    "Parduoti tapo galima iki 303 mln. akcijų (≈ 2,2 % visų); antrasis palengvinimas – 2027 m. sausio 5 d.",
+    "Nuo lapkričio 25 d. žemumos (73,85 $) – > +80 %.",
+    "Invezz: bendrovė yra nurodžiusi, kad kito pažangiausio modelio išankstinis mokymas atidėtas iki ne anksčiau kaip 2027 m. sausio; socialiniuose tinkluose minimas modelis oficialiai nepaskelbtas.",
+    "Gruodžio 14 d. pradėti vertinimai: Citi – 185 $, Morgan Stanley – 175 $, Jefferies – 165 $, Goldman Sachs – 164 $, UBS – 160 $, Barclays – 148 $.",
+    "Gruodžio 21 d. įtraukiama į Nasdaq-100."
+   ],
+   "pro": [
+    {
+     "who": "Morgan Stanley, Goldman Sachs",
+     "text": "Mato galimybę Anthropic užimti vis didesnę įmonių technologijų išlaidų dalį; Morgan Stanley ją laiko pagrindiniu pasirinkimu.",
+     "source": "Investing.com; Invezz"
+    },
+    {
+     "who": "Hebe Chen (Vantage Global Prime)",
+     "text": "Susidomėjimas Anthropic rodo, kad optimizmas dėl DI išlieka, nors investuotojai tampa išrankesni.",
+     "source": "Bloomberg"
+    }
+   ],
+   "con": [
+    {
+     "who": "Investing.com (F. DeMatteo)",
+     "text": "Primena milžiniškas skaičiavimo išlaidas, aršią konkurenciją ir vertinimą, kuris palieka mažai vietos nusivylimui.",
+     "source": "Investing.com"
+    },
+    {
+     "who": "Barclays; JPMorgan (S. Chatterjee)",
+     "text": "Barclays įspėja dėl lėtesnio įmonių pritaikymo ir duomenų centrų vėlavimų; JPMorgan lock-up vadina reikšminga, nors laikina, pasiūlos rizika.",
      "source": "Invezz"
     }
    ],
@@ -147,19 +207,19 @@
    "status": "media",
    "sources": [
     {
-     "name": "Invezz: kodėl Anthropic kyla antradienį",
-     "url": "https://invezz.com/news/2026/12/15/why-anthropic-shares-are-up-in-premarket-trading-on-tuesday/",
-     "published": "2026-12-15"
+     "name": "Investing.com (per Yahoo Finance): Anthropic rinka",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-market-just-living-143138850.html",
+     "published": "2026-12-16"
     },
     {
-     "name": "Reuters (per Investing.com): Wall Street atsidarė aukščiau dėl Oracle",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-oracle-results-rekindle-ai-trade-5087755",
-     "published": "2026-12-15"
+     "name": "Bloomberg (per Yahoo Finance): Anthropic veda DI akcijų atšokimą",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-leads-ai-stock-rebound-050453640.html",
+     "published": "2026-12-16"
     },
     {
-     "name": "Reuters (per Business Recorder): Anthropic prieš lock-up pabaigą",
-     "url": "https://www.brecorder.com/news/40453565/anthropic-falls-as-lockup-expiry-overshadows-bullish-wall-street-calls",
-     "published": "2026-12-14"
+     "name": "Invezz: Anthropic kyla dėl gandų apie naują modelį",
+     "url": "https://invezz.com/en-ae/news/2026/12/16/anthropic-shares-jump-4percent-overnight-over-new-model-buzz/",
+     "published": "2026-12-16"
     }
    ]
   },
@@ -273,90 +333,6 @@
      "name": "Investing.com (per Yahoo Finance): kas judina rinkas",
      "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html",
      "published": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "id": "ai-finansavimo-isspardavimas-2026-12-10",
-   "date": "2026-12-11",
-   "kind": "macro",
-   "title": "Dow −1 587 p.: DI finansavimo ir FED baimės sukėlė didžiausią kritimą per kelias savaites",
-   "symbols": [
-    "AMEX:SPY",
-    "NASDAQ:QQQ",
-    "AMEX:DIA",
-    "NASDAQ:NVDA",
-    "NYSE:CAT"
-   ],
-   "lead": "Gruodžio 10 d. visi trys pagrindiniai JAV indeksai krito ≈ 3 %, nes investuotojai suabejojo, ar DI infrastruktūros statybos gaus finansavimą, ir įvertino FED signalus apie tolesnius kėlimus. Penktadienį išpardavimas persimetė į Aziją ir Europą, o JAV rinka atsidarė beveik be pokyčių.",
-   "facts": [
-    "Dow −1 586,58 p. (−3,13 %) iki 49 148,59, S&P 500 −2,91 % (7 046,57), Nasdaq −3,03 % (23 334,34); krito beveik 95 % S&P 500 bendrovių.",
-    "Nvidia ≈ −5,5 %, Caterpillar −7,8 %, Nebius −9,9 %, CoreWeave −6,4 %; VIX pakilo iki 26,23, KBW bankų indeksas – „meškų“ rinkoje.",
-    "Postūmiai: Nscale sustabdė Anthropic skirto duomenų centro statybas, Nvidia 10-Q įspėjo apie partnerių finansavimo sunkumus, FED prognozuoja du kėlimus 2027 m., lapkričio infliacija – 3,7 %.",
-    "Gruodžio 11 d.: Kospi ≈ −5,4 %, Nikkei ≈ −3,8 %, STOXX 600 ≈ −1,2–1,6 %; S&P 500 ryte ≈ 7 039 – vos virš korekcijos ribos (≈ 7 037).",
-    "Brent nafta penktadienį atpigo daugiau nei 5 % iki žemiausio lygio nuo rugpjūčio."
-   ],
-   "pro": [
-    {
-     "who": "Mathieu Racheteris (Julius Baer)",
-     "text": "Paguodą mato tame, kad tolesni kėlimai jau įkainoti; atskiria likvidumo sąlygas nuo įmonių rodiklių ir tikisi, kad 2027 m. pelno augimas sulėtės, bet liks virš istorinio vidurkio.",
-     "source": "Bloomberg (per Swissinfo)"
-    },
-    {
-     "who": "Kaidi Meng (Vanda Research)",
-     "text": "Taktiškai pardavimai atrodo vis labiau perdėti, nors pirkėjams dar trūksta įsitikinimo.",
-     "source": "Bloomberg (per Swissinfo)"
-    }
-   ],
-   "con": [
-    {
-     "who": "Ronas Temple'as (Lazard Asset Management)",
-     "text": "DI plėtros lūkesčiai buvo per aukšti pajamoms, maržoms ir akcijų kainoms – rinka „perkalibruojama“.",
-     "source": "Reuters (per Fox Business)"
-    },
-    {
-     "who": "Michaelis Hartnettas (Bank of America)",
-     "text": "Rizikingesnius aktyvus siūlo svarstyti tik tada, kai centriniai bankai pereis nuo kėlimų prie mažinimų ir fiksuos didelius lėšų nutekėjimus iš akcijų.",
-     "source": "Bloomberg (per Swissinfo)"
-    },
-    {
-     "who": "Edas Yardeni (Yardeni Research)",
-     "text": "Jei DI projektai negauna finansavimo, tai aiškus skolintojų nepasitikėjimo signalas.",
-     "source": "AP (per KDRV)"
-    }
-   ],
-   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
-   "status": "media",
-   "sources": [
-    {
-     "name": "Fox Business (per Yahoo Finance): Dow krito ≈ 1 587 p.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-over-1-500-195240205.html",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "AP (per KDRV): akcijos krenta – palūkanos ir DI",
-     "url": "https://www.kdrv.com/news/social/stocks-slide-as-rate-hike-reality-collides-with-ai-worries/article_9a219596-3d6a-5f3b-9d73-bfa120f44e7d.html",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Saxo: opcionų apžvalga, gruodžio 11 d.",
-     "url": "https://www.home.saxo/en-mena/content/articles/options/stocks-fall-as-one-and-the-curve-inverts---options-brief---11-december-2026-11122026",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Bloomberg (per Swissinfo): rinkų apžvalga gruodžio 11 d.",
-     "url": "https://www.swissinfo.ch/eng/selloff-in-tech-stocks-stalls-as-oil-prices-sink:-markets-wrap/92524393",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Reuters (per Euronext): JAV ateities sandoriai, Azija ir Europa",
-     "url": "https://live.euronext.com/en/financial-news/us-futures-bounce-ai-selloff-knocks-asia-and-europe",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "The Company Chronicle: S&P 500 ties korekcijos riba",
-     "url": "https://thecompanychronicle.com/story/sp500-open-correction-line-oil-airlines-december-11-2026",
-     "published": "2026-12-11"
     }
    ]
   },

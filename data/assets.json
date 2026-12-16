@@ -1354,6 +1354,13 @@
      "type": "Akcija",
      "sector": "Nebūtinos vartojimo prekės",
      "country": "JAV"
+    },
+    {
+     "s": "NYSE:JBL",
+     "n": "Jabil",
+     "type": "Akcija",
+     "sector": "Technologijos",
+     "country": "JAV"
     }
    ]
   },

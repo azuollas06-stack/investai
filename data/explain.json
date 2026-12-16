@@ -1,35 +1,40 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "direction": "mixed",
-   "move": "≈ −0,9 % gruodžio 15 d. (≈ 122,6 $)",
-   "headline": "Pranešimai apie sustabdytas siuntas į Kiniją ir ilgesnius mokėjimo terminus",
+   "move": "≈ +1,3–1,6 % naktinėje prekyboje gruodžio 16 d.; ≈ −50 % nuo spalio piko",
+   "headline": "Naujas Niujorko prokurorės tyrimas, bet akcija atšoka kartu su DI sektoriumi",
    "points": [
-    "Reuters (anoniminiai šaltiniai): sustabdytos keturių Kinijai leidžiamų lustų (L20, RTX Pro 5000, RTX Pro 6000D ir kt.) siuntos.",
-    "FT: Amazon gavo iki 364 d., Meta – 90 d. sumokėti už lustus.",
-    "Gautinos sumos nuo sausio iki spalio daugiau nei padvigubėjo, apyvartos dienos – nuo 51 iki 64.",
-    "Kinijos ir Honkongo pajamos ketvirtį iki spalio 25 d. – 11,05 mlrd. $."
+    "WSJ (per Reuters): Niujorko generalinė prokurorė tiria, ką valdyba žinojo apie generalinio direktoriaus asmeninius santykius ir ryšius su klientu, įtariamu lustų kontrabanda į Kiniją; Reuters to nepatvirtino.",
+    "Gruodžio 15 d. Reuters rašė apie sustabdytas kelių Kinijai skirtų lustų siuntas, FT – apie ilgesnius mokėjimo terminus Amazon ir Meta.",
+    "Gruodžio 16 d. DI akcijos atšoko; Citigroup analitikai teigia, kad lustų gamintojai nemato DI paklausos lėtėjimo ženklų.",
+    "Investing.com: nuo spalio piko rinkos vertė sumažėjo ≈ 2,9 trln. $."
    ],
-   "context": "Nvidia iš karto nekomentavo. Gruodžio 17 d. Senate liudys JAV prekybos sekretorius.",
+   "context": "Gruodžio 17 d. Senate liudys JAV prekybos sekretorius H. Lutnickas (eksporto kontrolė).",
    "status": "media",
    "sources": [
     {
-     "name": "Reuters (per Euronext): Nvidia stabdo kelių lustų siuntas į Kiniją",
-     "url": "https://live.euronext.com/en/financial-news/exclusive-nvidia-halts-china-shipments-several-ai-chips-meet-us-export-rules-sources",
-     "published": "2026-12-15"
+     "name": "Reuters (per Yahoo): Niujorko generalinė prokurorė tiria Nvidia valdybą",
+     "url": "https://www.yahoo.com/news/articles/york-ag-probes-nvidia-boards-041031559.html",
+     "published": "2026-12-16"
     },
     {
-     "name": "Yahoo Finance (pagal FT): Nvidia ilgina mokėjimo terminus",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-extends-ai-chip-payment-105237085.html",
-     "published": "2026-12-15"
+     "name": "Bloomberg (per Yahoo Finance): Anthropic veda DI akcijų atšokimą",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-leads-ai-stock-rebound-050453640.html",
+     "published": "2026-12-16"
     },
     {
-     "name": "Reuters (per Investing.com): Wall Street atsidarė aukščiau dėl Oracle",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-oracle-results-rekindle-ai-trade-5087755",
-     "published": "2026-12-15"
+     "name": "Investing.com (per Yahoo Finance): Anthropic rinka",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-market-just-living-143138850.html",
+     "published": "2026-12-16"
+    },
+    {
+     "name": "Stocktwits (per Yahoo Finance): Nvidia, tyrimas ir H. Lutnickas",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-huang-faces-fresh-scrutiny-072721837.html",
+     "published": "2026-12-16"
     }
    ]
   },
@@ -97,52 +102,57 @@
    ]
   },
   "NASDAQ:ANT": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "direction": "up",
-   "move": "≈ +4,7 % gruodžio 15 d. (≈ 129 $; pirmadienio uždarymas – 123,21 $)",
-   "headline": "Kyla baigiantis pirmajam lock-up; nauja duomenų centro sutartis ir analitikų vertinimai",
+   "move": "+4,9 % gruodžio 15 d. (129,22 $); gruodžio 16 d. prieš prekybą – rekordinis 133,75 $",
+   "headline": "Kyla nepaisant lock-up pabaigos; gandai apie naują modelį ir analitikų vertinimai",
    "points": [
-    "Nuo gruodžio 15 d. parduoti galima iki 303 mln. akcijų.",
-    "Invezz: 15 metų Macquarie Technology Sidnėjaus duomenų centro (55 MW) nuoma, vertė – > 3 mlrd. AUD.",
-    "Pirmadienį vertinimus pradėjo bent 9 bankai: tikslinės kainos – nuo 148 $ (Barclays, atsargesnis) iki 175 $ (Morgan Stanley)."
+    "Nuo gruodžio 15 d. parduoti galima iki 303 mln. akcijų (≈ 2,2 % visų), tačiau akcija tą dieną kilo 4,9 %.",
+    "Bloomberg ir Invezz: trečiadienio kilimą lydėjo socialinių tinklų gandai apie galimą naują modelį; bendrovė jo nepaskelbė, o kito pažangiausio modelio išankstinis mokymas, pasak bendrovės, atidėtas iki ne anksčiau kaip 2027 m. sausio.",
+    "Nuo lapkričio 25 d. žemumos (73,85 $) – > +80 %; IPO kaina – 83 $.",
+    "Analitikų tikslinės kainos (Invezz): Citi – 185 $, Morgan Stanley – 175 $, Jefferies – 165 $, Goldman Sachs – 164 $, UBS – 160 $; Barclays (148 $) atsargesnis."
    ],
    "context": "Gruodžio 21 d. – įtraukimas į Nasdaq-100; sausio 5 d. – antrasis lock-up palengvinimas. Turinį rengia Claude (Anthropic modelis) – pateikiami tik faktai.",
    "status": "media",
    "sources": [
     {
-     "name": "Invezz: kodėl Anthropic kyla antradienį",
-     "url": "https://invezz.com/news/2026/12/15/why-anthropic-shares-are-up-in-premarket-trading-on-tuesday/",
-     "published": "2026-12-15"
+     "name": "Investing.com (per Yahoo Finance): Anthropic rinka",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-market-just-living-143138850.html",
+     "published": "2026-12-16"
     },
     {
-     "name": "Reuters (per Investing.com): Wall Street atsidarė aukščiau dėl Oracle",
-     "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-oracle-results-rekindle-ai-trade-5087755",
-     "published": "2026-12-15"
+     "name": "Bloomberg (per Yahoo Finance): Anthropic veda DI akcijų atšokimą",
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-leads-ai-stock-rebound-050453640.html",
+     "published": "2026-12-16"
+    },
+    {
+     "name": "Invezz: Anthropic kyla dėl gandų apie naują modelį",
+     "url": "https://invezz.com/en-ae/news/2026/12/16/anthropic-shares-jump-4percent-overnight-over-new-model-buzz/",
+     "published": "2026-12-16"
     }
    ]
   },
   "BITSTAMP:BTCUSD": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "direction": "down",
-   "move": "≈ −4–5 % gruodžio 15 d. (≈ 44 600 $); nuo gruodžio 2 d. > −20 %",
-   "headline": "Rizikos vengimas, palūkanų lūkesčiai ir ETF nutekėjimas",
+   "move": "< 44 000 $ gruodžio 16 d. (trečia kritimo diena iš eilės); nuo gruodžio 2 d. > −20 %",
+   "headline": "Rizikos vengimas, stipresnis doleris ir palūkanų lūkesčiai",
    "points": [
-    "Azijos prekyboje kaina nukrito iki ≈ 44 700 $, vėliau – ≈ 44 578 $.",
-    "Per parą likviduota ≈ 649 mln. $ sverto pozicijų.",
-    "JAV bitkoino ETF – nutekėjimas 24 iš 30 paskutinių prekybos dienų.",
-    "Rinkos dalyviai mini bendrą rizikos vengimą, metų pabaigos mokestinius pardavimus ir kvantinės grėsmės diskusijas."
+    "Gruodžio 16 d. kaina nukrito žemiau 44 000 $ (Newsquawk); gruodžio 15 d. – ≈ 44 600 $.",
+    "Gruodžio 15 d. per parą likviduota ≈ 649 mln. $ sverto pozicijų; JAV bitkoino ETF – nutekėjimas 24 iš 30 paskutinių dienų.",
+    "Dolerio indeksas pasiekė šių metų aukštumą, FED atstovai kalba apie galimą tolesnį griežtinimą 2027 m."
    ],
    "context": "Šio mėnesio žemiausia vieta – ≈ 41 000 $.",
    "status": "media",
    "sources": [
     {
-     "name": "Bloomberg (per Yahoo Finance): bitkoinas žemiau 45 000 $",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-45-000-050638150.html",
-     "published": "2026-12-15"
+     "name": "Newsquawk (per Stocknow): dienos JAV atidarymo apžvalga",
+     "url": "https://stocknow.ai/en/breaking-news/vzdapzajyyms9hmqtt5fhvhs/newsquawk-daily-us-opening-news-16th-december-2026",
+     "published": "2026-12-16"
     },
     {
-     "name": "Investing.com (per Yahoo Finance): kas judina rinkas",
-     "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html",
+     "name": "Bloomberg (per Yahoo Finance): bitkoinas žemiau 45 000 $",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-45-000-050638150.html",
      "published": "2026-12-15"
     }
    ]
@@ -334,27 +344,37 @@
    ]
   },
   "NASDAQ:RKLB": {
-   "date": "2026-11-30",
-   "direction": "up",
-   "move": "+8,21 % lapkričio 27 d.",
-   "headline": "Kilo kartu su rizikingesnėmis augimo akcijomis",
+   "date": "2026-12-16",
+   "direction": "mixed",
+   "move": "≈ +6 % gruodžio 14 d.; ≈ −7 % prieš prekybą gruodžio 16 d.",
+   "headline": "Pirmadienį kilo po Viasat užsakymo; trečiadienio kritimo aiškios priežasties šaltiniuose nerasta",
    "points": [
-    "Lapkričio 27 d. akcija pakilo 8,21 %.",
-    "Aiškios bendrovės naujienos šaltiniuose nerasta; tą dieną Russell 2000 kilo 1,7 %, technologijų ir lustų akcijos – 2,8–4,7 %.",
-    "Kosmoso sektoriuje AST SpaceMobile kilo 3,2 %, nors Berenberg sumažino jos reitingą."
+    "Gruodžio 14 d. paskelbtas 591 mln. $ Viasat užsakymas 160 palydovų platformų Equatys tinklui.",
+    "Trečiadienį prieš prekybą akcija ≈ −7 %; aiškios priežasties šaltiniuose nenurodyta.",
+    "Trefis: gruodžio 15 d. uždarymas ≈ 62 % žemiau metų aukščiausio; Neutron raketos pirmasis skrydis atidėtas į 2027 m."
    ],
-   "context": "Akcija labai jautri rinkos nuotaikoms (beta ≈ 3,2).",
    "status": "unverified",
+   "note": "Trečiadienio kritimo priežastis nenurodyta; duomuo – iš vieno šaltinio.",
    "sources": [
     {
-     "name": "Capp Notes: penktadienio uždarymas",
-     "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
-     "published": "2026-11-27"
+     "name": "Blockonomi: Rocket Lab – 591 mln. $ Viasat užsakymas",
+     "url": "https://blockonomi.com/rocket-lab-rklb-stock-rises-premarket-on-591m-viasat-order-for-160-satellite-buses/",
+     "published": "2026-12-14"
     },
     {
-     "name": "Current Logic: rinka lapkričio 27 d.",
-     "url": "https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026",
-     "published": "2026-11-27"
+     "name": "24/7 Wall St.: Rocket Lab kyla po Viasat užsakymo",
+     "url": "https://247wallst.com/investing/2026/12/15/cathie-woods-ark-added-42000-rocket-lab-shares-this-month-today-the-stock-is-climbing-6-a-day-after-a-591-million-viasat-order/",
+     "published": "2026-12-15"
+    },
+    {
+     "name": "Trefis: Rocket Lab akcijos rizikos",
+     "url": "https://www.trefis.com/stock/rklb/articles/635221/own-rocket-lab-stock-should-you-be-worried/2026-12-16",
+     "published": "2026-12-16"
+    },
+    {
+     "name": "RaspberryTrades: dienos judėjimai",
+     "url": "https://raspberrytrades.com/stock-market-today",
+     "published": "2026-12-16"
     }
    ]
   },
@@ -510,60 +530,6 @@
      "published": "2026-12-11"
     }
    ]
-  },
-  "NYSE:TSM": {
-   "date": "2026-11-24",
-   "direction": "up",
-   "move": "+14,1 % lapkričio 23 d.",
-   "headline": "Nvidia tiekėjas kilo grįžus Jensen Huang",
-   "points": [
-    "Lapkričio 23 d. TSMC ADR pakilo 14,1 %, Nvidia – 31,5 %.",
-    "Lapkričio 24 d. Azijoje Kospi pakilo apie 6–7 %, Nikkei – beveik 4 %; Nvidia tiekėjų akcijos kilo (TipRanks, Yahoo).",
-    "Kitų TSMC naujienų šaltiniuose nerasta – judėjimą lėmė sektoriaus nuotaika."
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Zacks (Yahoo): rinkos naujienos lapkričio 24 d.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-nov-24-080800306.html",
-     "published": "2026-11-24"
-    },
-    {
-     "name": "TipRanks: rinkos tampa neramios",
-     "url": "https://www.tipranks.com/news/stock-market-today-nov-24-markets-turn-jittery-even-as-huang-returns-to-nvidia",
-     "published": "2026-11-24"
-    }
-   ]
-  },
-  "EURONEXT:SAN": {
-   "date": "2026-11-24",
-   "direction": "up",
-   "move": "+9,8 % lapkričio 24 d.",
-   "headline": "Paskelbė 41 mlrd. $ Insmed įsigijimą",
-   "points": [
-    "Lapkričio 24 d. Sanofi paskelbė perkanti Insmed po 175 $ už akciją grynaisiais, iš viso ~41 mlrd. $ (37,6 mlrd. €); užbaigti planuojama 2027 m. I pusmetį.",
-    "Bendrovė tikisi, kad sandoris didins pelną akcijai iki 2028 m. pabaigos, o finansinis direktorius mini daugiau nei 500 mln. $ metinės kaštų naudos (Reuters).",
-    "Saxo duomenimis, lapkričio 24 d. Sanofi akcija uždarė 9,8 % aukščiau – vienas didžiausių kilimų Europoje tą dieną."
-   ],
-   "status": "primary",
-   "sources": [
-    {
-     "name": "Sanofi (SEC 6-K): Insmed įsigijimas",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000119312526473314/d130092dex991.htm",
-     "published": "2026-11-24"
-    },
-    {
-     "name": "Reuters (per AOL): Sanofi ir Insmed",
-     "url": "https://www.aol.com/articles/sanofi-strikes-41-billion-deal-063559000.html",
-     "published": "2026-11-24"
-    },
-    {
-     "name": "Saxo: Market Quick Take, lapkričio 25 d.",
-     "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---chip-stocks-slump-again-in-new-york-and-seoul---25-november-2026-25112026",
-     "published": "2026-11-25"
-    }
-   ],
-   "context": "Sandoriui dar reikia Insmed akcininkų ir reguliuotojų pritarimo."
   },
   "NYSE:DE": {
    "date": "2026-11-26",
@@ -911,27 +877,27 @@
    ]
   },
   "OMXCOP:VWS": {
-   "date": "2026-12-07",
-   "direction": "down",
-   "move": "≈ −13–17 % gruodžio 7 d. dienos eigoje",
-   "headline": "Lūžo V236 turbinos mentė Nyderlandų jūros vėjo parke",
+   "date": "2026-12-16",
+   "direction": "up",
+   "move": "≈ +8–10 % gruodžio 16 d. (≈ 171 DKK)",
+   "headline": "Mentės lūžį lėmė pažeidimas, ne konstrukcija; paskelbtas 200 mln. € supirkimas",
    "points": [
-    "Hollandse Kust West jūros vėjo parke (52 turbinos, ≈ 53 km nuo kranto) nulūžo dalis vienos V236 (15 MW) turbinos mentės; nukentėjusių nėra, priežastis nežinoma, Vestas pradėjo tyrimą.",
-    "Middelfart Sparekasse analitikas J. Pedersenas primena, kad anksčiau V236 mentė buvo lūžusi ir Vokietijos jūros vėjo parke.",
-    "Danijos C25 indeksas ryte krito ≈ 2 %, iš dalies dėl Vestas."
+    "Tyrimas: V236-15.0 MW mentės lūžį Hollandse Kust West parke lėmė pažeidimas apdailos metu; kitų atvejų nerasta.",
+    "Išlaidos IV ketv. – < 25 mln. €, 2026 m. prognozė nepakeista.",
+    "Papildomas akcijų supirkimas iki 200 mln. € – gruodžio 17 d. – vasario 10 d.",
+    "Gruodžio 7 d., paaiškėjus incidentui, akcija buvo kritusi > 14 %."
    ],
-   "context": "Gruodžio 1 d. BofA buvo pakėlęs reitingą iki „pirkti“; analitikų vertinimų po incidento kol kas nedaug.",
    "status": "media",
    "sources": [
     {
-     "name": "The Copenhagen Post: Vestas akcija smuko po turbinos avarijos",
-     "url": "https://cphpost.dk/2026-12-07/news/round-up/vestas-shares-plunge-after-turbine-accident-in-holland/",
-     "published": "2026-12-07"
+     "name": "Investing.com: Vestas mentės incidentas ir akcijų supirkimas",
+     "url": "https://ph.investing.com/news/stock-market-news/vestas-blade-incident-caused-by-handling-damage-buyback-announced-93CH-2755466",
+     "published": "2026-12-16"
     },
     {
-     "name": "MarketScreener: Vestas akcija krenta po mentės lūžio",
-     "url": "https://www.marketscreener.com/news/vestas-shares-fall-after-turbine-blade-break-at-dutch-wind-park-ce7851d3db89f225",
-     "published": "2026-12-07"
+     "name": "GazeWire: Vestas kyla po mentės tyrimo",
+     "url": "https://gazewire.com/economy/capital-markets/vestas-rebounds-9-after-blade-probe-clears-design-buyback-announced",
+     "published": "2026-12-16"
     }
    ]
   },
@@ -1351,6 +1317,50 @@
      "name": "LHV Group: 2026 m. lapkričio rezultatai",
      "url": "https://globenewswire.com/news-release/2026/12/15/3421293/0/en/lhv-group-results-in-november-2026.html",
      "published": "2026-12-15"
+    }
+   ]
+  },
+  "NYSE:JBL": {
+   "date": "2026-12-16",
+   "direction": "up",
+   "move": "≈ +15 % prieš prekybą gruodžio 16 d.",
+   "headline": "Ketvirčio pajamos +51 % ir pakelta metų prognozė dėl DI paklausos",
+   "points": [
+    "I fin. ketv. pajamos – 12,5 mlrd. $ (prieš metus 8,3 mlrd. $), bazinis pelnas akcijai – 4,96 $ (2,85 $).",
+    "2027 fin. m. prognozė: pajamos – 50,4 mlrd. $, bazinis pelnas akcijai – 22,25 $, laisvieji pinigų srautai – > 1,8 mlrd. $.",
+    "Su DI susijusios pajamos per metus tikimasi ≈ 27,6 mlrd. $ (+92 %)."
+   ],
+   "context": "II ketv. pajamų prognozė – 11,5–12,5 mlrd. $.",
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Jabil 8-K: I fin. ketv. rezultatai (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000898293/000162828026079456/jbl-20261216ex991.htm",
+     "published": "2026-12-16"
+    },
+    {
+     "name": "RaspberryTrades: dienos judėjimai",
+     "url": "https://raspberrytrades.com/stock-market-today",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  "OMXTSE:TSM1T": {
+   "date": "2026-12-16",
+   "direction": "mixed",
+   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: Rail Baltica balasto terminalas",
+   "headline": "Derasi dėl skaldos terminalo nuomos Muugos uoste Rail Baltica projektui",
+   "points": [
+    "Gruodžio 15 d. Rail Baltica pasirašė sutartį su Bontrup dėl > 1 mln. t skaldos, kuri bus apdorojama Muugos uoste.",
+    "Tallinna Sadam tikisi nuomos sutartį pasirašyti 2027 m. I ketv. ir apie ją pranešti biržai.",
+    "Bendrovė nurodo, kad anksčiau skelbti kiekiai ir terminai – preliminarūs."
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Tallinna Sadam: patikslinimas dėl Rail Baltica balasto",
+     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422404/0/en/as-tallinna-sadam-clarification-regarding-information-published-in-the-media-about-rail-baltica-ballast-deliveries.html",
+     "published": "2026-12-16"
     }
    ]
   }

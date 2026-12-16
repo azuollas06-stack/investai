@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-16",
+ "weekday": "trečiadienis",
+ "title": "Technologijos atšoka po 8 mėn. žemumų; Anthropic – naujas rekordas",
+ "lead": "Antradienį S&P 500 krito 1,3 % iki žemiausio per aštuonis mėnesius uždarymo, trečiadienį technologijų akcijos atšoko (Nasdaq ≈ +0,8 %). Mažmeninė prekyba JAV lapkritį nepakito, Europoje – silpnesni PMI prieš ketvirtadienio ECB ir Anglijos banko sprendimus. Anthropic pasiekė rekordą, Nvidia – naujas tyrimas, Jabil ir Vestas šoktelėjo.",
+ "generated_at": "2026-12-16T17:30:00+02:00",
+ "prices_available": false,
+ "sections": [
+  {
+   "id": "rinka",
+   "title": "Rinkos nuotaika",
+   "items": [
+    {
+     "headline": "Antradienį S&P 500 −1,3 % iki 8 mėn. žemumos; trečiadienį – technologijų atšokimas",
+     "tags": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "STOXX600"
+     ],
+     "text": "Antradienį Dow nukrito 786 p. (−1,6 %) iki 47 713,51, S&P 500 – 1,3 % iki 6 893,46, Nasdaq – 0,9 % iki 23 106,43. Dow ir S&P 500 uždarymai – žemiausi per aštuonis mėnesius, Dow ir Nasdaq nuo metų pradžios tapo neigiami. Oracle dienos pradžioje kilo beveik 10 %, bet vėliau pakilimas sumažėjo. Trečiadienį netrukus po atidarymo Nasdaq buvo ≈ +0,8 % (23 290), S&P 500 ≈ +0,4 % (6 919), Dow ≈ −0,2 % (47 643); IT sektorius ≈ +2 %, sveikatos priežiūra −1,2 %. Europoje STOXX 600 krito ≈ 0,6–0,7 %, DAX −0,7 %, CAC 40 −1 %; Nikkei −0,3 %, Hang Seng −0,8 %.",
+     "why": "Antradienio kritimą RTTNews sieja su palūkanų baimėmis po spartesnio bazinių gamintojų kainų augimo ir susirūpinimu dėl duomenų centrų statybų kainos. Pastaba: vakarykštėje apžvalgoje minėtas antradienio „atšokimas“ buvo tik atidarymo duomuo – diena baigėsi kritimu.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "RTTNews: JAV akcijos gali bandyti atšokti",
+       "url": "https://www.rttnews.com/3723759/u-s-stocks-may-stage-another-rebound-attempt-in-early-trading.aspx",
+       "type": "media",
+       "published": "2026-12-16T13:45:00+00:00"
+      },
+      {
+       "name": "Benzinga: JAV akcijos mišriai, mažmeninė prekyba nepakito",
+       "url": "https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november",
+       "type": "media",
+       "published": "2026-12-16T14:40:00+00:00"
+      },
+      {
+       "name": "Newsquawk (per Stocknow): dienos JAV atidarymo apžvalga",
+       "url": "https://stocknow.ai/en/breaking-news/vzdapzajyyms9hmqtt5fhvhs/newsquawk-daily-us-opening-news-16th-december-2026",
+       "type": "media",
+       "published": "2026-12-16T11:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "JAV mažmeninė prekyba lapkritį nepakito; Europoje – silpnesni PMI",
+     "tags": [
+      "FED",
+      "ECB",
+      "BoE"
+     ],
+     "text": "JAV mažmeninė prekyba lapkritį nepakito (tiek ir tikėtasi), spalio rodiklis pataisytas į +0,3 %; be automobilių – taip pat 0 %. Pramonės gamyba sumažėjo 0,1 % (laukta +0,1 %), apdirbamoji gamyba −0,2 %. Euro zonos gruodžio išankstinis sudėtinis PMI – 51,3 (laukta 52,0), Vokietijos – 53,1 (laukta 55,3), Prancūzijos – 46,0. JK infliacija lapkritį – 3,6 % (laukta 3,7 %), bazinė – 2,8 %. Švedijos Riksbankas palūkanas paliko 2 %.",
+     "why": "Ketvirtadienį sprendžia ECB ir Anglijos bankas. AFP duomenimis, iš ECB tikimasi pakelti palūkanas 0,25 p. p. iki 2,75 % (lapkričio euro zonos infliacija – 3,7 %). Newsquawk duomenimis, FED atstovas J. Williamsas teigė, kad 2027 m. gali prireikti „tolesnio griežtinimo“, o Goldman Sachs kitą FED kėlimą dabar tikisi sausį, ne kovą.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "RTTNews: JAV akcijos gali bandyti atšokti",
+       "url": "https://www.rttnews.com/3723759/u-s-stocks-may-stage-another-rebound-attempt-in-early-trading.aspx",
+       "type": "media",
+       "published": "2026-12-16T13:45:00+00:00"
+      },
+      {
+       "name": "Benzinga: JAV akcijos mišriai, mažmeninė prekyba nepakito",
+       "url": "https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november",
+       "type": "media",
+       "published": "2026-12-16T14:40:00+00:00"
+      },
+      {
+       "name": "Newsquawk (per Stocknow): dienos JAV atidarymo apžvalga",
+       "url": "https://stocknow.ai/en/breaking-news/vzdapzajyyms9hmqtt5fhvhs/newsquawk-daily-us-opening-news-16th-december-2026",
+       "type": "media",
+       "published": "2026-12-16T11:00:00+00:00"
+      },
+      {
+       "name": "AFP (per Khaleej Times): ECB metus baigs trečiu kėlimu",
+       "url": "https://www.khaleejtimes.com/business/ecb-set-to-close-tumultuous-year-with-third-rate-hike-2",
+       "type": "media",
+       "published": "2026-12-13T12:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Bitkoinas žemiau 44 000 $; auksas −2 %, nafta +2,7 %",
+     "tags": [
+      "BTC",
+      "GOLD",
+      "OIL"
+     ],
+     "text": "Newsquawk duomenimis, bitkoinas nukrito žemiau 44 000 $ ir krypo trečią dieną iš eilės. Benzinga duomenimis, trečiadienį ryte JAV laiku auksas pigo 2,2 % iki 3 654 $ už unciją, sidabras – 2,7 %, o WTI nafta brango 2,7 % iki 78,16 $ už barelį. Dolerio indeksas (DXY) pasiekė naują šių metų aukštumą (106,29).",
+     "why": "Stipresnis doleris ir aukštesnių palūkanų lūkesčiai paprastai slegia nepajamingus aktyvus, tokius kaip auksas ir kriptovaliutos; konkrečios kriptovaliutoms būdingos priežasties šaltiniuose nenurodyta.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Newsquawk (per Stocknow): dienos JAV atidarymo apžvalga",
+       "url": "https://stocknow.ai/en/breaking-news/vzdapzajyyms9hmqtt5fhvhs/newsquawk-daily-us-opening-news-16th-december-2026",
+       "type": "media",
+       "published": "2026-12-16T11:00:00+00:00"
+      },
+      {
+       "name": "Benzinga: JAV akcijos mišriai, mažmeninė prekyba nepakito",
+       "url": "https://www.benzinga.com/markets/market-summary/26/12/64202463/us-stocks-mixed-retail-sales-unchanged-for-november",
+       "type": "media",
+       "published": "2026-12-16T14:40:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imones",
+   "title": "Įmonių naujienos",
+   "items": [
+    {
+     "headline": "Anthropic – naujas rekordas prieš prekybą; gandai apie naują modelį",
+     "tags": [
+      "ANT",
+      "QQQ"
+     ],
+     "text": "Antradienį Anthropic akcija uždarė 129,22 $ (+4,9 %), nors baigėsi pirmasis lock-up (parduoti tapo galima iki 303 mln. akcijų, ≈ 2,2 % visų). Trečiadienį prieš prekybą ji pasiekė rekordinį 133,75 $. Bloomberg ir Invezz augimą sieja su socialiniuose tinkluose pasklidusiais gandais apie galimą naują modelį – bendrovė tokio modelio nėra paskelbusi; Invezz primena, kad Anthropic yra nurodžiusi, jog kito pažangiausio modelio išankstinis mokymas atidėtas iki ne anksčiau kaip 2027 m. sausio. Nuo lapkričio 25 d. žemumos (73,85 $) akcija pakilo > 80 %.",
+     "why": "Abiejų pusių argumentai – skiltyje „Naujienos ir įvykiai“. Gruodžio 21 d. Anthropic įtraukiama į Nasdaq-100.",
+     "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Investing.com (per Yahoo Finance): Anthropic rinka",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-market-just-living-143138850.html",
+       "type": "media",
+       "published": "2026-12-16T14:31:00+00:00"
+      },
+      {
+       "name": "Bloomberg (per Yahoo Finance): Anthropic veda DI akcijų atšokimą",
+       "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-leads-ai-stock-rebound-050453640.html",
+       "type": "media",
+       "published": "2026-12-16T10:16:00+00:00"
+      },
+      {
+       "name": "Invezz: Anthropic kyla dėl gandų apie naują modelį",
+       "url": "https://invezz.com/en-ae/news/2026/12/16/anthropic-shares-jump-4percent-overnight-over-new-model-buzz/",
+       "type": "media",
+       "published": "2026-12-16T07:45:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia: WSJ – Niujorko prokurorė tiria valdybą; akcija atšoka",
+     "tags": [
+      "NVDA"
+     ],
+     "text": "WSJ, remdamasis šaltiniais, rašo, kad Niujorko generalinė prokurorė Letitia James tiria, ką Nvidia valdyba ir vadovai žinojo apie generalinio direktoriaus Jenseno Huango asmeninius santykius ir jo ryšius su klientu, kurį JAV pareigūnai įtaria lustų kontrabanda į Kiniją; pasak WSJ, šaukimas bendrovei įteiktas praėjusį mėnesį. Reuters negalėjo iš karto patvirtinti. Nepaisant to, naktinėje prekyboje akcija pakilo ≈ 1,3–1,6 %, kai visas DI sektorius atšoko. Investing.com duomenimis, Nvidia nuo spalio piko nukritusi ≈ 50 %.",
+     "why": "Bloomberg cituojami Citigroup analitikai teigia, kad lustų gamintojai išlieka optimistiški dėl 2027 m. ir DI paklausos lėtėjimo ženklų nemato. Ketvirtadienį JAV prekybos sekretorius H. Lutnickas liudys Senato bankininkystės komitete; jis gina eksporto kontrolės vykdymą.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Reuters (per Yahoo): Niujorko generalinė prokurorė tiria Nvidia valdybą",
+       "url": "https://www.yahoo.com/news/articles/york-ag-probes-nvidia-boards-041031559.html",
+       "type": "media",
+       "published": "2026-12-16T04:10:00+00:00"
+      },
+      {
+       "name": "Stocktwits (per Yahoo Finance): Nvidia, tyrimas ir H. Lutnickas",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-huang-faces-fresh-scrutiny-072721837.html",
+       "type": "media",
+       "published": "2026-12-16T07:27:00+00:00"
+      },
+      {
+       "name": "Bloomberg (per Yahoo Finance): Anthropic veda DI akcijų atšokimą",
+       "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-leads-ai-stock-rebound-050453640.html",
+       "type": "media",
+       "published": "2026-12-16T10:16:00+00:00"
+      },
+      {
+       "name": "Investing.com (per Yahoo Finance): Anthropic rinka",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-market-just-living-143138850.html",
+       "type": "media",
+       "published": "2026-12-16T14:31:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Jabil ≈ +15 %: pajamos +51 %, metų prognozė pakelta",
+     "tags": [
+      "JBL"
+     ],
+     "text": "I fin. ketvirtį (iki lapkričio 30 d.) Jabil pajamos – 12,5 mlrd. $ (prieš metus – 8,3 mlrd. $), bazinis pelnas akcijai – 4,96 $ (2,85 $). 2027 fin. metų prognozė pakelta: pajamos – 50,4 mlrd. $, bazinis pelnas akcijai – 22,25 $, su DI susijusios pajamos – ≈ 27,6 mlrd. $ (+92 %). II ketv. pajamų prognozė – 11,5–12,5 mlrd. $. Prieš prekybą akcija kilo ≈ 15 %.",
+     "why": "Jabil gamina įrangą DI duomenų centrams, todėl jos rezultatai rodo, kaip juda DI infrastruktūros užsakymai – tai stebima, kai rinkoje kyla abejonių dėl DI išlaidų.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Jabil 8-K: I fin. ketv. rezultatai (SEC)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000898293/000162828026079456/jbl-20261216ex991.htm",
+       "type": "primary",
+       "published": "2026-12-16T11:30:00+00:00"
+      },
+      {
+       "name": "RaspberryTrades: dienos judėjimai",
+       "url": "https://raspberrytrades.com/stock-market-today",
+       "type": "media",
+       "published": "2026-12-16T14:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Vestas ≈ +8–10 %: mentės lūžį lėmė pažeidimas, ne konstrukcija; 200 mln. € supirkimas",
+     "tags": [
+      "VWS"
+     ],
+     "text": "Vestas nustatė, kad V236-15.0 MW turbinos mentės lūžį Nyderlandų Hollandse Kust West parke lėmė pažeidimas apdailos metu, o ne konstrukcijos ar gamybos problema; kitų tokių atvejų patikrinus visas pagamintas šio modelio mentes nerasta. Išlaidos IV ketv. – mažiau nei 25 mln. €, 2026 m. prognozė nepakeista. Valdyba paskelbė papildomą iki 200 mln. € (≈ 1,5 mlrd. DKK) akcijų supirkimą gruodžio 17 d. – vasario 10 d. Akcija Kopenhagoje kilo ≈ 8–10 % (≈ 171 DKK).",
+     "why": "Gruodžio 7 d., paaiškėjus incidentui, akcija buvo kritusi daugiau nei 14 %. J.P. Morgan, GazeWire duomenimis, išlaikė „overweight“ vertinimą, bet šiek tiek sumažino tikslinę kainą.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Investing.com: Vestas mentės incidentas ir akcijų supirkimas",
+       "url": "https://ph.investing.com/news/stock-market-news/vestas-blade-incident-caused-by-handling-damage-buyback-announced-93CH-2755466",
+       "type": "media",
+       "published": "2026-12-16T07:50:00+00:00"
+      },
+      {
+       "name": "GazeWire: Vestas kyla po mentės tyrimo",
+       "url": "https://gazewire.com/economy/capital-markets/vestas-rebounds-9-after-blade-probe-clears-design-buyback-announced",
+       "type": "media",
+       "published": "2026-12-16T08:55:00+00:00"
+      },
+      {
+       "name": "Newsquawk (per Stocknow): dienos JAV atidarymo apžvalga",
+       "url": "https://stocknow.ai/en/breaking-news/vzdapzajyyms9hmqtt5fhvhs/newsquawk-daily-us-opening-news-16th-december-2026",
+       "type": "media",
+       "published": "2026-12-16T11:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Baltijos pranešimai: Tallinna Sadam ir Rail Baltica, Telia Lietuva kalendorius",
+     "tags": [
+      "TSM1T",
+      "TEL1L",
+      "obligacijos"
+     ],
+     "text": "Tallinna Sadam patikslino, kad gruodžio 15 d. Rail Baltica Estonia ir RB Rail pasirašė sutartį su olandų Bontrup dėl daugiau nei 1 mln. t skaldos tiekimo; skalda daugiausia bus atgabenama jūra iš Norvegijos ir apdorojama Muugos uoste. Tallinna Sadam derasi dėl terminalo nuomos, kurią tikisi pasirašyti 2027 m. I ketv.; anksčiau skelbti kiekiai ir terminai – preliminarūs. Telia Lietuva paskelbė 2027 m. kalendorių: 2026 m. rezultatai – sausio 28 d., visuotinis susirinkimas – balandžio 27 d. Iki gruodžio 17 d. vyksta Citadele banko obligacijų (6,25 %) siūlymas.",
+     "why": "Tallinna Sadam pabrėžia, kad tikisi papildomų pajamų iš laivų, krantinių ir žemės nuomos, bet sumų dar nenurodo – tai paaiškės pasirašius nuomos sutartį.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Tallinna Sadam: patikslinimas dėl Rail Baltica balasto",
+       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422404/0/en/as-tallinna-sadam-clarification-regarding-information-published-in-the-media-about-rail-baltica-ballast-deliveries.html",
+       "type": "primary",
+       "published": "2026-12-16T12:30:00+02:00"
+      },
+      {
+       "name": "Telia Lietuva: 2027 m. rezultatų skelbimo datos",
+       "url": "https://www.globenewswire.com/news-release/2026/12/16/3422605/0/lt/telia-lietuva-veiklos-rezultat%C5%B3-skelbimo-2027-m-datos.html",
+       "type": "primary",
+       "published": "2026-12-16T16:00:00+02:00"
+      },
+      {
+       "name": "Nasdaq Baltic: obligacijų siūlymai",
+       "url": "https://nasdaqbaltic.com/",
+       "type": "primary",
+       "published": "2026-12-16T03:47:00+02:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-17",
+   "text": "ECB ir Anglijos banko sprendimai; Micron ir Nike rezultatai; H. Lutnicko liudijimas Senate; baigiasi Citadele obligacijų siūlymas",
+   "url": "https://www.khaleejtimes.com/business/ecb-set-to-close-tumultuous-year-with-third-rate-hike-2"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Japonijos banko sprendimas; Nasdaq-100 perbalansavimo sandoriai (uždarymo aukcionas)",
+   "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Anthropic, GM, Hilton, Kimberly-Clark ir Medline įtraukiamos į Nasdaq-100",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/11/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index-xae"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Ignitis grupės dividendų (0,40 €) ex-data",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Antrasis Anthropic lock-up palengvinimas (≈ 303 mln. akcijų)",
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Ignitis grupės dividendų išmokėjimas",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  }
+ ]
+}
