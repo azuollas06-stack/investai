@@ -1,14 +1,7 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
-  {
-   "date": "2026-12-17",
-   "kind": "macro",
-   "title": "ECB (tikimasi +0,25 p. p. iki 2,75 %) ir Anglijos banko sprendimai",
-   "symbols": [],
-   "url": "https://finanzen.at/nachrichten/aktien/european-shares-edge-higher-in-cautious-trade;-puma-shares-plunge-12percent-1036839852"
-  },
   {
    "date": "2026-12-17",
    "kind": "earnings",
@@ -18,15 +11,6 @@
     "NYSE:NKE"
    ],
    "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html"
-  },
-  {
-   "date": "2026-12-17",
-   "kind": "macro",
-   "title": "JAV prekybos sekretoriaus H. Lutnicko liudijimas Senato bankininkystės komitete",
-   "symbols": [
-    "NASDAQ:NVDA"
-   ],
-   "url": "https://live.euronext.com/en/financial-news/exclusive-nvidia-halts-china-shipments-several-ai-chips-meet-us-export-rules-sources"
   },
   {
    "date": "2026-12-17",
@@ -65,6 +49,16 @@
    "url": "https://stockhouse.com/news/press-releases/2026/12/11/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index-xae"
   },
   {
+   "date": "2026-12-21",
+   "kind": "dividend",
+   "title": "SAF Tehnika (1,05 €) ir DelfinGroup (0,0326 €) dividendų išmokėjimas",
+   "symbols": [
+    "OMXRSE:SAF1R",
+    "OMXRSE:DGR1R"
+   ],
+   "url": "https://nasdaqbaltic.com/statistics/en/dividends"
+  },
+  {
    "date": "2026-12-23",
    "kind": "dividend",
    "title": "Ignitis grupės dividendų (0,40 €) ex-data",
@@ -72,6 +66,13 @@
     "OMXVSE:IGN1L"
    ],
    "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  },
+  {
+   "date": "2026-12-23",
+   "kind": "macro",
+   "title": "JAV PCE infliacija ir III ketv. BVP; įsigalioja naujos ECB palūkanos",
+   "symbols": [],
+   "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
   },
   {
    "date": "2027-01-05",
@@ -99,65 +100,148 @@
     "OMXVSE:TEL1L"
    ],
    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422605/0/lt/telia-lietuva-veiklos-rezultat%C5%B3-skelbimo-2027-m-datos.html"
+  },
+  {
+   "date": "2027-02-04",
+   "kind": "macro",
+   "title": "ECB ir Anglijos banko palūkanų sprendimai",
+   "symbols": [],
+   "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
   }
  ],
  "stories": [
   {
-   "id": "nvidia-niujorko-tyrimas-2026-12-16",
-   "date": "2026-12-16",
-   "kind": "company",
-   "title": "Nvidia: Niujorko prokurorės tyrimas ir DI akcijų atšokimas",
-   "symbols": [
-    "NASDAQ:NVDA"
-   ],
-   "lead": "WSJ praneša, kad Niujorko generalinė prokurorė tiria, ką Nvidia valdyba žinojo apie generalinio direktoriaus asmeninius santykius ir ryšius su klientu, įtariamu lustų kontrabanda į Kiniją. Tuo pat metu trečiadienį akcija atšoko kartu su visu DI sektoriumi.",
+   "id": "ecb-boe-2026-12-17",
+   "date": "2026-12-17",
+   "kind": "macro",
+   "title": "ECB pakėlė palūkanas iki 2,75 %, Anglijos bankas – paliko 4 %",
+   "symbols": [],
+   "lead": "ECB trečią kartą šiemet padidino palūkanas dėl užsitęsusio energijos kainų šoko ir pakėlė infliacijos prognozes. Anglijos bankas, priešingai nei tikėjosi rinkos, palūkanų nekeitė, bet balsavimas buvo itin artimas – 5 prieš 4.",
    "facts": [
-    "WSJ duomenimis, šaukimas bendrovei įteiktas lapkritį; Reuters pranešimo iš karto patvirtinti negalėjo.",
-    "Gruodžio 15 d. Reuters rašė apie sustabdytas kelių Kinijai skirtų lustų siuntas, FT – apie iki 364 d. mokėjimo terminą Amazon.",
-    "Naktinėje prekyboje gruodžio 16 d. akcija ≈ +1,3–1,6 %, AMD ir Marvell – > +2 %.",
-    "Investing.com: nuo spalio piko akcija nukritusi ≈ 50 %, rinkos vertė sumažėjo ≈ 2,9 trln. $.",
-    "Gruodžio 17 d. JAV prekybos sekretorius H. Lutnickas liudys Senato bankininkystės komitete."
+    "ECB indėlių norma – 2,75 % (+0,25 p. p.), refinansavimo – 2,90 %; galioja nuo gruodžio 23 d. Nuo birželio – +0,75 p. p.",
+    "ECB ekspertai 2027 m. infliacijos prognozę pakėlė nuo 2,5 % iki 3,1 %; 2028 m. – 2,3 %, 2029 m. – 2,0 %.",
+    "ECB nesiįsipareigoja tolesnei krypčiai; lapkričio euro zonos infliacija – 3,7 %.",
+    "Anglijos bankas paliko 4 %: už kėlimą iki 4,25 % balsavo M. Greene, C. Lombardelli, C. Mann ir H. Pill. Prieš sprendimą rinkos kėlimo tikimybę vertino ≈ 90 %.",
+    "Abiejų bankų kiti sprendimai – 2027 m. vasario 4 d.; Ch. Lagarde tai bus paskutinis posėdis prieš pasitraukimą."
    ],
    "pro": [
     {
-     "who": "Citigroup (E. Sun, A. Malik)",
-     "text": "Klientų signalai rodo augimą iki 2028 m.; pagrindiniai debesų paslaugų klientai nelėtina užsakymų.",
-     "source": "Bloomberg"
+     "who": "Carsten Brzeski (ING)",
+     "text": "Mano, kad šis kėlimas gali būti paskutinis ir 2027 m. papildomų ECB kėlimų neprireiks.",
+     "source": "AP"
+    },
+    {
+     "who": "Anglijos banko dauguma (5 nariai)",
+     "text": "Duomenys nuo lapkričio, jų teigimu, nepateisina antro kėlimo iš eilės; A. Taylor tolesniam griežtinimui norėtų naujų rizikos įrodymų.",
+     "source": "The Private Banker"
     }
    ],
    "con": [
     {
-     "who": "Bloomberg kalbinti rinkos dalyviai",
-     "text": "Dalis jų perspėja, kad atšokimas gali būti trumpalaikis, o vadovo klausimai ir eksporto ribojimai lieka rizika.",
-     "source": "Bloomberg"
+     "who": "Rinkos kainodara (per SEB analitiką L. Mickų)",
+     "text": "Prieš sprendimą rinka ≈ 80 % tikimybe vertino dar vieną ECB kėlimą kitų metų viduryje.",
+     "source": "LRT"
     },
     {
-     "who": "Investing.com (F. DeMatteo)",
-     "text": "Pažymi, kad Nvidia susiduria su vadovo veiklos patikrinimais ir eksporto apribojimais, o investuotojų dėmesys krypsta į DI programinės įrangos bendroves.",
-     "source": "Investing.com"
+     "who": "BoE mažuma; D. Ramsden",
+     "text": "Keturi nariai norėjo kelti jau dabar, o D. Ramsden rašė, kad tikriausiai prireiks bent dar vieno kėlimo.",
+     "source": "The Private Banker"
     }
    ],
    "status": "media",
    "sources": [
     {
-     "name": "Reuters (per Yahoo): Niujorko generalinė prokurorė tiria Nvidia valdybą",
-     "url": "https://www.yahoo.com/news/articles/york-ag-probes-nvidia-boards-041031559.html",
+     "name": "AP (per News4Jax): ECB pakėlė palūkanas 0,25 p. p.",
+     "url": "https://www.news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/",
+     "published": "2026-12-17"
+    },
+    {
+     "name": "StockAnalysis: ECB sprendimas ir naujos prognozės",
+     "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
+     "published": "2026-12-17"
+    },
+    {
+     "name": "The Private Banker: BoE paliko 4 % (5–4)",
+     "url": "https://leprivatebanker.com/2026/12/17/bank-of-england-holds-rates-at-4-in-a-5-4-vote-as-four-members-back-a-hike-leaving-a-february-increase-possible/",
+     "published": "2026-12-17"
+    },
+    {
+     "name": "LRT „Biržos laikmatis“: rinkos laukia ECB palūkanų didinimo",
+     "url": "https://www.lrt.lt/naujienos/verslas/4/3147183/birzos-laikmatis-rinkos-siandien-laukia-ecb-palukanu-didinimo",
+     "published": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "id": "nvidia-anthropic-finansavimas-2026-12-17",
+   "date": "2026-12-17",
+   "kind": "company",
+   "title": "Nvidia šoktelėjo: galimas Anthropic 17 mlrd. $ lustų finansavimas ir Lutnicko liudijimas",
+   "symbols": [
+    "NASDAQ:NVDA",
+    "NASDAQ:ANT",
+    "NASDAQ:AMD",
+    "NASDAQ:INTC"
+   ],
+   "lead": "Bloomberg pranešė, kad Anthropic derasi dėl ≈ 17 mlrd. $ paskolos Nvidia lustams pirkti – tai būtų pirmas Nvidia finansavimo platformos sandoris. Ketvirtadienį Nvidia kilo ≈ 7–8 %, tuo pat metu Senate liudijo prekybos sekretorius H. Lutnickas dėl lustų eksporto į Kiniją.",
+   "facts": [
+    "Derybos ankstyvos; paskolą organizuotų Goldman Sachs, Apollo ir Blackstone, sąlygos gali keistis; Anthropic, bankai ir Nvidia nekomentavo.",
+    "Nvidia rugpjūtį su šešiomis investicinėmis bendrovėmis pasirašė memorandumus, siekdama pritraukti > 500 mlrd. $ išorės kapitalo DI infrastruktūrai; J. Huangas minėjo, kad Nvidia gali garantuoti iki 25 % sandorio.",
+    "Nvidia gruodžio 16 d. užsidarė 123,28 $ (+3,4 %), gruodžio 17 d. po atidarymo – ≈ +7,8 %; akcija vis dar ≈ 50 % žemiau spalio piko.",
+    "Senato posėdyje H. Lutnickas teigė, kad eksporto taisykles kontroliavo ministerija; senatoriai (E. Warren, M. Warner) klausė apie Nvidia vaidmenį rengiant taisykles.",
+    "Nvidia yra Anthropic investuotoja (≈ 10 mlrd. $ per lapkričio IPO metu vykusį privatų platinimą)."
+   ],
+   "pro": [
+    {
+     "who": "Vivek Arya (Bank of America)",
+     "text": "Nepriklausomai finansuojami užsakymai galėtų sumažinti nerimą dėl „ratu“ finansuojamos paklausos.",
+     "source": "TheStreet (per Invezz)"
+    },
+    {
+     "who": "R. Maglangit (TIKR)",
+     "text": "Didžiąją riziką prisiimtų išorės skolintojai, o Nvidia gautų pinigus greičiau – tai palanku jos pinigų srautams.",
+     "source": "TIKR (per Yahoo Finance)"
+    }
+   ],
+   "con": [
+    {
+     "who": "Mark Lipacis (Evercore ISI)",
+     "text": "DI debesijos bendrovių finansavimo sunkumai didina riziką Nvidia ilgalaikėms pajamų prognozėms.",
+     "source": "MarketWatch (per Invezz)"
+    },
+    {
+     "who": "Mohamed El-Erian (Allianz)",
+     "text": "Įspėja, kad jei Nvidia mažintų savo, kaip DI finansuotojos, vaidmenį, labiausiai nukentėtų silpniausios grandys.",
+     "source": "CNBC (per TIKR)"
+    }
+   ],
+   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl apie Anthropic pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "The Next Web (pagal Bloomberg): Anthropic derasi dėl 17 mlrd. $ paskolos Nvidia lustams",
+     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
      "published": "2026-12-16"
     },
     {
-     "name": "Bloomberg (per Yahoo Finance): Anthropic veda DI akcijų atšokimą",
-     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-leads-ai-stock-rebound-050453640.html",
+     "name": "Yahoo Finance: Nvidia ir lustų akcijos kyla",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
+     "published": "2026-12-17"
+    },
+    {
+     "name": "Invezz: kodėl Anthropic 17 mlrd. $ sandoris svarbus Nvidia",
+     "url": "https://invezz.com/za/news/2026/12/17/why-anthropics-dollar17-billion-chip-deal-could-be-a-game-changer-for-nvidia",
+     "published": "2026-12-17"
+    },
+    {
+     "name": "TIKR (per Yahoo Finance): Anthropic paskola ir Nvidia pinigų srautai",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html",
      "published": "2026-12-16"
     },
     {
-     "name": "Investing.com (per Yahoo Finance): Anthropic rinka",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-market-just-living-143138850.html",
-     "published": "2026-12-16"
-    },
-    {
-     "name": "Stocktwits (per Yahoo Finance): Nvidia, tyrimas ir H. Lutnickas",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-huang-faces-fresh-scrutiny-072721837.html",
-     "published": "2026-12-16"
+     "name": "PBS NewsHour: H. Lutnicko liudijimas Senate (tiesiogiai)",
+     "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
+     "published": "2026-12-17"
     }
    ]
   },
@@ -283,55 +367,6 @@
     {
      "name": "Finbold: analitikų vertinimai po Oracle rezultatų",
      "url": "https://finbold.com/wall-street-analysts-update-oracle-stock-price-targets-after-earnings/",
-     "published": "2026-12-15"
-    }
-   ]
-  },
-  {
-   "id": "bitkoinas-zemiau-45000-2026-12-15",
-   "date": "2026-12-15",
-   "kind": "macro",
-   "title": "Bitkoinas vėl žemiau 45 000 $",
-   "symbols": [
-    "BITSTAMP:BTCUSD",
-    "BITSTAMP:ETHUSD"
-   ],
-   "lead": "Po pirmojo per 10 savaičių savaitės prieaugio bitkoinas antradienį vėl nukrito žemiau 45 000 $. Nuo gruodžio 2 d. jis prarado daugiau nei 20 %.",
-   "facts": [
-    "Antradienį – ≈ 44 578–44 700 $ (≈ −4–5 %); mėnesio žemiausia vieta – ≈ 41 000 $.",
-    "Per parą likviduota ≈ 649 mln. $ sverto pozicijų.",
-    "JAV bitkoino ETF – nutekėjimas 24 iš 30 paskutinių prekybos dienų.",
-    "Ether – ≈ 1 380 $."
-   ],
-   "pro": [
-    {
-     "who": "Sean McNulty (AQC Tech)",
-     "text": "Kritimą sieja su bendru rizikingų turtų kritimu, o ne su kriptovaliutoms būdinga problema.",
-     "source": "Bloomberg (per Yahoo Finance)"
-    }
-   ],
-   "con": [
-    {
-     "who": "Sean McNulty (AQC Tech)",
-     "text": "Iki kitų metų pradžios didesnio atsigavimo nesitiki – pirkėjų paklausa silpna.",
-     "source": "Bloomberg (per Yahoo Finance)"
-    },
-    {
-     "who": "Pratik Kala (Apollo Crypto)",
-     "text": "Mato plačius metų pabaigos mokestinius pardavimus.",
-     "source": "Bloomberg (per Yahoo Finance)"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Bloomberg (per Yahoo Finance): bitkoinas žemiau 45 000 $",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-45-000-050638150.html",
-     "published": "2026-12-15"
-    },
-    {
-     "name": "Investing.com (per Yahoo Finance): kas judina rinkas",
-     "url": "https://finance.yahoo.com/markets/articles/oracle-cloud-sales-jump-ppi-093200714.html",
      "published": "2026-12-15"
     }
    ]

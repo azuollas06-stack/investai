@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-17",
+ "weekday": "ketvirtadienis",
+ "title": "ECB pakėlė palūkanas, BoE – ne; lustų akcijos tęsia atšokimą",
+ "lead": "ECB trečią kartą šiemet pakėlė palūkanas iki 2,75 %, o Anglijos bankas jas paliko 4 % (balsavimas 5–4). JAV akcijos kyla antrą dieną iš eilės, Nvidia – ≈ +7–8 % po žinių apie galimą Anthropic lustų finansavimą; Micron rezultatai – po uždarymo.",
+ "generated_at": "2026-12-17T17:30:00+02:00",
+ "prices_available": false,
+ "sections": [
+  {
+   "id": "rinka",
+   "title": "Rinkos nuotaika",
+   "items": [
+    {
+     "headline": "ECB pakėlė palūkanas iki 2,75 %; Anglijos bankas paliko 4 %",
+     "tags": [
+      "ECB",
+      "BoE",
+      "EUR"
+     ],
+     "text": "ECB indėlių palūkanų normą padidino 0,25 p. p. iki 2,75 % – trečias kėlimas nuo birželio (iš viso +0,75 p. p.); pagrindinio refinansavimo norma – 2,90 %, nauji dydžiai galioja nuo gruodžio 23 d. Naujose ECB ekspertų prognozėse 2027 m. infliacija pakelta nuo 2,5 % iki 3,1 %, 2028 m. – 2,3 %; augimas 2026 m. – 1,1 %. ECB teigia neįsipareigojantis jokiai tolesnei krypčiai. Lapkričio euro zonos infliacija – 3,7 %. Anglijos bankas palūkanas paliko 4 % santykiu 5–4: keturi nariai (Greene, Lombardelli, Mann, Pill) balsavo už kėlimą iki 4,25 %; komitetas teigia, kad kėlimas vasarį „galimas“. Euras – apie 1,07 $.",
+     "why": "Daugiau kainuojantis skolinimasis euro zonoje aktualus ir Baltijos būsto paskolų gavėjams bei bankų pelnams. ING ekonomistas C. Brzeski mano, kad 2027 m. papildomų kėlimų gali neprireikti; SEB analitikas L. Mickus nurodo, kad rinka dar vieno ECB kėlimo kitų metų viduryje tikimybę vertino ≈ 80 %. Kiti ECB ir BoE sprendimai – vasario 4 d.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "AP (per News4Jax): ECB pakėlė palūkanas 0,25 p. p.",
+       "url": "https://www.news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/",
+       "type": "media",
+       "published": "2026-12-17T13:17:00+00:00"
+      },
+      {
+       "name": "StockAnalysis: ECB sprendimas ir naujos prognozės",
+       "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
+       "type": "media",
+       "published": "2026-12-17T13:20:00+00:00"
+      },
+      {
+       "name": "The Private Banker: BoE paliko 4 % (5–4)",
+       "url": "https://leprivatebanker.com/2026/12/17/bank-of-england-holds-rates-at-4-in-a-5-4-vote-as-four-members-back-a-hike-leaving-a-february-increase-possible/",
+       "type": "media",
+       "published": "2026-12-17T12:30:00+00:00"
+      },
+      {
+       "name": "LRT „Biržos laikmatis“: rinkos laukia ECB palūkanų didinimo",
+       "url": "https://www.lrt.lt/naujienos/verslas/4/3147183/birzos-laikmatis-rinkos-siandien-laukia-ecb-palukanu-didinimo",
+       "type": "media",
+       "published": "2026-12-17T09:48:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "JAV akcijos kyla antrą dieną: Nasdaq ≈ +2 % po atidarymo",
+     "tags": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "STOXX600"
+     ],
+     "text": "Trečiadienį S&P 500 pakilo 1,2 %, Nasdaq – 1,5 %, Dow nutraukė penkių dienų kritimo seriją; puslaidininkių sektorius atšoko beveik 5 %. Ketvirtadienį netrukus po atidarymo Nasdaq buvo ≈ +2,0 %, S&P 500 ≈ +1,45 %, Dow ≈ +0,7 % (S&P 500 – ≈ 11 % žemiau rekordo). Pirminės paraiškos bedarbio pašalpoms sumažėjo iki 181 tūkst. (laukta 195 tūkst.), 10 m. JAV obligacijų pajamingumas – ≈ 4,93 %, CME FedWatch sausio FED kėlimo tikimybę vertina ≈ 80 %. Europoje STOXX 600 ryte kilo ≈ 0,75 % (lustų gamintojai ASML, STMicro, Infineon +4–6 %). Baltijos biržos indeksas trečiadienį nukrito 0,3 %.",
+     "why": "Šaltiniai atšokimą sieja su Apple ir Micron sandoriu, pranešimais, kad D. Trumpas S. Jinpingui užsiminė apie galimą didesnį lustų eksportą į Kiniją, ir žiniomis apie galimą Anthropic lustų finansavimą. Pastaba: tai dienos pradžios duomenys – uždarymas gali skirtis.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Invezz: Dow kyla, lustų akcijos ralio, Nvidia +7 %",
+       "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/",
+       "type": "media",
+       "published": "2026-12-17T14:41:00+00:00"
+      },
+      {
+       "name": "Benzinga: JAV ateities sandoriai ir dėmesio centre esančios akcijos",
+       "url": "https://benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus",
+       "type": "media",
+       "published": "2026-12-17T13:00:00+00:00"
+      },
+      {
+       "name": "Reuters (per KELO): ateities sandoriai kyla, laukiama Micron",
+       "url": "https://kelo.com/2026/12/17/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited/",
+       "type": "media",
+       "published": "2026-12-17T09:18:00+00:00"
+      },
+      {
+       "name": "Reuters (per WTBX): Europos akcijos atšoka",
+       "url": "https://wtbx.com/2026/12/17/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision/",
+       "type": "media",
+       "published": "2026-12-17T09:06:00+00:00"
+      },
+      {
+       "name": "LRT „Biržos laikmatis“: rinkos laukia ECB palūkanų didinimo",
+       "url": "https://www.lrt.lt/naujienos/verslas/4/3147183/birzos-laikmatis-rinkos-siandien-laukia-ecb-palukanu-didinimo",
+       "type": "media",
+       "published": "2026-12-17T09:48:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nafta ≈ +2 %, auksas kyla, bitkoinas – ≈ 45 000 $",
+     "tags": [
+      "BTC",
+      "GOLD",
+      "OIL"
+     ],
+     "text": "Brent nafta ketvirtadienį – ≈ 87,6 $ (≈ +1,7 %), WTI – ≈ 79,5 $ (≈ +2 %); Reuters tai sieja su naujais išpuoliais prieš tanklaivius Artimuosiuose Rytuose. Auksas – ≈ 3 685–3 694 $ už unciją (+0,7–1,5 %), po to, kai trečiadienį buvo nukritęs iki dviejų savaičių žemumos. Bitkoinas po trečiadienio žemumos (42 451 $) atsigavo iki ≈ 44 900–45 000 $ (≈ +2,6–2,8 % per parą).",
+     "why": "Brangstanti nafta yra viena iš priežasčių, kodėl centriniai bankai nurodo užsitęsusį energijos kainų šoką ir kelia palūkanas.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Benzinga: JAV ateities sandoriai ir dėmesio centre esančios akcijos",
+       "url": "https://benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus",
+       "type": "media",
+       "published": "2026-12-17T13:00:00+00:00"
+      },
+      {
+       "name": "Eurasia Business News: ateities sandoriai, žaliavos, Azija",
+       "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-futures-today-december-17-nasdaq-100-jumps-nearly-2-ahead-of-micron-earnings-and-ecb-decision/",
+       "type": "media",
+       "published": "2026-12-17T10:00:00+00:00"
+      },
+      {
+       "name": "Reuters (per WTBX): Europos akcijos atšoka",
+       "url": "https://wtbx.com/2026/12/17/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision/",
+       "type": "media",
+       "published": "2026-12-17T09:06:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imones",
+   "title": "Įmonių naujienos",
+   "items": [
+    {
+     "headline": "Nvidia ≈ +7–8 %: galimas Anthropic finansavimas ir H. Lutnicko liudijimas",
+     "tags": [
+      "NVDA",
+      "ANT",
+      "AMD",
+      "INTC"
+     ],
+     "text": "Bloomberg trečiadienį pranešė, kad Anthropic ankstyvose derybose su Goldman Sachs, Apollo ir Blackstone dėl ≈ 17 mlrd. $ paskolos Nvidia lustams pirkti; tai būtų pirmasis sandoris pagal rugpjūtį paskelbtą Nvidia finansavimo platformą. Bendrovės nekomentavo, sąlygos gali keistis. Nvidia trečiadienį kilo 3,4 % (iki 123,28 $), ketvirtadienį po atidarymo – ≈ +7,8 %; AMD ≈ +6 %, Intel ≈ +5 %, Broadcom ≈ +3 %. Tuo metu Senato bankininkystės komitete liudijo prekybos sekretorius H. Lutnickas: jis teigė, kad eksporto taisykles rašė ministerija, o kaltinimus netrukus sulauks su lustų nukreipimu į Kiniją siejami asmenys; senatoriai klausė apie Nvidia vaidmenį rengiant taisykles.",
+     "why": "Nvidia akcija vis dar ≈ 50 % žemiau spalio piko. Investuotojams svarbu, ar DI įrangos pirkimai bus finansuojami išorės skolintojų, ar pačios Nvidia (dėl to nerimauta pastarosiomis savaitėmis). Anthropic paminėjimas: InvestAI turinį rengia Claude (Anthropic modelis), todėl pateikiami tik šaltinių faktai.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "The Next Web (pagal Bloomberg): Anthropic derasi dėl 17 mlrd. $ paskolos Nvidia lustams",
+       "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+       "type": "media",
+       "published": "2026-12-16T22:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: Nvidia ir lustų akcijos kyla",
+       "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
+       "type": "media",
+       "published": "2026-12-17T13:36:00+00:00"
+      },
+      {
+       "name": "Invezz: Dow kyla, lustų akcijos ralio, Nvidia +7 %",
+       "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/",
+       "type": "media",
+       "published": "2026-12-17T14:41:00+00:00"
+      },
+      {
+       "name": "PBS NewsHour: H. Lutnicko liudijimas Senate (tiesiogiai)",
+       "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
+       "type": "media",
+       "published": "2026-12-17T14:45:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Micron: 8,5 mlrd. $ sandoris su Apple; rezultatai – po uždarymo",
+     "tags": [
+      "MU",
+      "AAPL"
+     ],
+     "text": "Trečiadienį Micron ir Apple paskelbė išplėtę partnerystę: Apple įsipareigojo ≈ 8,5 mlrd. $ JAV gaminamiems atminties lustams (LPDDR5X) iš Micron gamyklos Manase (Virdžinija), kur Micron investuos daugiau nei 1 mlrd. $; gamyba numatoma nuo 2028 m. Micron akcija trečiadienį kilo daugiau nei 8 %, ketvirtadienį ryte – ≈ +2,7 %. Ketvirčio rezultatus Micron skelbs ketvirtadienį po prekybos; analitikai laukia ≈ 38,3 $ pelno akcijai ir ≈ 62,1 mlrd. $ pajamų.",
+     "why": "Vienas analitikas Reuters teigė, kad sandoris įvairina Micron pajamas, mažiau priklausančias nuo DI duomenų centrų paklausos. Šiemet akcija jau daugiau nei padvigubėjo, todėl rezultatams tenka didelis dėmesys.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Reuters (per Spokesman-Review): Micron ir Apple – 8,5 mlrd. $ sandoris",
+       "url": "https://www.spokesman.com/stories/2026/dec/16/micron-apple-expand-partnership-with-85-billion-de/",
+       "type": "media",
+       "published": "2026-12-16T15:00:00+00:00"
+      },
+      {
+       "name": "Yahoo Finance: Nvidia ir lustų akcijos kyla",
+       "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
+       "type": "media",
+       "published": "2026-12-17T13:36:00+00:00"
+      },
+      {
+       "name": "Benzinga: JAV ateities sandoriai ir dėmesio centre esančios akcijos",
+       "url": "https://benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus",
+       "type": "media",
+       "published": "2026-12-17T13:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic – antras rekordinis uždarymas iš eilės prieš Nasdaq-100",
+     "tags": [
+      "ANT",
+      "QQQ"
+     ],
+     "text": "Trečiadienį Anthropic akcija užsidarė ties 131,40 $ (+1,7 %) – antras rekordinis uždarymas iš eilės; dienos maksimumas – 134,57 $. Ketvirtadienį prieš prekybą ji kilo ≈ 3 %, po atidarymo – ≈ +1,3 %. Gruodžio 21 d. akcija įtraukiama į Nasdaq-100; JPMorgan skaičiavimu, indeksų fondai gali nupirkti ≈ 153 mln. akcijų (≈ 19 mlrd. $). Citi pradėjo vertinimą su 185 $ tiksline kaina.",
+     "why": "Įtraukimas į indeksą ir artėjančios lock-up pabaigos (sausio 5 d. ir vėliau) yra du priešingos krypties akcijų pasiūlos ir paklausos veiksniai. InvestAI turinį rengia Claude (Anthropic modelis) – pateikiami tik šaltinių faktai, be vertinimo.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "FinanceFeeds: Anthropic – antras rekordinis uždarymas iš eilės",
+       "url": "https://financefeeds.com/anthropic-ant-stock-131-thursday-second-record-close-nasdaq-100-entry-monday-bull-148-bear-116/",
+       "type": "media",
+       "published": "2026-12-17T06:53:00+00:00"
+      },
+      {
+       "name": "Benzinga: Anthropic prieš prekybą, analitikų vertinimai",
+       "url": "https://www.benzinga.com/markets/tech/26/12/64240356/id-wait-for-a-pullback-jim-cramer-eyes-anthropic-entry-but-wont-chase-rally-as-1-billion-shares-unlock-looms",
+       "type": "media",
+       "published": "2026-12-17T12:00:00+00:00"
+      },
+      {
+       "name": "Invezz: Dow kyla, lustų akcijos ralio, Nvidia +7 %",
+       "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/",
+       "type": "media",
+       "published": "2026-12-17T14:41:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Lennar ≈ −4–8 %: rezultatai prastesni už lūkesčius",
+     "tags": [
+      "LEN"
+     ],
+     "text": "Būsto statytoja Lennar IV ketv. uždirbo 0,79 $ koreguoto pelno akcijai, pajamos – 7,65 mlrd. $; abu rodikliai mažesni už analitikų lūkesčius. Bendrovė prognozuoja mažiau 2027 m. būsto pridavimų. Prieš prekybą akcija krito ≈ 8 %, po atidarymo – ≈ 4,4 %.",
+     "why": "Aukštos palūkanos (10 m. obligacijų pajamingumas ≈ 4,9 %) brangina būsto paskolas ir slegia statytojų verslą.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Benzinga: JAV ateities sandoriai ir dėmesio centre esančios akcijos",
+       "url": "https://benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus",
+       "type": "media",
+       "published": "2026-12-17T13:00:00+00:00"
+      },
+      {
+       "name": "Invezz: Dow kyla, lustų akcijos ralio, Nvidia +7 %",
+       "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/",
+       "type": "media",
+       "published": "2026-12-17T14:41:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Baltija: SAF Tehnika ex-dividendų diena, Baltpool vadovo pasitraukimas",
+     "tags": [
+      "SAF1R",
+      "DGR1R",
+      "KNF1L"
+     ],
+     "text": "Nasdaq Baltic duomenimis, gruodžio 17 d. – SAF Tehnika 1,05 € dividendų ex-data (įrašo data – gruodžio 18 d., išmokėjimas – gruodžio 21 d.). DelfinGroup 0,0326 € dividendų įrašo data – gruodžio 17 d., išmokėjimas – gruodžio 21 d. EPSO-G pranešė, kad Baltpool vadovas A. Smaliukas abipusiu susitarimu pareigas paliks 2027 m. sausio 21 d.; laikinai vadovaus J. Gribovskė. Baltpool 67 % priklauso EPSO-G, 33 % – KN Energies. Baltijos biržos indeksas trečiadienį krito 0,3 %.",
+     "why": "Ex-dividendų dieną akcijos kaina paprastai sumažėja maždaug dividendo dydžiu – tai ne naujiena apie bendrovę. Baltpool yra KN Energies asocijuota įmonė, bet pranešime įtakos rezultatams nenurodyta.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Nasdaq Baltic: dividendai ir kitos išmokos",
+       "url": "https://nasdaqbaltic.com/statistics/en/dividends",
+       "type": "primary",
+       "published": "2026-12-17T08:00:00+00:00"
+      },
+      {
+       "name": "EPSO-G (GlobeNewswire): A. Smaliukas palieka Baltpool vadovo pareigas",
+       "url": "https://www.globenewswire.com/news-release/2026/12/17/3423659/0/en/andrius-smaliukas-steps-down-as-ceo-of-baltpool.html",
+       "type": "primary",
+       "published": "2026-12-17T13:00:00+00:00"
+      },
+      {
+       "name": "LRT „Biržos laikmatis“: rinkos laukia ECB palūkanų didinimo",
+       "url": "https://www.lrt.lt/naujienos/verslas/4/3147183/birzos-laikmatis-rinkos-siandien-laukia-ecb-palukanu-didinimo",
+       "type": "media",
+       "published": "2026-12-17T09:48:00+00:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-18",
+   "text": "Japonijos banko sprendimas; Nasdaq-100 perbalansavimo sandoriai (uždarymo aukcionas)",
+   "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Anthropic, GM ir kt. įtraukiamos į Nasdaq-100; SAF Tehnika ir DelfinGroup dividendų išmokėjimas",
+   "url": "https://nasdaqbaltic.com/statistics/en/dividends"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "JAV PCE infliacija ir III ketv. BVP; Ignitis grupės dividendų (0,40 €) ex-data; įsigalioja naujos ECB palūkanos",
+   "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Baltijos biržos nedirba (gruodžio 24–25 d.)",
+   "url": "https://_delegate_validation.nasdaqbaltic.com/statistics/en/calendar?page=2"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Antrasis Anthropic lock-up palengvinimas (≈ 303 mln. akcijų)",
+   "url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Ignitis grupės dividendų išmokėjimas",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  }
+ ]
+}
