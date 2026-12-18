@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-18",
+ "weekday": "penktadienis",
+ "title": "Japonijos bankas pakėlė palūkanas; Micron rezultatai atvėsino lustų ralį",
+ "lead": "Japonijos bankas palūkanas padidino iki 1,5 % – daugiausia nuo 1995 m. Po ketvirtadienio lustų akcijų šuolio (Nvidia +11,75 %) penktadienį technologijos atsitraukia: Micron rezultatai viršijo lūkesčius, bet akcija krenta; Nike pardavimai −11 %, Anthropic – naujas rekordas prieš Nasdaq-100.",
+ "generated_at": "2026-12-18T17:30:00+02:00",
+ "prices_available": false,
+ "sections": [
+  {
+   "id": "rinka",
+   "title": "Rinkos nuotaika",
+   "items": [
+    {
+     "headline": "Japonijos bankas pakėlė palūkanas iki 1,5 % – daugiausia nuo 1995 m.",
+     "tags": [
+      "BOJ",
+      "JPY"
+     ],
+     "text": "Japonijos bankas bazinę palūkanų normą padidino 0,25 p. p. iki 1,5 % (balsavimas 7–2; T. Asada ir A. Sato norėjo palikti); nauja norma galioja nuo gruodžio 21 d. Tai trečias kėlimas šiemet (po birželio ir rugsėjo). Valdytojas K. Ueda teigė, kad iš anksto nustatyto tempo nėra, sprendimai bus priimami kiekviename posėdyje; svarbiu veiksniu jis įvardijo pavasario darbo užmokesčio derybas. Jena iš pradžių sustiprėjo iki ≈ 160,9 už dolerį, bet vėliau grįžo iki ≈ 161,4–161,6.",
+     "why": "Kėlimas buvo iš anksto įkainotas, todėl valiutos reakcija nedidelė. Brangstantis jenos skolinimasis gali paveikti ir pasaulines rinkas, nes jena dažnai naudojama kaip pigaus finansavimo valiuta.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Babypips: BOJ pakėlė iki 1,50 %",
+       "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18",
+       "type": "media",
+       "published": "2026-12-18T05:00:00+00:00"
+      },
+      {
+       "name": "FXStreet: kodėl jena nesustiprėjo po BOJ kėlimo",
+       "url": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403",
+       "type": "media",
+       "published": "2026-12-18T14:03:00+00:00"
+      },
+      {
+       "name": "LRT „Biržos laikmatis“: JAV akcijų biržose vakar fiksuotas stiprus augimas",
+       "url": "https://www.lrt.lt/naujienos/verslas/4/3148092/birzos-laikmatis-jav-akciju-birzose-vakar-fiksuotas-stiprus-augimas",
+       "type": "media",
+       "published": "2026-12-18T08:10:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Po ketvirtadienio šuolio JAV akcijos penktadienį svyruoja",
+     "tags": [
+      "SPY",
+      "QQQ",
+      "DIA",
+      "STOXX600"
+     ],
+     "text": "Ketvirtadienį Nasdaq pakilo 4,14 %, S&P 500 – 3,19 %, puslaidininkių sektorius – 9,5 %; Europoje STOXX 600 +1,2 %, Baltijos biržų indeksas +0,03 % (LRT, SEB analitikas L. Mickus). Penktadienį netrukus po atidarymo Dow buvo ≈ +0,27 %, S&P 500 ≈ −0,05 %, Nasdaq ≈ −0,29 %; lustų bendrovės krito po Micron rezultatų. Penktadienį baigiasi ketvirčio išvestinių sandorių galiojimas („keturguba ragana“), vyksta S&P 500 ir Nasdaq-100 perbalansavimas. 10 m. JAV obligacijų pajamingumas – ≈ 4,98 %, auksas ≈ −2 % (≈ 3 659 $), nafta – ≈ 80,9 $.",
+     "why": "Išvestinių sandorių galiojimo pabaiga ir indeksų perbalansavimas paprastai padidina prekybos apimtis ir kainų svyravimus dienos pabaigoje – tai techniniai, o ne fundamentalūs veiksniai.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "LRT „Biržos laikmatis“: JAV akcijų biržose vakar fiksuotas stiprus augimas",
+       "url": "https://www.lrt.lt/naujienos/verslas/4/3148092/birzos-laikmatis-jav-akciju-birzose-vakar-fiksuotas-stiprus-augimas",
+       "type": "media",
+       "published": "2026-12-18T08:10:00+00:00"
+      },
+      {
+       "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
+       "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
+       "type": "media",
+       "published": "2026-12-18T14:37:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Bitkoinas vėl žemiau 45 000 $",
+     "tags": [
+      "BTC",
+      "ETH"
+     ],
+     "text": "Penktadienį bitkoinas buvo ≈ 44 250 $ (≈ −3,7 % per parą), anksčiau ryte – ≈ 44 700 $. Ketvirtadienį jis kilo kartu su Nvidia, bet prieaugį prarado po JAV prekybos pabaigos. Kriptovaliutų „baimės ir godumo“ indeksas – 8 (ekstremali baimė). Ether ryte buvo ≈ 1 426 $ (+2,2 %).",
+     "why": "CryptoTicker pažymi, kad sieti kritimą su Japonijos banko sprendimu nepagrįsta – bitkoinas krito jau prieš jį.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "CryptoTicker: kriptovaliutų rinka gruodžio 18 d.",
+       "url": "https://cryptoticker.io/en/crypto-market-december-18-2026",
+       "type": "media",
+       "published": "2026-12-18T04:04:00+00:00"
+      },
+      {
+       "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
+       "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
+       "type": "media",
+       "published": "2026-12-18T14:37:00+00:00"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "imones",
+   "title": "Įmonių naujienos",
+   "items": [
+    {
+     "headline": "Micron: rekordinės pajamos, bet akcija krenta ≈ 5–8 %",
+     "tags": [
+      "MU",
+      "puslaidininkiai"
+     ],
+     "text": "Micron I fin. ketv. (iki gruodžio 3 d.) pajamos – 63,61 mlrd. $ (prieš metus – 13,64 mlrd. $), koreguotas pelnas akcijai – 39,93 $ (laukta ≈ 38,44 $), bendroji marža – ≈ 87 %. II ketv. prognozė – 68 mlrd. $ ± 1,5 mlrd. $ pajamų ir 43,50 $ ± 1 $ pelno akcijai, t. y. virš konsensuso (≈ 67,4 mlrd. $), bet dalis analitikų tikėjosi > 70 mlrd. $. Akcijų supirkimo leidimas padidintas 36 mlrd. $. Ketvirtadienį akcija buvo pakilusi 7,6 %, prieš penktadienio prekybą krito 5,4 % iki 814,50 $, po atidarymo – ≈ 8 %.",
+     "why": "Rezultatai pagal daugumą rodiklių geresni, tačiau po stipraus kilimo investuotojai vertina, ar augimas lėtėja. Vadovas S. Mehrotra minėjo eksporto licencijų, duomenų centrų taisyklių ir finansavimo bei silpnų vartotojų rinkų poveikį paklausos perspektyvai.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Micron: I fin. ketv. (2027 m.) rezultatai",
+       "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+       "type": "primary",
+       "published": "2026-12-17T21:05:00+00:00"
+      },
+      {
+       "name": "StockAnalysis: Micron pajamos +366 %, prognozė 68 mlrd. $",
+       "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+       "type": "media",
+       "published": "2026-12-17T21:30:00+00:00"
+      },
+      {
+       "name": "Benzinga: analitikai keičia Micron tikslines kainas",
+       "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64285856/these-analysts-revise-their-forecasts-on-micron-following-q1-results",
+       "type": "media",
+       "published": "2026-12-18T12:59:00+00:00"
+      },
+      {
+       "name": "LRT „Biržos laikmatis“: JAV akcijų biržose vakar fiksuotas stiprus augimas",
+       "url": "https://www.lrt.lt/naujienos/verslas/4/3148092/birzos-laikmatis-jav-akciju-birzose-vakar-fiksuotas-stiprus-augimas",
+       "type": "media",
+       "published": "2026-12-18T08:10:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia: +11,75 % ketvirtadienį, penktadienį – atsitraukia",
+     "tags": [
+      "NVDA",
+      "AMD",
+      "AVGO"
+     ],
+     "text": "Ketvirtadienį Nvidia užsidarė 137,77 $ (+11,75 %), AMD kilo 11,6 %, Broadcom – 7,9 %. Senato posėdyje prekybos sekretorius H. Lutnickas teigė nežinantis įrodymų, kad J. Huangas būtų kėlęs grėsmę JAV saugumui; vakare generalinis prokuroras T. Blanche televizijoje pareiškė, kad Teisingumo departamentas neturi įrodymų apie J. Huango nusikaltimus. Bloomberg anksčiau pranešė apie Anthropic derybas dėl ≈ 17 mlrd. $ paskolos Nvidia lustams. Po prekybos akcija krito 2,7 %, penktadienį krito kartu su lustų sektoriumi po Micron rezultatų.",
+     "why": "Nvidia akcija vis dar daugiau nei 40 % žemiau spalio 6 d. piko; teisinių klausimų aplink vadovybę mažėjimą rinka įvertino kaip palengvėjimą. Turinį rengia Claude (Anthropic modelis) – su Anthropic susijusi informacija pateikiama tik kaip faktai.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "Unbiased Headlines: Nvidia +11,75 % po Lutnicko liudijimo, T. Blanche pareiškimas",
+       "url": "https://unbiasedheadlines.com/article/nvidia-closed-1175-higher-after-lutnick-hearing-as-blanche-says-doj-has-no",
+       "type": "media",
+       "published": "2026-12-18T03:00:00+00:00"
+      },
+      {
+       "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
+       "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
+       "type": "media",
+       "published": "2026-12-18T14:37:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Nike: pajamos −11 %, Kinijoje −29 %",
+     "tags": [
+      "NKE"
+     ],
+     "text": "Nike II fin. ketv. (iki lapkričio 30 d.) pajamos – 11,02 mlrd. $ (−11 %), Converse – −27 %, Didžioji Kinija – −29 %; grynasis pelnas – 543 mln. $ (−31 %), pelnas akcijai – 0,37 $ (prieš metus – 0,53 $), bendroji marža – 40,8 %. Pajamos ≈ 0,1 mlrd. $, pelnas – 0,01 $ mažesni už lūkesčius. Metų prognozė nepakeista: pajamos mažės „vienaženkliu dideliu“ procentu, koreguotas pelnas akcijai – 1,15–1,35 $. Akcija penktadienį krito ≈ 3 % iki ≈ 33 $.",
+     "why": "Tradingpedia nurodo, kad ketvirčio dividendai (617 mln. $) viršijo ketvirčio grynąjį pelną; Morningstar savo 52,50 $ „teisingos vertės“ įverčio nekeitė.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "Nike (SEC 8-K): II fin. ketv. (2027 m.) rezultatai",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000222/q2fy27exhibit991er.htm",
+       "type": "primary",
+       "published": "2026-12-17T21:15:00+00:00"
+      },
+      {
+       "name": "Tradingpedia: Nike akcijos krenta po rezultatų",
+       "url": "https://www.tradingpedia.com/2026/12/18/nike-shares-fall-as-earnings-miss-and-china-slump-weigh/",
+       "type": "media",
+       "published": "2026-12-18T10:00:00+00:00"
+      },
+      {
+       "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
+       "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
+       "type": "media",
+       "published": "2026-12-18T14:37:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic – naujas rekordas prieš įtraukimą į Nasdaq-100",
+     "tags": [
+      "ANT",
+      "QQQ"
+     ],
+     "text": "Penktadienį prieš prekybą Anthropic akcija pakilo daugiau nei 2 % ir pasiekė rekordinį 140,99 $ (IPO kaina – 83 $). Bendrovė įtraukiama į Nasdaq-100 prieš pirmadienio, gruodžio 21 d., prekybą. TradingKey cituoja JPMorgan įvertį, kad indeksų fondai uždarymo aukcione gali nupirkti ≈ 12,7 mlrd. $ akcijų (kitur JPMorgan įvertis nurodytas ≈ 19 mlrd. $). Kiti lock-up palengvinimai – 2027 m. sausio 5 ir 19 d.",
+     "why": "TradingKey primena, kad prieš įtraukimą į indeksą kilusios kainos po įtraukimo dažnai susilpnėja, o lock-up pabaigos gali didinti svyravimus. Turinį rengia Claude (Anthropic modelis), todėl pateikiami tik šaltinių faktai, be vertinimo.",
+     "status": "media",
+     "sources": [
+      {
+       "name": "TradingKey: Anthropic viršijo 140 $ prieš Nasdaq-100",
+       "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262354340-stock-tech-anthropic-ant-ipo-jpmorgan-140-tradingkey",
+       "type": "media",
+       "published": "2026-12-18T12:00:00+00:00"
+      },
+      {
+       "name": "Reuters (per Investing.com): Anthropic įtraukiama į Nasdaq-100",
+       "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
+       "type": "media",
+       "published": "2026-12-11T22:00:00+00:00"
+      }
+     ]
+    },
+    {
+     "headline": "Baltija: AUGA keičia restruktūrizavimo planą, INVL šaukia susirinkimus",
+     "tags": [
+      "AUG1L",
+      "INC1L",
+      "INL1L",
+      "IVL1L",
+      "LHV1T"
+     ],
+     "text": "AUGA group pradėjo restruktūrizavimo plano patikslinimą: žaliųjų obligacijų savininkams atsiskaityti numatoma iki 2028 m. pabaigos (anksčiau – iki 2026 m. pabaigos), kitų kreditorių mokėjimai atidedami metams, plano trukmė pratęsiama iki 2030 m. rugsėjo; priežastys – žemę valdančių bendrovių pirkėjų pasiūlymai neatitiko sąlygų, o fondų steigimas užsitęsė. Pakeitimams turi pritarti kreditoriai, akcininkai (susirinkimai – 2027 m. sausį) ir teismas. INVL Technology ir INVL Baltic Real Estate šaukia neeilinius akcininkų susirinkimus 2027 m. sausio 11 d. (INVL Technology siūlo anuliuoti 660 492 savas akcijas). INVL Baltic Sea Growth Fund pardavė Latvijos kosmetikos gamintojo B2Y akcijas Estijos Mayeri Industries (kaina neatskleista). LHV Group gruodžio 14–17 d. įsigijo 37 000 savų akcijų už ≈ 3,12–3,13 €.",
+     "why": "Restruktūrizavimo termino atidėjimas reiškia, kad obligacijų savininkai pinigus atgautų vėliau nei planuota. Savų akcijų anuliavimas sumažina akcijų skaičių, todėl kiekvienai likusiai akcijai tenka didesnė bendrovės dalis.",
+     "status": "primary",
+     "sources": [
+      {
+       "name": "AUGA group (GlobeNewswire): restruktūrizavimo plano patikslinimas",
+       "url": "https://www.globenewswire.com/news-release/2026/12/18/3424493/0/lt/d%C4%97l-auga-group-rab-restrukt%C5%ABrizavimo-plano-patikslinimo.html",
+       "type": "primary",
+       "published": "2026-12-18T14:00:00+00:00"
+      },
+      {
+       "name": "INVL Technology (GlobeNewswire): NVAS sušaukimas",
+       "url": "https://www.globenewswire.com/news-release/2026/12/18/3424406/0/lt/invl-technology-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-su%C5%A1aukimas-ir-sprendim%C5%B3-projektai-susirinkimo-darbotvark%C4%97s-klausimais.html",
+       "type": "primary",
+       "published": "2026-12-18T13:00:00+00:00"
+      },
+      {
+       "name": "INVL Baltic Real Estate (GlobeNewswire): NVAS sušaukimas",
+       "url": "https://www.globenewswire.com/news-release/2026/12/18/3424420/0/lt/invl-baltic-real-estate-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-su%C5%A1aukimas-ir-sprendim%C5%B3-projektai-susirinkimo-darbotvark%C4%97s-klausimais.html",
+       "type": "primary",
+       "published": "2026-12-18T13:00:00+00:00"
+      },
+      {
+       "name": "Invalda INVL (GlobeNewswire): fondas pardavė B2Y akcijas",
+       "url": "https://www.globenewswire.com/news-release/2026/12/18/3424182/0/lt/invl-fondas-pardav%C4%97-latvijos-kosmetikos-gamintojo-b2y-akcijas-estijos-mayeri-industries.html",
+       "type": "primary",
+       "published": "2026-12-18T07:00:00+00:00"
+      },
+      {
+       "name": "LHV Group (GlobeNewswire): savų akcijų įsigijimas",
+       "url": "https://globenewswire.com/news-release/2026/12/18/3424443/0/en/lhv-group-s-own-share-acquisition-transactions.html",
+       "type": "primary",
+       "published": "2026-12-18T13:00:00+00:00"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": [
+  {
+   "date": "2026-12-21",
+   "text": "Anthropic, GM ir kt. įtraukiamos į Nasdaq-100; įsigalioja nauja Japonijos banko norma; SAF Tehnika ir DelfinGroup dividendų išmokėjimas",
+   "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "JAV PCE infliacija ir III ketv. BVP; Ignitis grupės dividendų (0,40 €) ex-data; įsigalioja naujos ECB palūkanos",
+   "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Baltijos biržos nedirba (gruodžio 24–25 d.)",
+   "url": "https://nasdaqbaltic.com/statistics/en/calendar?page=2"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Antrasis Anthropic lock-up palengvinimas",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262354340-stock-tech-anthropic-ant-ipo-jpmorgan-140-tradingkey"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Ignitis grupės dividendų išmokėjimas",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+  },
+  {
+   "date": "2027-01-11",
+   "text": "INVL Technology ir INVL Baltic Real Estate neeiliniai akcininkų susirinkimai",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424406/0/lt/invl-technology-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-su%C5%A1aukimas-ir-sprendim%C5%B3-projektai-susirinkimo-darbotvark%C4%97s-klausimais.html"
+  }
+ ]
+}

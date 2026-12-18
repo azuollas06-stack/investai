@@ -1,40 +1,35 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-12-17",
-   "direction": "up",
-   "move": "+3,4 % gruodžio 16 d. (123,28 $); ≈ +7,8 % gruodžio 17 d. po atidarymo",
-   "headline": "Žinia apie galimą 17 mlrd. $ Anthropic lustų finansavimą ir lustų sektoriaus atšokimas",
+   "date": "2026-12-18",
+   "direction": "mixed",
+   "move": "+11,75 % gruodžio 17 d. (137,77 $); penktadienį – kritimas su lustų sektoriumi",
+   "headline": "Šuolis po H. Lutnicko liudijimo ir žinių apie Anthropic finansavimą; penktadienį – atsitraukimas po Micron",
    "points": [
-    "Bloomberg (gruodžio 16 d.): Anthropic ankstyvose derybose su Goldman Sachs, Apollo ir Blackstone dėl ≈ 17 mlrd. $ paskolos Nvidia lustams; tai būtų pirmasis sandoris per Nvidia rugpjūtį paskelbtą finansavimo platformą. Šalys nekomentavo.",
-    "Gruodžio 16 d. akcija buvo nukritusi iki 52 sav. žemumos (118,25 $), bet užsidarė +3,4 %.",
-    "Gruodžio 17 d. Senate liudijo prekybos sekretorius H. Lutnickas dėl lustų eksporto į Kiniją priežiūros; jis teigė, kad taisykles kontroliavo ministerija.",
-    "Kartu kilo visas sektorius: AMD ≈ +6 %, Intel ≈ +5 %, Broadcom ≈ +3 % (gruodžio 17 d. ryte)."
+    "Gruodžio 17 d. uždarymas – 137,77 $ (+11,75 %); Nasdaq-100 tą dieną +4,4 %, puslaidininkių sektorius ≈ +9,5 %.",
+    "H. Lutnickas Senate teigė nežinantis įrodymų, kad J. Huangas būtų kėlęs grėsmę JAV saugumui; generalinis prokuroras T. Blanche pareiškė, kad DOJ neturi įrodymų apie J. Huango nusikaltimus.",
+    "Bloomberg (gruodžio 16 d.): Anthropic derasi su skolintojais dėl ≈ 17 mlrd. $ Nvidia lustams pirkti; sandoris nebaigtas.",
+    "Po prekybos akcija krito 2,7 % (134,05 $), gruodžio 18 d. krito kartu su AMD, Broadcom ir Intel po Micron rezultatų."
    ],
-   "context": "Akcija vis dar ≈ 50 % žemiau spalio piko. Anthropic paminėjimas: turinį rengia Claude (Anthropic modelis) – pateikiami tik faktai.",
+   "context": "Akcija vis dar daugiau nei 40 % žemiau spalio 6 d. piko. Turinį rengia Claude (Anthropic modelis) – pateikiami tik faktai, be vertinimo.",
    "status": "media",
    "sources": [
     {
-     "name": "The Next Web (pagal Bloomberg): Anthropic ir 17 mlrd. $ paskola",
-     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
-     "published": "2026-12-16"
+     "name": "Unbiased Headlines: Nvidia +11,75 % po Lutnicko liudijimo, T. Blanche pareiškimas",
+     "url": "https://unbiasedheadlines.com/article/nvidia-closed-1175-higher-after-lutnick-hearing-as-blanche-says-doj-has-no",
+     "published": "2026-12-18"
     },
     {
-     "name": "Yahoo Finance: Nvidia ir lustų akcijos kyla",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
-     "published": "2026-12-17"
+     "name": "LRT „Biržos laikmatis“: JAV akcijų biržose vakar fiksuotas stiprus augimas",
+     "url": "https://www.lrt.lt/naujienos/verslas/4/3148092/birzos-laikmatis-jav-akciju-birzose-vakar-fiksuotas-stiprus-augimas",
+     "published": "2026-12-18"
     },
     {
-     "name": "Invezz: Nvidia +7 %",
-     "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/",
-     "published": "2026-12-17"
-    },
-    {
-     "name": "PBS: H. Lutnicko liudijimas",
-     "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
-     "published": "2026-12-17"
+     "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
+     "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
+     "published": "2026-12-18"
     }
    ]
   },
@@ -102,58 +97,54 @@
    ]
   },
   "NASDAQ:ANT": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "direction": "up",
-   "move": "+1,7 % gruodžio 16 d. (rekordinis uždarymas 131,40 $); ≈ +1,3 % gruodžio 17 d. ryte",
-   "headline": "Antras rekordinis uždarymas iš eilės prieš įtraukimą į Nasdaq-100",
+   "move": "Rekordas 140,99 $ gruodžio 18 d. prieš prekybą (+2 %); +68 % nuo IPO kainos (83 $)",
+   "headline": "Nauji rekordai prieš įtraukimą į Nasdaq-100 gruodžio 21 d.",
    "points": [
-    "Gruodžio 16 d. uždarymas – 131,40 $ (+1,7 %), dienos maksimumas – 134,57 $; ketvirta kilimo diena iš eilės, nuo gruodžio 10 d. (116,20 $) – ≈ +13 % (FinanceFeeds).",
-    "Gruodžio 17 d. prieš prekybą – ≈ 135,4 $ (+3,1 %), po atidarymo – ≈ +1,3 %.",
-    "Bloomberg: bendrovė derasi dėl ≈ 17 mlrd. $ paskolos Nvidia lustams (bendrovė nekomentavo).",
-    "JPMorgan: įtraukimas į Nasdaq-100 gruodžio 21 d. gali lemti ≈ 153 mln. akcijų (≈ 19 mlrd. $) indeksų fondų pirkimus; Citi pradėjo vertinimą su 185 $ tiksline kaina."
+    "Gruodžio 18 d. prieš prekybą akcija pirmą kartą viršijo 140 $ (maksimumas 140,99 $).",
+    "TradingKey cituoja JPMorgan įvertį, kad indeksų fondai uždarymo aukcione gali nupirkti ≈ 12,7 mlrd. $ akcijų; kituose šaltiniuose JPMorgan įvertis nurodomas ≈ 19 mlrd. $.",
+    "Tą pačią dieną baigiasi ketvirčio išvestinių sandorių galiojimas ir vyksta indeksų perbalansavimas – tai didina prekybos apimtis.",
+    "Kiti lock-up palengvinimai – 2027 m. sausio 5 ir 19 d."
    ],
-   "context": "Sausio 5 d. – antrasis lock-up palengvinimas. Turinį rengia Claude (Anthropic modelis) – pateikiami tik faktai, be vertinimo.",
+   "context": "Reuters: investuotojai vis dar ieško būdų, kaip vertinti bendrovę. Turinį rengia Claude (Anthropic modelis) – pateikiami tik faktai, be vertinimo.",
    "status": "media",
    "sources": [
     {
-     "name": "FinanceFeeds: antras rekordinis uždarymas",
-     "url": "https://financefeeds.com/anthropic-ant-stock-131-thursday-second-record-close-nasdaq-100-entry-monday-bull-148-bear-116/",
-     "published": "2026-12-17"
+     "name": "TradingKey: Anthropic viršijo 140 $ prieš Nasdaq-100",
+     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262354340-stock-tech-anthropic-ant-ipo-jpmorgan-140-tradingkey",
+     "published": "2026-12-18"
     },
     {
-     "name": "Benzinga: Anthropic prieš prekybą",
-     "url": "https://www.benzinga.com/markets/tech/26/12/64240356/id-wait-for-a-pullback-jim-cramer-eyes-anthropic-entry-but-wont-chase-rally-as-1-billion-shares-unlock-looms",
-     "published": "2026-12-17"
-    },
-    {
-     "name": "The Next Web (pagal Bloomberg): 17 mlrd. $ paskola",
-     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
-     "published": "2026-12-16"
+     "name": "Reuters (per Investing.com): Anthropic įtraukiama į Nasdaq-100",
+     "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
+     "published": "2026-12-11"
     }
    ]
   },
   "BITSTAMP:BTCUSD": {
-   "date": "2026-12-17",
-   "direction": "up",
-   "move": "≈ +2,6–2,8 % per parą iki ≈ 45 000 $ (gruodžio 17 d.)",
-   "headline": "Atšoka po trečiadienio žemumos kartu su rizikingais aktyvais",
+   "date": "2026-12-18",
+   "direction": "down",
+   "move": "≈ −3,7 % per parą iki ≈ 44 250 $ (gruodžio 18 d.)",
+   "headline": "Ketvirtadienio atšokimas išblėso, nuotaika – „ekstremali baimė“",
    "points": [
-    "Gruodžio 16 d. bitkoinas buvo nukritęs iki 42 451 $.",
-    "Gruodžio 17 d. ryte – ≈ 44 900–45 000 $ (Yahoo Finance ir Benzinga duomenimis).",
-    "Tuo pačiu metu kilo technologijų akcijos (Nasdaq ateities sandoriai ≈ +1,6–1,9 %), o JAV dolerio indeksas krito ≈ 0,3 %."
+    "Gruodžio 17 d. bitkoinas kilo kartu su Nvidia, bet prieaugį prarado po JAV prekybos uždarymo.",
+    "Gruodžio 18 d. ryte – ≈ 44 700 $, vėliau – ≈ 44 250 $.",
+    "Kriptovaliutų „baimės ir godumo“ indeksas – 8.",
+    "Japonijos bankas tą naktį pakėlė palūkanas, bet CryptoTicker pažymi, kad bitkoinas krito jau prieš sprendimą."
    ],
-   "context": "Specifinės kriptovaliutų naujienos šaltiniuose nerasta; nuo gruodžio pradžios bitkoinas vis dar smarkiai žemiau.",
+   "context": "Specifinės kriptovaliutų naujienos šaltiniuose nerasta.",
    "status": "media",
    "sources": [
     {
-     "name": "Benzinga: ateities sandoriai, žaliavos, kriptovaliutos",
-     "url": "https://benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus",
-     "published": "2026-12-17"
+     "name": "CryptoTicker: kriptovaliutų rinka gruodžio 18 d.",
+     "url": "https://cryptoticker.io/en/crypto-market-december-18-2026",
+     "published": "2026-12-18"
     },
     {
-     "name": "Eurasia Business News: rinkos gruodžio 17 d.",
-     "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-futures-today-december-17-nasdaq-100-jumps-nearly-2-ahead-of-micron-earnings-and-ecb-decision/",
-     "published": "2026-12-17"
+     "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
+     "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
+     "published": "2026-12-18"
     }
    ]
   },
@@ -437,32 +428,31 @@
    ]
   },
   "NASDAQ:AMD": {
-   "date": "2026-12-17",
-   "direction": "up",
-   "move": "> +9 % gruodžio 16 d.; ≈ +6 % gruodžio 17 d. po atidarymo",
-   "headline": "Lustų sektoriaus atšokimas po savaičių kritimo",
+   "date": "2026-12-18",
+   "direction": "mixed",
+   "move": "+11,6 % gruodžio 17 d.; penktadienį – kritimas",
+   "headline": "Lustų sektoriaus šuolis ketvirtadienį, atsitraukimas po Micron rezultatų",
    "points": [
-    "Gruodžio 16 d. puslaidininkių sektorius atšoko beveik 5 % – AMD kilo daugiau nei 9 %.",
-    "Yahoo Finance atšokimą sieja su viltimis dėl lustų eksporto į Kiniją po D. Trumpo ir S. Jinpingo susitikimo bei Oracle rezultatais.",
-    "Gruodžio 17 d. sektorių papildomai kėlė žinia apie galimą Anthropic 17 mlrd. $ Nvidia lustų finansavimą."
+    "Gruodžio 17 d. AMD kilo 11,6 %, puslaidininkių sektorius – ≈ 9,5 % (didžiausias kilimas – Nvidia).",
+    "Gruodžio 18 d. AMD kartu su Broadcom, Intel ir Sandisk krito po Micron rezultatų.",
+    "Specifinės AMD naujienos šaltiniuose nerasta – judėjo kartu su sektoriumi."
    ],
-   "context": "Atskiros AMD naujienos šaltiniuose nerasta – judėjo kartu su sektoriumi.",
    "status": "media",
    "sources": [
     {
-     "name": "Invezz: lustų akcijos ralio",
-     "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/",
-     "published": "2026-12-17"
+     "name": "Unbiased Headlines: Nvidia +11,75 % po Lutnicko liudijimo, T. Blanche pareiškimas",
+     "url": "https://unbiasedheadlines.com/article/nvidia-closed-1175-higher-after-lutnick-hearing-as-blanche-says-doj-has-no",
+     "published": "2026-12-18"
     },
     {
-     "name": "Yahoo Finance: lustų akcijos kyla",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
-     "published": "2026-12-17"
+     "name": "LRT „Biržos laikmatis“: JAV akcijų biržose vakar fiksuotas stiprus augimas",
+     "url": "https://www.lrt.lt/naujienos/verslas/4/3148092/birzos-laikmatis-jav-akciju-birzose-vakar-fiksuotas-stiprus-augimas",
+     "published": "2026-12-18"
     },
     {
-     "name": "LRT: Biržos laikmatis",
-     "url": "https://www.lrt.lt/naujienos/verslas/4/3147183/birzos-laikmatis-rinkos-siandien-laukia-ecb-palukanu-didinimo",
-     "published": "2026-12-17"
+     "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
+     "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
+     "published": "2026-12-18"
     }
    ]
   },
@@ -490,55 +480,38 @@
    ]
   },
   "NASDAQ:MU": {
-   "date": "2026-12-17",
-   "direction": "up",
-   "move": "> +8 % gruodžio 16 d.; ≈ +2–3 % gruodžio 17 d. ryte",
-   "headline": "8,5 mlrd. $ sandoris su Apple prieš ketvirčio rezultatus",
+   "date": "2026-12-18",
+   "direction": "down",
+   "move": "+7,6 % gruodžio 17 d.; ≈ −5–8 % gruodžio 18 d. (prieš prekybą 814,50 $)",
+   "headline": "Rekordinės pajamos ir prognozė virš konsensuso, bet dalis analitikų tikėjosi daugiau",
    "points": [
-    "Gruodžio 16 d. Micron ir Apple paskelbė ≈ 8,5 mlrd. $ susitarimą dėl JAV gaminamų LPDDR5X atminties lustų iš Manaso (Virdžinija) gamyklos; Micron ten investuos > 1 mlrd. $, gamyba – nuo 2028 m.",
-    "Gruodžio 16 d. akcija kilo daugiau nei 8 %; šiemet ji jau daugiau nei padvigubėjo.",
-    "Rezultatai – gruodžio 17 d. po prekybos; konsensusas ≈ 38,3 $ pelno akcijai, ≈ 62,1 mlrd. $ pajamų."
+    "I fin. ketv. pajamos – 63,61 mlrd. $ (prieš metus 13,64 mlrd. $), koreguotas pelnas akcijai – 39,93 $ (laukta ≈ 38,44 $), bendroji marža ≈ 87 %.",
+    "II ketv. prognozė – 68 mlrd. $ ± 1,5 mlrd. $ (konsensusas ≈ 67,4 mlrd. $), tačiau, LRT duomenimis, dalis analitikų tikėjosi ≈ 70 mlrd. $.",
+    "Akcijų supirkimo leidimas padidintas 36 mlrd. $; ketvirčio dividendai – 0,15 $ (išmokėjimas 2027 m. sausio 13 d.).",
+    "Tikslinės kainos: BofA pakėlė nuo 950 iki 1 100 $, Rosenblatt – nuo 1 900 iki 2 000 $; Needham sumažino nuo 1 650 iki 1 100 $, Morgan Stanley – nuo 1 080 iki 1 000 $."
    ],
-   "context": "Po rezultatų akcijos kaina gali smarkiai svyruoti – paaiškinimas bus atnaujintas.",
-   "status": "media",
+   "context": "Prieš rezultatus akcija šiemet buvo daugiau nei padvigubėjusi; po jų krito ir kitos lustų bendrovės.",
+   "status": "primary",
    "sources": [
     {
-     "name": "Reuters (per Spokesman-Review): Micron ir Apple",
-     "url": "https://www.spokesman.com/stories/2026/dec/16/micron-apple-expand-partnership-with-85-billion-de/",
-     "published": "2026-12-16"
-    },
-    {
-     "name": "Yahoo Finance: lustų akcijos kyla",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
+     "name": "Micron: I fin. ketv. (2027 m.) rezultatai",
+     "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
      "published": "2026-12-17"
     },
     {
-     "name": "Benzinga: dėmesio centre – MU",
-     "url": "https://benzinga.com/markets/equities/26/12/64237368/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-expands-white-house-ai-accord-mu-len-nke-xom-in-focus",
+     "name": "StockAnalysis: Micron pajamos +366 %, prognozė 68 mlrd. $",
+     "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
      "published": "2026-12-17"
-    }
-   ]
-  },
-  "NYSE:DE": {
-   "date": "2026-11-26",
-   "direction": "up",
-   "move": "+4,4 % lapkričio 25 d. (641,02 $)",
-   "headline": "Rezultatai buvo geresni nei baimintasi",
-   "points": [
-    "Q4 grynasis pelnas – 1,051 mlrd. $ (−1 %); 2027 m. pelno prognozė – 4,5–5,25 mlrd. $.",
-    "Šaltinių vertinimu, pelno ir pardavimų kritimas buvo mažesnis nei tikėtasi."
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "GSM Global: JAV biržų uždarymas lapkričio 25 d.",
-     "url": "https://gsmglobalnews.com/article/d20261125-mktclose1.html",
-     "published": "2026-11-25"
     },
     {
-     "name": "Stock Titan: rinka lapkričio 25 d.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026",
-     "published": "2026-11-25"
+     "name": "Benzinga: analitikai keičia Micron tikslines kainas",
+     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64285856/these-analysts-revise-their-forecasts-on-micron-following-q1-results",
+     "published": "2026-12-18"
+    },
+    {
+     "name": "Finbold: Wall Street analitikų Micron vertinimai",
+     "url": "https://finbold.com/wall-street-analysts-update-micron-stock-price-target-for-2027/",
+     "published": "2026-12-18"
     }
    ]
   },
@@ -570,53 +543,6 @@
      "name": "Reuters (per Investing.com): Wall Street atsidarė aukščiau dėl Oracle",
      "url": "https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-oracle-results-rekindle-ai-trade-5087755",
      "published": "2026-12-15"
-    }
-   ]
-  },
-  "NYSE:HPQ": {
-   "date": "2026-11-26",
-   "direction": "up",
-   "move": "+11,49 % lapkričio 25 d.",
-   "headline": "Šoktelėjo po ketvirčio rezultatų ir 2027 m. perspektyvų",
-   "points": [
-    "Q4 pajamos – 16,0 mlrd. $ (+9,3 %), visų metų – 60,5 mlrd. $.",
-    "Motley Fool kilimą sieja su geresniais nei tikėtasi rezultatais ir palankia 2027 fin. metų perspektyva."
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Stock Titan: rinka lapkričio 25 d.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-25-2026",
-     "published": "2026-11-25"
-    },
-    {
-     "name": "Motley Fool: rinka lapkričio 25 d.",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/25/stock-market-today-nov-25-dow-erases-1-100-point-loss-as-wall-street-stages-dramatic-late-day-comeback/",
-     "published": "2026-11-25"
-    }
-   ]
-  },
-  "OMXTSE:TVE1T": {
-   "date": "2026-11-26",
-   "direction": "mixed",
-   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: tyrimas dukterinėje įmonėje",
-   "headline": "Baudžiamasis procesas prieš du Watercom darbuotojus",
-   "points": [
-    "Lapkričio 24 d. dukterinės Watercom OÜ patalpose atlikti tyrimo veiksmai; dviejų darbuotojų sutartys nutrauktos.",
-    "Bendrovės teigimu, procesas susijęs su darbuotojais asmeniškai, o ne su įmone; ji bendradarbiauja su tyrėjais.",
-    "Patikslinime nurodoma, kad žiniasklaidoje minimos 282 000 € žalos bendrovė kol kas negali nei patvirtinti, nei paneigti."
-   ],
-   "status": "primary",
-   "sources": [
-    {
-     "name": "Tallinna Vesi: baudžiamasis procesas prieš Watercom darbuotojus",
-     "url": "https://www.globenewswire.com/news-release/2026/11/26/3410697/0/en/notice-on-the-initiation-of-criminal-proceedings-against-employees-of-the-subsidiary-watercom-o%C3%BC.html",
-     "published": "2026-11-26"
-    },
-    {
-     "name": "Tallinna Vesi: pranešimo patikslinimas",
-     "url": "https://www.globenewswire.com/news-release/2026/11/26/3410788/0/en/clarification-regarding-today-s-stock-exchange-release.html",
-     "published": "2026-11-26"
     }
    ]
   },
@@ -1050,33 +976,27 @@
    ]
   },
   "NASDAQ:AVGO": {
-   "date": "2026-12-10",
-   "direction": "up",
-   "move": "+1,39 % gruodžio 9 d. (316,37 $), ≈ +1–1,5 % prieš prekybą gruodžio 10 d. (≈ 321 $)",
-   "headline": "IV ketv. rezultatai ir I ketv. prognozė viršijo lūkesčius",
+   "date": "2026-12-18",
+   "direction": "mixed",
+   "move": "+7,9 % gruodžio 17 d.; penktadienį – kritimas",
+   "headline": "Kartu su lustų sektoriumi: šuolis ketvirtadienį, atsitraukimas penktadienį",
    "points": [
-    "IV fin. ketv. pajamos – 35,44 mlrd. $ (+97 %), koreguotas EPS – 3,91 $; analitikai tikėjosi ≈ 34,89 mlrd. $ pajamų.",
-    "DI puslaidininkių pajamos – 22,3 mlrd. $ (+245 %); I ketv. prognozė – ≈ 38,7 mlrd. $ pajamų, iš jų 26 mlrd. $ DI.",
-    "Dividendas padidintas iki 0,72 $ (+11 %), paskelbtas 20 mlrd. $ savų akcijų supirkimas.",
-    "Garantijos dviejų DI klientų pajėgumų nuomai turėtų išaugti iki ≈ 50 mlrd. $ (dabar 1,5 mlrd. $); vadovybė tikimybę, kad jų prireiks, vadina minimalia."
+    "Gruodžio 17 d. Broadcom pakilo 7,9 %, sektorius – ≈ 9,5 %.",
+    "Gruodžio 18 d. krito kartu su kitomis lustų akcijomis po Micron rezultatų.",
+    "Specifinės Broadcom naujienos šaltiniuose nerasta."
    ],
-   "context": "Dividendų įrašo data – gruodžio 21 d., išmokėjimas – gruodžio 31 d. Iki gruodžio 9 d. akcija nuo metų pradžios buvo ≈ −8 %.",
-   "status": "primary",
+   "context": "Gruodžio 10 d. paskelbti IV ketv. rezultatai ir I ketv. prognozė viršijo lūkesčius.",
+   "status": "media",
    "sources": [
     {
-     "name": "Broadcom: IV ketv. rezultatai",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-announces-fourth-quarter-211500261.html",
-     "published": "2026-12-09"
+     "name": "Unbiased Headlines: Nvidia +11,75 % po Lutnicko liudijimo, T. Blanche pareiškimas",
+     "url": "https://unbiasedheadlines.com/article/nvidia-closed-1175-higher-after-lutnick-hearing-as-blanche-says-doj-has-no",
+     "published": "2026-12-18"
     },
     {
-     "name": "Yahoo Finance: akcija po rezultatų",
-     "url": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "Yahoo Finance: analitikų reakcijos",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/absolutely-crushes-analysts-laud-broadcom-023813442.html",
-     "published": "2026-12-10"
+     "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
+     "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
+     "published": "2026-12-18"
     }
    ]
   },
@@ -1339,6 +1259,36 @@
      "name": "Nasdaq Baltic: dividendai",
      "url": "https://nasdaqbaltic.com/statistics/en/dividends",
      "published": "2026-12-17"
+    }
+   ]
+  },
+  "NYSE:NKE": {
+   "date": "2026-12-18",
+   "direction": "down",
+   "move": "≈ −3 % gruodžio 18 d. (≈ 33 $; 52 sav. intervalas 31,97–68,49 $)",
+   "headline": "Pajamos −11 %, Kinijoje −29 %; metų prognozė nepakeista",
+   "points": [
+    "II fin. ketv. pajamos – 11,02 mlrd. $ (−11 %), Converse −27 %, Didžioji Kinija −29 %.",
+    "Grynasis pelnas – 543 mln. $ (−31 %), pelnas akcijai – 0,37 $ (prieš metus 0,53 $); lūkesčiai – 0,38 $.",
+    "Metų prognozė: pajamos mažės „vienaženkliu dideliu“ procentu, koreguotas pelnas akcijai – 1,15–1,35 $; pajamų augimo grįžimo laukiama tik 2029 fin. m.",
+    "Ketvirčio dividendai (617 mln. $) viršijo ketvirčio grynąjį pelną."
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "Nike (SEC 8-K): II fin. ketv. (2027 m.) rezultatai",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000222/q2fy27exhibit991er.htm",
+     "published": "2026-12-17"
+    },
+    {
+     "name": "Tradingpedia: Nike akcijos krenta po rezultatų",
+     "url": "https://www.tradingpedia.com/2026/12/18/nike-shares-fall-as-earnings-miss-and-china-slump-weigh/",
+     "published": "2026-12-18"
+    },
+    {
+     "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
+     "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
+     "published": "2026-12-18"
     }
    ]
   }
