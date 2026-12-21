@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-21",
+  "weekday": "pirmadienis",
+  "title": "Anthropic krenta Nasdaq-100 debiuto dieną; Alphabet kyla po Gemini Helium",
+  "lead": "JAV akcijos trumpą šventinę savaitę pradeda kilimu (penktadienį S&P 500 +1,5 %), tačiau Anthropic pirmąją dieną Nasdaq-100 indekse smunka ≈ 5–9 %. Alphabet kyla po pigesnio Gemini Helium modelio, Nvidia – prieš Atstovų rūmų balsavimą dėl lustų eksporto kontrolės; bitkoinas vėl žemiau 45 000 $.",
+  "generated_at": "2026-12-21T17:30:00+02:00",
+  "prices_available": false,
+  "sections": [
+    {
+      "id": "rinka",
+      "title": "Rinkos nuotaika",
+      "items": [
+        {
+          "headline": "JAV akcijos – ketvirta kilimo diena iš eilės, savaitė trumpesnė dėl Kalėdų",
+          "tags": [
+            "SPY",
+            "QQQ",
+            "DIA"
+          ],
+          "text": "Penktadienį S&P 500 pakilo 1,5 % iki 7 301,33, Dow – 1,2 % iki 49 574,63, Nasdaq Composite – 1,9 % iki 24 888,18; per savaitę Nasdaq +5,5 %, S&P 500 +3,3 %. Pirmadienį ateities sandoriai kilo ≈ 0,4–0,5 %, Nasdaq-100 ateities sandoriai pasiekė 5 savaičių aukštumą. Atidarymo metu Dow buvo ≈ +0,3 %, S&P 500 ≈ +0,6 %, Nasdaq ≈ +0,9 %, vėliau Nasdaq-100 prieaugis išblėso. 10 m. JAV obligacijų pajamingumas – ≈ 4,98 %, WTI nafta – ≈ 81 $. Trečiadienį skelbiama lapkričio PCE infliacija; CME FedWatch duomenimis, rinka ≈ 83 % tikimybe vertina FED palūkanų kėlimą 0,25 p. p. sausį. Gruodžio 24 d. JAV biržos dirba sutrumpintai, gruodžio 25 d. – nedirba.",
+          "why": "Reuters pažymi, kad nepaisant pastarųjų dienų kilimo S&P 500 vis dar krypsta į ketvirtą iš eilės mėnesinį nuosmukį. PCE – FED labiausiai stebimas infliacijos rodiklis, todėl jis gali paveikti lūkesčius dėl palūkanų kėlimo.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "AP (per La Nación): kaip baigėsi JAV indeksai penktadienį",
+              "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/",
+              "type": "media",
+              "published": "2026-12-18T21:10:00+00:00"
+            },
+            {
+              "name": "Reuters (per Yahoo Finance): Wall Street ruošiasi kilti, Nasdaq-100 ateities sandoriai – 5 sav. aukštumoje",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
+              "type": "media",
+              "published": "2026-12-21T12:52:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance: pirmadienio rinkų tiesioginė apžvalga",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+              "type": "media",
+              "published": "2026-12-21T13:00:00+00:00"
+            },
+            {
+              "name": "Lookonchain: JAV rinkos atidarymas, Anthropic −4,4 %",
+              "url": "https://www.lookonchain.com/feeds/86951",
+              "type": "media",
+              "published": "2026-12-21T14:40:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Senatas priėmė lustų eksporto kontrolės paketą, balsuos Atstovų rūmai",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "QCOM",
+            "puslaidininkiai"
+          ],
+          "text": "Sekmadienį JAV Senatas be prieštaravimų priėmė įstatymo projektą S. 6088 (Export Controls Modernization Act), apjungiantį AI OVERWATCH, Chip Security ir MATCH aktus: draudžiama eksportuoti galingiausius DI lustus į Kiniją ir kitas priešiškas šalis, reikalaujama sekti pažangių lustų buvimo vietą, spaudžiami sąjungininkai neparduoti Kinijai lustų gamybos įrangos. Atstovų rūmai projektą svarsto pirmadienį pagreitinta tvarka – reikia dviejų trečdalių balsų. Prieš prekybą Nvidia kilo ≈ 1,3–2 %, Qualcomm krito ≈ 1,8 %, AMD ir Intel – ≈ 0,5 %.",
+          "why": "Jei Atstovų rūmai pakeistų tekstą, Senatas turėtų balsuoti iš naujo, o jo darbas šiemet jau baigtas; naujasis Kongresas renkasi sausio 3 d. TradingKey primena, kad Nvidia naujausia prognozė jau neapima pajamų iš duomenų centrų lustų Kinijoje.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "TechCrunch: JAV Senatas priėmė naujas lustų eksporto kontroles",
+              "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+              "type": "media",
+              "published": "2026-12-20T20:00:00+00:00"
+            },
+            {
+              "name": "FinanceFeeds: Nvidia, Senato lustų įstatymai ir Atstovų rūmų balsavimas",
+              "url": "https://financefeeds.com/nvidia-nvda-stock-141-monday-senate-passes-chip-export-bills-house-vote-next-bull-150-bear-123/",
+              "type": "media",
+              "published": "2026-12-21T06:00:00+00:00"
+            },
+            {
+              "name": "TradingKey (per HK MoneyClub): lustų akcijos prieš Atstovų rūmų balsavimą",
+              "url": "https://www.hkmoneyclub.com/en/2026/12/21/chip-stocks-fall-broadly-ahead-of-house-vote-as-nvidia-rises-2/",
+              "type": "media",
+              "published": "2026-12-21T13:30:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Europoje kyla gynybos ir lustų akcijos, MTU atšoka",
+          "tags": [
+            "STOXX600",
+            "MTX",
+            "IFX",
+            "NOVN"
+          ],
+          "text": "Rytą STOXX 600 buvo +0,12 % (644,52); gynybos sektorius +1,7 %, technologijos +0,9 %. MTU Aero Engines kilo ≈ 5 % (penktadienį krito 8,8 % iki 302,10 €, kai patvirtino vertinanti galimą pasiūlymą GKN Aerospace savininkei Melrose). Infineon ir STMicroelectronics – ≈ +2,5 %. Novartis krito 1,3 %, nes vaistas nuo retos autoimuninės ligos nepasiekė pagrindinio tyrimo tikslo. Azijoje Nikkei 225 +1,58 %, Hang Seng +0,95 %.",
+          "why": "MTU pranešime pabrėžia, kad pasiūlymo tikrumo nėra; pagal JK perėmimų kodeksą apsispręsti ji turi iki 2027 m. sausio 15 d. Melrose valdyba anksčiau buvo linkusi rekomenduoti Advent ir Bain 705,4 penso už akciją pasiūlymą.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Reuters (per Business Recorder): Europos akcijas kelia gynyba ir technologijos",
+              "url": "https://www.brecorder.com/news/40454614/european-shares-edge-up-on-strength-in-defence-and-tech",
+              "type": "media",
+              "published": "2026-12-21T08:46:00+00:00"
+            },
+            {
+              "name": "MTU Aero Engines: vertina galimą pasiūlymą Melrose Industries",
+              "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-evaluates-possible-offer-for-melrose-industries/",
+              "type": "primary",
+              "published": "2026-12-18T07:00:00+00:00"
+            },
+            {
+              "name": "MLQ.ai: MTU vertina pasiūlymą Melrose, akcija −9 %",
+              "url": "https://mlq.ai/news/mtu-aero-engines-weighs-rival-bid-for-gkn-owner-melrose-shares-drop-9/",
+              "type": "media",
+              "published": "2026-12-19T23:13:00+00:00"
+            },
+            {
+              "name": "TipRanks: savaitė prieš Kalėdas prasideda, laukiama PCE",
+              "url": "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead",
+              "type": "media",
+              "published": "2026-12-21T10:34:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Bitkoinas vėl žemiau 45 000 $, savaitgalio atšokimas išblėso",
+          "tags": [
+            "BTC"
+          ],
+          "text": "Pirmadienį 9:12 ET (16:12 Vilniaus laiku) bitkoinas nukrito iki ≈ 44 824 $ – ≈ 5,5 % žemiau šeštadienio aukštumos (47 438 $). Bitcoin Magazine kritimą sieja su savaitgalį prasidėjusiu pardavimu ir priverstiniu ilgųjų pozicijų uždarymu (OKX biržoje likviduota ≈ 14,4 mln. $ ilgųjų ir ≈ 5,3 mln. $ trumpųjų pozicijų).",
+          "why": "Kriptovaliutos šiuo metu juda kitaip nei akcijos: JAV indeksai kyla ketvirtą dieną, o bitkoinas neišlaiko atšokimų.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Bitcoin Magazine: bitkoinas nukrito žemiau 45 000 $",
+              "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend",
+              "type": "media",
+              "published": "2026-12-21T14:33:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance: pirmadienio rinkų tiesioginė apžvalga",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+              "type": "media",
+              "published": "2026-12-21T13:00:00+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imones",
+      "title": "Įmonių naujienos",
+      "items": [
+        {
+          "headline": "Anthropic pirmąją dieną Nasdaq-100 indekse krenta",
+          "tags": [
+            "ANT",
+            "QQQ"
+          ],
+          "text": "Penktadienį Anthropic akcija pakilo 12,78 % iki rekordinių 155,07 $ (rinkos vertė > 2 trln. $, +87 % nuo IPO kainos 83 $), prekybos apimtys išaugo daugiau nei keturis kartus. Pirmadienį, įtraukimo į Nasdaq-100 dieną, prieš prekybą akcija krito ≈ 2–3 %, atidarymo metu – ≈ 4,4 %, o apie 14:55 UTC prekiauta ≈ 140,9 $ (≈ −9 %; duomenys prekybos metu, šaltinių skaičiai skiriasi). JPMorgan indeksų fondų pirkimų poreikį vertino nuo ≈ 12,7–12,8 mlrd. $ iki ≈ 19 mlrd. $; Proactive Investors rašo, kad didžioji dalis pirkimų tikriausiai įvyko penktadienį. Kitas lock-up palengvinimas – sausio 5 d. (iki 303 mln. akcijų), vėliau – sausio 19 d. ir vasario 2 d.",
+          "why": "Reuters primena, kad tikėtini indeksų fondų pirkimai dažnai įkainojami iš anksto. Atskleidimas: turinį rengia Claude (Anthropic modelis), todėl pateikiami tik šaltinių faktai, be vertinimo.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "The Defiant: Anthropic +12,78 % iki rekordinių 155,07 $",
+              "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
+              "type": "media",
+              "published": "2026-12-18T22:00:00+00:00"
+            },
+            {
+              "name": "Proactive Investors (per Yahoo Finance): Anthropic krenta Nasdaq-100 debiuto dieną",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html",
+              "type": "media",
+              "published": "2026-12-21T13:37:00+00:00"
+            },
+            {
+              "name": "Reuters (per Business Recorder): Anthropic pirmoji diena Nasdaq-100",
+              "url": "https://www.brecorder.com/news/40454623/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test",
+              "type": "media",
+              "published": "2026-12-21T10:58:00+00:00"
+            },
+            {
+              "name": "TechFlow: Anthropic −9 %, ≈ 140,9 $",
+              "url": "https://www.techflowpost.com/en-US/newsletter/150726/anthropic-ant-o-drops-over-9-percent-to-140-9-usd",
+              "type": "media",
+              "published": "2026-12-21T14:55:00+00:00"
+            },
+            {
+              "name": "Lookonchain: JAV rinkos atidarymas, Anthropic −4,4 %",
+              "url": "https://www.lookonchain.com/feeds/86951",
+              "type": "media",
+              "published": "2026-12-21T14:40:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Alphabet kyla ≈ 4 % po pigesnio Gemini Helium modelio",
+          "tags": [
+            "GOOGL",
+            "GOOG"
+          ],
+          "text": "Penktadienį Google pradėjo diegti Gemini Helium modelį. Nepriklausomas vertintojas Artificial Analysis jam skyrė 55 balus – tiek pat, kiek Anthropic Claude Opus 5.5, o aukščiausiu samprotavimo režimu užduoties kaina buvo 3,80 $ prieš 11,99 $. Pirmadienį prieš prekybą Alphabet kilo ≈ 3,6–3,8 % (≈ 293 $; ≈ +13 % nuo trečiadienio žemumos 259 $). Be to, gruodžio 18 d. Pentagono pranešime nurodyta, kad Google JAV armijos debesijos užsakymo viršutinė riba padidinta 395,9 mln. $ iki 442,7 mln. $.",
+          "why": "Iki penktadienio Alphabet akcija per metus buvo ≈ −10 %. Pigesni modeliai stiprina kainų konkurenciją tarp DI kūrėjų. Atskleidimas: modelis lyginamas su Anthropic modeliu, o šį turinį rengia Claude – pateikiami tik šaltinių faktai.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Investing.com (per Yahoo Finance): Alphabet kyla po Gemini Helium",
+              "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html",
+              "type": "media",
+              "published": "2026-12-21T14:31:00+00:00"
+            },
+            {
+              "name": "FinanceFeeds: Alphabet, Gemini Helium ir JAV armijos sutartis",
+              "url": "https://financefeeds.com/alphabet-goog-stock-288-monday-gemini-helium-reviews-army-cloud-contract-bull-298-bear-272",
+              "type": "media",
+              "published": "2026-12-21T13:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Vistra, Amazon ir X-energy planuoja ≈ 1 GW mažųjų reaktorių projektą",
+          "tags": [
+            "VST",
+            "AMZN",
+            "branduolinė energetika"
+          ],
+          "text": "X-energy ir Vistra pasirašė bendro vystymo sutartį dėl iki 12 Xe-100 mažųjų modulinių reaktorių (iki 960 MW) Vistra Beaver Valley elektrinės teritorijoje Pensilvanijoje; plėtrą kartu finansuoja Amazon, kuri po galimybių studijos pasirašytų ilgalaikę elektros pirkimo sutartį. Galutinio investicinio sprendimo ir veikimo pradžios datos nenurodytos. Prieš prekybą Vistra kilo ≈ 5 %, X-energy – ≈ 12 %.",
+          "why": "Tai trečias X-energy ir Amazon projektas siekiant iki 2039 m. > 5 GW naujų branduolinių pajėgumų. Projektas dar ankstyvoje stadijoje – reikia galimybių studijos ir JAV branduolinio reguliuotojo leidimų.",
+          "status": "primary",
+          "sources": [
+            {
+              "name": "X-energy, Amazon, Vistra (GlobeNewswire): 1 GW SMR projektas Pensilvanijoje",
+              "url": "https://www.globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html",
+              "type": "primary",
+              "published": "2026-12-21T10:00:00+00:00"
+            },
+            {
+              "name": "Reuters (per Yahoo Finance): Wall Street ruošiasi kilti, Nasdaq-100 ateities sandoriai – 5 sav. aukštumoje",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
+              "type": "media",
+              "published": "2026-12-21T12:52:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Baltija: Invalda INVL moka dividendus, Vilniaus baldai paskelbė kalendorių",
+          "tags": [
+            "IVL1L",
+            "VBL1L",
+            "INF1T",
+            "CPA1T"
+          ],
+          "text": "Invalda INVL nuo gruodžio 22 d. moka 2,00 € akcijai dividendus už laikotarpį iki 2026 m. rugsėjo 30 d. (apskaitos diena – gruodžio 15 d.). Vilniaus baldai paskelbė 2027 fin. m. kalendorių: 3 mėn. rezultatai – gruodžio 31 d., 6 mėn. – kovo 31 d., 9 mėn. – birželio 30 d. Infortar gruodžio 14–18 d. įsigijo 881 savą akciją už ≈ 66,8–67,0 €, Coop Pank – 22 809 akcijas už ≈ 2,39–2,44 €.",
+          "why": "Savų akcijų supirkimas sumažina apyvartoje esančių akcijų skaičių; Infortar ir Coop Pank apimtys nedidelės.",
+          "status": "primary",
+          "sources": [
+            {
+              "name": "Invalda INVL (GlobeNewswire): dividendų mokėjimo tvarka",
+              "url": "https://www.globenewswire.com/news-release/2026/12/21/3425169/0/lt/invalda-invl-dividend%C5%B3-u%C5%BE-trumpesn%C4%AF-negu-finansiniai-metai-laikotarp%C4%AF-pasibaigus%C4%AF-2026-m-rugs%C4%97jo-30-d-mok%C4%97jimo-tvarka.html",
+              "type": "primary",
+              "published": "2026-12-21T14:00:00+00:00"
+            },
+            {
+              "name": "Vilniaus baldai (GlobeNewswire): 2027 fin. m. investuotojo kalendorius",
+              "url": "https://www.globenewswire.com/news-release/2026/12/21/3425307/0/lt/akcin%C4%97s-bendrov%C4%97s-vilniaus-baldai-investuotojo-kalendorius-2027-finansiniais-metais.html",
+              "type": "primary",
+              "published": "2026-12-21T14:00:00+00:00"
+            },
+            {
+              "name": "Infortar (GlobeNewswire): savų akcijų įsigijimas",
+              "url": "https://www.globenewswire.com/news-release/2026/12/21/3424863/0/en/aktsiaselts-infortar-own-share-acquisition-transactions.html",
+              "type": "primary",
+              "published": "2026-12-21T06:00:00+00:00"
+            },
+            {
+              "name": "Coop Pank (GlobeNewswire): savų akcijų įsigijimas",
+              "url": "https://www.globenewswire.com/news-release/2026/12/21/3425172/0/en/coop-pank-as-own-shares-acquisition-transactions.html",
+              "type": "primary",
+              "published": "2026-12-21T12:00:00+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obligacijos",
+      "title": "Obligacijos",
+      "items": [
+        {
+          "headline": "Kvartalas išperka obligacijas, nors termino pratęsimui buvo pritarta",
+          "tags": [
+            "Kvartalas",
+            "obligacijos"
+          ],
+          "text": "UAB „Kvartalas“ obligacijos (ISIN LT0000411167) išperkamos pradiniu terminu: kadangi gruodžio 19 d. – nedarbo diena, nominali vertė ir sukauptos palūkanos mokamos gruodžio 21 d. Bendrovė nusprendė nepasinaudoti obligacijų savininkų gruodžio 8 d. pritarimu pratęsti išpirkimo terminą.",
+          "why": "Investuotojams tai reiškia, kad pinigai grąžinami laiku, o ne vėliau, kaip leido pritartas pratęsimas.",
+          "status": "primary",
+          "sources": [
+            {
+              "name": "Kvartalas (GlobeNewswire): obligacijų išpirkimas",
+              "url": "https://www.globenewswire.com/news-release/2026/12/18/3424181/0/lt/prane%C5%A1imas-d%C4%97l-uab-kvartalas-obligacij%C5%B3-i%C5%A1pirkimo.html",
+              "type": "primary",
+              "published": "2026-12-18T06:56:00+00:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-22",
+      "text": "JAV vartotojų pasitikėjimas; Invalda INVL dividendų (2 €) išmokėjimas",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425169/0/lt/invalda-invl-dividend%C5%B3-u%C5%BE-trumpesn%C4%AF-negu-finansiniai-metai-laikotarp%C4%AF-pasibaigus%C4%AF-2026-m-rugs%C4%97jo-30-d-mok%C4%97jimo-tvarka.html"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "JAV PCE infliacija, III ketv. BVP; Ignitis grupės dividendų (0,40 €) ex-data",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Baltijos biržos nedirba (gruodžio 24–25 d.); JAV biržos – sutrumpinta diena",
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?page=2"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Vilniaus baldai 3 mėn. rezultatai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425307/0/lt/akcin%C4%97s-bendrov%C4%97s-vilniaus-baldai-investuotojo-kalendorius-2027-finansiniais-metais.html"
+    },
+    {
+      "date": "2027-01-05",
+      "text": "Antrasis Anthropic lock-up palengvinimas",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html"
+    },
+    {
+      "date": "2027-01-07",
+      "text": "Ignitis grupės dividendų išmokėjimas",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+    },
+    {
+      "date": "2027-01-11",
+      "text": "INVL Technology ir INVL Baltic Real Estate neeiliniai akcininkų susirinkimai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424406/0/lt/invl-technology-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-su%C5%A1aukimas-ir-sprendim%C5%B3-projektai-susirinkimo-darbotvark%C4%97s-klausimais.html"
+    },
+    {
+      "date": "2027-01-15",
+      "text": "MTU terminas apsispręsti dėl pasiūlymo Melrose",
+      "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-evaluates-possible-offer-for-melrose-industries/"
+    }
+  ]
+}

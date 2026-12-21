@@ -1,25 +1,7 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
-  {
-   "date": "2026-12-18",
-   "kind": "company",
-   "title": "Nasdaq-100 perbalansavimo sandoriai (uždarymo aukcionas)",
-   "symbols": [
-    "NASDAQ:QQQ",
-    "NASDAQ:ANT",
-    "NASDAQ:CRWV"
-   ],
-   "url": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
-  },
-  {
-   "date": "2026-12-18",
-   "kind": "macro",
-   "title": "Japonijos banko sprendimas",
-   "symbols": [],
-   "url": "https://stocknow.ai/en/breaking-news/vzdapzajyyms9hmqtt5fhvhs/newsquawk-daily-us-opening-news-16th-december-2026"
-  },
   {
    "date": "2026-12-21",
    "kind": "company",
@@ -33,20 +15,23 @@
   },
   {
    "date": "2026-12-21",
-   "kind": "dividend",
-   "title": "SAF Tehnika (1,05 €) ir DelfinGroup (0,0326 €) dividendų išmokėjimas",
+   "kind": "macro",
+   "title": "JAV Atstovų rūmai svarsto Senato priimtą lustų eksporto kontrolės paketą (S. 6088)",
    "symbols": [
-    "OMXRSE:SAF1R",
-    "OMXRSE:DGR1R"
+    "NASDAQ:NVDA",
+    "NASDAQ:AMD",
+    "NASDAQ:QCOM"
    ],
-   "url": "https://nasdaqbaltic.com/statistics/en/dividends"
+   "url": "https://financefeeds.com/nvidia-nvda-stock-141-monday-senate-passes-chip-export-bills-house-vote-next-bull-150-bear-123/"
   },
   {
-   "date": "2026-12-21",
-   "kind": "macro",
-   "title": "Įsigalioja nauja Japonijos banko palūkanų norma (1,5 %)",
-   "symbols": [],
-   "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+   "date": "2026-12-22",
+   "kind": "dividend",
+   "title": "Invalda INVL dividendų (2,00 €) išmokėjimas",
+   "symbols": [
+    "OMXVSE:IVL1L"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425169/0/lt/invalda-invl-dividend%C5%B3-u%C5%BE-trumpesn%C4%AF-negu-finansiniai-metai-laikotarp%C4%AF-pasibaigus%C4%AF-2026-m-rugs%C4%97jo-30-d-mok%C4%97jimo-tvarka.html"
   },
   {
    "date": "2026-12-23",
@@ -60,9 +45,25 @@
   {
    "date": "2026-12-23",
    "kind": "macro",
-   "title": "JAV PCE infliacija ir III ketv. BVP; įsigalioja naujos ECB palūkanos",
+   "title": "JAV PCE infliacija (lapkritis), III ketv. BVP; įsigalioja naujos ECB palūkanos",
    "symbols": [],
    "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "macro",
+   "title": "Baltijos biržos nedirba (gruodžio 24–25 d.); JAV biržos – sutrumpinta diena",
+   "symbols": [],
+   "url": "https://nasdaqbaltic.com/statistics/en/calendar?page=2"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "earnings",
+   "title": "Vilniaus baldai 3 mėn. rezultatai",
+   "symbols": [
+    "OMXVSE:VBL1L"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/21/3425307/0/lt/akcin%C4%97s-bendrov%C4%97s-vilniaus-baldai-investuotojo-kalendorius-2027-finansiniais-metais.html"
   },
   {
    "date": "2027-01-05",
@@ -92,13 +93,13 @@
    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424406/0/lt/invl-technology-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-su%C5%A1aukimas-ir-sprendim%C5%B3-projektai-susirinkimo-darbotvark%C4%97s-klausimais.html"
   },
   {
-   "date": "2027-01-19",
+   "date": "2027-01-15",
    "kind": "company",
-   "title": "Dar vienas Anthropic akcijų lock-up palengvinimas",
+   "title": "MTU terminas apsispręsti dėl pasiūlymo Melrose",
    "symbols": [
-    "NASDAQ:ANT"
+    "XETR:MTX"
    ],
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262354340-stock-tech-anthropic-ant-ipo-jpmorgan-140-tradingkey"
+   "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-evaluates-possible-offer-for-melrose-industries/"
   },
   {
    "date": "2027-01-28",
@@ -108,16 +109,193 @@
     "OMXVSE:TEL1L"
    ],
    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422605/0/lt/telia-lietuva-veiklos-rezultat%C5%B3-skelbimo-2027-m-datos.html"
-  },
-  {
-   "date": "2027-02-04",
-   "kind": "macro",
-   "title": "ECB ir Anglijos banko palūkanų sprendimai",
-   "symbols": [],
-   "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/"
   }
  ],
  "stories": [
+  {
+   "id": "anthropic-nasdaq100-2026-12-21",
+   "date": "2026-12-21",
+   "kind": "company",
+   "title": "Anthropic pirmąją dieną Nasdaq-100 indekse krenta po rekordinio penktadienio",
+   "symbols": [
+    "NASDAQ:ANT",
+    "NASDAQ:QQQ",
+    "NASDAQ:CRWV"
+   ],
+   "lead": "Gruodžio 21 d. Anthropic oficialiai įtraukta į Nasdaq-100 (vietoj CoreWeave). Penktadienį akcija pakilo beveik 13 % iki rekordo, o pirmadienį prekybos metu krito ≈ 5–9 %.",
+   "facts": [
+    "Gruodžio 18 d. uždarymas – 155,07 $ (+12,78 %), šešta kilimo diena iš eilės; rinkos vertė ≈ 2,07 trln. $, +87 % nuo IPO kainos (83 $).",
+    "Gruodžio 21 d.: prieš prekybą ≈ −2–3 %, atidarymo metu ≈ −4,4 %, apie 14:55 UTC ≈ 140,9 $ (≈ −9 %); skaičiai skirtinguose šaltiniuose skiriasi.",
+    "JPMorgan: numatomas svoris indekse ≈ 2,78 %, pasyvi paklausa ≈ 12,8 mlrd. $ (kitame įvertyje – iki ≈ 19 mlrd. $); Invesco QQQ valdo ≈ 470 mlrd. $.",
+    "Lock-up: gruodžio 15 d. – iki 303 mln. akcijų, sausio 5 d. – dar iki 303 mln., sausio 19 d. ir vasario 2 d. – po ≈ 353 mln.; iš viso > 1,3 mlrd. akcijų per mėnesį.",
+    "Penkių JAV valstijų finansų pareigūnai anksčiau ragino indeksų sudarytojus atidėti įtraukimą dėl svyravimų rizikos."
+   ],
+   "pro": [
+    {
+     "who": "Reuters",
+     "text": "Pasyvieji fondai atneša milijardus dolerių paklausos, o investuotojai Anthropic po IPO vertina palankiau nei SpaceX.",
+     "source": "Reuters (per Business Recorder)"
+    },
+    {
+     "who": "Morgan Stanley, Goldman Sachs",
+     "text": "Mato galimybę bendrovei užimti vis didesnę įmonių technologijų išlaidų dalį.",
+     "source": "Investing.com; Invezz"
+    }
+   ],
+   "con": [
+    {
+     "who": "Reuters",
+     "text": "Indeksų pirkimai dažnai įkainojami iš anksto, todėl jų poveikis po įtraukimo būna ribotas.",
+     "source": "Reuters (per Business Recorder)"
+    },
+    {
+     "who": "Invezz",
+     "text": "Didelės lock-up pabaigos gali išbandyti investuotojų apetitą, o rizikos fondų arbitražas – didinti spaudimą.",
+     "source": "Invezz"
+    }
+   ],
+   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl apie Anthropic pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "The Defiant: Anthropic +12,78 % iki rekordinių 155,07 $",
+     "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
+     "published": "2026-12-18"
+    },
+    {
+     "name": "Proactive Investors (per Yahoo Finance): Anthropic krenta Nasdaq-100 debiuto dieną",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "Reuters (per Business Recorder): Anthropic pirmoji diena Nasdaq-100",
+     "url": "https://www.brecorder.com/news/40454623/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "Invezz: kodėl Anthropic akcija krenta prieš Nasdaq-100",
+     "url": "https://invezz.com/news/2026/12/21/why-is-anthropic-stock-falling-ahead-of-its-nasdaq-100-inclusion/",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "TechFlow: Anthropic −9 %, ≈ 140,9 $",
+     "url": "https://www.techflowpost.com/en-US/newsletter/150726/anthropic-ant-o-drops-over-9-percent-to-140-9-usd",
+     "published": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "lustu-eksportas-senatas-2026-12-20",
+   "date": "2026-12-21",
+   "kind": "macro",
+   "title": "Senatas priėmė DI lustų eksporto kontroles, sprendimas – Atstovų rūmuose",
+   "symbols": [
+    "NASDAQ:NVDA",
+    "NASDAQ:AMD",
+    "NASDAQ:QCOM",
+    "NASDAQ:INTC"
+   ],
+   "lead": "Sekmadienį Senatas be prieštaravimų priėmė lustų eksporto kontrolės paketą, parengtą po skandalo dėl Nvidia lustų patekimo į Kiniją. Pirmadienį jį svarsto Atstovų rūmai.",
+   "facts": [
+    "S. 6088 (Export Controls Modernization Act) apjungia AI OVERWATCH, Chip Security ir MATCH aktus; CNBC duomenimis, įtrauktos ir didesnės baudos už pažeidimus.",
+    "Draudžiamas galingiausių DI lustų eksportas į Kiniją, Iraną ir kitas priešiškas šalis, reikalaujama sekti pažangių lustų buvimo vietą, spaudžiami sąjungininkai neparduoti Kinijai lustų gamybos įrangos.",
+    "Atstovų rūmai balsuoja pagreitinta tvarka – reikia 2/3 balsų; pakeitus tekstą Senatas turėtų balsuoti iš naujo, o naujas Kongresas renkasi sausio 3 d.",
+    "Nvidia gruodžio 18 d. uždarė 141,22 $ (+2,5 %), pirmadienį ryte kilo ≈ 1,3–2,2 %; Qualcomm prieš prekybą ≈ −1,8 %."
+   ],
+   "pro": [
+    {
+     "who": "Sen. Elizabeth Warren",
+     "text": "Įstatymą vadina svarbiu žingsniu, kad pažangios JAV technologijos nepatektų Kinijai.",
+     "source": "TechCrunch"
+    },
+    {
+     "who": "TradingKey",
+     "text": "Poveikis Nvidia pelnui gali būti ribotas, nes jos prognozė jau neapima duomenų centrų lustų pajamų iš Kinijos.",
+     "source": "TradingKey (per HK MoneyClub)"
+    }
+   ],
+   "con": [
+    {
+     "who": "KeyBanc",
+     "text": "Kinijos H200 lustų paklausą vertino ≈ 30 mlrd. $ – griežtesnės taisyklės šias pajamas nukeltų dar toliau.",
+     "source": "FinanceFeeds"
+    },
+    {
+     "who": "Startup Fortune",
+     "text": "Galutinis rezultatas Atstovų rūmuose nėra užtikrintas – projektas gali būti atidėtas iki 2027 m.",
+     "source": "FinanceFeeds"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "TechCrunch: JAV Senatas priėmė naujas lustų eksporto kontroles",
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "published": "2026-12-20"
+    },
+    {
+     "name": "FinanceFeeds: Nvidia, Senato lustų įstatymai ir Atstovų rūmų balsavimas",
+     "url": "https://financefeeds.com/nvidia-nvda-stock-141-monday-senate-passes-chip-export-bills-house-vote-next-bull-150-bear-123/",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "TradingKey (per HK MoneyClub): lustų akcijos prieš Atstovų rūmų balsavimą",
+     "url": "https://www.hkmoneyclub.com/en/2026/12/21/chip-stocks-fall-broadly-ahead-of-house-vote-as-nvidia-rises-2/",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "Quartz: Senatas priėmė DI lustų eksporto kontroles",
+     "url": "https://qz.com/congress-ai-chip-export-controls-nvidia-scandal-house-122026",
+     "published": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "alphabet-gemini-helium-2026-12-21",
+   "date": "2026-12-21",
+   "kind": "company",
+   "title": "Alphabet kyla po Gemini Helium: panašūs rezultatai už mažesnę kainą",
+   "symbols": [
+    "NASDAQ:GOOGL",
+    "NASDAQ:GOOG",
+    "NASDAQ:ANT"
+   ],
+   "lead": "Penktadienį Google pradėjo diegti naują Gemini Helium modelį. Nepriklausomame vertinime jis pasiekė tokį patį rezultatą kaip Anthropic Claude Opus 5.5, bet pigiau; pirmadienį Alphabet prieš prekybą kilo ≈ 4 %.",
+   "facts": [
+    "Artificial Analysis indekse abu modeliai surinko po 55 balus; aukščiausiu samprotavimo režimu užduoties kaina – 3,80 $ (Helium) ir 11,99 $ (Claude).",
+    "Numatytuoju režimu Helium pasiekė geriausią pirmtako Gemini Hydrogen rezultatą 37 % pigiau; CNBC duomenimis, jis 25 % pigesnis už panašius OpenAI ir Anthropic modelius.",
+    "Alphabet prieš prekybą ≈ +3,6–3,8 % (≈ 293 $), ≈ +13 % nuo trečiadienio žemumos; iki penktadienio per metus ≈ −10 %.",
+    "Gruodžio 18 d. Pentagono pranešimu, Google JAV armijos debesijos užsakymo riba padidinta iki 442,7 mln. $."
+   ],
+   "pro": [
+    {
+     "who": "Naved Khan (B. Riley)",
+     "text": "Pigesnių modelių ir reklamos patobulinimų AI Mode derinį vadina įžvalgiu žingsniu.",
+     "source": "Investing.com (per Yahoo Finance)"
+    }
+   ],
+   "con": [
+    {
+     "who": "Brian White (Monness Crespi Hardt)",
+     "text": "Google pozicijos reklamoje ir debesijoje stiprios, tačiau milžiniškos kapitalo išlaidos, jo nuomone, nėra tvarios.",
+     "source": "Investing.com (per Yahoo Finance)"
+    }
+   ],
+   "disclosure": "Istorijoje lyginamas Anthropic modelis. InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic, todėl pateikiami tik šaltinių faktai ir trečiųjų šalių nuomonės, be savo vertinimo.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Investing.com (per Yahoo Finance): Alphabet kyla po Gemini Helium",
+     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "FinanceFeeds: Alphabet, Gemini Helium ir JAV armijos sutartis",
+     "url": "https://financefeeds.com/alphabet-goog-stock-288-monday-gemini-helium-reviews-army-cloud-contract-bull-298-bear-272",
+     "published": "2026-12-21"
+    }
+   ]
+  },
   {
    "id": "micron-rezultatai-2026-12-18",
    "date": "2026-12-18",
@@ -185,287 +363,6 @@
     {
      "name": "LRT „Biržos laikmatis“: JAV akcijų biržose vakar fiksuotas stiprus augimas",
      "url": "https://www.lrt.lt/naujienos/verslas/4/3148092/birzos-laikmatis-jav-akciju-birzose-vakar-fiksuotas-stiprus-augimas",
-     "published": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "id": "boj-2026-12-18",
-   "date": "2026-12-18",
-   "kind": "macro",
-   "title": "Japonijos bankas pakėlė palūkanas iki 1,5 % – daugiausia nuo 1995 m.",
-   "symbols": [],
-   "lead": "Japonijos bankas trečią kartą šiemet padidino palūkanas, tačiau du valdybos nariai balsavo prieš. Valdytojas K. Ueda tolesnio tempo nenurodė, todėl jena reagavo vos pastebimai.",
-   "facts": [
-    "Norma pakelta 0,25 p. p. iki 1,5 %, galioja nuo gruodžio 21 d.; balsavimas 7–2.",
-    "Prieš balsavo T. Asada ir A. Sato – tie patys nariai, kurie nepritarė ir rugsėjį.",
-    "K. Ueda: iš anksto nustatyto tempo nėra; svarbūs bus pavasario darbo užmokesčio derybų rezultatai ir valiutos kurso poveikis infliacijai.",
-    "Jena sustiprėjo iki ≈ 160,9 už dolerį, bet vėliau grįžo iki ≈ 161,4–161,6.",
-    "Kėlimą skatina darbo jėgos trūkumas, su Irano karu susijusios energijos kainos ir silpna jena; III ketv. Japonijos ekonomika traukėsi."
-   ],
-   "pro": [
-    {
-     "who": "Japonijos banko dauguma (7 nariai)",
-     "text": "Finansinės sąlygos, jų vertinimu, išlieka palankios, todėl palūkanas galima toliau kelti palaipsniui.",
-     "source": "Babypips"
-    },
-    {
-     "who": "Steven Tecson (FXStreet)",
-     "text": "„Palankių sąlygų“ formuluotę vertina kaip ženklą, kad kėlimai tęsis lėtu tempu.",
-     "source": "FXStreet"
-    }
-   ],
-   "con": [
-    {
-     "who": "Toichiro Asada (BOJ valdyba)",
-     "text": "Norėjo daugiau laiko įvertinti ankstesnių kėlimų poveikį, kuris pasireiškia su vėlavimu.",
-     "source": "Babypips"
-    },
-    {
-     "who": "Ayano Sato (BOJ valdyba)",
-     "text": "Ekonomikos rizikos, jos nuomone, padidėjo abiem kryptimis, todėl politiką kol kas reikėjo palikti.",
-     "source": "Babypips"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Babypips: BOJ pakėlė iki 1,50 %",
-     "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18",
-     "published": "2026-12-18"
-    },
-    {
-     "name": "FXStreet: kodėl jena nesustiprėjo po BOJ kėlimo",
-     "url": "https://www.fxstreet.com/analysis/the-boj-hiked-to-15-and-usd-jpy-moved-just-63-pips-heres-why-the-yen-didnt-rally-202612181403",
-     "published": "2026-12-18"
-    },
-    {
-     "name": "LRT „Biržos laikmatis“: JAV akcijų biržose vakar fiksuotas stiprus augimas",
-     "url": "https://www.lrt.lt/naujienos/verslas/4/3148092/birzos-laikmatis-jav-akciju-birzose-vakar-fiksuotas-stiprus-augimas",
-     "published": "2026-12-18"
-    }
-   ]
-  },
-  {
-   "id": "anthropic-rekordas-2026-12-16",
-   "date": "2026-12-18",
-   "kind": "company",
-   "title": "Anthropic: rekordai nepaisant lock-up pabaigos, artėja Nasdaq-100",
-   "symbols": [
-    "NASDAQ:ANT",
-    "NASDAQ:QQQ"
-   ],
-   "lead": "Pirmąją lock-up pabaigos dieną Anthropic akcija kilo 4,9 %, o trečiadienį prieš prekybą pasiekė rekordą. Bloomberg ir Invezz augimą sieja su gandais apie naują modelį, kurių bendrovė nepatvirtino, ir su analitikų vertinimais.",
-   "facts": [
-    "Gruodžio 18 d. prieš prekybą – naujas rekordas 140,99 $ (+68 % nuo IPO kainos); TradingKey cituoja JPMorgan įvertį ≈ 12,7 mlrd. $ indeksų fondų pirkimų uždarymo aukcione (kitur nurodyta ≈ 19 mlrd. $).",
-    "Gruodžio 15 d. uždarymas – 129,22 $ (+4,9 %); gruodžio 16 d. prieš prekybą – rekordinis 133,75 $ (IPO kaina – 83 $).",
-    "Parduoti tapo galima iki 303 mln. akcijų (≈ 2,2 % visų); antrasis palengvinimas – 2027 m. sausio 5 d.",
-    "Nuo lapkričio 25 d. žemumos (73,85 $) – > +80 %.",
-    "Invezz: bendrovė yra nurodžiusi, kad kito pažangiausio modelio išankstinis mokymas atidėtas iki ne anksčiau kaip 2027 m. sausio; socialiniuose tinkluose minimas modelis oficialiai nepaskelbtas.",
-    "Gruodžio 14 d. pradėti vertinimai: Citi – 185 $, Morgan Stanley – 175 $, Jefferies – 165 $, Goldman Sachs – 164 $, UBS – 160 $, Barclays – 148 $.",
-    "Gruodžio 21 d. įtraukiama į Nasdaq-100; kiti lock-up palengvinimai – 2027 m. sausio 5 ir 19 d."
-   ],
-   "pro": [
-    {
-     "who": "Morgan Stanley, Goldman Sachs",
-     "text": "Mato galimybę Anthropic užimti vis didesnę įmonių technologijų išlaidų dalį; Morgan Stanley ją laiko pagrindiniu pasirinkimu.",
-     "source": "Investing.com; Invezz"
-    },
-    {
-     "who": "Hebe Chen (Vantage Global Prime)",
-     "text": "Susidomėjimas Anthropic rodo, kad optimizmas dėl DI išlieka, nors investuotojai tampa išrankesni.",
-     "source": "Bloomberg"
-    },
-    {
-     "who": "Reuters",
-     "text": "Įtraukimas į Nasdaq-100 paprastai sukelia indeksų fondų pirkimų bangą.",
-     "source": "Reuters (per Investing.com)"
-    }
-   ],
-   "con": [
-    {
-     "who": "Investing.com (F. DeMatteo)",
-     "text": "Primena milžiniškas skaičiavimo išlaidas, aršią konkurenciją ir vertinimą, kuris palieka mažai vietos nusivylimui.",
-     "source": "Investing.com"
-    },
-    {
-     "who": "Barclays; JPMorgan (S. Chatterjee)",
-     "text": "Barclays įspėja dėl lėtesnio įmonių pritaikymo ir duomenų centrų vėlavimų; JPMorgan lock-up vadina reikšminga, nors laikina, pasiūlos rizika.",
-     "source": "Invezz"
-    },
-    {
-     "who": "TradingKey",
-     "text": "Primena, kad prieš įtraukimą į indeksą įvykęs kilimas po įtraukimo dažnai susilpnėja, o lock-up pabaigos gali didinti svyravimus.",
-     "source": "TradingKey"
-    }
-   ],
-   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl čia pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
-   "status": "media",
-   "sources": [
-    {
-     "name": "Investing.com (per Yahoo Finance): Anthropic rinka",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-market-just-living-143138850.html",
-     "published": "2026-12-16"
-    },
-    {
-     "name": "Bloomberg (per Yahoo Finance): Anthropic veda DI akcijų atšokimą",
-     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-leads-ai-stock-rebound-050453640.html",
-     "published": "2026-12-16"
-    },
-    {
-     "name": "Invezz: Anthropic kyla dėl gandų apie naują modelį",
-     "url": "https://invezz.com/en-ae/news/2026/12/16/anthropic-shares-jump-4percent-overnight-over-new-model-buzz/",
-     "published": "2026-12-16"
-    },
-    {
-     "name": "TradingKey: Anthropic viršijo 140 $ prieš Nasdaq-100",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262354340-stock-tech-anthropic-ant-ipo-jpmorgan-140-tradingkey",
-     "published": "2026-12-18"
-    },
-    {
-     "name": "Reuters (per Investing.com): Anthropic įtraukiama į Nasdaq-100",
-     "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
-     "published": "2026-12-11"
-    }
-   ]
-  },
-  {
-   "id": "ecb-boe-2026-12-17",
-   "date": "2026-12-17",
-   "kind": "macro",
-   "title": "ECB pakėlė palūkanas iki 2,75 %, Anglijos bankas – paliko 4 %",
-   "symbols": [],
-   "lead": "ECB trečią kartą šiemet padidino palūkanas dėl užsitęsusio energijos kainų šoko ir pakėlė infliacijos prognozes. Anglijos bankas, priešingai nei tikėjosi rinkos, palūkanų nekeitė, bet balsavimas buvo itin artimas – 5 prieš 4.",
-   "facts": [
-    "ECB indėlių norma – 2,75 % (+0,25 p. p.), refinansavimo – 2,90 %; galioja nuo gruodžio 23 d. Nuo birželio – +0,75 p. p.",
-    "ECB ekspertai 2027 m. infliacijos prognozę pakėlė nuo 2,5 % iki 3,1 %; 2028 m. – 2,3 %, 2029 m. – 2,0 %.",
-    "ECB nesiįsipareigoja tolesnei krypčiai; lapkričio euro zonos infliacija – 3,7 %.",
-    "Anglijos bankas paliko 4 %: už kėlimą iki 4,25 % balsavo M. Greene, C. Lombardelli, C. Mann ir H. Pill. Prieš sprendimą rinkos kėlimo tikimybę vertino ≈ 90 %.",
-    "Abiejų bankų kiti sprendimai – 2027 m. vasario 4 d.; Ch. Lagarde tai bus paskutinis posėdis prieš pasitraukimą."
-   ],
-   "pro": [
-    {
-     "who": "Carsten Brzeski (ING)",
-     "text": "Mano, kad šis kėlimas gali būti paskutinis ir 2027 m. papildomų ECB kėlimų neprireiks.",
-     "source": "AP"
-    },
-    {
-     "who": "Anglijos banko dauguma (5 nariai)",
-     "text": "Duomenys nuo lapkričio, jų teigimu, nepateisina antro kėlimo iš eilės; A. Taylor tolesniam griežtinimui norėtų naujų rizikos įrodymų.",
-     "source": "The Private Banker"
-    }
-   ],
-   "con": [
-    {
-     "who": "Rinkos kainodara (per SEB analitiką L. Mickų)",
-     "text": "Prieš sprendimą rinka ≈ 80 % tikimybe vertino dar vieną ECB kėlimą kitų metų viduryje.",
-     "source": "LRT"
-    },
-    {
-     "who": "BoE mažuma; D. Ramsden",
-     "text": "Keturi nariai norėjo kelti jau dabar, o D. Ramsden rašė, kad tikriausiai prireiks bent dar vieno kėlimo.",
-     "source": "The Private Banker"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "AP (per News4Jax): ECB pakėlė palūkanas 0,25 p. p.",
-     "url": "https://www.news4jax.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/",
-     "published": "2026-12-17"
-    },
-    {
-     "name": "StockAnalysis: ECB sprendimas ir naujos prognozės",
-     "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
-     "published": "2026-12-17"
-    },
-    {
-     "name": "The Private Banker: BoE paliko 4 % (5–4)",
-     "url": "https://leprivatebanker.com/2026/12/17/bank-of-england-holds-rates-at-4-in-a-5-4-vote-as-four-members-back-a-hike-leaving-a-february-increase-possible/",
-     "published": "2026-12-17"
-    },
-    {
-     "name": "LRT „Biržos laikmatis“: rinkos laukia ECB palūkanų didinimo",
-     "url": "https://www.lrt.lt/naujienos/verslas/4/3147183/birzos-laikmatis-rinkos-siandien-laukia-ecb-palukanu-didinimo",
-     "published": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "id": "nvidia-anthropic-finansavimas-2026-12-17",
-   "date": "2026-12-17",
-   "kind": "company",
-   "title": "Nvidia šoktelėjo: galimas Anthropic 17 mlrd. $ lustų finansavimas ir Lutnicko liudijimas",
-   "symbols": [
-    "NASDAQ:NVDA",
-    "NASDAQ:ANT",
-    "NASDAQ:AMD",
-    "NASDAQ:INTC"
-   ],
-   "lead": "Bloomberg pranešė, kad Anthropic derasi dėl ≈ 17 mlrd. $ paskolos Nvidia lustams pirkti – tai būtų pirmas Nvidia finansavimo platformos sandoris. Ketvirtadienį Nvidia kilo ≈ 7–8 %, tuo pat metu Senate liudijo prekybos sekretorius H. Lutnickas dėl lustų eksporto į Kiniją.",
-   "facts": [
-    "Derybos ankstyvos; paskolą organizuotų Goldman Sachs, Apollo ir Blackstone, sąlygos gali keistis; Anthropic, bankai ir Nvidia nekomentavo.",
-    "Nvidia rugpjūtį su šešiomis investicinėmis bendrovėmis pasirašė memorandumus, siekdama pritraukti > 500 mlrd. $ išorės kapitalo DI infrastruktūrai; J. Huangas minėjo, kad Nvidia gali garantuoti iki 25 % sandorio.",
-    "Nvidia gruodžio 16 d. užsidarė 123,28 $ (+3,4 %), gruodžio 17 d. – 137,77 $ (+11,75 %), daugiausia nuo J. Huango grąžinimo; akcija vis dar > 40 % žemiau spalio 6 d. piko.",
-    "Senato posėdyje H. Lutnickas teigė, kad eksporto taisykles kontroliavo ministerija; senatoriai (E. Warren, M. Warner) klausė apie Nvidia vaidmenį rengiant taisykles.",
-    "Vakare generalinis prokuroras T. Blanche pareiškė, kad DOJ neturi įrodymų apie J. Huango nusikaltimus; gruodžio 18 d. Nvidia krito kartu su lustų sektoriumi po Micron rezultatų.",
-    "Nvidia yra Anthropic investuotoja (≈ 10 mlrd. $ per lapkričio IPO metu vykusį privatų platinimą)."
-   ],
-   "pro": [
-    {
-     "who": "Vivek Arya (Bank of America)",
-     "text": "Nepriklausomai finansuojami užsakymai galėtų sumažinti nerimą dėl „ratu“ finansuojamos paklausos.",
-     "source": "TheStreet (per Invezz)"
-    },
-    {
-     "who": "R. Maglangit (TIKR)",
-     "text": "Didžiąją riziką prisiimtų išorės skolintojai, o Nvidia gautų pinigus greičiau – tai palanku jos pinigų srautams.",
-     "source": "TIKR (per Yahoo Finance)"
-    }
-   ],
-   "con": [
-    {
-     "who": "Mark Lipacis (Evercore ISI)",
-     "text": "DI debesijos bendrovių finansavimo sunkumai didina riziką Nvidia ilgalaikėms pajamų prognozėms.",
-     "source": "MarketWatch (per Invezz)"
-    },
-    {
-     "who": "Mohamed El-Erian (Allianz)",
-     "text": "Įspėja, kad jei Nvidia mažintų savo, kaip DI finansuotojos, vaidmenį, labiausiai nukentėtų silpniausios grandys.",
-     "source": "CNBC (per TIKR)"
-    }
-   ],
-   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl apie Anthropic pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
-   "status": "media",
-   "sources": [
-    {
-     "name": "The Next Web (pagal Bloomberg): Anthropic derasi dėl 17 mlrd. $ paskolos Nvidia lustams",
-     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
-     "published": "2026-12-16"
-    },
-    {
-     "name": "Yahoo Finance: Nvidia ir lustų akcijos kyla",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html",
-     "published": "2026-12-17"
-    },
-    {
-     "name": "Invezz: kodėl Anthropic 17 mlrd. $ sandoris svarbus Nvidia",
-     "url": "https://invezz.com/za/news/2026/12/17/why-anthropics-dollar17-billion-chip-deal-could-be-a-game-changer-for-nvidia",
-     "published": "2026-12-17"
-    },
-    {
-     "name": "TIKR (per Yahoo Finance): Anthropic paskola ir Nvidia pinigų srautai",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-talks-borrow-17-billion-204530743.html",
-     "published": "2026-12-16"
-    },
-    {
-     "name": "PBS NewsHour: H. Lutnicko liudijimas Senate (tiesiogiai)",
-     "url": "https://www.pbs.org/newshour/politics/live-updates-commerce-secretary-lutnick-testifies-in-senate-hearing-on-ai-chips-and-china",
-     "published": "2026-12-17"
-    },
-    {
-     "name": "Unbiased Headlines: Nvidia +11,75 % po Lutnicko liudijimo, T. Blanche pareiškimas",
-     "url": "https://unbiasedheadlines.com/article/nvidia-closed-1175-higher-after-lutnick-hearing-as-blanche-says-doj-has-no",
      "published": "2026-12-18"
     }
    ]

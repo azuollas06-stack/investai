@@ -1,35 +1,40 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-12-18",
-   "direction": "mixed",
-   "move": "+11,75 % gruodžio 17 d. (137,77 $); penktadienį – kritimas su lustų sektoriumi",
-   "headline": "Šuolis po H. Lutnicko liudijimo ir žinių apie Anthropic finansavimą; penktadienį – atsitraukimas po Micron",
+   "date": "2026-12-21",
+   "direction": "up",
+   "move": "+2,5 % gruodžio 18 d. (141,22 $); ≈ +1,3–2,2 % gruodžio 21 d. ryte",
+   "headline": "Kyla prieš Atstovų rūmų balsavimą dėl lustų eksporto kontrolės",
    "points": [
-    "Gruodžio 17 d. uždarymas – 137,77 $ (+11,75 %); Nasdaq-100 tą dieną +4,4 %, puslaidininkių sektorius ≈ +9,5 %.",
-    "H. Lutnickas Senate teigė nežinantis įrodymų, kad J. Huangas būtų kėlęs grėsmę JAV saugumui; generalinis prokuroras T. Blanche pareiškė, kad DOJ neturi įrodymų apie J. Huango nusikaltimus.",
-    "Bloomberg (gruodžio 16 d.): Anthropic derasi su skolintojais dėl ≈ 17 mlrd. $ Nvidia lustams pirkti; sandoris nebaigtas.",
-    "Po prekybos akcija krito 2,7 % (134,05 $), gruodžio 18 d. krito kartu su AMD, Broadcom ir Intel po Micron rezultatų."
+    "Gruodžio 17 d. +11,75 %, gruodžio 18 d. uždarė 141,22 $ (+2,5 %).",
+    "Gruodžio 20 d. Senatas be prieštaravimų priėmė S. 6088: draudžiamas galingiausių DI lustų eksportas į Kiniją, reikalaujama sekti lustų buvimo vietą; gruodžio 21 d. projektą svarsto Atstovų rūmai (reikia 2/3 balsų).",
+    "Atidarymo metu Nvidia buvo ≈ +2,2 %, o Qualcomm, AMD ir Intel prieš prekybą krito.",
+    "TradingKey: naujausia Nvidia prognozė jau neapima duomenų centrų lustų pajamų iš Kinijos."
    ],
-   "context": "Akcija vis dar daugiau nei 40 % žemiau spalio 6 d. piko. Turinį rengia Claude (Anthropic modelis) – pateikiami tik faktai, be vertinimo.",
+   "context": "Jei Atstovų rūmai pakeistų tekstą, Senatas turėtų balsuoti iš naujo; naujas Kongresas renkasi sausio 3 d.",
    "status": "media",
    "sources": [
     {
-     "name": "Unbiased Headlines: Nvidia +11,75 % po Lutnicko liudijimo, T. Blanche pareiškimas",
-     "url": "https://unbiasedheadlines.com/article/nvidia-closed-1175-higher-after-lutnick-hearing-as-blanche-says-doj-has-no",
-     "published": "2026-12-18"
+     "name": "FinanceFeeds: Nvidia, Senato lustų įstatymai ir Atstovų rūmų balsavimas",
+     "url": "https://financefeeds.com/nvidia-nvda-stock-141-monday-senate-passes-chip-export-bills-house-vote-next-bull-150-bear-123/",
+     "published": "2026-12-21"
     },
     {
-     "name": "LRT „Biržos laikmatis“: JAV akcijų biržose vakar fiksuotas stiprus augimas",
-     "url": "https://www.lrt.lt/naujienos/verslas/4/3148092/birzos-laikmatis-jav-akciju-birzose-vakar-fiksuotas-stiprus-augimas",
-     "published": "2026-12-18"
+     "name": "TechCrunch: JAV Senatas priėmė naujas lustų eksporto kontroles",
+     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+     "published": "2026-12-20"
     },
     {
-     "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
-     "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
-     "published": "2026-12-18"
+     "name": "TradingKey (per HK MoneyClub): lustų akcijos prieš Atstovų rūmų balsavimą",
+     "url": "https://www.hkmoneyclub.com/en/2026/12/21/chip-stocks-fall-broadly-ahead-of-house-vote-as-nvidia-rises-2/",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "Lookonchain: JAV rinkos atidarymas, Anthropic −4,4 %",
+     "url": "https://www.lookonchain.com/feeds/86951",
+     "published": "2026-12-21"
     }
    ]
   },
@@ -97,54 +102,63 @@
    ]
   },
   "NASDAQ:ANT": {
-   "date": "2026-12-18",
-   "direction": "up",
-   "move": "Rekordas 140,99 $ gruodžio 18 d. prieš prekybą (+2 %); +68 % nuo IPO kainos (83 $)",
-   "headline": "Nauji rekordai prieš įtraukimą į Nasdaq-100 gruodžio 21 d.",
+   "date": "2026-12-21",
+   "direction": "down",
+   "move": "+12,78 % gruodžio 18 d. (rekordas 155,07 $); gruodžio 21 d. prekybos metu ≈ −5–9 % (≈ 141 $)",
+   "headline": "Krenta pirmąją dieną Nasdaq-100 indekse po šešių dienų kilimo",
    "points": [
-    "Gruodžio 18 d. prieš prekybą akcija pirmą kartą viršijo 140 $ (maksimumas 140,99 $).",
-    "TradingKey cituoja JPMorgan įvertį, kad indeksų fondai uždarymo aukcione gali nupirkti ≈ 12,7 mlrd. $ akcijų; kituose šaltiniuose JPMorgan įvertis nurodomas ≈ 19 mlrd. $.",
-    "Tą pačią dieną baigiasi ketvirčio išvestinių sandorių galiojimas ir vyksta indeksų perbalansavimas – tai didina prekybos apimtis.",
-    "Kiti lock-up palengvinimai – 2027 m. sausio 5 ir 19 d."
+    "Gruodžio 18 d. uždarymas – rekordinis 155,07 $ (+12,78 %), rinkos vertė pirmą kartą > 2 trln. $; prekybos apimtys išaugo > 4 kartus.",
+    "Gruodžio 21 d. prieš prekybą ≈ −2–3 %, atidarymo metu ≈ −4,4 %, apie 14:55 UTC – ≈ 140,9 $ (≈ −9 %).",
+    "JPMorgan indeksų fondų paklausą vertino ≈ 12,7–19 mlrd. $; Proactive Investors rašo, kad didžioji pirkimų dalis tikriausiai įvyko penktadienį.",
+    "Kiti lock-up palengvinimai: sausio 5 d. (iki 303 mln. akcijų), sausio 19 d. ir vasario 2 d."
    ],
-   "context": "Reuters: investuotojai vis dar ieško būdų, kaip vertinti bendrovę. Turinį rengia Claude (Anthropic modelis) – pateikiami tik faktai, be vertinimo.",
+   "context": "Reuters: tikėtini indeksų fondų pirkimai dažnai įkainojami iš anksto. Turinį rengia Claude (Anthropic modelis) – pateikiami tik faktai, be vertinimo.",
    "status": "media",
    "sources": [
     {
-     "name": "TradingKey: Anthropic viršijo 140 $ prieš Nasdaq-100",
-     "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262354340-stock-tech-anthropic-ant-ipo-jpmorgan-140-tradingkey",
+     "name": "The Defiant: Anthropic +12,78 % iki rekordinių 155,07 $",
+     "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
      "published": "2026-12-18"
     },
     {
-     "name": "Reuters (per Investing.com): Anthropic įtraukiama į Nasdaq-100",
-     "url": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213",
-     "published": "2026-12-11"
+     "name": "Proactive Investors (per Yahoo Finance): Anthropic krenta Nasdaq-100 debiuto dieną",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "Reuters (per Business Recorder): Anthropic pirmoji diena Nasdaq-100",
+     "url": "https://www.brecorder.com/news/40454623/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "TechFlow: Anthropic −9 %, ≈ 140,9 $",
+     "url": "https://www.techflowpost.com/en-US/newsletter/150726/anthropic-ant-o-drops-over-9-percent-to-140-9-usd",
+     "published": "2026-12-21"
     }
    ]
   },
   "BITSTAMP:BTCUSD": {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "direction": "down",
-   "move": "≈ −3,7 % per parą iki ≈ 44 250 $ (gruodžio 18 d.)",
-   "headline": "Ketvirtadienio atšokimas išblėso, nuotaika – „ekstremali baimė“",
+   "move": "≈ 44 824 $ gruodžio 21 d. 9:12 ET; ≈ −5,5 % nuo šeštadienio aukštumos (47 438 $)",
+   "headline": "Savaitgalio atšokimas išblėso, priverstinis pozicijų uždarymas",
    "points": [
-    "Gruodžio 17 d. bitkoinas kilo kartu su Nvidia, bet prieaugį prarado po JAV prekybos uždarymo.",
-    "Gruodžio 18 d. ryte – ≈ 44 700 $, vėliau – ≈ 44 250 $.",
-    "Kriptovaliutų „baimės ir godumo“ indeksas – 8.",
-    "Japonijos bankas tą naktį pakėlė palūkanas, bet CryptoTicker pažymi, kad bitkoinas krito jau prieš sprendimą."
+    "Šeštadienį bitkoinas pasiekė 47 437,54 $, sekmadienio vakarą buvo ≈ 46 403 $.",
+    "Pirmadienį 9:12 ET nukrito iki 44 823,88 $.",
+    "OKX biržoje likviduota ≈ 14,4 mln. $ ilgųjų ir ≈ 5,3 mln. $ trumpųjų pozicijų."
    ],
-   "context": "Specifinės kriptovaliutų naujienos šaltiniuose nerasta.",
+   "context": "Kriptovaliutos krenta, nors JAV akcijų indeksai kyla ketvirtą dieną iš eilės.",
    "status": "media",
    "sources": [
     {
-     "name": "CryptoTicker: kriptovaliutų rinka gruodžio 18 d.",
-     "url": "https://cryptoticker.io/en/crypto-market-december-18-2026",
-     "published": "2026-12-18"
+     "name": "Bitcoin Magazine: bitkoinas nukrito žemiau 45 000 $",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend",
+     "published": "2026-12-21"
     },
     {
-     "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
-     "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
-     "published": "2026-12-18"
+     "name": "Yahoo Finance: pirmadienio rinkų tiesioginė apžvalga",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html",
+     "published": "2026-12-21"
     }
    ]
   },
@@ -300,37 +314,6 @@
      "name": "Grigeo Group: dėl grupės bendrovės Ukrainoje veiklos sustabdymo",
      "url": "https://www.globenewswire.com/news-release/2026/12/10/3418853/0/lt/d%C4%97l-grup%C4%97s-bendrov%C4%97s-ukrainoje-veiklos-sustabdymo.html",
      "published": "2026-12-10"
-    }
-   ]
-  },
-  "XETR:RHM": {
-   "date": "2026-11-27",
-   "direction": "up",
-   "move": "≈ +4–5 % lapkričio 27 d. ryte (po ≈ −20 % per lapkritį)",
-   "headline": "Investuotojų diena: nauji 2030 m. tikslai ir Rumunijos užsakymas",
-   "points": [
-    "Lapkričio 27 d. bendrovė paskelbė 2030 m. tikslą – 33–37 mlrd. € pardavimų ir apie 20 % veiklos maržą; Bloomberg tai vertina kaip konservatyvesnius tikslus nei anksčiau.",
-    "Tą pačią dieną Rumunija užsakė 66 Lynx kovos mašinas už ≈ 738 mln. € – paskutinę dalį pagal 298 mašinų sutartį.",
-    "Kartu kilo ir kitos Vokietijos gynybos akcijos (Hensoldt ≈ +5 %, Renk ≈ +4 %).",
-    "RBC ir Barclays išlaikė teigiamus reitingus (pagal Investing.com)."
-   ],
-   "context": "Lapkričio 5 d. akcija buvo kritusi ~16 %, kai bendrovė antrą kartą šiemet sumažino 2026 m. prognozes.",
-   "status": "media",
-   "sources": [
-    {
-     "name": "Investing.com: kodėl kyla Rheinmetall",
-     "url": "https://www.investing.com/news/stock-market-news/why-is-rheinmetall-stock-climbing-today-93CH-5053206",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "Bloomberg: mažinami vidutinės trukmės tikslai",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-27/rheinmetall-cuts-back-mid-term-goals-in-conservative-turnabout",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "Trading Economics: DAX ir Rheinmetall",
-     "url": "https://tradingeconomics.com/germany/stock-market/news/529018",
-     "published": "2026-11-27"
     }
    ]
   },
@@ -576,48 +559,22 @@
     }
    ]
   },
-  "NASDAQ:VRTX": {
-   "date": "2026-11-27",
-   "direction": "down",
-   "move": "≈ −7 % prieš prekybą lapkričio 27 d. (≈ 523 $)",
-   "headline": "FDA pratęsė povetacicept vertinimą iki 2027 m. vasario 28 d.",
-   "points": [
-    "FDA iki trijų mėnesių pratęsė IgA nefropatijos vaisto povetacicept paraiškos vertinimą.",
-    "Sprendimas buvo laukiamas lapkričio 30 d., dabar – ne vėliau kaip 2027 m. vasario 28 d.",
-    "Prieš prekybą akcija krito apie 7,3 %."
-   ],
-   "context": "Vertinimo pratęsimas nėra atmetimas; tai nukelia galimo sprendimo datą.",
-   "status": "media",
-   "sources": [
-    {
-     "name": "Options Oracle: Vertex",
-     "url": "https://optionsoracle.substack.com/p/the-chips-bounce-back-nasdaq-futures",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "SquawkNews: Vertex prieš prekybą",
-     "url": "https://squawknews.com/brief/livecast/2026-11-27",
-     "published": "2026-11-27"
-    }
-   ]
-  },
   "OMXVSE:IVL1L": {
-   "date": "2026-12-01",
+   "date": "2026-12-21",
    "direction": "mixed",
-   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: 2 € tarpiniai dividendai",
-   "headline": "Akcininkai patvirtino 24,9 mln. € tarpinius dividendus",
+   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: dividendų išmokėjimas",
+   "headline": "Nuo gruodžio 22 d. mokami 2,00 € tarpiniai dividendai",
    "points": [
-    "Gruodžio 1 d. neeilinis susirinkimas patvirtino 2,00 € dividendų akcijai (iš viso 24,9 mln. €) už 2026 m. 9 mėnesius.",
-    "Ex-data – gruodžio 14 d., teisių apskaitos diena – gruodžio 15 d.",
-    "Kartu su 12,06 mln. € už 2025 m. šiemet paskirstyta beveik 37 mln. €; tarpiniai dividendai mokami pirmą kartą per daugiau nei 30 metų."
+    "Dividendai – 2,00 € akcijai už laikotarpį iki 2026 m. rugsėjo 30 d.",
+    "Teisę gauti turi gruodžio 15 d. apskaitos dieną buvę akcininkai.",
+    "Akcininkai gruodžio 1 d. patvirtino 24,9 mln. € tarpinius dividendus."
    ],
-   "context": "Ex-dieną akcijos kaina paprastai sumažėja maždaug dividendo suma.",
    "status": "primary",
    "sources": [
     {
-     "name": "Invalda INVL: akcininkai pritarė dividendams",
-     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412610/0/lt/invalda-invl-akcinink%C5%B3-susirinkimas-pritar%C4%97-dividend%C5%B3-paskyrimui.html",
-     "published": "2026-12-01"
+     "name": "Invalda INVL (GlobeNewswire): dividendų mokėjimo tvarka",
+     "url": "https://www.globenewswire.com/news-release/2026/12/21/3425169/0/lt/invalda-invl-dividend%C5%B3-u%C5%BE-trumpesn%C4%AF-negu-finansiniai-metai-laikotarp%C4%AF-pasibaigus%C4%AF-2026-m-rugs%C4%97jo-30-d-mok%C4%97jimo-tvarka.html",
+     "published": "2026-12-21"
     }
    ]
   },
@@ -1289,6 +1246,86 @@
      "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
      "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
      "published": "2026-12-18"
+    }
+   ]
+  },
+  "NASDAQ:GOOGL": {
+   "date": "2026-12-21",
+   "direction": "up",
+   "move": "≈ +3,6–3,8 % prieš prekybą gruodžio 21 d. (≈ 293 $); ≈ +13 % nuo gruodžio 16 d. žemumos (259 $)",
+   "headline": "Gemini Helium modelis – panašūs rezultatai už mažesnę kainą",
+   "points": [
+    "Gemini Helium diegiamas nuo gruodžio 18 d.; Artificial Analysis jam skyrė 55 balus – tiek pat, kiek Claude Opus 5.5, už ≈ trečdalį kainos (3,80 $ prieš 11,99 $ už užduotį).",
+    "B. Riley analitikas N. Khanas pigesnių modelių ir AI Mode derinį vadina įžvalgiu žingsniu; Monness Crespi Hardt analitikas B. White'as įspėja, kad didžiulės investicijos nėra tvarios.",
+    "Gruodžio 18 d. Pentagono pranešimu, Google JAV armijos debesijos užsakymo riba padidinta 395,9 mln. $ iki 442,7 mln. $."
+   ],
+   "context": "Iki gruodžio 18 d. akcija per metus buvo ≈ −10 %. Modelis lyginamas su Anthropic modeliu, o šį turinį rengia Claude – pateikiami tik šaltinių faktai.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Investing.com (per Yahoo Finance): Alphabet kyla po Gemini Helium",
+     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "FinanceFeeds: Alphabet, Gemini Helium ir JAV armijos sutartis",
+     "url": "https://financefeeds.com/alphabet-goog-stock-288-monday-gemini-helium-reviews-army-cloud-contract-bull-298-bear-272",
+     "published": "2026-12-21"
+    }
+   ]
+  },
+  "XETR:MTX": {
+   "date": "2026-12-21",
+   "direction": "mixed",
+   "move": "−8,8 % gruodžio 18 d. (302,10 €); ≈ +5 % gruodžio 21 d. ryte",
+   "headline": "Vertina galimą pasiūlymą GKN Aerospace savininkei Melrose",
+   "points": [
+    "Gruodžio 18 d. MTU patvirtino gruodžio 16 d. kreipusis į Melrose valdybą dėl galimo visų akcijų įsigijimo; pasiūlymo tikrumo nėra.",
+    "Tą dieną akcija krito 8,8 % iki 302,10 € (dienos žemuma – 293,90 €).",
+    "Konkuruojantis Advent ir Bain pasiūlymas – 705,4 penso už akciją (≈ 8,8 mlrd. £); Melrose valdyba buvo linkusi jį rekomenduoti.",
+    "Gruodžio 21 d. ryte MTU kilo ≈ 5 %, kartu su visu Europos gynybos sektoriumi (+1,7 %)."
+   ],
+   "context": "Pagal JK perėmimų kodeksą MTU turi apsispręsti iki 2027 m. sausio 15 d.",
+   "status": "primary",
+   "sources": [
+    {
+     "name": "MTU Aero Engines: vertina galimą pasiūlymą Melrose Industries",
+     "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-evaluates-possible-offer-for-melrose-industries/",
+     "published": "2026-12-18"
+    },
+    {
+     "name": "MLQ.ai: MTU vertina pasiūlymą Melrose, akcija −9 %",
+     "url": "https://mlq.ai/news/mtu-aero-engines-weighs-rival-bid-for-gkn-owner-melrose-shares-drop-9/",
+     "published": "2026-12-19"
+    },
+    {
+     "name": "Reuters (per Business Recorder): Europos akcijas kelia gynyba ir technologijos",
+     "url": "https://www.brecorder.com/news/40454614/european-shares-edge-up-on-strength-in-defence-and-tech",
+     "published": "2026-12-21"
+    }
+   ]
+  },
+  "NYSE:VST": {
+   "date": "2026-12-21",
+   "direction": "up",
+   "move": "≈ +5 % prieš prekybą gruodžio 21 d.",
+   "headline": "Su Amazon ir X-energy planuoja ≈ 1 GW mažųjų reaktorių projektą",
+   "points": [
+    "Vistra ir X-energy pasirašė bendro vystymo sutartį dėl iki 12 Xe-100 reaktorių (iki 960 MW) Beaver Valley elektrinėje Pensilvanijoje.",
+    "Plėtrą kartu finansuoja Amazon; po galimybių studijos ji pasirašytų ilgalaikę elektros pirkimo sutartį.",
+    "Galutinio investicinio sprendimo ir veikimo pradžios datos nenurodytos; reikės JAV branduolinio reguliuotojo leidimų."
+   ],
+   "status": "primary",
+   "sources": [
+    {
+     "name": "X-energy, Amazon, Vistra (GlobeNewswire): 1 GW SMR projektas Pensilvanijoje",
+     "url": "https://www.globenewswire.com/news-release/2026/12/21/3424928/0/en/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania.html",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "Reuters (per Yahoo Finance): Wall Street ruošiasi kilti, Nasdaq-100 ateities sandoriai – 5 sav. aukštumoje",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
+     "published": "2026-12-21"
     }
    ]
   }
