@@ -1,42 +1,37 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-12-21",
-   "direction": "up",
-   "move": "+2,5 % gruodžio 18 d. (141,22 $); ≈ +1,3–2,2 % gruodžio 21 d. ryte",
-   "headline": "Kyla prieš Atstovų rūmų balsavimą dėl lustų eksporto kontrolės",
+   "date": "2026-12-22",
+   "direction": "down",
+   "move": "≈ −5,2 % prieš prekybą gruodžio 22 d. (≈ 134,11 $); atidarymo metu ≈ −3,8 %",
+   "headline": "Krenta po to, kai Kongresas priėmė lustų eksporto kontrolės įstatymą",
    "points": [
-    "Gruodžio 17 d. +11,75 %, gruodžio 18 d. uždarė 141,22 $ (+2,5 %).",
-    "Gruodžio 20 d. Senatas be prieštaravimų priėmė S. 6088: draudžiamas galingiausių DI lustų eksportas į Kiniją, reikalaujama sekti lustų buvimo vietą; gruodžio 21 d. projektą svarsto Atstovų rūmai (reikia 2/3 balsų).",
-    "Atidarymo metu Nvidia buvo ≈ +2,2 %, o Qualcomm, AMD ir Intel prieš prekybą krito.",
-    "TradingKey: naujausia Nvidia prognozė jau neapima duomenų centrų lustų pajamų iš Kinijos."
+    "Gruodžio 21 d. Atstovų rūmai 331–0 priėmė S. 6088: draudžiamas galingiausių DI lustų eksportas į Kiniją, užsienio įmonės spaudžiamos riboti lustų gamybos įrangos pardavimą Kinijai; įstatymas laukia D. Trumpo parašo.",
+    "Gruodžio 21 d. uždarymas – 141,44 $ (+0,2 %), 41 % žemiau spalio 6 d. rekordo.",
+    "Nvidia ketvirtį iki spalio 25 d. 9,5 % pajamų gavo iš Kinijoje (su Honkongu) registruotų klientų.",
+    "J. Huangas metų pabaigos laiške darbuotojams apgailestavo dėl „asmeninių klaidų“; jis neigia pažeidimus."
    ],
-   "context": "Jei Atstovų rūmai pakeistų tekstą, Senatas turėtų balsuoti iš naujo; naujas Kongresas renkasi sausio 3 d.",
    "status": "media",
    "sources": [
     {
-     "name": "FinanceFeeds: Nvidia, Senato lustų įstatymai ir Atstovų rūmų balsavimas",
-     "url": "https://financefeeds.com/nvidia-nvda-stock-141-monday-senate-passes-chip-export-bills-house-vote-next-bull-150-bear-123/",
-     "published": "2026-12-21"
+     "name": "24/7 Wall St.: J. Huango laiškas darbuotojams ir Vašingtono įspėjimas",
+     "url": "https://247wallst.com/investing/2026/12/22/i-let-you-down-jensen-huang-just-told-nvidia-employees-the-same-day-investors-got-a-warning-from-washington-the-first-5-times-chip-export-rules-tightened-the-stock-was-higher-a-year-later/",
+     "published": "2026-12-22"
     },
     {
-     "name": "TechCrunch: JAV Senatas priėmė naujas lustų eksporto kontroles",
-     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-     "published": "2026-12-20"
+     "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "published": "2026-12-22"
     },
     {
-     "name": "TradingKey (per HK MoneyClub): lustų akcijos prieš Atstovų rūmų balsavimą",
-     "url": "https://www.hkmoneyclub.com/en/2026/12/21/chip-stocks-fall-broadly-ahead-of-house-vote-as-nvidia-rises-2/",
-     "published": "2026-12-21"
-    },
-    {
-     "name": "Lookonchain: JAV rinkos atidarymas, Anthropic −4,4 %",
-     "url": "https://www.lookonchain.com/feeds/86951",
-     "published": "2026-12-21"
+     "name": "Invezz: Nasdaq atsidaro žemiau dėl lustų eksporto ribojimų",
+     "url": "https://invezz.com/news/2026/12/22/nasdaq-opens-lower-as-us-chip-export-curbs-hit-ai-stocks-and-revive-trade-concerns/",
+     "published": "2026-12-22"
     }
-   ]
+   ],
+   "context": "Silpnesni lustai (pvz., H200) pagal įstatymą dar galėtų būti licencijuojami, pranešus Kongresui."
   },
   "NYSE:CAT": {
    "date": "2026-12-11",
@@ -102,40 +97,30 @@
    ]
   },
   "NASDAQ:ANT": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "direction": "down",
-   "move": "+12,78 % gruodžio 18 d. (rekordas 155,07 $); gruodžio 21 d. prekybos metu ≈ −5–9 % (≈ 141 $)",
-   "headline": "Krenta pirmąją dieną Nasdaq-100 indekse po šešių dienų kilimo",
+   "move": "−4,24 % gruodžio 21 d. (148,50 $); ≈ −3,1 % prieš prekybą gruodžio 22 d. (143,87 $)",
+   "headline": "Krenta po Nasdaq-100 debiuto, nors pristatė Claude Opus 5.6 ir Sonnet 5.6",
    "points": [
-    "Gruodžio 18 d. uždarymas – rekordinis 155,07 $ (+12,78 %), rinkos vertė pirmą kartą > 2 trln. $; prekybos apimtys išaugo > 4 kartus.",
-    "Gruodžio 21 d. prieš prekybą ≈ −2–3 %, atidarymo metu ≈ −4,4 %, apie 14:55 UTC – ≈ 140,9 $ (≈ −9 %).",
-    "JPMorgan indeksų fondų paklausą vertino ≈ 12,7–19 mlrd. $; Proactive Investors rašo, kad didžioji pirkimų dalis tikriausiai įvyko penktadienį.",
-    "Kiti lock-up palengvinimai: sausio 5 d. (iki 303 mln. akcijų), sausio 19 d. ir vasario 2 d."
+    "Gruodžio 21 d. dienos metu akcija buvo nukritusi iki 12 %, tačiau uždarė −4,24 %; tai vis dar ≈ +79 % nuo IPO kainos (83 $).",
+    "Tą pačią dieną pristatyti Claude Opus 5.6 ir Sonnet 5.6 (kainos nepakeistos) bei Claude 3D Builds.",
+    "Yahoo Finance: didelė dalis ≈ 12,8 mlrd. $ indeksų fondų pirkimų jau buvo įkainota, investuotojai fiksavo pelną.",
+    "Atskleidimas: turinį rengia Claude (Anthropic modelis) – pateikiami tik šaltinių faktai."
    ],
-   "context": "Reuters: tikėtini indeksų fondų pirkimai dažnai įkainojami iš anksto. Turinį rengia Claude (Anthropic modelis) – pateikiami tik faktai, be vertinimo.",
    "status": "media",
    "sources": [
     {
-     "name": "The Defiant: Anthropic +12,78 % iki rekordinių 155,07 $",
-     "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
-     "published": "2026-12-18"
+     "name": "Yahoo Finance: Anthropic akcija tęsia kritimą po Nasdaq-100 debiuto",
+     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-extends-losses-after-nasdaq-100-debut-despite-flurry-of-product-announcements-140033635.html",
+     "published": "2026-12-22"
     },
     {
-     "name": "Proactive Investors (per Yahoo Finance): Anthropic krenta Nasdaq-100 debiuto dieną",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html",
-     "published": "2026-12-21"
-    },
-    {
-     "name": "Reuters (per Business Recorder): Anthropic pirmoji diena Nasdaq-100",
-     "url": "https://www.brecorder.com/news/40454623/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test",
-     "published": "2026-12-21"
-    },
-    {
-     "name": "TechFlow: Anthropic −9 %, ≈ 140,9 $",
-     "url": "https://www.techflowpost.com/en-US/newsletter/150726/anthropic-ant-o-drops-over-9-percent-to-140-9-usd",
+     "name": "GuruFocus: Anthropic pristatė Claude Opus 5.6 ir Sonnet 5.6",
+     "url": "https://www.gurufocus.com/news/9266315/ant-launches-claude-opus-56-and-sonnet-56-stock-falls-5",
      "published": "2026-12-21"
     }
-   ]
+   ],
+   "context": "Kitas lock-up palengvinimas – sausio 5 d."
   },
   "BITSTAMP:BTCUSD": {
    "date": "2026-12-21",
@@ -411,90 +396,80 @@
    ]
   },
   "NASDAQ:AMD": {
-   "date": "2026-12-18",
-   "direction": "mixed",
-   "move": "+11,6 % gruodžio 17 d.; penktadienį – kritimas",
-   "headline": "Lustų sektoriaus šuolis ketvirtadienį, atsitraukimas po Micron rezultatų",
+   "date": "2026-12-22",
+   "direction": "down",
+   "move": "≈ −5,6 % prieš prekybą, ≈ −6,5 % atidarymo metu gruodžio 22 d.",
+   "headline": "Krenta kartu su visu lustų sektoriumi po eksporto kontrolės įstatymo",
    "points": [
-    "Gruodžio 17 d. AMD kilo 11,6 %, puslaidininkių sektorius – ≈ 9,5 % (didžiausias kilimas – Nvidia).",
-    "Gruodžio 18 d. AMD kartu su Broadcom, Intel ir Sandisk krito po Micron rezultatų.",
-    "Specifinės AMD naujienos šaltiniuose nerasta – judėjo kartu su sektoriumi."
+    "Gruodžio 21 d. Atstovų rūmai 331–0 priėmė S. 6088: draudžiamas galingiausių DI lustų eksportas į Kiniją, užsienio įmonės spaudžiamos riboti lustų gamybos įrangos pardavimą Kinijai; įstatymas laukia D. Trumpo parašo.",
+    "Puslaidininkių ETF (SMH, SOXX) atidarymo metu ≈ −4,5–4,8 %.",
+    "Gruodžio 17 d. AMD buvo pakilusi 11,6 % sektoriaus šuolio metu."
    ],
    "status": "media",
    "sources": [
     {
-     "name": "Unbiased Headlines: Nvidia +11,75 % po Lutnicko liudijimo, T. Blanche pareiškimas",
-     "url": "https://unbiasedheadlines.com/article/nvidia-closed-1175-higher-after-lutnick-hearing-as-blanche-says-doj-has-no",
-     "published": "2026-12-18"
+     "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "published": "2026-12-22"
     },
     {
-     "name": "LRT „Biržos laikmatis“: JAV akcijų biržose vakar fiksuotas stiprus augimas",
-     "url": "https://www.lrt.lt/naujienos/verslas/4/3148092/birzos-laikmatis-jav-akciju-birzose-vakar-fiksuotas-stiprus-augimas",
-     "published": "2026-12-18"
-    },
-    {
-     "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
-     "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
-     "published": "2026-12-18"
+     "name": "Invezz: Nasdaq atsidaro žemiau dėl lustų eksporto ribojimų",
+     "url": "https://invezz.com/news/2026/12/22/nasdaq-opens-lower-as-us-chip-export-curbs-hit-ai-stocks-and-revive-trade-concerns/",
+     "published": "2026-12-22"
     }
    ]
   },
   "EURONEXT:ASML": {
-   "date": "2026-12-10",
+   "date": "2026-12-22",
    "direction": "down",
-   "move": "≈ −1,2 % gruodžio 10 d. ryte",
-   "headline": "Įspėjo apie JAV įstatymo projektą, galintį riboti pardavimus Kinijai",
+   "move": "≈ −3 % Europos prekybos pradžioje gruodžio 22 d.; JAV prieš prekybą ≈ −5 %",
+   "headline": "MATCH aktas spaudžia sąjungininkų įrangos gamintojus riboti pardavimus Kinijai",
    "points": [
-    "Gruodžio 9 d. ASML įspėjo, kad JAV Kongrese svarstomas įstatymas, galintis dar labiau apriboti kai kurios lustų gamybos įrangos pardavimus Kinijai, gali turėti „nenumatytų pasekmių“.",
-    "Gruodžio 10 d. Europos technologijų sektorius krito ≈ 1,1 % po FED signalų apie tolesnius kėlimus."
+    "Gruodžio 21 d. Atstovų rūmai 331–0 priėmė S. 6088: draudžiamas galingiausių DI lustų eksportas į Kiniją, užsienio įmonės spaudžiamos riboti lustų gamybos įrangos pardavimą Kinijai; įstatymas laukia D. Trumpo parašo.",
+    "Europoje ASML, Aixtron ir BE Semiconductor rytą krito beveik 3 %, technologijų sektorius −1,1 %.",
+    "ES Vadovų Tarybos pirmininkas A. Costa apgailestavo dėl eksteritorinių kontrolių ir ragino derėtis.",
+    "ASML vis dar planuoja 2027 m. 30 % padidinti vienos pagrindinių produktų linijos pajėgumus."
    ],
    "status": "media",
    "sources": [
     {
-     "name": "Reuters (per KFGO): Europos akcijos gruodžio 10 d.",
-     "url": "https://kfgo.com/2026/12/10/european-shares-slip-as-fed-signals-more-hikes-tech-weighs/",
-     "published": "2026-12-10"
+     "name": "Reuters (per Business Recorder): Europos akcijas kelia bankai ir gynyba, technologijos atsilieka",
+     "url": "https://www.brecorder.com/news/40454800/european-shares-rise-as-banks-defence-stocks-gain-tech-lags",
+     "published": "2026-12-22"
     },
     {
-     "name": "Benzinga: rinkų suvestinė",
-     "url": "https://www.benzinga.com/markets/market-summary/26/12/64032953/dow-tumbles-500-points-us-inflation-rate-holds-at-3-7",
-     "published": "2026-12-10"
+     "name": "Türkiye Today: Kinijos ir ES reakcija į JAV lustų įstatymą",
+     "url": "https://www.turkiyetoday.com/world/us-chip-export-bill-draws-backlash-from-china-eu-after-331-0-house-vote-3235021",
+     "published": "2026-12-22"
+    },
+    {
+     "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "published": "2026-12-22"
     }
    ]
   },
   "NASDAQ:MU": {
-   "date": "2026-12-18",
+   "date": "2026-12-22",
    "direction": "down",
-   "move": "+7,6 % gruodžio 17 d.; ≈ −5–8 % gruodžio 18 d. (prieš prekybą 814,50 $)",
-   "headline": "Rekordinės pajamos ir prognozė virš konsensuso, bet dalis analitikų tikėjosi daugiau",
+   "move": "≈ −5,3 % prieš prekybą ir atidarymo metu gruodžio 22 d.",
+   "headline": "Krenta kartu su lustų sektoriumi po eksporto kontrolės įstatymo",
    "points": [
-    "I fin. ketv. pajamos – 63,61 mlrd. $ (prieš metus 13,64 mlrd. $), koreguotas pelnas akcijai – 39,93 $ (laukta ≈ 38,44 $), bendroji marža ≈ 87 %.",
-    "II ketv. prognozė – 68 mlrd. $ ± 1,5 mlrd. $ (konsensusas ≈ 67,4 mlrd. $), tačiau, LRT duomenimis, dalis analitikų tikėjosi ≈ 70 mlrd. $.",
-    "Akcijų supirkimo leidimas padidintas 36 mlrd. $; ketvirčio dividendai – 0,15 $ (išmokėjimas 2027 m. sausio 13 d.).",
-    "Tikslinės kainos: BofA pakėlė nuo 950 iki 1 100 $, Rosenblatt – nuo 1 900 iki 2 000 $; Needham sumažino nuo 1 650 iki 1 100 $, Morgan Stanley – nuo 1 080 iki 1 000 $."
+    "Gruodžio 21 d. Atstovų rūmai 331–0 priėmė S. 6088: draudžiamas galingiausių DI lustų eksportas į Kiniją, užsienio įmonės spaudžiamos riboti lustų gamybos įrangos pardavimą Kinijai; įstatymas laukia D. Trumpo parašo.",
+    "Samsung ir SK Hynix Azijoje krito daugiau nei 2 %.",
+    "Gruodžio 18 d. Micron smuko po rezultatų, nors pajamos buvo rekordinės."
    ],
-   "context": "Prieš rezultatus akcija šiemet buvo daugiau nei padvigubėjusi; po jų krito ir kitos lustų bendrovės.",
-   "status": "primary",
+   "status": "media",
    "sources": [
     {
-     "name": "Micron: I fin. ketv. (2027 m.) rezultatai",
-     "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
-     "published": "2026-12-17"
+     "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "published": "2026-12-22"
     },
     {
-     "name": "StockAnalysis: Micron pajamos +366 %, prognozė 68 mlrd. $",
-     "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
-     "published": "2026-12-17"
-    },
-    {
-     "name": "Benzinga: analitikai keičia Micron tikslines kainas",
-     "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64285856/these-analysts-revise-their-forecasts-on-micron-following-q1-results",
-     "published": "2026-12-18"
-    },
-    {
-     "name": "Finbold: Wall Street analitikų Micron vertinimai",
-     "url": "https://finbold.com/wall-street-analysts-update-micron-stock-price-target-for-2027/",
-     "published": "2026-12-18"
+     "name": "Bloomberg (per swissinfo.ch): Azijos lustų akcijos krenta",
+     "url": "https://www.swissinfo.ch/eng/asian-chip-stocks-drop-as-investors-rotate-away:-markets-wrap/92581178",
+     "published": "2026-12-22"
     }
    ]
   },
@@ -530,51 +505,45 @@
    ]
   },
   "NASDAQ:MRVL": {
-   "date": "2026-12-02",
+   "date": "2026-12-22",
    "direction": "down",
-   "move": "+6,03 % gruodžio 1 d. (153,67 $), ≈ −7,2 % prieš prekybą gruodžio 2 d.",
-   "headline": "Rezultatai atitiko lūkesčius, bet investuotojai abejoja Lumentum sandoriu",
+   "move": "≈ −6,7 % prieš prekybą gruodžio 22 d.",
+   "headline": "Krenta kartu su lustų ir optinių komponentų gamintojais",
    "points": [
-    "III fin. ketv. pajamos – 3,16 mlrd. $ (+52 %), koreguotas EPS – 1,11 $; abu rodikliai vos viršijo analitikų lūkesčius.",
-    "IV ketv. pajamų prognozė – 3,9 mlrd. $ ±5 % (analitikų vidurkis ≈ 3,73–3,75 mlrd. $), duomenų centrų pajamos turėtų daugiau nei padvigubėti.",
-    "Newsquawk: prognozė nesiekė optimistiškiausių vertinimų, investuotojai abejoja 115 mlrd. $ vertės Lumentum įsigijimo kaina; sandorį tikimasi užbaigti iki 2027 m. pabaigos."
+    "Gruodžio 21 d. Atstovų rūmai 331–0 priėmė S. 6088: draudžiamas galingiausių DI lustų eksportas į Kiniją, užsienio įmonės spaudžiamos riboti lustų gamybos įrangos pardavimą Kinijai; įstatymas laukia D. Trumpo parašo.",
+    "Prieš prekybą Coherent krito ≈ 8,8 %, Lumentum ≈ 7,1 %, Marvell ≈ 6,7 %.",
+    "Atskiros Marvell naujienos šaltiniuose nerasta – krito kartu su sektoriumi."
    ],
-   "context": "Yahoo Finance duomenimis, akcija šiemet buvo pakilusi beveik 80 %, bet tebėra gerokai žemiau birželio rekordo.",
    "status": "media",
    "sources": [
     {
-     "name": "Yahoo Finance: Marvell po III ketv. rezultatų",
-     "url": "https://finance.yahoo.com/markets/stocks/article/marvell-stock-tumbles-as-q3-results-narrowly-top-estimates-212417597.html",
-     "published": "2026-12-01"
+     "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "published": "2026-12-22"
     },
     {
-     "name": "Seeking Alpha: Marvell ir Lumentum",
-     "url": "https://seekingalpha.com/news/4678119-marvell-slides-amid-in-line-q3-results-guidance-updates-lumentum-deal",
-     "published": "2026-12-01"
-    },
-    {
-     "name": "Newsquawk: JAV rinkos atidarymo apžvalga",
-     "url": "https://www.newsquawk.com/headlines/daily-us-equity-opening-news-warren-buffett-dies-aged-96-nvda-ceo-acknowledges-chips-were-diverted-to-china-mrvl-falls-on-outlook",
-     "published": "2026-12-02"
+     "name": "Unusual Whales: MP Materials +8,9 %, retųjų žemių kasėjai kyla",
+     "url": "https://unusualwhales.com/news/mp-materials-stock-rises-rare-earths-ai-export-controls-2026-12-22",
+     "published": "2026-12-22"
     }
    ]
   },
   "OMXVSE:IVL1L": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "direction": "mixed",
-   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: dividendų išmokėjimas",
-   "headline": "Nuo gruodžio 22 d. mokami 2,00 € tarpiniai dividendai",
+   "move": "Kainos pokytis nedidelis – svarbi naujiena: vadovų pasikeitimas",
+   "headline": "INVL Asset Management vadovu nuo vasario taps M. Samulionis",
    "points": [
-    "Dividendai – 2,00 € akcijai už laikotarpį iki 2026 m. rugsėjo 30 d.",
-    "Teisę gauti turi gruodžio 15 d. apskaitos dieną buvę akcininkai.",
-    "Akcininkai gruodžio 1 d. patvirtino 24,9 mln. € tarpinius dividendus."
+    "Nuo 2027 m. vasario INVL Asset Management vadovaus Martynas Samulionis (reikia Lietuvos banko pritarimo).",
+    "Andrius Načajus liks valdyboje ir kurs naują Vidurio ir Rytų Europos infrastruktūros fondą.",
+    "Nuo gruodžio 22 d. mokami 2,00 € dividendai."
    ],
    "status": "primary",
    "sources": [
     {
-     "name": "Invalda INVL (GlobeNewswire): dividendų mokėjimo tvarka",
-     "url": "https://www.globenewswire.com/news-release/2026/12/21/3425169/0/lt/invalda-invl-dividend%C5%B3-u%C5%BE-trumpesn%C4%AF-negu-finansiniai-metai-laikotarp%C4%AF-pasibaigus%C4%AF-2026-m-rugs%C4%97jo-30-d-mok%C4%97jimo-tvarka.html",
-     "published": "2026-12-21"
+     "name": "Invalda INVL (GlobeNewswire): INVL Asset Management vadovu taps M. Samulionis",
+     "url": "https://www.globenewswire.com/news-release/2026/12/22/3425760/0/lt/invl-asset-management-vadovu-taps-martynas-samulionis-andrius-na%C4%8Dajus-valdybos-nariu-ir-susitelks-%C4%AF-nauj%C5%B3-fond%C5%B3-k%C5%ABrim%C4%85-regione.html",
+     "published": "2026-12-22"
     }
    ]
   },
@@ -603,29 +572,6 @@
     }
    ]
   },
-  "NASDAQ:PLTR": {
-   "date": "2026-11-30",
-   "direction": "up",
-   "move": "+5,24 % lapkričio 27 d.; ≈ +12 % per savaitę",
-   "headline": "300 mln. $ gynybos DI sandoris su Lenkija",
-   "points": [
-    "Lapkričio 27 d. akcija pakilo 5,24 %; šaltinio duomenimis, kilimą lėmė 300 mln. $ vertės gynybos DI sutartis su Lenkija.",
-    "Tą pačią dieną kilo visi 11 S&P 500 sektorių, technologijų sektorius – 2,8 %."
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Current Logic: rinka lapkričio 27 d.",
-     "url": "https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "Capp Notes: penktadienio uždarymas",
-     "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
-     "published": "2026-11-27"
-    }
-   ]
-  },
   "NASDAQ:MSTR": {
    "date": "2026-12-03",
    "direction": "down",
@@ -648,30 +594,6 @@
      "name": "24/7 Wall St.: Strategy – 52 savaičių žemumoje",
      "url": "https://247wallst.com/investing/2026/12/03/strategy-tumbles-15-to-52-week-low-as-quantum-encryption-scare-hits-bitcoin-mara-and-coinbase-drop-9/",
      "published": "2026-12-03"
-    }
-   ]
-  },
-  "NASDAQ:AMZN": {
-   "date": "2026-11-30",
-   "direction": "up",
-   "move": "+3,96 % lapkričio 27 d. (254,12 $)",
-   "headline": "Rekordinės šventinės internetinės išlaidos",
-   "points": [
-    "Lapkričio 27 d. akcija pakilo 3,96 % iki 254,12 $.",
-    "Adobe duomenimis, Padėkos dieną JAV internetu išleista rekordiniai 7,1 mlrd. $ (+10,4 %), Juodajam penktadieniui prognozuota 12,9 mlrd. $.",
-    "Šaltiniai taip pat mini pranešimus apie Amazon derybas su Meta dėl DI agentų prieigos apsipirkti; 11-oje Vokietijos padalinių vyko darbuotojų streikai."
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Current Logic: rinka lapkričio 27 d.",
-     "url": "https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026",
-     "published": "2026-11-27"
-    },
-    {
-     "name": "Capp Notes: penktadienio uždarymas",
-     "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026",
-     "published": "2026-11-27"
     }
    ]
   },
@@ -1328,6 +1250,151 @@
      "published": "2026-12-21"
     }
    ]
+  },
+  "NASDAQ:LRCX": {
+   "date": "2026-12-22",
+   "direction": "down",
+   "move": "≈ −7,5 % prieš prekybą gruodžio 22 d.",
+   "headline": "Įrangos gamintojus spaudžia MATCH akto ribojimai pardavimams Kinijai",
+   "points": [
+    "Gruodžio 21 d. Atstovų rūmai 331–0 priėmė S. 6088: draudžiamas galingiausių DI lustų eksportas į Kiniją, užsienio įmonės spaudžiamos riboti lustų gamybos įrangos pardavimą Kinijai; įstatymas laukia D. Trumpo parašo.",
+    "Lam Research rugsėjo ketvirtį 35 % pajamų gavo iš Kinijos.",
+    "Lustų gamybos įrangos taisyklės turi būti parengtos per 150 d. po įsigaliojimo (gali būti pratęsta iki 90 d.)."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "published": "2026-12-22"
+    },
+    {
+     "name": "Yahoo Finance: Atstovų rūmai vienbalsiai priėmė eksporto kontrolės įstatymą",
+     "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html",
+     "published": "2026-12-21"
+    }
+   ]
+  },
+  "NASDAQ:AMAT": {
+   "date": "2026-12-22",
+   "direction": "down",
+   "move": "≈ −6,9 % prieš prekybą gruodžio 22 d.",
+   "headline": "Įrangos gamintojus spaudžia lustų eksporto kontrolės įstatymas",
+   "points": [
+    "Gruodžio 21 d. Atstovų rūmai 331–0 priėmė S. 6088: draudžiamas galingiausių DI lustų eksportas į Kiniją, užsienio įmonės spaudžiamos riboti lustų gamybos įrangos pardavimą Kinijai; įstatymas laukia D. Trumpo parašo.",
+    "Kartu krito Lam Research (≈ −7,5 %) ir ASML (≈ −5 %).",
+    "Kinija praneša svarstanti atsakomąsias priemones."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "published": "2026-12-22"
+    },
+    {
+     "name": "Türkiye Today: Kinijos ir ES reakcija į JAV lustų įstatymą",
+     "url": "https://www.turkiyetoday.com/world/us-chip-export-bill-draws-backlash-from-china-eu-after-331-0-house-vote-3235021",
+     "published": "2026-12-22"
+    }
+   ]
+  },
+  "NASDAQ:ASML": {
+   "date": "2026-12-22",
+   "direction": "down",
+   "move": "≈ −3 % Europos prekybos pradžioje gruodžio 22 d.; JAV prieš prekybą ≈ −5 %",
+   "headline": "MATCH aktas spaudžia sąjungininkų įrangos gamintojus riboti pardavimus Kinijai",
+   "points": [
+    "Gruodžio 21 d. Atstovų rūmai 331–0 priėmė S. 6088: draudžiamas galingiausių DI lustų eksportas į Kiniją, užsienio įmonės spaudžiamos riboti lustų gamybos įrangos pardavimą Kinijai; įstatymas laukia D. Trumpo parašo.",
+    "Europoje ASML, Aixtron ir BE Semiconductor rytą krito beveik 3 %, technologijų sektorius −1,1 %.",
+    "ES Vadovų Tarybos pirmininkas A. Costa apgailestavo dėl eksteritorinių kontrolių ir ragino derėtis.",
+    "ASML vis dar planuoja 2027 m. 30 % padidinti vienos pagrindinių produktų linijos pajėgumus."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Reuters (per Business Recorder): Europos akcijas kelia bankai ir gynyba, technologijos atsilieka",
+     "url": "https://www.brecorder.com/news/40454800/european-shares-rise-as-banks-defence-stocks-gain-tech-lags",
+     "published": "2026-12-22"
+    },
+    {
+     "name": "Türkiye Today: Kinijos ir ES reakcija į JAV lustų įstatymą",
+     "url": "https://www.turkiyetoday.com/world/us-chip-export-bill-draws-backlash-from-china-eu-after-331-0-house-vote-3235021",
+     "published": "2026-12-22"
+    },
+    {
+     "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "published": "2026-12-22"
+    }
+   ]
+  },
+  "NYSE:MP": {
+   "date": "2026-12-22",
+   "direction": "up",
+   "move": "+8,9 % gruodžio 22 d. (39,02 $ 16:56 Vilniaus laiku)",
+   "headline": "Retųjų žemių kasėjai kyla po JAV eksporto kontrolės įstatymo",
+   "points": [
+    "Unusual Whales (remdamasi CNBC): retųjų žemių akcijos kilo po to, kai Kongresas priėmė DI eksporto kontrolės įstatymą.",
+    "Tai didžiausias dienos pakilimas nuo spalio 27 d.; per mėnesį +14,9 %, nuo metų pradžios −22,8 %."
+   ],
+   "status": "unverified",
+   "sources": [
+    {
+     "name": "Unusual Whales: MP Materials +8,9 %, retųjų žemių kasėjai kyla",
+     "url": "https://unusualwhales.com/news/mp-materials-stock-rises-rare-earths-ai-export-controls-2026-12-22",
+     "published": "2026-12-22"
+    }
+   ],
+   "note": "Tiesioginio ryšio tarp įstatymo nuostatų ir retųjų žemių šaltiniuose nepaaiškinta."
+  },
+  "NASDAQ:ASTS": {
+   "date": "2026-12-22",
+   "direction": "mixed",
+   "move": "+16,75 % gruodžio 21 d. (32,83 $); gruodžio 22 d. krenta",
+   "headline": "AT&T, Verizon ir T-Mobile bendra įmonė pasirinko ją palydovinio ryšio partnere",
+   "points": [
+    "Gruodžio 21 d. akcija dienos metu siekė 35,46 $, uždarė 32,83 $ (+16,75 %).",
+    "Susitarimas preliminarus ir neišskirtinis – galutinės sutartys dar nepasirašytos.",
+    "Antradienį akcija krenta kartu su rizikingesnėmis technologijų akcijomis; atskiros priežasties šaltiniuose nerasta."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "FX Leaders: AST SpaceMobile +17 % po AT&T, Verizon ir T-Mobile sandorio",
+     "url": "https://www.fxleaders.com/news/2026/12/22/asts-stock-news-satellite-partnership-att-verizon-tmobile/",
+     "published": "2026-12-22"
+    },
+    {
+     "name": "The Motley Fool: kodėl AST SpaceMobile akcija šovė aukštyn",
+     "url": "https://www.fool.com/investing/2026/12/21/why-ast-spacemobile-stock-is-skyrocketing-again-today/",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "Yahoo Finance: antradienio rinkų tiesioginė apžvalga",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+     "published": "2026-12-22"
+    }
+   ]
+  },
+  "NASDAQ:GILD": {
+   "date": "2026-12-22",
+   "direction": "up",
+   "move": "≈ +3,3–4,4 % prieš prekybą gruodžio 22 d.",
+   "headline": "FDA suteikė pagreitintą patvirtinimą vaistui Zenddmya",
+   "points": [
+    "Gruodžio 22 d. 14:00 Vilniaus laiku paskelbta apie FDA pagreitintą patvirtinimą.",
+    "Prieš prekybą akcija kilo ≈ 3,3 %, vėliau ≈ 4,4 %."
+   ],
+   "status": "unverified",
+   "sources": [
+    {
+     "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "published": "2026-12-22"
+    }
+   ],
+   "note": "Šaltinis vienas; vaisto indikacija patikrinta nebuvo."
   }
  }
 }

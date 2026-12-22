@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-22",
+  "weekday": "antradienis",
+  "title": "Kongresas priėmė lustų eksporto kontroles – lustų akcijos krenta",
+  "lead": "Atstovų rūmai 331–0 priėmė DI lustų eksporto į Kiniją kontrolės įstatymą, ir lustų bei įrangos gamintojų akcijos smunka visame pasaulyje (Nvidia ≈ −4–5 %, AMD ≈ −6–8 %). JAV vartotojų pasitikėjimas gruodį krito iki 92,2; Anthropic tęsia kritimą, o Europoje kyla bankai ir gynyba.",
+  "generated_at": "2026-12-22T17:30:00+02:00",
+  "prices_available": false,
+  "sections": [
+    {
+      "id": "rinka",
+      "title": "Rinkos nuotaika",
+      "items": [
+        {
+          "headline": "Nasdaq krenta dėl lustų, Dow – beveik nepakitęs; vartotojų pasitikėjimas smuko",
+          "tags": [
+            "QQQ",
+            "SPY",
+            "DIA"
+          ],
+          "text": "Atidarymo metu Nasdaq Composite buvo −1,2 %, S&P 500 −0,58 %, Dow – +22 punktai; prieš tai S&P 500 kilo keturias sesijas iš eilės. Puslaidininkių ETF (VanEck SMH, iShares SOXX) – ≈ −4,5–4,8 %. Conference Board vartotojų pasitikėjimo indeksas gruodį nukrito iki 92,2 (lapkritį – 102,4; lūkesčių indeksas – 73,8). 10 m. JAV obligacijų pajamingumas – ≈ 5,0 %, WTI nafta – ≈ 82 $. Trečiadienį 15:30 Vilniaus laiku skelbiami lapkričio PCE ir III ketv. BVP, gruodžio 24 d. JAV biržos dirba iki 20:00 Vilniaus laiku.",
+          "why": "Conference Board ekonomistas Fergusas McCormickas kritimą sieja su akcijų rinkos nuostoliais, aukštesnėmis palūkanomis, infliacija ir lėtėjančiu užimtumu. Rinka sausį laukia FED palūkanų kėlimo 0,25 p. p., todėl PCE duomenys gali paveikti šiuos lūkesčius.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Invezz: Nasdaq atsidaro žemiau dėl lustų eksporto ribojimų",
+              "url": "https://invezz.com/news/2026/12/22/nasdaq-opens-lower-as-us-chip-export-curbs-hit-ai-stocks-and-revive-trade-concerns/",
+              "type": "media",
+              "published": "2026-12-22T14:43:00+00:00"
+            },
+            {
+              "name": "The Conference Board (PR Newswire): vartotojų pasitikėjimas gruodį sumažėjo",
+              "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+              "type": "primary",
+              "published": "2026-12-22T15:00:00+00:00"
+            },
+            {
+              "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+              "type": "media",
+              "published": "2026-12-22T14:01:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance: antradienio rinkų tiesioginė apžvalga",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+              "type": "media",
+              "published": "2026-12-22T09:04:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Atstovų rūmai 331–0 priėmė lustų eksporto kontrolę – įstatymas keliauja D. Trumpui",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "LRCX",
+            "AMAT",
+            "ASML",
+            "puslaidininkiai"
+          ],
+          "text": "Pirmadienį 23:33 Vilniaus laiku Atstovų rūmai 331 balsu prieš 0 priėmė Senato jau patvirtintą S. 6088 (Export Controls Modernization Act). Jis uždraudžia licencijuoti galingiausių DI lustų eksportą į Kiniją ir kitas ginklų embargo šalis, silpnesni lustai (pvz., Nvidia H200) galėtų būti licencijuojami pranešus Kongresui bent prieš 15 dienų, reikalaujama apsaugos nuo lustų nukreipimo, o užsienio įmonės spaudžiamos riboti lustų gamybos įrangos pardavimą Kinijai (taisyklės – per 150 d.). Prieš prekybą Lam Research krito ≈ 7,5 %, Applied Materials ≈ 6,9 %, Marvell ≈ 6,7 %, AMD ≈ 5,6 %, Micron ≈ 5,3 %, Nvidia ≈ 5,1 %, ASML ≈ 5 %. Kinijos prekybos ministerija grasina atsakomosiomis priemonėmis, ES Vadovų Tarybos pirmininkas A. Costa apgailestauja dėl įrangos ribojimų (MATCH akto).",
+          "why": "Lam Research rugsėjo ketvirtį 35 % pajamų gavo iš Kinijos, Nvidia – 9,5 % iš Kinijoje (su Honkongu) registruotų klientų, todėl įrangos gamintojai gali būti jautresni. Įstatymas dar neįsigaliojo – laukia prezidento parašo.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+              "type": "media",
+              "published": "2026-12-22T14:01:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance: Atstovų rūmai vienbalsiai priėmė eksporto kontrolės įstatymą",
+              "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html",
+              "type": "media",
+              "published": "2026-12-21T21:40:00+00:00"
+            },
+            {
+              "name": "Quiver Quantitative: Atstovų rūmai priėmė S. 6088",
+              "url": "https://www.quiverquant.com/news/Congress+Vote:+The+House+has+passed+S.+6088+-++Export+Controls+Modernization+Act+of+2026",
+              "type": "media",
+              "published": "2026-12-21T22:00:00+00:00"
+            },
+            {
+              "name": "Türkiye Today: Kinijos ir ES reakcija į JAV lustų įstatymą",
+              "url": "https://www.turkiyetoday.com/world/us-chip-export-bill-draws-backlash-from-china-eu-after-331-0-house-vote-3235021",
+              "type": "media",
+              "published": "2026-12-22T09:02:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Azijoje Kospi ir Taiex krito > 2 %, Europoje kyla bankai ir gynyba",
+          "tags": [
+            "STOXX600",
+            "ASML",
+            "RHM",
+            "R3NK"
+          ],
+          "text": "MSCI Azijos puslaidininkių indeksas krito 3,1 %, Kospi ir Taiex – daugiau nei 2 %, Samsung, SK Hynix ir TSMC – > 2 %. Europoje STOXX 600 rytą buvo +0,62 % (651,14): bankai +1,3 %, gynybos sektorius +1 % (Renk +2,3 %), technologijos −1,1 %, ASML, Aixtron ir BE Semiconductor – beveik −3 %. Reckitt smuko 6,7 %, dar kartą sumažinusi metų pajamų prognozę dėl silpnos prekybos Kinijoje.",
+          "why": "Saxo Markets strategė Charu Chanana vienbalsį balsavimą vadina stabdžiu globaliai DI infrastruktūros plėtrai, o UBP atstovas Vey-Sern Ling sako, kad rinka nerimauja dėl DI pelnų tvarumo.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Bloomberg (per swissinfo.ch): Azijos lustų akcijos krenta",
+              "url": "https://www.swissinfo.ch/eng/asian-chip-stocks-drop-as-investors-rotate-away:-markets-wrap/92581178",
+              "type": "media",
+              "published": "2026-12-22T05:35:00+00:00"
+            },
+            {
+              "name": "Reuters (per Business Recorder): Europos akcijas kelia bankai ir gynyba, technologijos atsilieka",
+              "url": "https://www.brecorder.com/news/40454800/european-shares-rise-as-banks-defence-stocks-gain-tech-lags",
+              "type": "media",
+              "published": "2026-12-22T08:41:00+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imones",
+      "title": "Įmonių naujienos",
+      "items": [
+        {
+          "headline": "Nvidia krenta ≈ 4–5 %; J. Huangas darbuotojams atsiprašė dėl „asmeninių klaidų“",
+          "tags": [
+            "NVDA"
+          ],
+          "text": "Pirmadienį Nvidia uždarė 141,44 $ (+0,2 %; 41 % žemiau spalio 6 d. rekordo), antradienį prieš prekybą – ≈ 134,11 $ (−5,2 %), atidarymo metu ≈ −3,8 %. NBC News gautame metų pabaigos laiške darbuotojams Jensenas Huangas apgailestavo dėl savo asmeninių klaidų ir pažadėjo susigrąžinti pasitikėjimą; jis neigia pažeidimus. Šį mėnesį jis tris kartus liudijo Kongresui tiriant, kaip Nvidia lustai pateko į Kiniją.",
+          "why": "24/7 Wall St. primena, kad po ankstesnių penkių eksporto taisyklių sugriežtinimų akcija po metų buvo aukščiau – tačiau tai istorinis faktas, o ne prognozė.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "24/7 Wall St.: J. Huango laiškas darbuotojams ir Vašingtono įspėjimas",
+              "url": "https://247wallst.com/investing/2026/12/22/i-let-you-down-jensen-huang-just-told-nvidia-employees-the-same-day-investors-got-a-warning-from-washington-the-first-5-times-chip-export-rules-tightened-the-stock-was-higher-a-year-later/",
+              "type": "media",
+              "published": "2026-12-22T12:52:00+00:00"
+            },
+            {
+              "name": "Invezz: Nasdaq atsidaro žemiau dėl lustų eksporto ribojimų",
+              "url": "https://invezz.com/news/2026/12/22/nasdaq-opens-lower-as-us-chip-export-curbs-hit-ai-stocks-and-revive-trade-concerns/",
+              "type": "media",
+              "published": "2026-12-22T14:43:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance: antradienio rinkų tiesioginė apžvalga",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+              "type": "media",
+              "published": "2026-12-22T09:04:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic tęsia kritimą, nepaisant naujų Claude modelių",
+          "tags": [
+            "ANT"
+          ],
+          "text": "Pirmadienį, pirmąją dieną Nasdaq-100 indekse, Anthropic uždarė 148,50 $ (−4,24 %; dienos metu buvo iki −12 %), antradienį prieš prekybą – 143,87 $ (−3,1 %). Pirmadienį bendrovė pristatė Claude Opus 5.6 ir Sonnet 5.6 (kainos nepakeistos) bei Claude 3D Builds – kelios valandos po naujo OpenAI modelio. Pagal Axios šaltinius, būsimo modelio apmokymas dėl saugumo atidėtas bent 6 savaitėms. Kitas lock-up palengvinimas – sausio 5 d.",
+          "why": "Yahoo Finance rašo, kad didelė dalis ≈ 12,8 mlrd. $ indeksų fondų pirkimų jau buvo įkainota, todėl investuotojai fiksavo pelną. Atskleidimas: turinį rengia Claude (Anthropic modelis), todėl pateikiami tik šaltinių faktai, be vertinimo.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Yahoo Finance: Anthropic akcija tęsia kritimą po Nasdaq-100 debiuto",
+              "url": "https://finance.yahoo.com/technology/article/anthropic-stock-extends-losses-after-nasdaq-100-debut-despite-flurry-of-product-announcements-140033635.html",
+              "type": "media",
+              "published": "2026-12-22T14:00:00+00:00"
+            },
+            {
+              "name": "GuruFocus: Anthropic pristatė Claude Opus 5.6 ir Sonnet 5.6",
+              "url": "https://www.gurufocus.com/news/9266315/ant-launches-claude-opus-56-and-sonnet-56-stock-falls-5",
+              "type": "media",
+              "published": "2026-12-21T20:56:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "MP Materials +8,9 %, AST SpaceMobile atiduoda dalį pirmadienio šuolio",
+          "tags": [
+            "MP",
+            "ASTS"
+          ],
+          "text": "MP Materials 16:56 Vilniaus laiku kainavo 39,02 $ (+8,9 %) – retųjų žemių kasėjai kilo po eksporto kontrolės įstatymo priėmimo (Unusual Whales, remdamasi CNBC). AST SpaceMobile pirmadienį pakilo 16,75 % iki 32,83 $, kai AT&T, Verizon ir T-Mobile bendra įmonė ją pasirinko pirmąja palydovinio ryšio partnere (susitarimas preliminarus, neišskirtinis); antradienį akcija krenta.",
+          "why": "Abiem atvejais judėjimą lėmė naujienos, ne rezultatai; AST SpaceMobile galutinės sutartys dar nepasirašytos.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Unusual Whales: MP Materials +8,9 %, retųjų žemių kasėjai kyla",
+              "url": "https://unusualwhales.com/news/mp-materials-stock-rises-rare-earths-ai-export-controls-2026-12-22",
+              "type": "media",
+              "published": "2026-12-22T14:57:00+00:00"
+            },
+            {
+              "name": "FX Leaders: AST SpaceMobile +17 % po AT&T, Verizon ir T-Mobile sandorio",
+              "url": "https://www.fxleaders.com/news/2026/12/22/asts-stock-news-satellite-partnership-att-verizon-tmobile/",
+              "type": "media",
+              "published": "2026-12-22T05:38:00+00:00"
+            },
+            {
+              "name": "The Motley Fool: kodėl AST SpaceMobile akcija šovė aukštyn",
+              "url": "https://www.fool.com/investing/2026/12/21/why-ast-spacemobile-stock-is-skyrocketing-again-today/",
+              "type": "media",
+              "published": "2026-12-21T18:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Baltija: INVL Asset Management keičia vadovą, Civinity perka Kroatijos įmonę",
+          "tags": [
+            "IVL1L",
+            "Civinity"
+          ],
+          "text": "Invalda INVL pranešė, kad nuo 2027 m. vasario INVL Asset Management vadovaus Martynas Samulionis (reikia Lietuvos banko pritarimo), o dabartinis vadovas Andrius Načajus liks valdyboje ir rūpinsis naujo Vidurio ir Rytų Europos infrastruktūros fondo kūrimu. Obligacijų emitentė Civinity gruodžio 21 d. už 10,7 mln. € įsigijo 51 % Kroatijos įdarbinimo bendrovės Pinoy 385 akcijų; jos 2025 m. pajamos – 13,49 mln. €, EBITDA – 3,3 mln. € (beveik 40 % Civinity grupės EBITDA).",
+          "why": "Civinity sandoris reikšmingai padidina grupės veiklos mastą; gruodį ji taip pat išplatino dvi neviešas obligacijų emisijas už 7,81 mln. € (ryšys su sandoriu nenurodytas).",
+          "status": "primary",
+          "sources": [
+            {
+              "name": "Invalda INVL (GlobeNewswire): INVL Asset Management vadovu taps M. Samulionis",
+              "url": "https://www.globenewswire.com/news-release/2026/12/22/3425760/0/lt/invl-asset-management-vadovu-taps-martynas-samulionis-andrius-na%C4%8Dajus-valdybos-nariu-ir-susitelks-%C4%AF-nauj%C5%B3-fond%C5%B3-k%C5%ABrim%C4%85-regione.html",
+              "type": "primary",
+              "published": "2026-12-22T07:15:00+00:00"
+            },
+            {
+              "name": "Civinity (GlobeNewswire): įsigijo 51 % Kroatijos Pinoy 385 akcijų",
+              "url": "https://www.globenewswire.com/news-release/2026/12/22/3425747/0/lt/civinity-%C4%AFsigijo-51-proc-didel%C4%97s-kroatijos-%C4%AFdarbinimo-bendrov%C4%97s-pinoy-385-akcij%C5%B3.html",
+              "type": "primary",
+              "published": "2026-12-22T06:55:00+00:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-23",
+      "text": "JAV PCE infliacija, III ketv. BVP; Ignitis grupės dividendų (0,40 €) ex-data",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Baltijos biržos nedirba (gruodžio 24–25 d.); JAV biržos – sutrumpinta diena",
+      "url": "https://nasdaqbaltic.com/statistics/en/calendar?page=2"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Vilniaus baldai 3 mėn. rezultatai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425307/0/lt/akcin%C4%97s-bendrov%C4%97s-vilniaus-baldai-investuotojo-kalendorius-2027-finansiniais-metais.html"
+    },
+    {
+      "date": "2027-01-05",
+      "text": "Antrasis Anthropic lock-up palengvinimas",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html"
+    },
+    {
+      "date": "2027-01-07",
+      "text": "Ignitis grupės dividendų išmokėjimas",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+    },
+    {
+      "date": "2027-01-11",
+      "text": "INVL Technology ir INVL Baltic Real Estate neeiliniai akcininkų susirinkimai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424406/0/lt/invl-technology-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-su%C5%A1aukimas-ir-sprendim%C5%B3-projektai-susirinkimo-darbotvark%C4%97s-klausimais.html"
+    },
+    {
+      "date": "2027-01-15",
+      "text": "MTU terminas apsispręsti dėl pasiūlymo Melrose",
+      "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-evaluates-possible-offer-for-melrose-industries/"
+    }
+  ]
+}

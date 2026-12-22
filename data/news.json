@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
   {
@@ -12,17 +12,6 @@
     "NASDAQ:CRWV"
    ],
    "url": "https://stockhouse.com/news/press-releases/2026/12/11/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index-xae"
-  },
-  {
-   "date": "2026-12-21",
-   "kind": "macro",
-   "title": "JAV Atstovų rūmai svarsto Senato priimtą lustų eksporto kontrolės paketą (S. 6088)",
-   "symbols": [
-    "NASDAQ:NVDA",
-    "NASDAQ:AMD",
-    "NASDAQ:QCOM"
-   ],
-   "url": "https://financefeeds.com/nvidia-nvda-stock-141-monday-senate-passes-chip-export-bills-house-vote-next-bull-150-bear-123/"
   },
   {
    "date": "2026-12-22",
@@ -47,7 +36,7 @@
    "kind": "macro",
    "title": "JAV PCE infliacija (lapkritis), III ketv. BVP; įsigalioja naujos ECB palūkanos",
    "symbols": [],
-   "url": "https://thriveinmarkets.com/calendar/2026-12-21/"
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
   },
   {
    "date": "2026-12-24",
@@ -113,22 +102,96 @@
  ],
  "stories": [
   {
-   "id": "anthropic-nasdaq100-2026-12-21",
-   "date": "2026-12-21",
+   "id": "lustu-eksportas-kongresas-2026-12-22",
+   "date": "2026-12-22",
+   "kind": "macro",
+   "title": "Kongresas priėmė DI lustų eksporto kontroles – lustų akcijos krenta",
+   "symbols": [
+    "NASDAQ:NVDA",
+    "NASDAQ:AMD",
+    "NASDAQ:LRCX",
+    "NASDAQ:AMAT",
+    "EURONEXT:ASML",
+    "NASDAQ:MU"
+   ],
+   "lead": "Gruodžio 21 d. Atstovų rūmai 331–0 priėmė Senato jau patvirtintą eksporto kontrolės paketą S. 6088; jis laukia prezidento D. Trumpo parašo. Antradienį lustų ir jų gamybos įrangos akcijos krito visame pasaulyje.",
+   "facts": [
+    "Uždraudžiamas galingiausių DI lustų eksporto į Kiniją ir kitas ginklų embargo šalis licencijavimas; silpnesni lustai (pvz., H200) galėtų būti licencijuojami pranešus Kongresui ≥ 15 d. iš anksto.",
+    "Reikalaujama apsaugos nuo lustų nukreipimo (vietos tikrinimo), didinamos baudos; MATCH aktas spaudžia užsienio įmones riboti įrangos pardavimą Kinijai (taisyklės – per 150 d.).",
+    "Prieš prekybą gruodžio 22 d.: Lam Research ≈ −7,5 %, Applied Materials ≈ −6,9 %, AMD ≈ −5,6 %, Nvidia ≈ −5,1 %, ASML ≈ −5 %; Kospi ir Taiex > −2 %.",
+    "Lam Research rugsėjo ketvirtį 35 % pajamų gavo iš Kinijos, Nvidia – 9,5 %.",
+    "Kinija grasina atsakomosiomis priemonėmis, ES (A. Costa) apgailestauja dėl MATCH akto ir ragina derėtis."
+   ],
+   "pro": [
+    {
+     "who": "Rep. Brian Mast, Sen. Elizabeth Warren",
+     "text": "Įstatymo rėmėjai pabrėžia dviejų partijų sutarimą saugant pažangias JAV technologijas nuo Kinijos.",
+     "source": "Yahoo Finance"
+    },
+    {
+     "who": "24/7 Wall St.",
+     "text": "Primena, kad po ankstesnių penkių eksporto taisyklių sugriežtinimų Nvidia akcija po metų buvo aukščiau.",
+     "source": "24/7 Wall St."
+    }
+   ],
+   "con": [
+    {
+     "who": "Charu Chanana (Saxo Markets)",
+     "text": "Vienbalsį balsavimą vadina stabdžiu globaliai DI infrastruktūros plėtrai.",
+     "source": "Bloomberg (per swissinfo.ch)"
+    },
+    {
+     "who": "Kinijos prekybos ministerija; ES (A. Costa)",
+     "text": "Kinija ribojimus vadina „šiurkščiais“ ir grasina atsaku; ES prieštarauja eksteritorinėms kontrolėms tarp partnerių.",
+     "source": "Türkiye Today"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Yahoo Finance: Atstovų rūmai vienbalsiai priėmė eksporto kontrolės įstatymą",
+     "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html",
+     "published": "2026-12-21"
+    },
+    {
+     "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
+     "published": "2026-12-22"
+    },
+    {
+     "name": "Bloomberg (per swissinfo.ch): Azijos lustų akcijos krenta",
+     "url": "https://www.swissinfo.ch/eng/asian-chip-stocks-drop-as-investors-rotate-away:-markets-wrap/92581178",
+     "published": "2026-12-22"
+    },
+    {
+     "name": "Türkiye Today: Kinijos ir ES reakcija į JAV lustų įstatymą",
+     "url": "https://www.turkiyetoday.com/world/us-chip-export-bill-draws-backlash-from-china-eu-after-331-0-house-vote-3235021",
+     "published": "2026-12-22"
+    },
+    {
+     "name": "24/7 Wall St.: J. Huango laiškas darbuotojams ir Vašingtono įspėjimas",
+     "url": "https://247wallst.com/investing/2026/12/22/i-let-you-down-jensen-huang-just-told-nvidia-employees-the-same-day-investors-got-a-warning-from-washington-the-first-5-times-chip-export-rules-tightened-the-stock-was-higher-a-year-later/",
+     "published": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-nasdaq100-2026-12-22",
+   "date": "2026-12-22",
    "kind": "company",
-   "title": "Anthropic pirmąją dieną Nasdaq-100 indekse krenta po rekordinio penktadienio",
+   "title": "Anthropic tęsia kritimą po Nasdaq-100 debiuto, pristatė Claude 5.6 modelius",
    "symbols": [
     "NASDAQ:ANT",
     "NASDAQ:QQQ",
     "NASDAQ:CRWV"
    ],
-   "lead": "Gruodžio 21 d. Anthropic oficialiai įtraukta į Nasdaq-100 (vietoj CoreWeave). Penktadienį akcija pakilo beveik 13 % iki rekordo, o pirmadienį prekybos metu krito ≈ 5–9 %.",
+   "lead": "Gruodžio 21 d., pirmąją dieną Nasdaq-100 indekse, Anthropic akcija nukrito 4,24 %, o antradienį prieš prekybą – dar ≈ 3 %. Tą pačią dieną bendrovė pristatė Claude Opus 5.6 ir Sonnet 5.6.",
    "facts": [
-    "Gruodžio 18 d. uždarymas – 155,07 $ (+12,78 %), šešta kilimo diena iš eilės; rinkos vertė ≈ 2,07 trln. $, +87 % nuo IPO kainos (83 $).",
-    "Gruodžio 21 d.: prieš prekybą ≈ −2–3 %, atidarymo metu ≈ −4,4 %, apie 14:55 UTC ≈ 140,9 $ (≈ −9 %); skaičiai skirtinguose šaltiniuose skiriasi.",
-    "JPMorgan: numatomas svoris indekse ≈ 2,78 %, pasyvi paklausa ≈ 12,8 mlrd. $ (kitame įvertyje – iki ≈ 19 mlrd. $); Invesco QQQ valdo ≈ 470 mlrd. $.",
-    "Lock-up: gruodžio 15 d. – iki 303 mln. akcijų, sausio 5 d. – dar iki 303 mln., sausio 19 d. ir vasario 2 d. – po ≈ 353 mln.; iš viso > 1,3 mlrd. akcijų per mėnesį.",
-    "Penkių JAV valstijų finansų pareigūnai anksčiau ragino indeksų sudarytojus atidėti įtraukimą dėl svyravimų rizikos."
+    "Gruodžio 18 d. uždarymas – rekordiniai 155,07 $ (+12,78 %); gruodžio 21 d. – 148,50 $ (−4,24 %, dienos metu iki −12 %); gruodžio 22 d. prieš prekybą – 143,87 $ (−3,1 %).",
+    "Gruodžio 21 d. pristatyti Claude Opus 5.6 ir Sonnet 5.6 (kainos nepakeistos) bei Claude 3D Builds – kelios valandos po naujo OpenAI modelio.",
+    "JPMorgan pasyvią paklausą dėl įtraukimo vertino ≈ 12,8 mlrd. $; Yahoo Finance rašo, kad didelė jos dalis jau buvo įkainota.",
+    "Pagal Axios šaltinius, būsimo modelio apmokymas dėl saugumo atidėtas bent 6 savaitėms.",
+    "Lock-up: sausio 5 d. – dar iki 303 mln. akcijų, sausio 19 d. ir vasario 2 d. – po ≈ 353 mln."
    ],
    "pro": [
     {
@@ -158,13 +221,13 @@
    "status": "media",
    "sources": [
     {
-     "name": "The Defiant: Anthropic +12,78 % iki rekordinių 155,07 $",
-     "url": "https://thedefiant.io/frontier/markets/anthropic-shares-jump-12-78-to-close-at-record-155-07",
-     "published": "2026-12-18"
+     "name": "Yahoo Finance: Anthropic akcija tęsia kritimą po Nasdaq-100 debiuto",
+     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-extends-losses-after-nasdaq-100-debut-despite-flurry-of-product-announcements-140033635.html",
+     "published": "2026-12-22"
     },
     {
-     "name": "Proactive Investors (per Yahoo Finance): Anthropic krenta Nasdaq-100 debiuto dieną",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html",
+     "name": "GuruFocus: Anthropic pristatė Claude Opus 5.6 ir Sonnet 5.6",
+     "url": "https://www.gurufocus.com/news/9266315/ant-launches-claude-opus-56-and-sonnet-56-stock-falls-5",
      "published": "2026-12-21"
     },
     {
@@ -176,77 +239,6 @@
      "name": "Invezz: kodėl Anthropic akcija krenta prieš Nasdaq-100",
      "url": "https://invezz.com/news/2026/12/21/why-is-anthropic-stock-falling-ahead-of-its-nasdaq-100-inclusion/",
      "published": "2026-12-21"
-    },
-    {
-     "name": "TechFlow: Anthropic −9 %, ≈ 140,9 $",
-     "url": "https://www.techflowpost.com/en-US/newsletter/150726/anthropic-ant-o-drops-over-9-percent-to-140-9-usd",
-     "published": "2026-12-21"
-    }
-   ]
-  },
-  {
-   "id": "lustu-eksportas-senatas-2026-12-20",
-   "date": "2026-12-21",
-   "kind": "macro",
-   "title": "Senatas priėmė DI lustų eksporto kontroles, sprendimas – Atstovų rūmuose",
-   "symbols": [
-    "NASDAQ:NVDA",
-    "NASDAQ:AMD",
-    "NASDAQ:QCOM",
-    "NASDAQ:INTC"
-   ],
-   "lead": "Sekmadienį Senatas be prieštaravimų priėmė lustų eksporto kontrolės paketą, parengtą po skandalo dėl Nvidia lustų patekimo į Kiniją. Pirmadienį jį svarsto Atstovų rūmai.",
-   "facts": [
-    "S. 6088 (Export Controls Modernization Act) apjungia AI OVERWATCH, Chip Security ir MATCH aktus; CNBC duomenimis, įtrauktos ir didesnės baudos už pažeidimus.",
-    "Draudžiamas galingiausių DI lustų eksportas į Kiniją, Iraną ir kitas priešiškas šalis, reikalaujama sekti pažangių lustų buvimo vietą, spaudžiami sąjungininkai neparduoti Kinijai lustų gamybos įrangos.",
-    "Atstovų rūmai balsuoja pagreitinta tvarka – reikia 2/3 balsų; pakeitus tekstą Senatas turėtų balsuoti iš naujo, o naujas Kongresas renkasi sausio 3 d.",
-    "Nvidia gruodžio 18 d. uždarė 141,22 $ (+2,5 %), pirmadienį ryte kilo ≈ 1,3–2,2 %; Qualcomm prieš prekybą ≈ −1,8 %."
-   ],
-   "pro": [
-    {
-     "who": "Sen. Elizabeth Warren",
-     "text": "Įstatymą vadina svarbiu žingsniu, kad pažangios JAV technologijos nepatektų Kinijai.",
-     "source": "TechCrunch"
-    },
-    {
-     "who": "TradingKey",
-     "text": "Poveikis Nvidia pelnui gali būti ribotas, nes jos prognozė jau neapima duomenų centrų lustų pajamų iš Kinijos.",
-     "source": "TradingKey (per HK MoneyClub)"
-    }
-   ],
-   "con": [
-    {
-     "who": "KeyBanc",
-     "text": "Kinijos H200 lustų paklausą vertino ≈ 30 mlrd. $ – griežtesnės taisyklės šias pajamas nukeltų dar toliau.",
-     "source": "FinanceFeeds"
-    },
-    {
-     "who": "Startup Fortune",
-     "text": "Galutinis rezultatas Atstovų rūmuose nėra užtikrintas – projektas gali būti atidėtas iki 2027 m.",
-     "source": "FinanceFeeds"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "TechCrunch: JAV Senatas priėmė naujas lustų eksporto kontroles",
-     "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-     "published": "2026-12-20"
-    },
-    {
-     "name": "FinanceFeeds: Nvidia, Senato lustų įstatymai ir Atstovų rūmų balsavimas",
-     "url": "https://financefeeds.com/nvidia-nvda-stock-141-monday-senate-passes-chip-export-bills-house-vote-next-bull-150-bear-123/",
-     "published": "2026-12-21"
-    },
-    {
-     "name": "TradingKey (per HK MoneyClub): lustų akcijos prieš Atstovų rūmų balsavimą",
-     "url": "https://www.hkmoneyclub.com/en/2026/12/21/chip-stocks-fall-broadly-ahead-of-house-vote-as-nvidia-rises-2/",
-     "published": "2026-12-21"
-    },
-    {
-     "name": "Quartz: Senatas priėmė DI lustų eksporto kontroles",
-     "url": "https://qz.com/congress-ai-chip-export-controls-nvidia-scandal-house-122026",
-     "published": "2026-12-20"
     }
    ]
   },
