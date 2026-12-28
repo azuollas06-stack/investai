@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-28",
+  "weekday": "pirmadienis",
+  "title": "JAV smūgis Kubai ir lustų įstatymas spaudžia akcijas",
+  "lead": "Po Kalėdų JAV akcijos atsidarė žemiau: JAV lėktuvai smogė kariniams objektams Havanoje, o D. Trumpas leis lustų eksporto įstatymui įsigalioti be parašo. Nasdaq ≈ −0,8 %, lustų ir kruizų akcijos krenta, OpenAI tiekėjus spaudžia FT pranešimas; Baltijoje – INDEXO didina DelfinGroup dalį, Ignitis dividendų apskaitos diena.",
+  "generated_at": "2026-12-28T17:40:00+02:00",
+  "prices_available": false,
+  "sections": [
+    {
+      "id": "rinka",
+      "title": "Rinkos nuotaika",
+      "items": [
+        {
+          "headline": "JAV smogė kariniams objektams Kuboje – akcijos atsidarė žemiau",
+          "tags": [
+            "SPY",
+            "QQQ",
+            "DIA",
+            "geopolitika"
+          ],
+          "text": "Pirmadienį prieš aušrą JAV F-35 naikintuvai smogė kariniam objektui ir karinių laivų remonto įmonei Havanos uoste. D. Trumpas teigė, kad taikinys – Kubos dronų ir raketų programa (Kuba tokią neigia); Kubos vadovas M. Díaz-Canelis smūgį pavadino „ribotu“ (nedidelis gaisras, vienas sužeistas). JAV pareigūnai sakė, kad daugiau smūgių neplanuojama. FAA iki 14 val. JAV rytų laiku uždraudė JAV aviakompanijoms skristi Kubos oro erdve. Netrukus po atidarymo S&P 500 buvo ≈ −0,4–0,5 % (≈ 7 394), Dow ≈ −0,2–0,3 % (≈ 50 400), Nasdaq ≈ −0,75–0,8 % (≈ 24 997); VIX pakilo ≈ 14 % iki ≈ 16,9. Kruizų bendrovės krito: Royal Caribbean ir Carnival ≈ −4 %, Norwegian ≈ −3 %; aviakompanijos – daugiau nei 2 %. Ketvirtadienį (sutrumpinta diena) S&P 500 buvo pakilęs 0,71 % iki 7 430,93, Dow – 0,86 % iki 50 539,15.",
+          "why": "Pagal Vital Knowledge analitiką A. Crisafulli, rinka reagavo santūriai, nes nėra rizikos energijos tiekimui (Kuba – naftos importuotoja); vasario mėnesio Irano karo pradžioje reakcija buvo kur kas stipresnė. Rusija ir Iranas smūgį pasmerkė.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "CBS News: akcijos krenta po JAV smūgių Kubai, lustų akcijos",
+              "url": "https://cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks",
+              "type": "media",
+              "published": "2026-12-28T14:33:00+00:00"
+            },
+            {
+              "name": "AP (per WDIO): JAV akcijos atsidarė žemiau po smūgių Kubai",
+              "url": "https://www.wdio.com/ap-top-news/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens/",
+              "type": "media",
+              "published": "2026-12-28T14:45:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance: pirmadienio rinkų tiesioginė apžvalga",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+              "type": "media",
+              "published": "2026-12-28T13:45:00+00:00"
+            },
+            {
+              "name": "Eurasia Business News: akcijos krenta, doleris stiprėja po smūgio Kubai",
+              "url": "https://eurasiabusinessnews.com/2026/12/28/stock-market-today-december-28-2026-stocks-fall-and-the-dollar-strengthens-after-u-s-strikes-cuba/",
+              "type": "media",
+              "published": "2026-12-28T14:55:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Lustų eksporto įstatymas įsigalios be D. Trumpo parašo",
+          "tags": [
+            "NVDA",
+            "AMD",
+            "ASML",
+            "puslaidininkiai"
+          ],
+          "text": "Sekmadienį D. Trumpas „Truth Social“ parašė, kad Export Controls Modernization Act nepasirašys, nes jis „nebūtinas“, bet ir nevetuos – todėl jis automatiškai taps įstatymu praėjus 10 dienų (šaltiniai nurodo ≈ sausio 1–2 d.). Įstatymas draudžia parduoti Nvidia Blackwell lustus Kinijai, reikalauja lustų vietos patikros ir griežtina baudas. Kinijos prekybos ministerija pažadėjo „ryžtingas atsakomąsias priemones“; pranešama, kad svarstomi retųjų žemių eksporto ribojimai. Kospi krito 2,1 % iki 5 139,09 (Samsung −2,72 %, SK hynix −3,74 %), SMIC Honkonge – 5,63 %, Europoje ASML – ≈ 1,7 %. JAV ryte Nvidia ≈ −2–3 %, Broadcom ≈ −4 %, Micron ≈ −3 %; AP ir CBS nurodo, kad AMD krito ≈ 13 %. Retųjų žemių kasėjai kilo: USA Rare Earth ≈ +9 %, MP Materials ≈ +4 %.",
+          "why": "Puslaidininkių indeksas (SOX) praėjusią savaitę krito 4,43 %, nors S&P 500 kilo 1,78 %. AMD kritimo dydis šaltiniuose skiriasi (dalis prieš prekybą nurodė ≈ −2 %), atskiros priežasties nerasta.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Stocktwits (per Yahoo Finance): D. Trumpas nepasirašys lustų įstatymo, bet leis jam įsigalioti",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
+              "type": "media",
+              "published": "2026-12-28T01:52:00+00:00"
+            },
+            {
+              "name": "Eurasia Business News: akcijos krenta, doleris stiprėja po smūgio Kubai",
+              "url": "https://eurasiabusinessnews.com/2026/12/28/stock-market-today-december-28-2026-stocks-fall-and-the-dollar-strengthens-after-u-s-strikes-cuba/",
+              "type": "media",
+              "published": "2026-12-28T14:55:00+00:00"
+            },
+            {
+              "name": "AP (per WDIO): JAV akcijos atsidarė žemiau po smūgių Kubai",
+              "url": "https://www.wdio.com/ap-top-news/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens/",
+              "type": "media",
+              "published": "2026-12-28T14:45:00+00:00"
+            },
+            {
+              "name": "CBS News: akcijos krenta po JAV smūgių Kubai, lustų akcijos",
+              "url": "https://cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks",
+              "type": "media",
+              "published": "2026-12-28T14:33:00+00:00"
+            },
+            {
+              "name": "Business Recorder (Reuters): Europos akcijos – beveik be pokyčių",
+              "url": "https://www.brecorder.com/news/40455634/european-shares-muted-as-energy-gains-offset-tech-losses",
+              "type": "media",
+              "published": "2026-12-28T08:50:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "FT: OpenAI neįvykdė IV ketv. vidaus tikslų – krenta DI debesijos akcijos",
+          "tags": [
+            "ORCL",
+            "CRWV",
+            "NBIS",
+            "DI"
+          ],
+          "text": "Financial Times, remdamasis nenurodytais šaltiniais, rašo, kad OpenAI IV ketv. rezultatai nepasiekė vidaus tikslų: pajamų augimas sulėtėjo nuo vasarą pasiekto ≈ 50 mlrd. $ metinio tempo, per ketvirtį sudeginta ≈ 13,5 mlrd. $ grynųjų, o iki 2030 m. planuojama ≈ 600 mlrd. $ skaičiavimo infrastruktūrai. Prezidentas G. Brockmanas darbuotojams esą sakė, kad dabar prioritetas – pajamos ir efektyvumas, o ne vartotojų skaičius. Prieš prekybą CoreWeave krito 5,6 %, Nebius – 5,1 %, Oracle – 3,6 %; ryte – atitinkamai ≈ −4 % (54,69 $), −4 % (91,58 $) ir −3 % (116,79 $).",
+          "why": "Šios bendrovės tiekia skaičiavimo pajėgumus OpenAI (Oracle turi ≈ 300 mlrd. $ daugiametę sutartį). OpenAI viešai rezultatų neskelbia, todėl tai – žiniasklaidos pranešimas, ne patvirtinti duomenys.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Stocktwits: OpenAI tiekėjų akcijos krenta po pranešimo apie IV ketv.",
+              "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91",
+              "type": "media",
+              "published": "2026-12-28T09:04:00+00:00"
+            },
+            {
+              "name": "24/7 Wall St. (per Yahoo Finance): Nebius ir CoreWeave −4 %",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-fall-4-openai-141209273.html",
+              "type": "media",
+              "published": "2026-12-28T14:12:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Auksas ir bitkoinas pinga, doleris – 5 mėn. aukštumoje prieš jeną",
+          "tags": [
+            "BTC",
+            "ETH",
+            "auksas",
+            "valiutos"
+          ],
+          "text": "Auksas atpigo ≈ 1–1,4 % iki ≈ 3 586–3 608 $ už unciją (arti mėnesio žemumos), sidabras – ≈ 2 %. Doleris prieš jeną pasiekė ≈ 162,9 – aukščiausią lygį per penkis mėnesius. Bitkoinas per parą atpigo ≈ 2,5–3 % iki ≈ 48 300 $, ethereum – ≈ 3,7 % iki ≈ 1 535 $. 10 m. JAV obligacijų pajamingumas – ≈ 5,02 %, 2 m. – ≈ 4,85 %. WTI nafta – ≈ 81 $ (po smūgio Kubai trumpai pabrango ≈ 1 $). Europoje Stoxx 600 ryte +0,09 % (659,18), DAX ir CAC 40 – ≈ +0,1 %; Londono birža nedirbo.",
+          "why": "Pagal XTB, rinka ≈ 85 % tikimybe tikisi FED palūkanų kėlimo sausį; trečiadienį skelbiamas FED gruodžio posėdžio protokolas. Aiškios atskiros bitkoino kritimo priežasties šaltiniuose nerasta.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Eurasia Business News: akcijos krenta, doleris stiprėja po smūgio Kubai",
+              "url": "https://eurasiabusinessnews.com/2026/12/28/stock-market-today-december-28-2026-stocks-fall-and-the-dollar-strengthens-after-u-s-strikes-cuba/",
+              "type": "media",
+              "published": "2026-12-28T14:55:00+00:00"
+            },
+            {
+              "name": "XTB: Morning Wrap, gruodžio 28 d.",
+              "url": "https://www.xtb.com/en/market-analysis/morning-wrap-28-12-2026",
+              "type": "media",
+              "published": "2026-12-28T07:00:00+00:00"
+            },
+            {
+              "name": "AP (per WDIO): JAV akcijos atsidarė žemiau po smūgių Kubai",
+              "url": "https://www.wdio.com/ap-top-news/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens/",
+              "type": "media",
+              "published": "2026-12-28T14:45:00+00:00"
+            },
+            {
+              "name": "Business Recorder (Reuters): Europos akcijos – beveik be pokyčių",
+              "url": "https://www.brecorder.com/news/40455634/european-shares-muted-as-energy-gains-offset-tech-losses",
+              "type": "media",
+              "published": "2026-12-28T08:50:00+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imones",
+      "title": "Įmonių naujienos",
+      "items": [
+        {
+          "headline": "INDEXO padidins DelfinGroup dalį iki 83,4 %",
+          "tags": [
+            "DGR1R",
+            "INDEXO",
+            "perėmimas"
+          ],
+          "text": "Savanoriško pasiūlymo (lapkričio 27 – gruodžio 22 d.) metu INDEXO įsigis 4 092 415 DelfinGroup akcijų (9,0 %) po 1,90 € grynaisiais. Kartu su gruodžio 21–23 d. Nasdaq Riga už tą pačią kainą nupirktomis 1 094 306 akcijomis (2,4 %) INDEXO dalis išaugs nuo 72,0 % iki 83,4 %. Atsiskaitymas planuojamas gruodžio 30 d.",
+          "why": "INDEXO planuoja išstumti likusius akcininkus, kai užsitikrins finansavimą ir turės 90 % akcijų (reikalingas Latvijos banko leidimas).",
+          "status": "primary",
+          "sources": [
+            {
+              "name": "INDEXO: dalis DelfinGroup padidinama iki 83,4 % (per Inderes)",
+              "url": "https://www.inderes.fi/en/releases/indexo-increases-its-stake-in-delfingroup-to-834percent",
+              "type": "primary",
+              "published": "2026-12-28T06:45:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Ignitis grupė: gruodžio 28 d. – dividendų apskaitos diena",
+          "tags": [
+            "IGN1L",
+            "dividendai"
+          ],
+          "text": "Patikslinta Ignitis grupės dividendų už 9 mėn. iki rugsėjo 30 d. apskaitos diena – gruodžio 28 d. Dividendai – 0,40 € akcijai (iš viso 28,96 mln. €), ex-dividendų diena buvo gruodžio 23 d., išmokėjimas – sausio 7 d.",
+          "why": "Dividendus gaus tie, kurie akcijas turėjo iki ex-dividendų dienos.",
+          "status": "primary",
+          "sources": [
+            {
+              "name": "Ignitis grupė: patikslinti neeilinio susirinkimo sprendimai (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html",
+              "type": "primary",
+              "published": "2026-12-11T00:00:00+00:00"
+            },
+            {
+              "name": "Webull (GlobeNewswire): Ignitis patikslino apskaitos dieną – gruodžio 28 d.",
+              "url": "https://www.webull.com/news/16075007050351616",
+              "type": "media",
+              "published": "2026-12-11T00:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Singapūras kaltina Nvidia klientę Megaspeed – Nvidia ir Super Micro krenta",
+          "tags": [
+            "NVDA",
+            "SMCI",
+            "puslaidininkiai"
+          ],
+          "text": "Singapūro prokurorai Megaspeed International pateikė du kaltinimus dėl nusikalstamu būdu gautų lėšų; teigiama, kad bendrovė dalyvavo perduodant 576 serverius, vertus 161,84 mln. $. Megaspeed kaltę neigia. JAV gruodžio 18 d. į juodąjį sąrašą įtraukė 47 su Megaspeed ir kitais susijusius subjektus. Prieš prekybą Nvidia buvo ≈ −2,95 % (137,65 $), Super Micro – ≈ −4–6 %.",
+          "why": "Megaspeed – stambi Nvidia klientė; šaltiniai nenurodo, kad pačiai Nvidia būtų pateikti kaltinimai.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Eurasia Business News: akcijos krenta, doleris stiprėja po smūgio Kubai",
+              "url": "https://eurasiabusinessnews.com/2026/12/28/stock-market-today-december-28-2026-stocks-fall-and-the-dollar-strengthens-after-u-s-strikes-cuba/",
+              "type": "media",
+              "published": "2026-12-28T14:55:00+00:00"
+            },
+            {
+              "name": "XTB: Morning Wrap, gruodžio 28 d.",
+              "url": "https://www.xtb.com/en/market-analysis/morning-wrap-28-12-2026",
+              "type": "media",
+              "published": "2026-12-28T07:00:00+00:00"
+            },
+            {
+              "name": "Khaleej Times (AFP): Singapūras pateiks kaltinimus Megaspeed",
+              "url": "https://www.khaleejtimes.com/world/singapore-megaspeed-charged-nvidia-chips-diversion-allegations",
+              "type": "media",
+              "published": "2026-12-24T10:52:00+00:00"
+            },
+            {
+              "name": "24/7 Wall St.: rinka prieš atidarymą, gruodžio 28 d.",
+              "url": "https://247wallst.com/investing/2026/12/28/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-13/",
+              "type": "media",
+              "published": "2026-12-28T14:10:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Anthropic: rekordinis uždarymas prieš Kalėdas, D. Sackso kritika",
+          "tags": [
+            "ANT",
+            "DI"
+          ],
+          "text": "Gruodžio 23 d. ANT pakilo 10,92 %, gruodžio 24 d. – 2,71 % iki 157,05 $ – aukščiausio uždarymo nuo lapkričio 19 d. debiuto (gruodį +47,5 %). Trumpųjų pozicijų per mėnesį padaugėjo 78,6 % iki 196,3 mln. akcijų (14,09 % laisvos apyvartos). Savaitgalį D. Trumpo mokslo ir technologijų patarėjų tarybos pirmininkas D. Sacksas Anthropic pavadino „rizikingiausia superintelekto bendrove“. Pirmadienį prieš prekybą akcija ≈ −0,3–1,3 %.",
+          "why": "Atskleidimas: turinį rengia Claude (Anthropic modelis), todėl pateikiami tik šaltinių faktai, be vertinimo. Abiejų pusių nuomonės – skiltyje „Naujienos“. Kitas lock-up palengvinimas – sausio 5 d.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "FinanceFeeds: Anthropic rekordinis uždarymas, trumpųjų pozicijų padaugėjo 79 %",
+              "url": "https://financefeeds.com/anthropic-ant-stock-157-monday-record-close-short-interest-up-79-percent-bull-165-bear-135/",
+              "type": "media",
+              "published": "2026-12-28T06:58:00+00:00"
+            },
+            {
+              "name": "Benzinga: akcijos, kurias verta stebėti pirmadienį (Anthropic)",
+              "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64443806/meta-anthropic-and-3-stocks-to-watch-heading-into-monday",
+              "type": "media",
+              "published": "2026-12-28T05:00:00+00:00"
+            },
+            {
+              "name": "Benzinga: D. Sacksas Anthropic vadina „rizikingiausia“ superintelekto bendrove",
+              "url": "https://www.benzinga.com/markets/tech/26/12/64443459/david-sacks-anthropic-tim-sweeney",
+              "type": "media",
+              "published": "2026-12-28T05:30:00+00:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-30",
+      "text": "FED gruodžio posėdžio protokolas",
+      "url": "https://www.xtb.com/en/market-analysis/morning-wrap-28-12-2026"
+    },
+    {
+      "date": "2026-12-30",
+      "text": "INDEXO pasiūlymo DelfinGroup akcininkams atsiskaitymas",
+      "url": "https://www.inderes.fi/en/releases/indexo-increases-its-stake-in-delfingroup-to-834percent"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Vilniaus baldai 3 mėn. rezultatai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425307/0/lt/akcin%C4%97s-bendrov%C4%97s-vilniaus-baldai-investuotojo-kalendorius-2027-finansiniais-metais.html"
+    },
+    {
+      "date": "2027-01-01",
+      "text": "Lustų eksporto įstatymas įsigalioja be prezidento parašo (≈ sausio 1–2 d.)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html"
+    },
+    {
+      "date": "2027-01-02",
+      "text": "Tikėtina Tesla IV ketv. pristatymų ataskaita (arba sausio 4 d.)",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
+    },
+    {
+      "date": "2027-01-05",
+      "text": "Antrasis Anthropic lock-up palengvinimas",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html"
+    },
+    {
+      "date": "2027-01-07",
+      "text": "Ignitis grupės dividendų išmokėjimas",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+    },
+    {
+      "date": "2027-01-11",
+      "text": "INVL Technology ir INVL Baltic Real Estate neeiliniai akcininkų susirinkimai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424406/0/lt/invl-technology-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-su%C5%A1aukimas-ir-sprendim%C5%B3-projektai-susirinkimo-darbotvark%C4%97s-klausimais.html"
+    },
+    {
+      "date": "2027-01-15",
+      "text": "MTU terminas apsispręsti dėl pasiūlymo Melrose",
+      "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-evaluates-possible-offer-for-melrose-industries/"
+    }
+  ]
+}
