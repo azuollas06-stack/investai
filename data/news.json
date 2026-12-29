@@ -1,22 +1,13 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
   {
-   "date": "2026-12-28",
-   "kind": "dividend",
-   "title": "Ignitis grupės dividendų (0,40 €) apskaitos diena",
-   "symbols": [
-    "OMXVSE:IGN1L"
-   ],
-   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
-  },
-  {
    "date": "2026-12-30",
    "kind": "macro",
-   "title": "FED gruodžio posėdžio protokolas",
+   "title": "FED gruodžio posėdžio protokolas (21:00 Vilniaus laiku)",
    "symbols": [],
-   "url": "https://www.xtb.com/en/market-analysis/morning-wrap-28-12-2026"
+   "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike"
   },
   {
    "date": "2026-12-30",
@@ -57,6 +48,15 @@
    "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
   },
   {
+   "date": "2027-01-04",
+   "kind": "company",
+   "title": "IonQ įtraukiama į S&P MidCap 400",
+   "symbols": [
+    "NYSE:IONQ"
+   ],
+   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket"
+  },
+  {
    "date": "2027-01-05",
    "kind": "company",
    "title": "Antrasis Anthropic akcijų lock-up palengvinimas – dar ≈ 303 mln. akcijų",
@@ -64,6 +64,15 @@
     "NASDAQ:ANT"
    ],
    "url": "https://finance.yahoo.com/technology/article/anthropic-stock-falls-ahead-of-lockup-release-as-openai-closes-the-gap-130400671.html"
+  },
+  {
+   "date": "2027-01-05",
+   "kind": "company",
+   "title": "Apranga skelbia gruodžio mažmeninio tinklo apyvartą",
+   "symbols": [
+    "OMXVSE:APG1L"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/29/3428035/0/lt/aprangos-grup%C4%97s-2027-m-investuotojo-kalendorius.html"
   },
   {
    "date": "2027-01-07",
@@ -117,6 +126,127 @@
   }
  ],
  "stories": [
+  {
+   "id": "fed-protokolas-pajamingumas-2026-12-29",
+   "date": "2026-12-29",
+   "kind": "macro",
+   "title": "FED protokolas trečiadienį: pajamingumas virš 5 %, rinka laukia kėlimo sausį",
+   "symbols": [
+    "AMEX:SPY",
+    "NASDAQ:QQQ"
+   ],
+   "lead": "Prieš trečiadienį skelbiamą FED gruodžio posėdžio protokolą 10 m. JAV obligacijų pajamingumas trumpam viršijo 5,1 %, o vyriausybės obligacijų aukcionų paklausa buvo silpnesnė. Rinka ≈ 85 % tikimybe tikisi dar vieno palūkanų kėlimo sausį.",
+   "facts": [
+    "Gruodžio 9 d. FED vienbalsiai (12–0) pakėlė palūkanas 0,25 p. p. iki 4,00–4,25 %.",
+    "Taškinė diagrama: mediana 2027 m. pabaigai – 4,6 % (dar du kėlimai); 8 iš 18 narių mato 4,875 %, vienas – 3,625 %.",
+    "CME FedWatch: sausio kėlimo tikimybė ≈ 85 % (prieš mėnesį – 65,5 %), kovo – ≈ 63 %.",
+    "Gruodžio 29 d. 10 m. pajamingumas pasiekė 5,105 %, 30 m. – 5,506 %; 2 m. ir 5 m. aukcionuose pajamingumas viršijo lūkesčius.",
+    "Protokolas skelbiamas gruodžio 30 d. 14:00 JAV rytų laiku (21:00 Vilniaus)."
+   ],
+   "pro": [
+    {
+     "who": "FED pirmininkas K. Warshas",
+     "text": "Teigia, kad infliacija per aukšta ir FED pareiga ją sumažinti.",
+     "source": "Admirals"
+    },
+    {
+     "who": "BMO",
+     "text": "Pažymi, kad rinkos įkainoja kėlimus ir sausį, ir kovą.",
+     "source": "Admirals"
+    }
+   ],
+   "con": [
+    {
+     "who": "BMO",
+     "text": "Neatmeta lėtesnio, kas ketvirtį vykstančio kėlimo tempo, jei 2027 m. pradžioje susilpnėtų infliacija ar darbo rinka.",
+     "source": "Admirals"
+    },
+    {
+     "who": "Glenmede",
+     "text": "Mano, kad tik nauji infliacijos duomenys parodys, ar FED iš tiesų reikia veikti greičiau.",
+     "source": "Admirals"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Admirals: FOMC protokolas gruodžio 30 d. – kėlimas sausį?",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike",
+     "published": "2026-12-28"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 29 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+     "published": "2026-12-29"
+    },
+    {
+     "name": "IC Markets: JAV ateities sandoriai paskutinę 2026 m. savaitę",
+     "url": "https://www.ic.com/blog/u-s-stock-futures-hold-steady-as-markets-enter-final-week-of-2026-29th-december-2026-ic/",
+     "published": "2026-12-29"
+    }
+   ]
+  },
+  {
+   "id": "hormuzas-tanklaiviai-2026-12-29",
+   "date": "2026-12-29",
+   "kind": "macro",
+   "title": "Atakos prieš tanklaivius Hormuze – Brent virš 91 $",
+   "symbols": [
+    "NYSE:XOM",
+    "NYSE:CVX",
+    "LSE:SHEL"
+   ],
+   "lead": "Gruodžio 28 d. Hormuzo sąsiauryje prie Omano apšaudyti du tanklaiviai – jau trečias pranešimas apie atakas per kelias dienas. Naftos kaina antradienį pakilo, Europos energetikos akcijos kilo ≈ 1 %.",
+   "facts": [
+    "Vienas tanklaivis apšaudytas 9 jūrmylės į rytus nuo Kumzaro, kitas – 7 jūrmylės į šiaurę nuo Chasabo; vienas įgulos narys sužeistas (UKMTO).",
+    "Apie atakas UKMTO pranešė ir gruodžio 25 bei 27 d.; JAV kariuomenė pranešė sunaikinusi Irano jūrinį droną, įtariamą minų dėjimu.",
+    "Brent gruodžio 29 d. rytą – 91,21 $ (+1,2 %), WTI – ≈ 80,9 $; per 2026 m. Brent pabrango beveik 50 %.",
+    "JAV strateginis naftos rezervas – 255,7 mln. barelių, mažiausiai nuo 1982 m.",
+    "Iranas teigia nederėsiąs su JAV, kol nebus panaikintos sankcijos ir jūrų blokada."
+   ],
+   "pro": [
+    {
+     "who": "S. Sachdeva (SS WealthStreet)",
+     "text": "Naujos atakos ir Irano sąlygos deryboms rodo užsitęsiančią aklavietę, todėl rinkoje vėl atsirado geopolitinės rizikos priedas.",
+     "source": "Reuters (per KFGO)"
+    }
+   ],
+   "con": [
+    {
+     "who": "investingLive rinkos komentaras",
+     "text": "Pirmiausia gali brangti laivyba, o ne nafta; jei laivai toliau plauks, kainų šuolis gali išblėsti – prekiautojai laukia įrodymų, kad realiai prarandama barelių.",
+     "source": "investingLive"
+    },
+    {
+     "who": "EnergyNow",
+     "text": "Tarp kainas slopinančių veiksnių nurodo galimą pasiūlos perteklių 2027 m. ir augančias JAV komercines atsargas.",
+     "source": "EnergyNow"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Reuters (per KFGO): nafta brangsta po atakų prieš tanklaivius Hormuze",
+     "url": "https://kfgo.com/2026/12/28/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/",
+     "published": "2026-12-29"
+    },
+    {
+     "name": "investingLive: du tanklaiviai apšaudyti prie Omano",
+     "url": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/",
+     "published": "2026-12-28"
+    },
+    {
+     "name": "EnergyNow: naftos kainos atsigauna po atakų Hormuze",
+     "url": "https://energynow.com/2026/12/oil-prices-rebound-as-strait-of-hormuz-tanker-attacks-renew-global-supply-concerns/",
+     "published": "2026-12-29"
+    },
+    {
+     "name": "Reuters (per Yahoo Finance): Europos akcijos kyla, Kuba neatsako į smūgius",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-climb-cuba-does-082102683.html",
+     "published": "2026-12-29"
+    }
+   ]
+  },
   {
    "id": "kuba-smugis-2026-12-28",
    "date": "2026-12-28",
@@ -304,71 +434,6 @@
      "name": "Stocktwits: OpenAI tiekėjų akcijos krenta po pranešimo apie IV ketv.",
      "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91",
      "published": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "pce-bvp-2026-12-23",
-   "date": "2026-12-23",
-   "kind": "macro",
-   "title": "Lapkričio PCE infliacija 3,8 % – šiek tiek virš prognozių",
-   "symbols": [
-    "AMEX:SPY",
-    "NASDAQ:QQQ"
-   ],
-   "lead": "JAV PCE infliacija lapkritį siekė 3,8 % per metus (prognozė – 3,7 %), bazinė – 3,4 %. III ketv. BVP galutinis įvertinimas – 4,3 %. Rinka toliau didele tikimybe tikisi FED palūkanų kėlimo sausį.",
-   "facts": [
-    "PCE per mėnesį +0,1 %, per metus 3,8 %; bazinė PCE – 3,4 % per metus, aukščiausia nuo 2023 m. lapkričio.",
-    "Vartojimas +0,4 %, pajamos +0,3 %, taupymo norma 4,2 %.",
-    "III ketv. BVP – 4,3 % metiniu tempu (II ketv. – 2,2 %).",
-    "FED gruodžio 9 d. pakėlė palūkanas iki 4,00–4,25 %; CME FedWatch rodo ≈ 83–85 % tikimybę, kad sausio 26–27 d. jos bus pakeltos dar 0,25 p. p.",
-    "Gruodžio PCE bus paskelbta sausio 28 d., po FED posėdžio."
-   ],
-   "pro": [
-    {
-     "who": "KPMG",
-     "text": "Iš anksto vertino, kad pigesnis benzinas gali sumažinti lapkričio PCE apie 0,2 p. p. – mėnesio pokytis iš tiesų buvo tik 0,1 %.",
-     "source": "Admirals (apžvalga prieš duomenis)"
-    },
-    {
-     "who": "Oxford Economics",
-     "text": "Prognozavo nuosaikų mėnesio augimą (bendrą +0,1 %, bazinį +0,2 %), t. y. be naujo šuolio.",
-     "source": "Admirals (per Newsquawk)"
-    }
-   ],
-   "con": [
-    {
-     "who": "Pantheon Macroeconomics",
-     "text": "Prieš duomenis padidino bazinės PCE prognozę, be kita ko, dėl brangusių lėktuvų bilietų.",
-     "source": "Admirals (per Newsquawk)"
-    },
-    {
-     "who": "Seoul Economic Daily",
-     "text": "Rašo, kad lūkesčiai dėl FED palūkanų kėlimo po duomenų dar sustiprėjo.",
-     "source": "Seoul Economic Daily"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Social News XYZ (IANS): lapkričio PCE 3,8 %, III ketv. BVP 4,3 %",
-     "url": "https://www.socialnews.xyz/2026/12/23/us-inflation-eases-to-3-8-in-november-as-core-pce-hits-highest-since-2023-economy-grew-4-3-in-q3",
-     "published": "2026-12-23"
-    },
-    {
-     "name": "Seoul Economic Daily: lapkričio PCE viršijo prognozes",
-     "url": "https://en.sedaily.com/world/2026/12/23/us-november-pce-rises-38-percent-topping-forecasts",
-     "published": "2026-12-23"
-    },
-    {
-     "name": "piQ Markets (remiantis Reuters): ateities sandoriai po PCE duomenų",
-     "url": "https://piqmarkets.com/story/us-stock-futures-pare-gains-after-november-pce-inflation-tops-estimates",
-     "published": "2026-12-23"
-    },
-    {
-     "name": "Admirals: PCE ir BVP apžvalga prieš duomenis",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/us-pce-and-gdp-preview-23-december-2026",
-     "published": "2026-12-15"
     }
    ]
   }

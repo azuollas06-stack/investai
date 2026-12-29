@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-29",
+  "weekday": "antradienis",
+  "title": "Ramybė prieš FED protokolą: pajamingumas > 5 %, nafta brangsta",
+  "lead": "Pirmadienį JAV indeksai šiek tiek krito (S&P 500 −0,2 %), antradienį prekiaujama beveik be pokyčių; 10 m. JAV obligacijų pajamingumas trumpam viršijo 5,1 %, o atakos prieš tanklaivius Hormuze kilstelėjo Brent virš 91 $. Įmonėse – Coinbase įsilaužimas, kvantinių akcijų kritimas ir IonQ įtraukimas į S&P 400, Baltijoje – 2027 m. investuotojų kalendoriai.",
+  "generated_at": "2026-12-29T17:35:00+02:00",
+  "prices_available": false,
+  "sections": [
+    {
+      "id": "rinka",
+      "title": "Rinkos nuotaika",
+      "items": [
+        {
+          "headline": "JAV indeksai – nedidelis kritimas; Europa kyla, Kuba neatsakė",
+          "tags": [
+            "SPY",
+            "QQQ",
+            "DIA",
+            "geopolitika"
+          ],
+          "text": "Pirmadienį S&P 500 užsidarė 7 418,97 (−0,2 %), Dow – 50 481,92 (−0,1 %), Nasdaq – 25 090,63 (−0,4 %), Russell 2000 – 2 692,19 (−0,3 %). Dienos pabaigoje puslaidininkių indeksas (SOX) atsigavo iki +0,84 %: Nvidia baigė be pokyčių (141,85 $), AMD – +0,6 %, Broadcom – +1,4 %, Micron – −1,8 %. Patikslinimas: vakar minėtas ≈ 13 % AMD kritimas uždarymo duomenimis nepasitvirtino. Antradienį JAV indeksai atsidarė beveik nepakitę (S&P 500 ≈ −0,1 %). Spalio Case-Shiller būsto kainų indeksas – +2,4 % per metus (rugsėjį +2,6 %). Europoje Stoxx 600 ryte kilo 0,2 % iki 663,13, energetikos sektorius – 1 %; DAX pirmadienį pakilo 0,57 % iki 26 454,58. Kuba į pirmadienio JAV smūgį neatsakė; ES aviacijos saugos agentūrai patarus vengti Havanos skrydžių informacijos regiono, kelios aviakompanijos sustabdė skrydžius, American Airlines – iki sausio 1 d.",
+          "why": "Pagal Reuters, rinkos kilo, nes eskalacijos nebuvo, tačiau kelionių sektorius tarp silpniausių. Prekyba metų pabaigoje maža, todėl pavienių akcijų judėjimai gali būti didesni.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "AP (per Yahoo Finance): kaip baigėsi JAV indeksai gruodžio 28 d.",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
+              "type": "media",
+              "published": "2026-12-28T21:42:00+00:00"
+            },
+            {
+              "name": "The Company Chronicle: akcijos užsidarė žemiau, lustų indeksas +0,8 %",
+              "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+              "type": "media",
+              "published": "2026-12-28T22:00:00+00:00"
+            },
+            {
+              "name": "Benzinga: JAV akcijos mišriai, būsto kainų augimas lėtėja",
+              "url": "https://www.benzinga.com/markets/market-summary/26/12/64475331/us-stocks-mixed-home-price-growth-eases-in-october",
+              "type": "media",
+              "published": "2026-12-29T14:38:00+00:00"
+            },
+            {
+              "name": "Reuters (per Yahoo Finance): Europos akcijos kyla, Kuba neatsako į smūgius",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-climb-cuba-does-082102683.html",
+              "type": "media",
+              "published": "2026-12-29T08:21:00+00:00"
+            },
+            {
+              "name": "StockTitan: rinkos tiesiogiai, gruodžio 29 d.",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+              "type": "media",
+              "published": "2026-12-29T14:05:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "JAV pajamingumas > 5 %: silpni aukcionai prieš FED protokolą",
+          "tags": [
+            "FED",
+            "obligacijos",
+            "palūkanos"
+          ],
+          "text": "Antradienį 10 m. JAV obligacijų pajamingumas ryte pasiekė 5,105 %, vėliau ≈ 5,06 % (pirmadienį – 5,036 %); 30 m. – iki 5,506 %. Pirmadienio 2 m. (69 mlrd. $) ir 5 m. (70 mlrd. $) aukcionuose pajamingumas buvo didesnis nei tikėtasi – tai rodo silpnesnę paklausą. Antradienį vyksta 44 mlrd. $ 7 m. obligacijų aukcionas. Trečiadienį 14:00 JAV rytų laiku (21:00 Vilniaus) bus paskelbtas FED gruodžio 8–9 d. posėdžio protokolas; tada palūkanos vienbalsiai pakeltos iki 4,00–4,25 %. CME FedWatch rodo ≈ 85 % tikimybę, kad sausį jos bus pakeltos dar kartą.",
+          "why": "Pagal Admirals, FED taškinės diagramos medianos narys 2027 m. pabaigoje mato 4,6 % palūkanas – t. y. dar du kėlimus; protokolas gali parodyti, kiek pareigūnų linkę skubėti.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "StockTitan: rinkos tiesiogiai, gruodžio 29 d.",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+              "type": "media",
+              "published": "2026-12-29T14:05:00+00:00"
+            },
+            {
+              "name": "Admirals: FOMC protokolas gruodžio 30 d. – kėlimas sausį?",
+              "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike",
+              "type": "media",
+              "published": "2026-12-28T00:00:00+00:00"
+            },
+            {
+              "name": "IC Markets: JAV ateities sandoriai paskutinę 2026 m. savaitę",
+              "url": "https://www.ic.com/blog/u-s-stock-futures-hold-steady-as-markets-enter-final-week-of-2026-29th-december-2026-ic/",
+              "type": "media",
+              "published": "2026-12-29T08:10:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Atakos prieš tanklaivius Hormuze – Brent virš 91 $",
+          "tags": [
+            "nafta",
+            "auksas",
+            "BTC",
+            "geopolitika"
+          ],
+          "text": "Pirmadienį prie Omano Hormuzo sąsiauryje apšaudyti du tanklaiviai (vienas įgulos narys sužeistas; JK jūrų prekybos agentūra UKMTO apie atakas pranešė ir gruodžio 25 bei 27 d.). JAV kariuomenė pranešė sunaikinusi Irano jūrinį droną, įtariamą minų dėjimu. Brent antradienio rytą pabrango 1,2 % iki 91,21 $ (pirmadienį −0,7 % iki 90,15 $), WTI – ≈ 1,25 % iki ≈ 80,9 $; per 2026 m. Brent pabrango beveik 50 %. JAV strateginis naftos rezervas sumažėjo iki 255,7 mln. barelių – mažiausiai nuo 1982 m. Auksas – ≈ 3 604–3 624 $ (≈ +0,1–0,6 %), sidabras – ≈ +1,3–1,6 %. Bitkoinas – ≈ 49 000 $.",
+          "why": "Pagal investingLive, kol laivai juda, pirmiausia gali brangti laivyba, o ne pati nafta. Atskiros bitkoino judėjimo priežasties šaltiniuose nerasta.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Reuters (per KFGO): nafta brangsta po atakų prieš tanklaivius Hormuze",
+              "url": "https://kfgo.com/2026/12/28/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/",
+              "type": "media",
+              "published": "2026-12-29T04:59:00+00:00"
+            },
+            {
+              "name": "investingLive: du tanklaiviai apšaudyti prie Omano",
+              "url": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/",
+              "type": "media",
+              "published": "2026-12-28T23:13:00+00:00"
+            },
+            {
+              "name": "EnergyNow: naftos kainos atsigauna po atakų Hormuze",
+              "url": "https://energynow.com/2026/12/oil-prices-rebound-as-strait-of-hormuz-tanker-attacks-renew-global-supply-concerns/",
+              "type": "media",
+              "published": "2026-12-29T11:29:00+00:00"
+            },
+            {
+              "name": "Benzinga: JAV akcijos mišriai, būsto kainų augimas lėtėja",
+              "url": "https://www.benzinga.com/markets/market-summary/26/12/64475331/us-stocks-mixed-home-price-growth-eases-in-october",
+              "type": "media",
+              "published": "2026-12-29T14:38:00+00:00"
+            },
+            {
+              "name": "IC Markets: JAV ateities sandoriai paskutinę 2026 m. savaitę",
+              "url": "https://www.ic.com/blog/u-s-stock-futures-hold-steady-as-markets-enter-final-week-of-2026-29th-december-2026-ic/",
+              "type": "media",
+              "published": "2026-12-29T08:10:00+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imones",
+      "title": "Įmonių naujienos",
+      "items": [
+        {
+          "headline": "Coinbase: įsilaužėliai pasinaudojo klaida – akcija −3,6 %",
+          "tags": [
+            "COIN",
+            "HOOD",
+            "MSTR",
+            "kriptovaliutos"
+          ],
+          "text": "Gruodžio 25 d. užpuolikai pasinaudojo Coinbase indėlių apdorojimo klaida ir pasisavino, bendrovės žodžiais, „nedidelę dalį“ įmonės lėšų. Saugumo vadovas J. Lunglhoferis teigė, kad klaida ištaisyta, klientų lėšos nenukentėjo, o lėšas bandoma susigrąžinti. Coinbase sumos neatskleidė; CoinDesk vertina ≈ 80 mln. $, Lookonchain – ≈ 86 mln. $. Pirmadienį Coinbase akcija krito 3,6 %, Robinhood – 3,7 %, Strategy – 3,5 %.",
+          "why": "Tiksli prarastų lėšų suma oficialiai nepatvirtinta. Šaltiniai nesieja visų kriptovaliutų akcijų kritimo vien su šiuo įvykiu.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "CoinDesk: Coinbase prarado ≈ 80 mln. $",
+              "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+              "type": "media",
+              "published": "2026-12-25T00:00:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance: įsilaužėliai pasinaudojo Coinbase klaida",
+              "url": "https://finance.yahoo.com/markets/crypto/articles/hackers-exploit-coinbase-platform-bug-041502807.html",
+              "type": "media",
+              "published": "2026-12-27T04:15:00+00:00"
+            },
+            {
+              "name": "The Company Chronicle: akcijos užsidarė žemiau, lustų indeksas +0,8 %",
+              "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+              "type": "media",
+              "published": "2026-12-28T22:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Kvantinės akcijos krito; IonQ bus įtraukta į S&P MidCap 400",
+          "tags": [
+            "IONQ",
+            "RGTI",
+            "QBTS",
+            "kvantinė kompiuterija"
+          ],
+          "text": "Pirmadienį IonQ krito ≈ 5 %, Rigetti ≈ 6 %, D-Wave ≈ 6 % (24/7 Wall St. duomenimis, per savaitę – atitinkamai ≈ −11 %, −10 % ir −7 %). Antradienį prieš prekybą IonQ kilo ≈ 5,6–7,4 % (iki ≈ 31,2 $): S&P Dow Jones Indices ją įtrauks į S&P MidCap 400 nuo sausio 4 d., vietoj Corebridge perimamos Equitable Holdings.",
+          "why": "Pagal 24/7 Wall St., kvantinės akcijos krito kartu su lustų sektoriumi po žinios apie eksporto kontrolės įstatymą, kai investuotojai mažino rizikingų akcijų pozicijas.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "24/7 Wall St.: Rigetti per savaitę −10 %, kvantinės akcijos krenta",
+              "url": "https://247wallst.com/investing/2026/12/28/rigetti-is-down-10-in-a-week-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-rgti-stock-back-to-11/",
+              "type": "media",
+              "published": "2026-12-28T18:53:00+00:00"
+            },
+            {
+              "name": "Benzinga: IonQ prieš prekybą kyla > 5 %",
+              "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket",
+              "type": "media",
+              "published": "2026-12-29T09:51:00+00:00"
+            },
+            {
+              "name": "StockTitan: rinkos tiesiogiai, gruodžio 29 d.",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+              "type": "media",
+              "published": "2026-12-29T14:05:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Moderna −6,4 % nepaisant teigiamų tyrimo duomenų",
+          "tags": [
+            "MRNA",
+            "biotechnologijos"
+          ],
+          "text": "Pirmadienį Moderna akcija krito 6,39 % iki 234,82 $. Gruodžio 24 d. bendrovė paskelbė, kad mRNA-3927 tyrime (reta genetinė liga – propiono acidemija) metabolinių krizių sumažėjo 54 %. Per 2026 m. akcija pabrango ≈ 696 %, daugiausia dėl su Merck kuriamos individualizuotos vėžio vakcinos (intismeranas): FDA suteikė prioritetinę peržiūrą, sprendimas – iki 2027 m. birželio 28 d.",
+          "why": "Tiksli kritimo priežastis šaltiniuose nepatvirtinta; EBC mini aukštą vertinimą ir galimą metų pabaigos pelno fiksavimą.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "EBC: Moderna −6,4 % nepaisant > 600 % augimo per 2026 m.",
+              "url": "https://www.ebc.com/forex/moderna-stock-2026-rally-cancer-vaccine-valuation",
+              "type": "media",
+              "published": "2026-12-29T08:00:00+00:00"
+            },
+            {
+              "name": "GuruFocus: Moderna −8 % po propiono acidemijos duomenų",
+              "url": "https://www.gurufocus.com/news/9273310/moderna-mrna-shares-fall-8-on-propionic-acidemia-data",
+              "type": "media",
+              "published": "2026-12-28T17:30:00+00:00"
+            },
+            {
+              "name": "Vista Partners: gruodžio 28 d. rinkos santrauka",
+              "url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/",
+              "type": "media",
+              "published": "2026-12-28T22:30:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Rheinmetall – geriausia DAX akcija pirmadienį (+3,19 %)",
+          "tags": [
+            "RHM",
+            "R3NK",
+            "gynyba"
+          ],
+          "text": "Rheinmetall pirmadienį pakilo 3,19 % iki 850,60 € ir buvo didžiausia DAX augimo lyderė; nuo metų pradžios akcija vis dar ≈ −46 %. Renk akcija pakilo 3,3 % iki 41,19 € – penktą dieną iš eilės. Bendrovių naujienų, paaiškinančių kilimą, šaltiniai nenurodo; minimas JAV smūgis Kubai ir rekordiniai Vokietijos ginklų eksporto leidimai (> 20 mlrd. € per 2026 m. iki gruodžio pradžios).",
+          "why": "Aiškios, tik šioms bendrovėms būdingos priežasties šaltiniuose nerasta.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Time News: Rheinmetall +3,19 % – geriausia DAX akcija",
+              "url": "https://time.news/rheinmetall-rises-3-19-percent-850-60-euros-top/",
+              "type": "media",
+              "published": "2026-12-28T17:00:00+00:00"
+            },
+            {
+              "name": "ad-hoc-news: Renk kyla kartu su gynybos sektoriumi",
+              "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/renk-rides-defence-rally-while-analysts-trim-targets-and-brand-consolidation-takes-shape/70709091",
+              "type": "media",
+              "published": "2026-12-29T14:22:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Apranga ir INVL Baltic Real Estate paskelbė 2027 m. kalendorius",
+          "tags": [
+            "APG1L",
+            "INR1L",
+            "kalendorius"
+          ],
+          "text": "Apranga gruodžio mėnesio apyvartą skelbs sausio 5 d., 2026 m. 12 mėn. rezultatus – vasario 26 d., eilinis akcininkų susirinkimas numatytas balandžio 30 d. INVL Baltic Real Estate audituotas 2026 m. ataskaitas skelbs kovo 17–19 d., 2027 m. I ketv. grynųjų aktyvų vertę – balandžio 30 d.",
+          "why": "Datos padeda planuoti, kada laukti naujos informacijos apie bendroves.",
+          "status": "primary",
+          "sources": [
+            {
+              "name": "Apranga: 2027 m. investuotojo kalendorius (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/29/3428035/0/lt/aprangos-grup%C4%97s-2027-m-investuotojo-kalendorius.html",
+              "type": "primary",
+              "published": "2026-12-29T00:00:00+00:00"
+            },
+            {
+              "name": "INVL Baltic Real Estate: 2027 m. investuotojų kalendorius (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/29/3428061/0/lt/invl-baltic-real-estate-2027-met%C5%B3-investuotoj%C5%B3-kalendorius.html",
+              "type": "primary",
+              "published": "2026-12-29T00:00:00+00:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-30",
+      "text": "FED gruodžio posėdžio protokolas (21:00 Vilniaus laiku)",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike"
+    },
+    {
+      "date": "2026-12-30",
+      "text": "INDEXO pasiūlymo DelfinGroup akcininkams atsiskaitymas",
+      "url": "https://www.inderes.fi/en/releases/indexo-increases-its-stake-in-delfingroup-to-834percent"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Vilniaus baldai 3 mėn. rezultatai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425307/0/lt/akcin%C4%97s-bendrov%C4%97s-vilniaus-baldai-investuotojo-kalendorius-2027-finansiniais-metais.html"
+    },
+    {
+      "date": "2027-01-01",
+      "text": "Lustų eksporto įstatymas įsigalioja be prezidento parašo (≈ sausio 1–2 d.); JAV biržos nedirba",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html"
+    },
+    {
+      "date": "2027-01-02",
+      "text": "Tikėtina Tesla IV ketv. pristatymų ataskaita (arba sausio 4 d.)",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
+    },
+    {
+      "date": "2027-01-04",
+      "text": "IonQ įtraukiama į S&P MidCap 400",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket"
+    },
+    {
+      "date": "2027-01-05",
+      "text": "Apranga gruodžio apyvarta; antrasis Anthropic lock-up palengvinimas",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428035/0/lt/aprangos-grup%C4%97s-2027-m-investuotojo-kalendorius.html"
+    },
+    {
+      "date": "2027-01-07",
+      "text": "Ignitis grupės dividendų išmokėjimas",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+    },
+    {
+      "date": "2027-01-11",
+      "text": "INVL Technology ir INVL Baltic Real Estate neeiliniai akcininkų susirinkimai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424406/0/lt/invl-technology-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-su%C5%A1aukimas-ir-sprendim%C5%B3-projektai-susirinkimo-darbotvark%C4%97s-klausimais.html"
+    },
+    {
+      "date": "2027-01-15",
+      "text": "MTU terminas apsispręsti dėl pasiūlymo Melrose",
+      "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-evaluates-possible-offer-for-melrose-industries/"
+    }
+  ]
+}

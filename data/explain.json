@@ -1,39 +1,34 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-12-28",
-   "direction": "down",
-   "move": "≈ −2–3 % gruodžio 28 d. ryte (prieš prekybą 137,65 $)",
-   "headline": "Lustų įstatymas įsigalios be parašo; Singapūras kaltina klientę Megaspeed",
+   "date": "2026-12-29",
+   "direction": "mixed",
+   "move": "0,0 % gruodžio 28 d. (141,85 $) po ryto ≈ −2–3 %",
+   "headline": "Atsigavo po ryto kritimo dėl lustų eksporto įstatymo",
    "points": [
-    "Gruodžio 27 d. D. Trumpas paskelbė, kad Export Controls Modernization Act nepasirašys, bet leis jam įsigalioti; įstatymas draudžia Blackwell lustų pardavimą Kinijai.",
-    "Singapūras Megaspeed International pateikė du kaltinimus dėl nusikalstamu būdu gautų lėšų (576 serveriai už 161,84 mln. $); Megaspeed kaltę neigia, pačiai Nvidia kaltinimų šaltiniai nenurodo.",
-    "Kinija grasina atsakomosiomis priemonėmis; Azijoje SK hynix krito 3,74 %, Samsung – 2,72 %."
+    "Gruodžio 27 d. D. Trumpas paskelbė, kad lustų eksporto įstatymas (draudžia Blackwell lustų pardavimą Kinijai) įsigalios be jo parašo; Kinija grasina atsakomosiomis priemonėmis.",
+    "Pirmadienio rytą Nvidia buvo ≈ −2–3 %, bet uždarė be pokyčių (141,85 $); puslaidininkių indeksas baigė +0,84 %.",
+    "Singapūras pateikė kaltinimus Nvidia klientei Megaspeed; pačiai Nvidia kaltinimų šaltiniai nenurodo."
    ],
-   "context": "Puslaidininkių indeksas praėjusią savaitę krito 4,43 %.",
+   "context": "Įstatymas turėtų įsigalioti ≈ sausio 1–2 d.",
    "status": "media",
    "sources": [
     {
-     "name": "Eurasia Business News: akcijos krenta, doleris stiprėja po smūgio Kubai",
-     "url": "https://eurasiabusinessnews.com/2026/12/28/stock-market-today-december-28-2026-stocks-fall-and-the-dollar-strengthens-after-u-s-strikes-cuba/",
+     "name": "The Company Chronicle: akcijos užsidarė žemiau, lustų indeksas +0,8 %",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
      "published": "2026-12-28"
     },
     {
-     "name": "Stocktwits (per Yahoo Finance): D. Trumpas nepasirašys lustų įstatymo, bet leis jam įsigalioti",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
+     "name": "Vista Partners: gruodžio 28 d. rinkos santrauka",
+     "url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/",
      "published": "2026-12-28"
     },
     {
-     "name": "XTB: Morning Wrap, gruodžio 28 d.",
-     "url": "https://www.xtb.com/en/market-analysis/morning-wrap-28-12-2026",
-     "published": "2026-12-28"
-    },
-    {
-     "name": "CBS News: akcijos krenta po JAV smūgių Kubai, lustų akcijos",
-     "url": "https://cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks",
-     "published": "2026-12-28"
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 29 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+     "published": "2026-12-29"
     }
    ]
   },
@@ -101,31 +96,26 @@
    ]
   },
   "NASDAQ:ANT": {
-   "date": "2026-12-28",
-   "direction": "up",
-   "move": "+10,92 % gruodžio 23 d., +2,71 % gruodžio 24 d. iki 157,05 $ (rekordinis uždarymas)",
-   "headline": "Atšoko po kritimo ir pasiekė aukščiausią uždarymą nuo debiuto",
+   "date": "2026-12-29",
+   "direction": "down",
+   "move": "−1,84 % gruodžio 28 d. (154,16 $) po rekordinio 157,05 $ uždarymo",
+   "headline": "Nedidelis kritimas po rekordo; artėja kitas lock-up palengvinimas",
    "points": [
-    "Gruodžio 22 d. akcija krito 7,17 % iki 137,85 $, vėliau dvi dienas kilo; gruodį – +47,5 %.",
-    "Trumpųjų pozicijų per mėnesį padaugėjo 78,6 % iki 196,3 mln. akcijų (14,09 % laisvos apyvartos).",
-    "Savaitgalį D. Sacksas Anthropic pavadino „rizikingiausia superintelekto bendrove“; gruodžio 28 d. prieš prekybą akcija ≈ −0,3–1,3 %."
+    "Gruodžio 24 d. akcija uždarė rekordiniame 157,05 $ lygyje, gruodžio 28 d. krito 1,84 %; FinanceFeeds tądien bendrovės pranešimų nerado.",
+    "Gruodžio 29 d. prieš prekybą – ≈ 155,68 $ (+0,99 %).",
+    "Sausio 5 d. parduoti bus galima iki 303 mln. akcijų (≈ 2,3 % visų A ir N klasių akcijų); ankstesnio gruodžio 15 d. palengvinimo dieną akcija kilo 4,88 %."
    ],
-   "context": "Atskleidimas: turinį rengia Claude (Anthropic modelis) – pateikiami tik šaltinių faktai. Kitas lock-up palengvinimas – sausio 5 d.",
+   "context": "Atskleidimas: turinį rengia Claude (Anthropic modelis) – pateikiami tik šaltinių faktai, be vertinimo. Vėlesni palengvinimai – sausio 19 d. ir vasario 2 d.",
    "status": "media",
    "sources": [
     {
-     "name": "FinanceFeeds: Anthropic rekordinis uždarymas, trumpųjų pozicijų padaugėjo 79 %",
-     "url": "https://financefeeds.com/anthropic-ant-stock-157-monday-record-close-short-interest-up-79-percent-bull-165-bear-135/",
-     "published": "2026-12-28"
+     "name": "FinanceFeeds: Anthropic 155 $, sausio 5 d. atrakinama 303 mln. akcijų",
+     "url": "https://financefeeds.com/anthropic-ant-stock-155-tuesday-303-million-shares-unlock-january-5-bull-162-bear-140/",
+     "published": "2026-12-29"
     },
     {
-     "name": "Benzinga: akcijos, kurias verta stebėti pirmadienį (Anthropic)",
-     "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64443806/meta-anthropic-and-3-stocks-to-watch-heading-into-monday",
-     "published": "2026-12-28"
-    },
-    {
-     "name": "Benzinga: D. Sacksas Anthropic vadina „rizikingiausia“ superintelekto bendrove",
-     "url": "https://www.benzinga.com/markets/tech/26/12/64443459/david-sacks-anthropic-tim-sweeney",
+     "name": "Vista Partners: gruodžio 28 d. rinkos santrauka",
+     "url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/",
      "published": "2026-12-28"
     }
    ]
@@ -343,36 +333,32 @@
    ]
   },
   "NASDAQ:AMD": {
-   "date": "2026-12-28",
-   "direction": "down",
-   "move": "AP ir CBS: ≈ −13 % gruodžio 28 d. ryte; kiti šaltiniai prieš prekybą – ≈ −2 %",
-   "headline": "Krenta po žinios, kad lustų eksporto įstatymas įsigalios",
+   "date": "2026-12-29",
+   "direction": "mixed",
+   "move": "+0,63 % gruodžio 28 d. (484,13 $); per savaitę ≈ −5,6 %",
+   "headline": "Lustų įstatymo žinia akcijos nenuskandino – diena baigta nežymiu kilimu",
    "points": [
-    "Gruodžio 27 d. D. Trumpas paskelbė leisiąs lustų eksporto kontrolės įstatymui įsigalioti be parašo.",
-    "AP ir CBS nurodo ≈ 13 % kritimą netrukus po atidarymo, o TipRanks ir Stocktwits prieš prekybą – ≈ 2 %; šaltiniai dėl dydžio nesutaria.",
-    "Atskiros, tik AMD būdingos priežasties šaltiniuose nerasta."
+    "Gruodžio 27 d. D. Trumpas paskelbė leisiąs lustų eksporto kontrolės įstatymui įsigalioti be parašo; ryte lustų akcijos krito.",
+    "Dienos pabaigoje puslaidininkių indeksas pakilo 0,84 %, AMD – ≈ 0,6 %; ryte kai kurių šaltinių minėtas ≈ 13 % kritimas nepasitvirtino.",
+    "Gruodžio 24 d. AMD krito 1,34 % iki 481,10 $; gruodžio 29 d. prieš prekybą – ≈ −1,1 %."
    ],
-   "status": "unverified",
+   "context": "Kitas ketvirčio rezultatų pranešimas – ≈ vasario 2 d.",
+   "status": "media",
    "sources": [
     {
-     "name": "AP (per WDIO): JAV akcijos atsidarė žemiau po smūgių Kubai",
-     "url": "https://www.wdio.com/ap-top-news/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens/",
+     "name": "The Company Chronicle: akcijos užsidarė žemiau, lustų indeksas +0,8 %",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
      "published": "2026-12-28"
     },
     {
-     "name": "CBS News: akcijos krenta po JAV smūgių Kubai, lustų akcijos",
-     "url": "https://cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks",
+     "name": "Journal Arta: AMD gruodžio 24 d. −1,34 %",
+     "url": "https://journalarta.com/en/2026/12/28/amd-shares-fall-1-34-against-sp-500-gains-as-ai-growth-meets-valuation-pressure/",
      "published": "2026-12-28"
     },
     {
-     "name": "TipRanks: kodėl prieš prekybą krenta lustų akcijos",
-     "url": "https://www.tipranks.com/news/chip-stocks-sandisk-micron-nvidia-and-amd-are-falling-in-premarket-on-december-28-heres-why",
-     "published": "2026-12-28"
-    },
-    {
-     "name": "Stocktwits (per Yahoo Finance): D. Trumpas nepasirašys lustų įstatymo, bet leis jam įsigalioti",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
-     "published": "2026-12-28"
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 29 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+     "published": "2026-12-29"
     }
    ]
   },
@@ -593,30 +579,6 @@
      "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
      "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
      "published": "2026-12-18"
-    }
-   ]
-  },
-  "XETR:R3NK": {
-   "date": "2026-12-07",
-   "direction": "down",
-   "move": "≈ −5 % gruodžio 7 d. (≈ 35,60 €)",
-   "headline": "J.P. Morgan sumažino reitingą iki „neutral“",
-   "points": [
-    "J.P. Morgan analitikė L. Fitzgerald sumažino reitingą nuo „overweight“ iki „neutral“, tikslinę kainą – nuo 50 € iki 43 €.",
-    "Priežastis – mažesni ilgalaikiai pilotuojamų šarvuotųjų mašinų (≈ 75 % RENK pardavimų) lūkesčiai po to, kai Rheinmetall lapkričio 27 d. ≈ 14 % sumažino 2030 m. šarvuočių pardavimų tikslą.",
-    "Europos gynybos sektorius tą rytą krito ≈ 0,9 %."
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Investing.com: kodėl RENK akcija krenta",
-     "url": "https://www.investing.com/news/stock-market-news/why-is-renk-stock-sliding-today-93CH-5070294",
-     "published": "2026-12-07"
-    },
-    {
-     "name": "Reuters (per WTBX): Europos akcijos gruodžio 7 d.",
-     "url": "https://wtbx.com/2026/12/07/european-shares-edge-lower-as-tech-weighs-gdp-data-fed-in-focus/",
-     "published": "2026-12-07"
     }
    ]
   },
@@ -1192,6 +1154,186 @@
      "name": "INDEXO: dalis DelfinGroup padidinama iki 83,4 % (per Inderes)",
      "url": "https://www.inderes.fi/en/releases/indexo-increases-its-stake-in-delfingroup-to-834percent",
      "published": "2026-12-28"
+    }
+   ]
+  },
+  "NYSE:IONQ": {
+   "date": "2026-12-29",
+   "direction": "mixed",
+   "move": "−4,7 % gruodžio 28 d.; gruodžio 29 d. prieš prekybą ≈ +5,6–7,4 %",
+   "headline": "Kvantinių akcijų kritimas, po to – žinia apie įtraukimą į S&P MidCap 400",
+   "points": [
+    "Gruodžio 28 d. kvantinės akcijos krito kartu su lustų sektoriumi; IonQ – ≈ 5 %, per savaitę – ≈ 11 % (24/7 Wall St.).",
+    "S&P Dow Jones Indices IonQ įtrauks į S&P MidCap 400 nuo 2027 m. sausio 4 d. vietoj Equitable Holdings.",
+    "Gruodžio 29 d. prieš prekybą akcija kilo ≈ 5,6 % iki 31,21 $, vėliau – ≈ 7,4 %."
+   ],
+   "context": "Įtraukimas į indeksą reiškia, kad jį sekantys fondai turės įsigyti akcijų.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Benzinga: IonQ prieš prekybą kyla > 5 %",
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket",
+     "published": "2026-12-29"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 29 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+     "published": "2026-12-29"
+    },
+    {
+     "name": "24/7 Wall St.: Rigetti per savaitę −10 %, kvantinės akcijos krenta",
+     "url": "https://247wallst.com/investing/2026/12/28/rigetti-is-down-10-in-a-week-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-rgti-stock-back-to-11/",
+     "published": "2026-12-28"
+    }
+   ]
+  },
+  "NASDAQ:RGTI": {
+   "date": "2026-12-29",
+   "direction": "down",
+   "move": "≈ −6 % gruodžio 28 d.; per savaitę ≈ −10 %, nuo metų pradžios ≈ −54 %",
+   "headline": "Krenta kartu su visu kvantiniu sektoriumi",
+   "points": [
+    "Gruodžio 28 d. Rigetti vidurdienį buvo ≈ 10,12 $ (−6 %); gruodžio 17 d. uždarė 11,25 $.",
+    "24/7 Wall St. kritimą sieja su lustų eksporto įstatymo žinia ir mažesniu noru rizikuoti; atskirų bendrovės naujienų nėra.",
+    "III ketv. pajamos – 1,41 mln. $ (−27,5 %), mažiau nei laukta 3,52 mln. $; grynųjų ir investicijų – 497,1 mln. $, skolų nėra."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "24/7 Wall St.: Rigetti per savaitę −10 %, kvantinės akcijos krenta",
+     "url": "https://247wallst.com/investing/2026/12/28/rigetti-is-down-10-in-a-week-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-rgti-stock-back-to-11/",
+     "published": "2026-12-28"
+    },
+    {
+     "name": "The Company Chronicle: akcijos užsidarė žemiau, lustų indeksas +0,8 %",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+     "published": "2026-12-28"
+    }
+   ]
+  },
+  "NASDAQ:MRNA": {
+   "date": "2026-12-29",
+   "direction": "down",
+   "move": "−6,39 % gruodžio 28 d. (234,82 $); nuo metų pradžios ≈ +696 %",
+   "headline": "Krito nepaisant teigiamų retos ligos tyrimo duomenų",
+   "points": [
+    "Gruodžio 24 d. Moderna paskelbė, kad mRNA-3927 propiono acidemijos tyrime metabolinių krizių sumažėjo 54 %.",
+    "Gruodžio 22 d. FDA suteikė prioritetinę peržiūrą su Merck kuriamai vėžio vakcinai (sprendimas – iki 2027 m. birželio 28 d.).",
+    "Tiksli kritimo priežastis nepatvirtinta; EBC mini aukštą vertinimą (≈ 40 kartų prognozuojamų 2026 m. pajamų) ir galimą pelno fiksavimą."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "EBC: Moderna −6,4 % nepaisant > 600 % augimo per 2026 m.",
+     "url": "https://www.ebc.com/forex/moderna-stock-2026-rally-cancer-vaccine-valuation",
+     "published": "2026-12-29"
+    },
+    {
+     "name": "GuruFocus: Moderna −8 % po propiono acidemijos duomenų",
+     "url": "https://www.gurufocus.com/news/9273310/moderna-mrna-shares-fall-8-on-propionic-acidemia-data",
+     "published": "2026-12-28"
+    },
+    {
+     "name": "Vista Partners: gruodžio 28 d. rinkos santrauka",
+     "url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/",
+     "published": "2026-12-28"
+    }
+   ]
+  },
+  "NASDAQ:COIN": {
+   "date": "2026-12-29",
+   "direction": "down",
+   "move": "−3,6 % gruodžio 28 d. (≈ 98 $)",
+   "headline": "Įsilaužėliai pasinaudojo platformos klaida ir pasisavino įmonės lėšų",
+   "points": [
+    "Gruodžio 25 d. užpuolikai pasinaudojo indėlių apdorojimo klaida; Coinbase teigia, kad paimta „nedidelė dalis“ įmonės lėšų, klientų lėšos nenukentėjo, klaida ištaisyta.",
+    "Coinbase sumos neatskleidė; CoinDesk vertina ≈ 80 mln. $, Lookonchain – ≈ 86 mln. $.",
+    "Gruodžio 28 d. krito ir kitos kriptovaliutų akcijos: Robinhood −3,7 %, Strategy −3,5 %."
+   ],
+   "context": "Nuo metų pradžios akcija ≈ −57 %.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "CoinDesk: Coinbase prarado ≈ 80 mln. $",
+     "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million",
+     "published": "2026-12-25"
+    },
+    {
+     "name": "Yahoo Finance: įsilaužėliai pasinaudojo Coinbase klaida",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/hackers-exploit-coinbase-platform-bug-041502807.html",
+     "published": "2026-12-27"
+    },
+    {
+     "name": "The Company Chronicle: akcijos užsidarė žemiau, lustų indeksas +0,8 %",
+     "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
+     "published": "2026-12-28"
+    }
+   ]
+  },
+  "XETR:RHM": {
+   "date": "2026-12-29",
+   "direction": "up",
+   "move": "+3,19 % gruodžio 28 d. (850,60 €); nuo metų pradžios ≈ −46 %",
+   "headline": "Geriausia DAX akcija be atskirų bendrovės naujienų",
+   "points": [
+    "Gruodžio 28 d. Rheinmetall pakilo 26,30 € iki 850,60 €; DAX tą dieną +0,57 %.",
+    "Šaltiniai mini JAV smūgį Kubai ir rekordinius Vokietijos ginklų eksporto leidimus (> 20 mlrd. € per 2026 m. iki gruodžio pradžios).",
+    "Aiškios, tik Rheinmetall būdingos priežasties šaltiniuose nerasta."
+   ],
+   "status": "unverified",
+   "sources": [
+    {
+     "name": "Time News: Rheinmetall +3,19 % – geriausia DAX akcija",
+     "url": "https://time.news/rheinmetall-rises-3-19-percent-850-60-euros-top/",
+     "published": "2026-12-28"
+    },
+    {
+     "name": "ad-hoc-news: Renk kyla kartu su gynybos sektoriumi",
+     "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/renk-rides-defence-rally-while-analysts-trim-targets-and-brand-consolidation-takes-shape/70709091",
+     "published": "2026-12-29"
+    }
+   ]
+  },
+  "XETR:R3NK": {
+   "date": "2026-12-29",
+   "direction": "up",
+   "move": "+3,3 % iki 41,19 € – penkta kilimo diena iš eilės; nuo metų pradžios ≈ −25 %",
+   "headline": "Kyla kartu su Europos gynybos sektoriumi",
+   "points": [
+    "Renk kilo kartu su Rheinmetall ir kitomis gynybos akcijomis po JAV smūgio Kubai; atskiros bendrovės naujienos šaltiniai nenurodo.",
+    "Gruodžio 7 d. J.P. Morgan sumažino rekomendaciją iki „Neutral“ ir tikslinę kainą nuo 50 iki 43 €; Deutsche Bank – nuo 68 iki 67 € (rekomendacija „Buy“).",
+    "Vadovybė patvirtino 2030 m. tikslą – 2,8–3,2 mlrd. € pajamų."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "ad-hoc-news: Renk kyla kartu su gynybos sektoriumi",
+     "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/renk-rides-defence-rally-while-analysts-trim-targets-and-brand-consolidation-takes-shape/70709091",
+     "published": "2026-12-29"
+    },
+    {
+     "name": "Time News: Rheinmetall +3,19 % – geriausia DAX akcija",
+     "url": "https://time.news/rheinmetall-rises-3-19-percent-850-60-euros-top/",
+     "published": "2026-12-28"
+    }
+   ]
+  },
+  "NYSE:NIO": {
+   "date": "2026-12-29",
+   "direction": "mixed",
+   "move": "−4,5 % gruodžio 28 d.; gruodžio 29 d. atidarymo metu ≈ +4,7 %",
+   "headline": "Kinijos elektromobilių akcijos kyla prieš IV ketv. pristatymų duomenis",
+   "points": [
+    "Gruodžio 29 d. atidarymo metu XPeng kilo 6,3 %, NIO – 4,7 %, Li Auto – 3,7 %.",
+    "Business Upturn kilimą sieja su artėjančiais IV ketv. ir metų pristatymų skaičiais; konkrečių NIO naujienų nenurodoma.",
+    "Nuo metų pradžios NIO ≈ −50 %."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Business Upturn: Kinijos elektromobilių ir retųjų žemių akcijos kyla",
+     "url": "https://businessupturn.com/usa/money/us-markets/us-stock-market-today-december-29-chinese-ev-and-rare-earth-stocks-rally-with-xpeng-leading-gains/",
+     "published": "2026-12-29"
     }
    ]
   }
