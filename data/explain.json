@@ -1,34 +1,35 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
-   "date": "2026-12-29",
-   "direction": "mixed",
-   "move": "0,0 % gruodžio 28 d. (141,85 $) po ryto ≈ −2–3 %",
-   "headline": "Atsigavo po ryto kritimo dėl lustų eksporto įstatymo",
+   "date": "2026-12-30",
+   "direction": "down",
+   "move": "−1,23 % gruodžio 29 d. (140,11 $)",
+   "headline": "Krito kartu su lustų sektoriumi prieš įsigaliojant eksporto įstatymui",
    "points": [
-    "Gruodžio 27 d. D. Trumpas paskelbė, kad lustų eksporto įstatymas (draudžia Blackwell lustų pardavimą Kinijai) įsigalios be jo parašo; Kinija grasina atsakomosiomis priemonėmis.",
-    "Pirmadienio rytą Nvidia buvo ≈ −2–3 %, bet uždarė be pokyčių (141,85 $); puslaidininkių indeksas baigė +0,84 %.",
-    "Singapūras pateikė kaltinimus Nvidia klientei Megaspeed; pačiai Nvidia kaltinimų šaltiniai nenurodo."
+    "Gruodžio 29 d. Nvidia užsidarė 140,11 $ (−1,74 $), Micron −4,5 %, AMD −1,5 %, Nasdaq −0,6 %.",
+    "Pagal AP, lustų akcijas slegia sausio 1 d. įsigaliojantis įstatymas, ribojantis Kinijos prieigą prie pažangių lustų (draudžiamas Blackwell lustų pardavimas Kinijai).",
+    "Reuters gruodžio 29 d. rašė, kad Nvidia klientai atviresni AMD ir Google lustams, tačiau šio pranešimo su dienos kritimu nesiejo.",
+    "Gruodžio 30 d. prieš prekybą Nvidia – ≈ +0,3 %."
    ],
-   "context": "Įstatymas turėtų įsigalioti ≈ sausio 1–2 d.",
+   "context": "Įstatymas įsigalioja sausio 1 d., JAV biržos tą dieną nedirba.",
    "status": "media",
    "sources": [
     {
-     "name": "The Company Chronicle: akcijos užsidarė žemiau, lustų indeksas +0,8 %",
-     "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026",
-     "published": "2026-12-28"
+     "name": "Gotrade: Nvidia −1,2 %, lustų akcijos krenta (gruodžio 29 d.)",
+     "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-30-2026/",
+     "published": "2026-12-30"
     },
     {
-     "name": "Vista Partners: gruodžio 28 d. rinkos santrauka",
-     "url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/",
-     "published": "2026-12-28"
-    },
-    {
-     "name": "StockTitan: rinkos tiesiogiai, gruodžio 29 d.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
+     "name": "AP (per CP24): akcijos užsidarė žemiau, technologijos vėl traukiasi",
+     "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
      "published": "2026-12-29"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+     "published": "2026-12-30"
     }
    ]
   },
@@ -398,50 +399,60 @@
    ]
   },
   "NASDAQ:MU": {
-   "date": "2026-12-22",
+   "date": "2026-12-30",
    "direction": "down",
-   "move": "≈ −5,3 % prieš prekybą ir atidarymo metu gruodžio 22 d.",
-   "headline": "Krenta kartu su lustų sektoriumi po eksporto kontrolės įstatymo",
+   "move": "−4,5 % gruodžio 29 d. – didžiausias kritimas S&P 500",
+   "headline": "Didžiausias S&P 500 kritimas – kartu su lustų sektoriumi",
    "points": [
-    "Gruodžio 21 d. Atstovų rūmai 331–0 priėmė S. 6088: draudžiamas galingiausių DI lustų eksportas į Kiniją, užsienio įmonės spaudžiamos riboti lustų gamybos įrangos pardavimą Kinijai; įstatymas laukia D. Trumpo parašo.",
-    "Samsung ir SK Hynix Azijoje krito daugiau nei 2 %.",
-    "Gruodžio 18 d. Micron smuko po rezultatų, nors pajamos buvo rekordinės."
+    "Gruodžio 29 d. Micron krito 4,5 % ir buvo silpniausia S&P 500 akcija.",
+    "Pagal AP, lustų akcijos krito prieš įsigaliojant JAV įstatymui, ribojančiam Kinijos prieigą prie pažangių lustų ir jų gamybos įrangos.",
+    "Atskiros, tik Micron būdingos naujienos šaltiniuose nerasta."
    ],
    "status": "media",
    "sources": [
     {
-     "name": "StockTitan: rinkos diena gyvai – Kongresas priėmė lustų įstatymą",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026",
-     "published": "2026-12-22"
+     "name": "AP (per CP24): akcijos užsidarė žemiau, technologijos vėl traukiasi",
+     "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+     "published": "2026-12-29"
     },
     {
-     "name": "Bloomberg (per swissinfo.ch): Azijos lustų akcijos krenta",
-     "url": "https://www.swissinfo.ch/eng/asian-chip-stocks-drop-as-investors-rotate-away:-markets-wrap/92581178",
-     "published": "2026-12-22"
+     "name": "Trefis: S&P 500 lyderiai ir atsilikėliai gruodžio 29 d.",
+     "url": "https://www.trefis.com/stock/spy/articles/640126/sp-500-movers-winners-mrna-okta-akam-losers-mu-rddt-ter/2026-12-30",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "Gotrade: Nvidia −1,2 %, lustų akcijos krenta (gruodžio 29 d.)",
+     "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-30-2026/",
+     "published": "2026-12-30"
     }
    ]
   },
   "NYSE:ORCL": {
-   "date": "2026-12-28",
-   "direction": "down",
-   "move": "−3,6 % prieš prekybą, ≈ −3 % ryte (116,79 $)",
-   "headline": "FT: OpenAI neįvykdė IV ketv. vidaus tikslų",
+   "date": "2026-12-30",
+   "direction": "mixed",
+   "move": "Nedidelis pokytis; nuo metų pradžios ≈ −41 %",
+   "headline": "Pranešimas apie iki 15,7 mlrd. $ Broadcom paskolą OpenAI lustams",
    "points": [
-    "Pagal FT, OpenAI pajamų augimas sulėtėjo nuo vasarą pasiekto ≈ 50 mlrd. $ metinio tempo, per ketvirtį sudeginta ≈ 13,5 mlrd. $.",
-    "Oracle turi ≈ 300 mlrd. $ daugiametę sutartį su OpenAI.",
-    "Nuo metų pradžios akcija ≈ −39 %."
+    "The Information: Broadcom suteiks Oracle iki 15,7 mlrd. $ paskolą OpenAI Jalapeño lustams pirkti; Oracle juos nuomotų OpenAI.",
+    "Oracle ketvirčio ataskaitoje – iki 15,7 mlrd. $ tiekėjo paskola su 5,50 % fiksuota norma, lapkričio 30 d. nepanaudota; skolintojas nenurodytas.",
+    "Oracle 2027 fin. m. investicijų gairės – 90–95 mlrd. $, praėjusio ketvirčio laisvieji pinigų srautai – −24,42 mlrd. $ (24/7 Wall St.)."
    ],
    "status": "media",
    "sources": [
     {
-     "name": "Stocktwits: OpenAI tiekėjų akcijos krenta po pranešimo apie IV ketv.",
-     "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91",
-     "published": "2026-12-28"
+     "name": "Benzinga: Oracle – iki 15,7 mlrd. $ Broadcom finansavimo Jalapeño lustams",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64496991/oracle-taps-broadcom-for-up-to-15-7-billion-financing-for-openais-jalapeno-chips-potentially-boosting-chatgpt-makers-ai-computing-power-report",
+     "published": "2026-12-30"
     },
     {
-     "name": "24/7 Wall St. (per Yahoo Finance): Nebius ir CoreWeave −4 %",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-fall-4-openai-141209273.html",
-     "published": "2026-12-28"
+     "name": "Quartz: Oracle susitarė dėl iki 15,7 mlrd. $ Broadcom paskolos",
+     "url": "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "24/7 Wall St. (per AOL): kodėl svarbu, kad Broadcom finansuoja Oracle",
+     "url": "https://www.aol.com/articles/why-broadcom-bankrolling-oracle-chip-131101000.html",
+     "published": "2026-12-30"
     }
    ]
   },
@@ -558,27 +569,31 @@
    ]
   },
   "NASDAQ:AVGO": {
-   "date": "2026-12-18",
+   "date": "2026-12-30",
    "direction": "mixed",
-   "move": "+7,9 % gruodžio 17 d.; penktadienį – kritimas",
-   "headline": "Kartu su lustų sektoriumi: šuolis ketvirtadienį, atsitraukimas penktadienį",
+   "move": "Nedidelis pokytis; nuo metų pradžios ≈ +15 %",
+   "headline": "Pranešama, kad finansuos Oracle OpenAI lustų pirkimą",
    "points": [
-    "Gruodžio 17 d. Broadcom pakilo 7,9 %, sektorius – ≈ 9,5 %.",
-    "Gruodžio 18 d. krito kartu su kitomis lustų akcijomis po Micron rezultatų.",
-    "Specifinės Broadcom naujienos šaltiniuose nerasta."
+    "The Information: Broadcom yra Oracle iki 15,7 mlrd. $ paskolos OpenAI Jalapeño lustams skolintoja; Yahoo Finance pažymi, kad tai prieštarauja ankstesniam Semafor pranešimui apie Nvidia.",
+    "Broadcom metinėje ataskaitoje nurodyta tokio pat dydžio paskola klientui DI įrangai; Reuters pranešimo iš karto patikrinti negalėjo.",
+    "Broadcom ir OpenAI Jalapeño lustą pristatė birželį."
    ],
-   "context": "Gruodžio 10 d. paskelbti IV ketv. rezultatai ir I ketv. prognozė viršijo lūkesčius.",
    "status": "media",
    "sources": [
     {
-     "name": "Unbiased Headlines: Nvidia +11,75 % po Lutnicko liudijimo, T. Blanche pareiškimas",
-     "url": "https://unbiasedheadlines.com/article/nvidia-closed-1175-higher-after-lutnick-hearing-as-blanche-says-doj-has-no",
-     "published": "2026-12-18"
+     "name": "Benzinga: Oracle – iki 15,7 mlrd. $ Broadcom finansavimo Jalapeño lustams",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64496991/oracle-taps-broadcom-for-up-to-15-7-billion-financing-for-openais-jalapeno-chips-potentially-boosting-chatgpt-makers-ai-computing-power-report",
+     "published": "2026-12-30"
     },
     {
-     "name": "Sunday Guardian: JAV rinka penktadienį po atidarymo",
-     "url": "https://sundayguardianlive.com/business/us-stock-market-today-live-dow-jones-gains-027-sp-500-slips-005-nasdaq-falls-029-as-micron-earnings-trigger-tech-sell-off-ai-rally-loses-momentum-check-what-investors-should-know-337970/",
-     "published": "2026-12-18"
+     "name": "Ultrathink: Oracle ir Broadcom ataskaitose – sutampančios 15,7 mlrd. $ paskolos",
+     "url": "https://ultrathink.ai/news/oracle-broadcom-15-7-billion-jalapeno-loan-reported",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "Yahoo Finance: rinkos tiesiogiai, gruodžio 30 d.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+     "published": "2026-12-30"
     }
    ]
   },
@@ -612,25 +627,21 @@
    ]
   },
   "OMXVSE:IGN1L": {
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "direction": "mixed",
-   "move": "Gruodžio 28 d. – 0,40 € dividendų apskaitos diena",
-   "headline": "Dividendų apskaitos diena; išmokėjimas – sausio 7 d.",
+   "move": "Kainos pokytis šaltiniuose nenurodytas – svarbi naujiena: vadovo sandoris",
+   "headline": "Valdybos narys V. Koryzna įsigijo 450 akcijų",
    "points": [
-    "Dividendai už 9 mėn. iki rugsėjo 30 d. – 0,40 € akcijai (28,96 mln. €).",
-    "Ex-dividendų diena buvo gruodžio 23 d., tad tądien kaina natūraliai sumažėjo maždaug dividendų dydžiu."
+    "Ignitis grupės valdybos narys ir komercijos vadovas Vytenis Koryzna įsigijo 450 bendrovės akcijų; anksčiau jų neturėjo.",
+    "Pranešimas gautas ir paskelbtas gruodžio 30 d.; kaina nurodyta pranešimo priede.",
+    "0,40 € dividendų išmokėjimas – sausio 7 d. (apskaitos diena buvo gruodžio 28 d.)."
    ],
    "status": "primary",
    "sources": [
     {
-     "name": "Ignitis grupė: patikslinti neeilinio susirinkimo sprendimai (GlobeNewswire)",
-     "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html",
-     "published": "2026-12-11"
-    },
-    {
-     "name": "Webull (GlobeNewswire): Ignitis patikslino apskaitos dieną – gruodžio 28 d.",
-     "url": "https://www.webull.com/news/16075007050351616",
-     "published": "2026-12-11"
+     "name": "Ignitis grupė: pranešimas apie vadovo sandorį (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/30/3428472/0/lt/prane%C5%A1imas-apie-vadovo-sandor%C4%AF.html",
+     "published": "2026-12-30"
     }
    ]
   },
@@ -850,27 +861,37 @@
    ]
   },
   "NASDAQ:GOOGL": {
-   "date": "2026-12-21",
-   "direction": "up",
-   "move": "≈ +3,6–3,8 % prieš prekybą gruodžio 21 d. (≈ 293 $); ≈ +13 % nuo gruodžio 16 d. žemumos (259 $)",
-   "headline": "Gemini Helium modelis – panašūs rezultatai už mažesnę kainą",
+   "date": "2026-12-30",
+   "direction": "down",
+   "move": "−1,6 % gruodžio 29 d. – didžiausias Dow kritimas",
+   "headline": "Pranešė apie Gemini modelių kodo vagystę",
    "points": [
-    "Gemini Helium diegiamas nuo gruodžio 18 d.; Artificial Analysis jam skyrė 55 balus – tiek pat, kiek Claude Opus 5.5, už ≈ trečdalį kainos (3,80 $ prieš 11,99 $ už užduotį).",
-    "B. Riley analitikas N. Khanas pigesnių modelių ir AI Mode derinį vadina įžvalgiu žingsniu; Monness Crespi Hardt analitikas B. White'as įspėja, kad didžiulės investicijos nėra tvarios.",
-    "Gruodžio 18 d. Pentagono pranešimu, Google JAV armijos debesijos užsakymo riba padidinta 395,9 mln. $ iki 442,7 mln. $."
+    "Gruodžio 29 d. Google pranešė, kad įsilaužėlis per darbuotojo prisijungimo duomenis pateko į debesų testavimo aplinką ir nukopijavo dviejų Gemini modelių kodą.",
+    "Bendrovės teigimu, klientų, naudotojų ir mokymo duomenys nepaliesti; FT duomenimis, tiria FBI.",
+    "Alphabet tą dieną krito ≈ 1,6 % (Zacks šaltinis kritimo priežasties nenurodo); gruodžio 30 d. prieš prekybą – ≈ +0,1 %."
    ],
-   "context": "Iki gruodžio 18 d. akcija per metus buvo ≈ −10 %. Modelis lyginamas su Anthropic modeliu, o šį turinį rengia Claude – pateikiami tik šaltinių faktai.",
+   "context": "Google vadovas vasario 9 d. turi liudyti Kongrese DI saugumo klausymuose (Chip Dispatch).",
    "status": "media",
    "sources": [
     {
-     "name": "Investing.com (per Yahoo Finance): Alphabet kyla po Gemini Helium",
-     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html",
-     "published": "2026-12-21"
+     "name": "Zacks (per Yahoo Finance): rinkos naujienos gruodžio 30 d.",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-30-082200138.html",
+     "published": "2026-12-30"
     },
     {
-     "name": "FinanceFeeds: Alphabet, Gemini Helium ir JAV armijos sutartis",
-     "url": "https://financefeeds.com/alphabet-goog-stock-288-monday-gemini-helium-reviews-army-cloud-contract-bull-298-bear-272",
-     "published": "2026-12-21"
+     "name": "Invezz: kibernetinio saugumo akcijos kyla, FBI tiria Gemini kodo vagystę",
+     "url": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "Chip Dispatch: Google patvirtino Gemini kodo vagystę",
+     "url": "https://chipdispatch.com/articles/google-confirms-hacker-stole-gemini-code-from-two-models",
+     "published": "2026-12-30"
     }
    ]
   },
@@ -1158,32 +1179,20 @@
    ]
   },
   "NYSE:IONQ": {
-   "date": "2026-12-29",
-   "direction": "mixed",
-   "move": "−4,7 % gruodžio 28 d.; gruodžio 29 d. prieš prekybą ≈ +5,6–7,4 %",
-   "headline": "Kvantinių akcijų kritimas, po to – žinia apie įtraukimą į S&P MidCap 400",
+   "date": "2026-12-30",
+   "direction": "up",
+   "move": "≈ +3,9 % prieš prekybą gruodžio 30 d.",
+   "headline": "Artėja įtraukimas į S&P MidCap 400",
    "points": [
-    "Gruodžio 28 d. kvantinės akcijos krito kartu su lustų sektoriumi; IonQ – ≈ 5 %, per savaitę – ≈ 11 % (24/7 Wall St.).",
-    "S&P Dow Jones Indices IonQ įtrauks į S&P MidCap 400 nuo 2027 m. sausio 4 d. vietoj Equitable Holdings.",
-    "Gruodžio 29 d. prieš prekybą akcija kilo ≈ 5,6 % iki 31,21 $, vėliau – ≈ 7,4 %."
+    "S&P Dow Jones Indices IonQ įtrauks į S&P MidCap 400 prieš prekybos pradžią sausio 4 d.",
+    "Gruodžio 30 d. prieš prekybą akcija kilo ≈ 3,9 %; gruodžio 28 d. ji buvo kritusi ≈ 5 % kartu su kvantinių akcijų sektoriumi."
    ],
-   "context": "Įtraukimas į indeksą reiškia, kad jį sekantys fondai turės įsigyti akcijų.",
    "status": "media",
    "sources": [
     {
-     "name": "Benzinga: IonQ prieš prekybą kyla > 5 %",
-     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket",
-     "published": "2026-12-29"
-    },
-    {
-     "name": "StockTitan: rinkos tiesiogiai, gruodžio 29 d.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
-     "published": "2026-12-29"
-    },
-    {
-     "name": "24/7 Wall St.: Rigetti per savaitę −10 %, kvantinės akcijos krenta",
-     "url": "https://247wallst.com/investing/2026/12/28/rigetti-is-down-10-in-a-week-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-rgti-stock-back-to-11/",
-     "published": "2026-12-28"
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+     "published": "2026-12-30"
     }
    ]
   },
@@ -1212,31 +1221,32 @@
    ]
   },
   "NASDAQ:MRNA": {
-   "date": "2026-12-29",
-   "direction": "down",
-   "move": "−6,39 % gruodžio 28 d. (234,82 $); nuo metų pradžios ≈ +696 %",
-   "headline": "Krito nepaisant teigiamų retos ligos tyrimo duomenų",
+   "date": "2026-12-30",
+   "direction": "up",
+   "move": "+6,9 % gruodžio 29 d.; per 2026 m. ≈ +713 %",
+   "headline": "Teismas atleido nuo iki 1,3 mlrd. $ patentų mokėjimo",
    "points": [
-    "Gruodžio 24 d. Moderna paskelbė, kad mRNA-3927 propiono acidemijos tyrime metabolinių krizių sumažėjo 54 %.",
-    "Gruodžio 22 d. FDA suteikė prioritetinę peržiūrą su Merck kuriamai vėžio vakcinai (sprendimas – iki 2027 m. birželio 28 d.).",
-    "Tiksli kritimo priežastis nepatvirtinta; EBC mini aukštą vertinimą (≈ 40 kartų prognozuojamų 2026 m. pajamų) ir galimą pelno fiksavimą."
+    "Gruodžio 29 d. JAV federalinis apeliacinis teismas nusprendė, kad Moderna kaip vyriausybės rangovė apsaugota nuo Arbutus ir Genevant patentų pretenzijų dėl COVID-19 vakcinos.",
+    "Pagal kovo mėn. susitarimą (iki 2,5 mlrd. $) jau sumokėta 950 mln. $; likę iki 1,3 mlrd. $ priklausė nuo šio sprendimo.",
+    "Akcija kilo 6,9 % ir buvo geriausia S&P 500 akcija tą dieną (gruodžio 28 d. buvo kritusi 6,4 %)."
    ],
+   "context": "FDA sprendimas dėl su Merck kuriamos individualizuotos vėžio vakcinos – iki 2027 m. birželio 28 d.",
    "status": "media",
    "sources": [
     {
-     "name": "EBC: Moderna −6,4 % nepaisant > 600 % augimo per 2026 m.",
-     "url": "https://www.ebc.com/forex/moderna-stock-2026-rally-cancer-vaccine-valuation",
+     "name": "Axios: Moderna, metų geriausia akcija, kyla dar labiau",
+     "url": "https://www.axios.com/2026/12/29/moderna-top-stock-vaccine",
      "published": "2026-12-29"
     },
     {
-     "name": "GuruFocus: Moderna −8 % po propiono acidemijos duomenų",
-     "url": "https://www.gurufocus.com/news/9273310/moderna-mrna-shares-fall-8-on-propionic-acidemia-data",
-     "published": "2026-12-28"
+     "name": "GuruFocus: Moderna kyla – apeliacinis teismas atleido nuo 1,3 mlrd. $ mokėjimo",
+     "url": "https://www.gurufocus.com/news/9274485/why-moderna-mrna-stock-is-up-today-appeals-court-spares-13b-patent-payment",
+     "published": "2026-12-29"
     },
     {
-     "name": "Vista Partners: gruodžio 28 d. rinkos santrauka",
-     "url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/",
-     "published": "2026-12-28"
+     "name": "Trefis: S&P 500 lyderiai ir atsilikėliai gruodžio 29 d.",
+     "url": "https://www.trefis.com/stock/spy/articles/640126/sp-500-movers-winners-mrna-okta-akam-losers-mu-rddt-ter/2026-12-30",
+     "published": "2026-12-30"
     }
    ]
   },
@@ -1334,6 +1344,87 @@
      "name": "Business Upturn: Kinijos elektromobilių ir retųjų žemių akcijos kyla",
      "url": "https://businessupturn.com/usa/money/us-markets/us-stock-market-today-december-29-chinese-ev-and-rare-earth-stocks-rally-with-xpeng-leading-gains/",
      "published": "2026-12-29"
+    }
+   ]
+  },
+  "NASDAQ:CRWD": {
+   "date": "2026-12-30",
+   "direction": "up",
+   "move": "≈ +3,35 % prieš prekybą gruodžio 30 d.; per 2026 m. ≈ +125 %",
+   "headline": "Kyla po Google pranešimo apie Gemini modelių kodo vagystę",
+   "points": [
+    "Gruodžio 29 d. Google pranešė, kad įsilaužėlis per darbuotojo prisijungimą nukopijavo dviejų Gemini modelių kodą; FT duomenimis, tiria FBI.",
+    "Gruodžio 30 d. prieš prekybą CrowdStrike kilo ≈ 3,35 %, kartu kilo Okta, Zscaler, Palo Alto, Fortinet.",
+    "TipRanks duomenimis, analitikų vidutinė tikslinė kaina (271,09 $) – maždaug lygi dabartinei kainai; M. Burry yra atskleidęs trumpąsias pozicijas, motyvuodamas vertinimu."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Invezz: kibernetinio saugumo akcijos kyla, FBI tiria Gemini kodo vagystę",
+     "url": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "TipRanks: kodėl kyla Okta, CrowdStrike ir Palo Alto",
+     "url": "https://www.tipranks.com/news/article/why-cybersecurity-stocks-okta-crowdstrike-and-palo-alto-are-climbing-wednesday-and-what-wall-street-sees-next",
+     "published": "2026-12-30"
+    }
+   ]
+  },
+  "NASDAQ:PANW": {
+   "date": "2026-12-30",
+   "direction": "up",
+   "move": "≈ +2,85 % prieš prekybą gruodžio 30 d.; per 2026 m. ≈ +176 %",
+   "headline": "Kibernetinio saugumo akcijos kyla po Gemini kodo vagystės",
+   "points": [
+    "Google gruodžio 29 d. pranešė apie dviejų Gemini modelių kodo vagystę iš testavimo aplinkos.",
+    "Gruodžio 30 d. prieš prekybą Palo Alto kilo ≈ 2,85 %; Goldman Sachs kibernetinio saugumo krepšelis gruodį +18 %, per metus +101 %.",
+    "TipRanks duomenimis, analitikų vidutinė tikslinė kaina (459,83 $) ≈ 12 % žemesnė už dabartinę kainą."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "TipRanks: kodėl kyla Okta, CrowdStrike ir Palo Alto",
+     "url": "https://www.tipranks.com/news/article/why-cybersecurity-stocks-okta-crowdstrike-and-palo-alto-are-climbing-wednesday-and-what-wall-street-sees-next",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "Invezz: kibernetinio saugumo akcijos kyla, FBI tiria Gemini kodo vagystę",
+     "url": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
+     "published": "2026-12-30"
+    }
+   ]
+  },
+  "NASDAQ:ZS": {
+   "date": "2026-12-30",
+   "direction": "up",
+   "move": "≈ +3,1 % prieš prekybą gruodžio 30 d.; per 2026 m. ≈ +31 %",
+   "headline": "Kyla kartu su sektoriumi po Gemini kodo vagystės",
+   "points": [
+    "Google gruodžio 29 d. pranešė, kad įsilaužėlis nukopijavo dviejų Gemini modelių kodą.",
+    "Gruodžio 30 d. prieš prekybą Zscaler kilo ≈ 3,08 %; per metus akcija kilo mažiau nei daugelis sektoriaus bendrovių (≈ +31 %)."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "Invezz: kibernetinio saugumo akcijos kyla, FBI tiria Gemini kodo vagystę",
+     "url": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
+     "published": "2026-12-30"
     }
    ]
   }

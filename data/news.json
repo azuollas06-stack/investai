@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
   {
@@ -7,7 +7,7 @@
    "kind": "macro",
    "title": "FED gruodžio posėdžio protokolas (21:00 Vilniaus laiku)",
    "symbols": [],
-   "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike"
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
   },
   {
    "date": "2026-12-30",
@@ -28,15 +28,22 @@
    "url": "https://www.globenewswire.com/news-release/2026/12/21/3425307/0/lt/akcin%C4%97s-bendrov%C4%97s-vilniaus-baldai-investuotojo-kalendorius-2027-finansiniais-metais.html"
   },
   {
+   "date": "2026-12-31",
+   "kind": "macro",
+   "title": "JAV savaitinės nedarbo pašalpų paraiškos",
+   "symbols": [],
+   "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+  },
+  {
    "date": "2027-01-01",
    "kind": "macro",
-   "title": "Lustų eksporto įstatymas įsigalioja be prezidento parašo (≈ sausio 1–2 d.)",
+   "title": "Lustų eksporto įstatymas įsigalioja; JAV biržos nedirba",
    "symbols": [
     "NASDAQ:NVDA",
     "NASDAQ:AMD",
     "NASDAQ:ASML"
    ],
-   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html"
+   "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
   },
   {
    "date": "2027-01-02",
@@ -116,32 +123,156 @@
     "OMXVSE:TEL1L"
    ],
    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422605/0/lt/telia-lietuva-veiklos-rezultat%C5%B3-skelbimo-2027-m-datos.html"
-  },
-  {
-   "date": "2027-01-28",
-   "kind": "macro",
-   "title": "JAV gruodžio PCE infliacija",
-   "symbols": [],
-   "url": "https://www.socialnews.xyz/2026/12/23/us-inflation-eases-to-3-8-in-november-as-core-pce-hits-highest-since-2023-economy-grew-4-3-in-q3"
   }
  ],
  "stories": [
   {
-   "id": "fed-protokolas-pajamingumas-2026-12-29",
-   "date": "2026-12-29",
+   "id": "google-gemini-kodo-vagyste-2026-12-30",
+   "date": "2026-12-30",
+   "kind": "company",
+   "title": "Gemini modelių kodo vagystė: Alphabet krito, kibernetinio saugumo akcijos kyla",
+   "symbols": [
+    "NASDAQ:GOOGL",
+    "NASDAQ:CRWD",
+    "NASDAQ:PANW",
+    "NASDAQ:ZS"
+   ],
+   "lead": "Google gruodžio 29 d. pranešė, kad įsilaužėlis nukopijavo dviejų Gemini DI modelių kodą. Alphabet akcija tą dieną krito, o kibernetinio saugumo bendrovių akcijos kilo antrą dieną iš eilės.",
+   "facts": [
+    "Įsilaužėlis per darbuotojo prisijungimo duomenis pateko į debesų testavimo aplinką (ne gamybinę sistemą); Invezz duomenimis, tai įvyko gruodžio 24–25 d.",
+    "Google teigia užblokavusi prieigą ir neradusi modelių pakeitimo ar klientų, naudotojų bei mokymo duomenų prieigos požymių; FT duomenimis, tiria FBI.",
+    "Gruodžio 29 d. Alphabet −1,6 %, Okta +5 %, Fortinet +2,6 %; gruodžio 30 d. prieš prekybą Okta ≈ +3,5 %, CrowdStrike +3,35 %, Zscaler +3,1 %, Palo Alto +2,85 %.",
+    "Goldman Sachs JAV kibernetinio saugumo krepšelis gruodį pabrango 18 %, per 2026 m. – 101 %."
+   ],
+   "pro": [
+    {
+     "who": "Invezz",
+     "text": "Sektoriaus perspektyvas sieja su augančiais saugumo biudžetais: pvz., Bank of America iš 14 mlrd. $ technologijų biudžeto saugumui skiria ≈ 1 mlrd. $, kai kurie Europos bankai tikisi 10–30 % didesnių saugumo komandų.",
+     "source": "Invezz"
+    },
+    {
+     "who": "Chip Dispatch (T. Whitfieldas)",
+     "text": "Pažymi, kad išlaidos saugumui paprastai auga po incidentų, o ne prieš juos, ir kad DI modelių kūrimo aplinka tapo taikiniu.",
+     "source": "Chip Dispatch"
+    }
+   ],
+   "con": [
+    {
+     "who": "Michaelas Burry",
+     "text": "Yra atskleidęs trumpąsias pozicijas Palo Alto ir CrowdStrike akcijose, motyvuodamas per aukštu vertinimu.",
+     "source": "TipRanks"
+    },
+    {
+     "who": "TipRanks analitikų konsensusas",
+     "text": "Vidutinės tikslinės kainos Okta ir Palo Alto yra ≈ 10–12 % žemesnės už dabartines kainas, CrowdStrike – maždaug lygios, t. y. kilimas jau viršijo daugelio analitikų lūkesčius.",
+     "source": "TipRanks"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Invezz: kibernetinio saugumo akcijos kyla, FBI tiria Gemini kodo vagystę",
+     "url": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "TipRanks: kodėl kyla Okta, CrowdStrike ir Palo Alto",
+     "url": "https://www.tipranks.com/news/article/why-cybersecurity-stocks-okta-crowdstrike-and-palo-alto-are-climbing-wednesday-and-what-wall-street-sees-next",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "Chip Dispatch: Google patvirtino Gemini kodo vagystę",
+     "url": "https://chipdispatch.com/articles/google-confirms-hacker-stole-gemini-code-from-two-models",
+     "published": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "oracle-broadcom-paskola-2026-12-30",
+   "date": "2026-12-30",
+   "kind": "company",
+   "title": "Oracle – iki 15,7 mlrd. $ Broadcom paskolos OpenAI Jalapeño lustams",
+   "symbols": [
+    "NYSE:ORCL",
+    "NASDAQ:AVGO"
+   ],
+   "lead": "The Information pranešė, kad Broadcom finansuos Oracle OpenAI kuriamų Jalapeño DI lustų pirkimą. Abiejų bendrovių ataskaitose yra sutampančios iki 15,7 mlrd. $ paskolos, tačiau nė viena kitos nenurodo.",
+   "facts": [
+    "Oracle ketvirčio (iki lapkričio 30 d.) ataskaitoje – iki 15,7 mlrd. $ užtikrinta atidėto panaudojimo paskola iš tiekėjo, fiksuota 5,50 % norma; lapkričio 30 d. nepanaudota.",
+    "Broadcom metinėje (iki lapkričio 1 d.) ataskaitoje – tokio pat dydžio paskola klientui DI įrangai.",
+    "Pagal pranešimą, Oracle lustus valdytų ir nuomotų OpenAI; bendra pirkimų vertė gali viršyti paskolą.",
+    "Reuters teigė negalėjęs iš karto patikrinti pranešimo; Oracle komentuoti atsisakė, Broadcom ir OpenAI neatsakė.",
+    "Benzinga Pro duomenimis, nuo metų pradžios Oracle akcija ≈ −41 %, Broadcom – ≈ +15 %."
+   ],
+   "pro": [
+    {
+     "who": "Oracle finansų vadovė H. Maxson",
+     "text": "Gruodžio 14 d. teigė, kad Oracle investicijų ciklas 2027–2030 fin. m. yra visiškai finansuotas, ≈ 25 mlrd. $ – iš sutartinio tiekėjų finansavimo.",
+     "source": "24/7 Wall St. (per AOL)"
+    },
+    {
+     "who": "T. Thoelcke (24/7 Wall St.)",
+     "text": "Mano, kad pinigų turintis tiekėjas, siūlantis kreditą už 5,5 %, rodo, jog tiekėjai Oracle laiko patikima skolininke, o Broadcom tokį įsipareigojimą gali sau leisti.",
+     "source": "24/7 Wall St. (per AOL)"
+    }
+   ],
+   "con": [
+    {
+     "who": "T. Thoelcke (24/7 Wall St.)",
+     "text": "Kartu teigia, kad susitarimas rodo įtampą: paskola paskirsto mokėjimus, bet nemažina išlaidų (2027 fin. m. investicijos – 90–95 mlrd. $, ketvirčio laisvieji pinigų srautai – −24,42 mlrd. $), o Broadcom susieja savo balansą su vieno lusto paklausa.",
+     "source": "24/7 Wall St. (per AOL)"
+    },
+    {
+     "who": "Ultrathink",
+     "text": "Pabrėžia, kad kol bendrovės nepatvirtino šalių ir lusto, patikimai žinomos tik dvi sutampančios ataskaitų eilutės ir nepatikrintas pranešimas.",
+     "source": "Ultrathink"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Benzinga: Oracle – iki 15,7 mlrd. $ Broadcom finansavimo",
+     "url": "https://www.benzinga.com/markets/tech/26/12/64496991/oracle-taps-broadcom-for-up-to-15-7-billion-financing-for-openais-jalapeno-chips-potentially-boosting-chatgpt-makers-ai-computing-power-report",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "Quartz: Oracle susitarė dėl Broadcom paskolos",
+     "url": "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "Ultrathink: sutampančios 15,7 mlrd. $ paskolos",
+     "url": "https://ultrathink.ai/news/oracle-broadcom-15-7-billion-jalapeno-loan-reported",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "24/7 Wall St. (per AOL): kodėl svarbu, kad Broadcom finansuoja Oracle",
+     "url": "https://www.aol.com/articles/why-broadcom-bankrolling-oracle-chip-131101000.html",
+     "published": "2026-12-30"
+    }
+   ]
+  },
+  {
+   "id": "fed-protokolas-pajamingumas-2026-12-30",
+   "date": "2026-12-30",
    "kind": "macro",
-   "title": "FED protokolas trečiadienį: pajamingumas virš 5 %, rinka laukia kėlimo sausį",
+   "title": "FED protokolas šiandien 21:00: pajamingumas ≈ 5,07 %, rinka laukia kėlimo sausį",
    "symbols": [
     "AMEX:SPY",
     "NASDAQ:QQQ"
    ],
-   "lead": "Prieš trečiadienį skelbiamą FED gruodžio posėdžio protokolą 10 m. JAV obligacijų pajamingumas trumpam viršijo 5,1 %, o vyriausybės obligacijų aukcionų paklausa buvo silpnesnė. Rinka ≈ 85 % tikimybe tikisi dar vieno palūkanų kėlimo sausį.",
+   "lead": "Trečiadienį 21:00 Vilniaus laiku skelbiamas FED gruodžio posėdžio protokolas. 10 m. JAV obligacijų pajamingumas laikosi virš 5 %, o rinka ≈ 85 % tikimybe tikisi dar vieno palūkanų kėlimo sausio 26–27 d.",
    "facts": [
     "Gruodžio 9 d. FED vienbalsiai (12–0) pakėlė palūkanas 0,25 p. p. iki 4,00–4,25 %.",
     "Taškinė diagrama: mediana 2027 m. pabaigai – 4,6 % (dar du kėlimai); 8 iš 18 narių mato 4,875 %, vienas – 3,625 %.",
-    "CME FedWatch: sausio kėlimo tikimybė ≈ 85 % (prieš mėnesį – 65,5 %), kovo – ≈ 63 %.",
-    "Gruodžio 29 d. 10 m. pajamingumas pasiekė 5,105 %, 30 m. – 5,506 %; 2 m. ir 5 m. aukcionuose pajamingumas viršijo lūkesčius.",
-    "Protokolas skelbiamas gruodžio 30 d. 14:00 JAV rytų laiku (21:00 Vilniaus)."
+    "CME FedWatch: sausio kėlimo tikimybė ≈ 85 %.",
+    "Gruodžio 29 d. 10 m. pajamingumas trumpam pasiekė 5,10 %, užsidarė ≈ 5,06 %; gruodžio 30 d. ryte – ≈ 5,07 %, 2 m. – ≈ 4,86 %.",
+    "Lapkritį JAV darbdaviai sumažino 6 000 darbo vietų; ketvirtadienį skelbiamos savaitinės nedarbo pašalpų paraiškos."
    ],
    "pro": [
     {
@@ -170,144 +301,18 @@
    "status": "media",
    "sources": [
     {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+     "published": "2026-12-30"
+    },
+    {
+     "name": "AP (per CP24): akcijos užsidarė žemiau, technologijos vėl traukiasi",
+     "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+     "published": "2026-12-29"
+    },
+    {
      "name": "Admirals: FOMC protokolas gruodžio 30 d. – kėlimas sausį?",
      "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike",
-     "published": "2026-12-28"
-    },
-    {
-     "name": "StockTitan: rinkos tiesiogiai, gruodžio 29 d.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026",
-     "published": "2026-12-29"
-    },
-    {
-     "name": "IC Markets: JAV ateities sandoriai paskutinę 2026 m. savaitę",
-     "url": "https://www.ic.com/blog/u-s-stock-futures-hold-steady-as-markets-enter-final-week-of-2026-29th-december-2026-ic/",
-     "published": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "id": "hormuzas-tanklaiviai-2026-12-29",
-   "date": "2026-12-29",
-   "kind": "macro",
-   "title": "Atakos prieš tanklaivius Hormuze – Brent virš 91 $",
-   "symbols": [
-    "NYSE:XOM",
-    "NYSE:CVX",
-    "LSE:SHEL"
-   ],
-   "lead": "Gruodžio 28 d. Hormuzo sąsiauryje prie Omano apšaudyti du tanklaiviai – jau trečias pranešimas apie atakas per kelias dienas. Naftos kaina antradienį pakilo, Europos energetikos akcijos kilo ≈ 1 %.",
-   "facts": [
-    "Vienas tanklaivis apšaudytas 9 jūrmylės į rytus nuo Kumzaro, kitas – 7 jūrmylės į šiaurę nuo Chasabo; vienas įgulos narys sužeistas (UKMTO).",
-    "Apie atakas UKMTO pranešė ir gruodžio 25 bei 27 d.; JAV kariuomenė pranešė sunaikinusi Irano jūrinį droną, įtariamą minų dėjimu.",
-    "Brent gruodžio 29 d. rytą – 91,21 $ (+1,2 %), WTI – ≈ 80,9 $; per 2026 m. Brent pabrango beveik 50 %.",
-    "JAV strateginis naftos rezervas – 255,7 mln. barelių, mažiausiai nuo 1982 m.",
-    "Iranas teigia nederėsiąs su JAV, kol nebus panaikintos sankcijos ir jūrų blokada."
-   ],
-   "pro": [
-    {
-     "who": "S. Sachdeva (SS WealthStreet)",
-     "text": "Naujos atakos ir Irano sąlygos deryboms rodo užsitęsiančią aklavietę, todėl rinkoje vėl atsirado geopolitinės rizikos priedas.",
-     "source": "Reuters (per KFGO)"
-    }
-   ],
-   "con": [
-    {
-     "who": "investingLive rinkos komentaras",
-     "text": "Pirmiausia gali brangti laivyba, o ne nafta; jei laivai toliau plauks, kainų šuolis gali išblėsti – prekiautojai laukia įrodymų, kad realiai prarandama barelių.",
-     "source": "investingLive"
-    },
-    {
-     "who": "EnergyNow",
-     "text": "Tarp kainas slopinančių veiksnių nurodo galimą pasiūlos perteklių 2027 m. ir augančias JAV komercines atsargas.",
-     "source": "EnergyNow"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Reuters (per KFGO): nafta brangsta po atakų prieš tanklaivius Hormuze",
-     "url": "https://kfgo.com/2026/12/28/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/",
-     "published": "2026-12-29"
-    },
-    {
-     "name": "investingLive: du tanklaiviai apšaudyti prie Omano",
-     "url": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/",
-     "published": "2026-12-28"
-    },
-    {
-     "name": "EnergyNow: naftos kainos atsigauna po atakų Hormuze",
-     "url": "https://energynow.com/2026/12/oil-prices-rebound-as-strait-of-hormuz-tanker-attacks-renew-global-supply-concerns/",
-     "published": "2026-12-29"
-    },
-    {
-     "name": "Reuters (per Yahoo Finance): Europos akcijos kyla, Kuba neatsako į smūgius",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-climb-cuba-does-082102683.html",
-     "published": "2026-12-29"
-    }
-   ]
-  },
-  {
-   "id": "kuba-smugis-2026-12-28",
-   "date": "2026-12-28",
-   "kind": "macro",
-   "title": "JAV smogė kariniams objektams Kuboje – rinkos reagavo santūriai",
-   "symbols": [
-    "NYSE:RCL",
-    "NYSE:LMT"
-   ],
-   "lead": "Pirmadienį prieš aušrą JAV naikintuvai smogė kariniam objektui ir laivų remonto įmonei Havanos uoste. Akcijos atsidarė žemiau, labiausiai krito kruizų ir aviakompanijų akcijos, o nafta beveik nepabrango.",
-   "facts": [
-    "D. Trumpas teigė, kad taikinys – dronų ir raketų programa; Kuba tokią neigia, jos vadovas smūgį pavadino „ribotu“ (nedidelis gaisras, vienas sužeistas).",
-    "JAV pareigūnai sakė, kad daugiau smūgių neplanuojama; FAA laikinai uždraudė JAV aviakompanijoms skristi Kubos oro erdve.",
-    "Netrukus po atidarymo S&P 500 ≈ −0,4 %, Dow ≈ −0,2 %, Nasdaq ≈ −0,8 %; VIX ≈ +14 %.",
-    "Royal Caribbean ir Carnival ≈ −4 %, Norwegian ≈ −3 %; Lockheed Martin per savaitę +7,9 %.",
-    "WTI nafta – ≈ 81 $, po žinios trumpam pabrango ≈ 1 $; Rusija ir Iranas smūgį pasmerkė."
-   ],
-   "pro": [
-    {
-     "who": "Adamas Crisafulli (Vital Knowledge)",
-     "text": "Rinka žinią priima ramiai dėl didžiulio karinės galios skirtumo ir to, kad nėra rizikos energijos tiekimui.",
-     "source": "CBS News"
-    },
-    {
-     "who": "Naftos rinkos analitikai",
-     "text": "Smūgis prideda šiek tiek rizikos premijos, bet tiekimo greičiausiai nesutrikdys, nes Kuba naftą importuoja.",
-     "source": "Eurasia Business News"
-    }
-   ],
-   "con": [
-    {
-     "who": "Adamas Crisafulli (Vital Knowledge)",
-     "text": "Žlugusi, be vadovybės likusi valstybė šalia JAV galėtų tapti didele problema net ir be naftos ar dujų veiksnio.",
-     "source": "CBS News"
-    },
-    {
-     "who": "XTB analitikai",
-     "text": "Pažymi, kad karinės grėsmės Kubai sulaukė abiejų partijų Kongreso narių pasipriešinimo.",
-     "source": "XTB"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "CBS News: akcijos krenta po JAV smūgių Kubai, lustų akcijos",
-     "url": "https://cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks",
-     "published": "2026-12-28"
-    },
-    {
-     "name": "AP (per WDIO): JAV akcijos atsidarė žemiau po smūgių Kubai",
-     "url": "https://www.wdio.com/ap-top-news/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens/",
-     "published": "2026-12-28"
-    },
-    {
-     "name": "Eurasia Business News: akcijos krenta, doleris stiprėja po smūgio Kubai",
-     "url": "https://eurasiabusinessnews.com/2026/12/28/stock-market-today-december-28-2026-stocks-fall-and-the-dollar-strengthens-after-u-s-strikes-cuba/",
-     "published": "2026-12-28"
-    },
-    {
-     "name": "24/7 Wall St.: rinka prieš atidarymą, gruodžio 28 d.",
-     "url": "https://247wallst.com/investing/2026/12/28/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-13/",
      "published": "2026-12-28"
     }
    ]
@@ -374,66 +379,63 @@
    ]
   },
   {
-   "id": "anthropic-rekordas-sacks-2026-12-28",
-   "date": "2026-12-28",
-   "kind": "company",
-   "title": "Anthropic: rekordinis uždarymas prieš Kalėdas ir D. Sackso kritika",
+   "id": "hormuzas-tanklaiviai-2026-12-29",
+   "date": "2026-12-29",
+   "kind": "macro",
+   "title": "Atakos prieš tanklaivius Hormuze – Brent virš 91 $",
    "symbols": [
-    "NASDAQ:ANT"
+    "NYSE:XOM",
+    "NYSE:CVX",
+    "LSE:SHEL"
    ],
-   "lead": "Po gruodžio 22 d. kritimo Anthropic akcija dvi dienas kilo ir gruodžio 24 d. uždarė rekordiniu 157,05 $ lygiu. Savaitgalį D. Trumpo patarėjas D. Sacksas sugriežtino bendrovės kritiką.",
+   "lead": "Gruodžio 28 d. Hormuzo sąsiauryje prie Omano apšaudyti du tanklaiviai – jau trečias pranešimas apie atakas per kelias dienas. Naftos kaina antradienį pakilo, Europos energetikos akcijos kilo ≈ 1 %.",
    "facts": [
-    "Gruodžio 22 d. −7,17 % (137,85 $), gruodžio 23 d. +10,92 %, gruodžio 24 d. +2,71 % (157,05 $); gruodį +47,5 %, nuo debiuto +61,6 %.",
-    "Trumpųjų pozicijų per mėnesį padaugėjo 78,6 % iki 196,3 mln. akcijų (14,09 % laisvos apyvartos).",
-    "Pagal FinanceFeeds, 47 analitikų vidutinė tikslinė kaina – 149,08 $ (intervalas 90–300 $).",
-    "Sausio 5 d. – antrasis lock-up palengvinimas (≈ 303 mln. akcijų)."
+    "Vienas tanklaivis apšaudytas 9 jūrmylės į rytus nuo Kumzaro, kitas – 7 jūrmylės į šiaurę nuo Chasabo; vienas įgulos narys sužeistas (UKMTO).",
+    "Apie atakas UKMTO pranešė ir gruodžio 25 bei 27 d.; JAV kariuomenė pranešė sunaikinusi Irano jūrinį droną, įtariamą minų dėjimu.",
+    "Brent gruodžio 29 d. rytą – 91,21 $ (+1,2 %), WTI – ≈ 80,9 $; per 2026 m. Brent pabrango beveik 50 %.",
+    "JAV strateginis naftos rezervas – 255,7 mln. barelių, mažiausiai nuo 1982 m.",
+    "Iranas teigia nederėsiąs su JAV, kol nebus panaikintos sankcijos ir jūrų blokada."
    ],
    "pro": [
     {
-     "who": "Anthropic",
-     "text": "SEC dokumente nurodo, kad DI jau spartina jos tyrimus, bet nesitiki saugiai kurti naujų modelių su Claude be reikšmingos žmonių priežiūros; teigia nesiekianti apsunkinti mažesnių kūrėjų.",
-     "source": "Benzinga"
-    },
-    {
-     "who": "Barclays",
-     "text": "Vertina, kad IV ketv. pajamų augimas (≈ 14 % per ketvirtį po ≈ 47 % III ketv.) gali būti lėtėjimo dugnas.",
-     "source": "Stocktwits"
+     "who": "S. Sachdeva (SS WealthStreet)",
+     "text": "Naujos atakos ir Irano sąlygos deryboms rodo užsitęsiančią aklavietę, todėl rinkoje vėl atsirado geopolitinės rizikos priedas.",
+     "source": "Reuters (per KFGO)"
     }
    ],
    "con": [
     {
-     "who": "Davidas Sacksas (prezidento mokslo ir technologijų patarėjų tarybos pirmininkas)",
-     "text": "Anthropic vadina „rizikingiausia superintelekto bendrove“ dėl agresyvaus savaiminio tobulėjimo siekio ir ribotos žmonių priežiūros; ragina Vašingtoną riboti jos galią.",
-     "source": "Benzinga"
+     "who": "investingLive rinkos komentaras",
+     "text": "Pirmiausia gali brangti laivyba, o ne nafta; jei laivai toliau plauks, kainų šuolis gali išblėsti – prekiautojai laukia įrodymų, kad realiai prarandama barelių.",
+     "source": "investingLive"
     },
     {
-     "who": "Timas Sweeney (Epic Games)",
-     "text": "Pritardamas kritikai užsiminė apie filmą „2001: Kosminė odisėja“ – esą prieštaringi tikslai DI gali baigtis pavojingai.",
-     "source": "Benzinga"
+     "who": "EnergyNow",
+     "text": "Tarp kainas slopinančių veiksnių nurodo galimą pasiūlos perteklių 2027 m. ir augančias JAV komercines atsargas.",
+     "source": "EnergyNow"
     }
    ],
-   "disclosure": "InvestAI turinį rengia DI modelis Claude, kurį kuria Anthropic. Todėl apie Anthropic pateikiami tik šaltinių faktai ir abiejų pusių nuomonės, be jokio savo vertinimo.",
    "status": "media",
    "sources": [
     {
-     "name": "FinanceFeeds: Anthropic rekordinis uždarymas, trumpųjų pozicijų padaugėjo 79 %",
-     "url": "https://financefeeds.com/anthropic-ant-stock-157-monday-record-close-short-interest-up-79-percent-bull-165-bear-135/",
+     "name": "Reuters (per KFGO): nafta brangsta po atakų prieš tanklaivius Hormuze",
+     "url": "https://kfgo.com/2026/12/28/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/",
+     "published": "2026-12-29"
+    },
+    {
+     "name": "investingLive: du tanklaiviai apšaudyti prie Omano",
+     "url": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/",
      "published": "2026-12-28"
     },
     {
-     "name": "Benzinga: D. Sacksas Anthropic vadina „rizikingiausia“ superintelekto bendrove",
-     "url": "https://www.benzinga.com/markets/tech/26/12/64443459/david-sacks-anthropic-tim-sweeney",
-     "published": "2026-12-28"
+     "name": "EnergyNow: naftos kainos atsigauna po atakų Hormuze",
+     "url": "https://energynow.com/2026/12/oil-prices-rebound-as-strait-of-hormuz-tanker-attacks-renew-global-supply-concerns/",
+     "published": "2026-12-29"
     },
     {
-     "name": "Benzinga: akcijos, kurias verta stebėti pirmadienį (Anthropic)",
-     "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64443806/meta-anthropic-and-3-stocks-to-watch-heading-into-monday",
-     "published": "2026-12-28"
-    },
-    {
-     "name": "Stocktwits: OpenAI tiekėjų akcijos krenta po pranešimo apie IV ketv.",
-     "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-orcl-open-ai-suppliers-plunge-premarket-as-ai-lab-reportedly-misses-internal-q4-target/cNdMinYRa91",
-     "published": "2026-12-28"
+     "name": "Reuters (per Yahoo Finance): Europos akcijos kyla, Kuba neatsako į smūgius",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-climb-cuba-does-082102683.html",
+     "published": "2026-12-29"
     }
    ]
   }

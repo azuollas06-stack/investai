@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-30",
+  "weekday": "trečiadienis",
+  "title": "Gemini kodo vagystė kelia kibernetinio saugumo akcijas; laukiama FED",
+  "lead": "Antradienį JAV indeksai krito antrą dieną (S&P 500 −0,3 %, Nasdaq −0,6 %), spaudžiami lustų ir didžiųjų technologijų akcijų. Trečiadienį dėmesys – FED protokolui, kibernetinio saugumo akcijoms po Google pranešimo apie Gemini kodo vagystę ir pingančiai naftai; Baltijoje – Ignitis vadovo sandoris ir Vilniaus baldų susirinkimas.",
+  "generated_at": "2026-12-30T17:45:00+02:00",
+  "prices_available": false,
+  "sections": [
+    {
+      "id": "rinka",
+      "title": "Rinkos nuotaika",
+      "items": [
+        {
+          "headline": "JAV akcijos krito antrą dieną; „Kalėdų ralis“ kol kas neatsirado",
+          "tags": [
+            "SPY",
+            "QQQ",
+            "DIA",
+            "NVDA"
+          ],
+          "text": "Antradienį S&P 500 užsidarė 7 393,40 (−0,3 %), Dow – 50 455,94 (−0,1 %), Nasdaq – 24 936,33 (−0,6 %); VIX pakilo 4,1 % iki 15,43, prekybos apimtis – mažesnė už vidutinę. Krito lustų ir didžiųjų technologijų akcijos: Nvidia −1,23 % (140,11 $), Micron −4,5 %, AMD −1,5 %, Intel −1,6 %, Alphabet −1,6 %, Netflix −2,4 %. Energetikos sektorius kilo 1,3 % (Valero +3,2 %, Phillips 66 ir Marathon Petroleum – po +3,1 %). Spalio Case-Shiller nacionalinis būsto kainų indeksas – +1,9 % per metus, 20 miestų – +2,4 %. Trečiadienį JAV indeksai atsidarė beveik nepakitę; Europoje Stoxx 600 vidurdienį kilo 0,2 %, DAX – 0,3 %.",
+          "why": "Pagal AP, lustų akcijas slegia penktadienį įsigaliojantis įstatymas, dar labiau ribojantis Kinijos prieigą prie pažangių lustų. JAV biržos ketvirtadienį dirbs, penktadienį (sausio 1 d.) – ne; metų pabaigos prekyba maža, todėl pavienių akcijų judėjimai gali būti didesni.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "AP (per CP24): akcijos užsidarė žemiau, technologijos vėl traukiasi",
+              "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+              "type": "media",
+              "published": "2026-12-29T21:30:00+00:00"
+            },
+            {
+              "name": "Zacks (per Yahoo Finance): rinkos naujienos gruodžio 30 d.",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-30-082200138.html",
+              "type": "media",
+              "published": "2026-12-30T08:22:00+00:00"
+            },
+            {
+              "name": "Gotrade: Nvidia −1,2 %, lustų akcijos krenta (gruodžio 29 d.)",
+              "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-30-2026/",
+              "type": "media",
+              "published": "2026-12-30T00:00:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance: rinkos tiesiogiai, gruodžio 30 d.",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+              "type": "media",
+              "published": "2026-12-30T14:36:00+00:00"
+            },
+            {
+              "name": "Finimize: Europos akcijos kyla, nafta pinga",
+              "url": "https://finimize.com/content/european-stocks-edge-higher-as-oil-prices-ease",
+              "type": "media",
+              "published": "2026-12-30T11:50:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "FED protokolas – šiandien 21:00; 10 m. pajamingumas ≈ 5,07 %",
+          "tags": [
+            "FED",
+            "obligacijos",
+            "palūkanos"
+          ],
+          "text": "Antradienį 10 m. JAV obligacijų pajamingumas užsidarė ≈ 5,06 % (trumpam pasiekė 5,10 % – aukščiausią per beveik keturias savaites), trečiadienio rytą – ≈ 5,07–5,08 %; 2 m. – ≈ 4,86 %. FED gruodžio 8–9 d. posėdžio protokolas skelbiamas 14:00 JAV rytų laiku (21:00 Vilniaus); tada palūkanos pakeltos iki 4,00–4,25 %. CME FedWatch rodo ≈ 85 % tikimybę, kad sausio 26–27 d. jos bus pakeltos dar 0,25 p. p. Ketvirtadienį skelbiami savaitiniai nedarbo pašalpų paraiškų duomenys; lapkritį JAV darbdaviai sumažino 6 000 darbo vietų.",
+          "why": "Pagal Yahoo Finance, prekiautojai protokole ieškos griežtesnės politikos ženklų, kurie galėtų paskatinti obligacijų pardavimą.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+              "type": "media",
+              "published": "2026-12-30T14:03:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance: rinkos tiesiogiai, gruodžio 30 d.",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+              "type": "media",
+              "published": "2026-12-30T14:36:00+00:00"
+            },
+            {
+              "name": "AP (per CP24): akcijos užsidarė žemiau, technologijos vėl traukiasi",
+              "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+              "type": "media",
+              "published": "2026-12-29T21:30:00+00:00"
+            },
+            {
+              "name": "Zacks (per Yahoo Finance): rinkos naujienos gruodžio 30 d.",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-30-082200138.html",
+              "type": "media",
+              "published": "2026-12-30T08:22:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Nafta pinga po žinios apie išaugusias JAV atsargas",
+          "tags": [
+            "nafta",
+            "auksas",
+            "BTC"
+          ],
+          "text": "Antradienį Brent atpigo 0,9 % iki 89,37 $. Trečiadienį WTI vasario sutartys ryte buvo 76,94 $ (−2,5 %), Brent – ≈ 1,5–2,3 % pigiau (šaltiniai nurodo ≈ 85–88 $). Amerikos naftos instituto (API) duomenimis, JAV žalios naftos atsargos per savaitę iki gruodžio 25 d. padidėjo 8,5 mln. barelių, nors Reuters apklausti analitikai tikėjosi ≈ 0,5 mln. sumažėjimo; oficialius EIA duomenis planuojama paskelbti trečiadienį. Bitkoinas – ≈ 48 800 $ (≈ +1 %), aukso ETF GLD – +0,2 %.",
+          "why": "Atsargų augimas gali rodyti silpnesnę paklausą arba didesnę pasiūlą; EIA duomenys gali patvirtinti arba paneigti API skaičius. Atskiros bitkoino judėjimo priežasties šaltiniuose nerasta.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+              "type": "media",
+              "published": "2026-12-30T14:03:00+00:00"
+            },
+            {
+              "name": "AP (per CP24): akcijos užsidarė žemiau, technologijos vėl traukiasi",
+              "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+              "type": "media",
+              "published": "2026-12-29T21:30:00+00:00"
+            },
+            {
+              "name": "Finimize: Europos akcijos kyla, nafta pinga",
+              "url": "https://finimize.com/content/european-stocks-edge-higher-as-oil-prices-ease",
+              "type": "media",
+              "published": "2026-12-30T11:50:00+00:00"
+            },
+            {
+              "name": "JBizNews: Europos akcijos atsidarė aukščiau, nafta pinga",
+              "url": "https://jbiznews.com/european-stocks-open-higher-oil-falls-fed-minutes-december-30/",
+              "type": "media",
+              "published": "2026-12-30T08:30:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance: rinkos tiesiogiai, gruodžio 30 d.",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+              "type": "media",
+              "published": "2026-12-30T14:36:00+00:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imones",
+      "title": "Įmonių naujienos",
+      "items": [
+        {
+          "headline": "Google: įsilaužėlis nukopijavo dviejų Gemini modelių kodą",
+          "tags": [
+            "GOOGL",
+            "CRWD",
+            "PANW",
+            "ZS",
+            "kibernetinis saugumas"
+          ],
+          "text": "Google antradienį pranešė, kad įsilaužėlis per darbuotojo prisijungimo duomenis pateko į debesų testavimo aplinką ir nukopijavo dviejų Gemini modelių versijų kodą; pasak bendrovės, prieiga užblokuota, klientų, naudotojų ar mokymo duomenys nepaliesti. FT duomenimis, įvykį tiria FBI. Antradienį Alphabet krito ≈ 1,6 %, o Okta kilo 5 %, Fortinet – 2,6 %. Trečiadienį prieš prekybą Okta kilo ≈ 3,5 %, CrowdStrike – 3,35 %, Zscaler – 3,1 %, Palo Alto – 2,85 %; Goldman Sachs JAV kibernetinio saugumo akcijų krepšelis per 2026 m. pabrango ≈ 101 %.",
+          "why": "Pagal StockTitan, investuotojai baiminasi, kad pavogtas kodas gali padėti kurti kibernetinius ginklus, todėl tikimasi didesnių išlaidų saugumui. Kartu dalis analitikų atkreipia dėmesį į jau aukštus šių akcijų vertinimus.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Invezz: kibernetinio saugumo akcijos kyla, FBI tiria Gemini kodo vagystę",
+              "url": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
+              "type": "media",
+              "published": "2026-12-30T10:00:00+00:00"
+            },
+            {
+              "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
+              "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
+              "type": "media",
+              "published": "2026-12-30T14:03:00+00:00"
+            },
+            {
+              "name": "TipRanks: kodėl kyla Okta, CrowdStrike ir Palo Alto",
+              "url": "https://www.tipranks.com/news/article/why-cybersecurity-stocks-okta-crowdstrike-and-palo-alto-are-climbing-wednesday-and-what-wall-street-sees-next",
+              "type": "media",
+              "published": "2026-12-30T13:00:00+00:00"
+            },
+            {
+              "name": "Chip Dispatch: Google patvirtino Gemini kodo vagystę",
+              "url": "https://chipdispatch.com/articles/google-confirms-hacker-stole-gemini-code-from-two-models",
+              "type": "media",
+              "published": "2026-12-30T00:00:00+00:00"
+            },
+            {
+              "name": "Trefis: S&P 500 lyderiai ir atsilikėliai gruodžio 29 d.",
+              "url": "https://www.trefis.com/stock/spy/articles/640126/sp-500-movers-winners-mrna-okta-akam-losers-mu-rddt-ter/2026-12-30",
+              "type": "media",
+              "published": "2026-12-30T00:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Oracle – iki 15,7 mlrd. $ Broadcom paskolos OpenAI lustams",
+          "tags": [
+            "ORCL",
+            "AVGO",
+            "OpenAI",
+            "DI"
+          ],
+          "text": "The Information pranešė, kad Broadcom suteiks Oracle iki 15,7 mlrd. $ paskolą OpenAI kuriamiems Jalapeño DI lustams pirkti; Oracle juos valdytų ir nuomotų OpenAI. Oracle ketvirčio ataskaitoje nurodyta iki 15,7 mlrd. $ užtikrinta paskola iš tiekėjo su fiksuota 5,50 % palūkanų norma (lapkričio 30 d. nepanaudota), Broadcom metinėje ataskaitoje – tokio pat dydžio paskola klientui DI įrangai. Nė viena bendrovė kitos nenurodė; Reuters teigė negalėjęs iš karto patikrinti pranešimo.",
+          "why": "Tiekėjo finansavimas gali užtikrinti paklausą, bet lieka rizika, jei pirkėjas negalėtų mokėti; šaltiniai pabrėžia, kad šalys sandorio dar nepatvirtino.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Benzinga: Oracle – iki 15,7 mlrd. $ Broadcom finansavimo Jalapeño lustams",
+              "url": "https://www.benzinga.com/markets/tech/26/12/64496991/oracle-taps-broadcom-for-up-to-15-7-billion-financing-for-openais-jalapeno-chips-potentially-boosting-chatgpt-makers-ai-computing-power-report",
+              "type": "media",
+              "published": "2026-12-30T00:00:00+00:00"
+            },
+            {
+              "name": "Quartz: Oracle susitarė dėl iki 15,7 mlrd. $ Broadcom paskolos",
+              "url": "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026",
+              "type": "media",
+              "published": "2026-12-30T00:00:00+00:00"
+            },
+            {
+              "name": "Ultrathink: Oracle ir Broadcom ataskaitose – sutampančios 15,7 mlrd. $ paskolos",
+              "url": "https://ultrathink.ai/news/oracle-broadcom-15-7-billion-jalapeno-loan-reported",
+              "type": "media",
+              "published": "2026-12-30T00:00:00+00:00"
+            },
+            {
+              "name": "24/7 Wall St. (per AOL): kodėl svarbu, kad Broadcom finansuoja Oracle",
+              "url": "https://www.aol.com/articles/why-broadcom-bankrolling-oracle-chip-131101000.html",
+              "type": "media",
+              "published": "2026-12-30T13:11:00+00:00"
+            },
+            {
+              "name": "Yahoo Finance: rinkos tiesiogiai, gruodžio 30 d.",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+              "type": "media",
+              "published": "2026-12-30T14:36:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Moderna +6,9 %: teismas atleido nuo iki 1,3 mlrd. $ mokėjimo",
+          "tags": [
+            "MRNA",
+            "biotechnologijos"
+          ],
+          "text": "Antradienį JAV federalinis apeliacinis teismas nusprendė, kad Moderna, kaip vyriausybės rangovė, apsaugota nuo Arbutus ir Genevant patentų pretenzijų dėl COVID-19 vakcinos. Pagal kovo mėn. susitarimą (iki 2,5 mlrd. $) Moderna jau sumokėjo 950 mln. $, o likę iki 1,3 mlrd. $ priklausė nuo šio sprendimo. Akcija kilo 6,9 % ir buvo geriausia S&P 500 akcija; Axios duomenimis, per 2026 m. ji pabrango ≈ 713 %.",
+          "why": "Sprendimas pašalina galimą 1,3 mlrd. $ išlaidų riziką, kuri priklausė nuo teismo.",
+          "status": "media",
+          "sources": [
+            {
+              "name": "Axios: Moderna, metų geriausia akcija, kyla dar labiau",
+              "url": "https://www.axios.com/2026/12/29/moderna-top-stock-vaccine",
+              "type": "media",
+              "published": "2026-12-29T21:00:00+00:00"
+            },
+            {
+              "name": "GuruFocus: Moderna kyla – apeliacinis teismas atleido nuo 1,3 mlrd. $ mokėjimo",
+              "url": "https://www.gurufocus.com/news/9274485/why-moderna-mrna-stock-is-up-today-appeals-court-spares-13b-patent-payment",
+              "type": "media",
+              "published": "2026-12-29T17:45:00+00:00"
+            },
+            {
+              "name": "Trefis: S&P 500 lyderiai ir atsilikėliai gruodžio 29 d.",
+              "url": "https://www.trefis.com/stock/spy/articles/640126/sp-500-movers-winners-mrna-okta-akam-losers-mu-rddt-ter/2026-12-30",
+              "type": "media",
+              "published": "2026-12-30T00:00:00+00:00"
+            }
+          ]
+        },
+        {
+          "headline": "Ignitis vadovas įsigijo akcijų; Vilniaus baldai dividendų nemokės",
+          "tags": [
+            "IGN1L",
+            "VBL1L",
+            "vadovų sandoriai"
+          ],
+          "text": "Ignitis grupės valdybos narys ir komercijos vadovas Vytenis Koryzna įsigijo 450 bendrovės akcijų (anksčiau jų neturėjo); pranešimas gautas gruodžio 30 d., kaina pateikta priede. Vilniaus baldų eilinis akcininkų susirinkimas gruodžio 30 d. patvirtino finansines ataskaitas už metus iki 2026 m. rugpjūčio 31 d.: grynasis pelnas – 551 tūkst. €, dividendai už 2026 fin. m. nebus mokami, visas paskirstytinas pelnas (31,65 mln. €) paliekamas nepaskirstytas.",
+          "why": "Vadovų sandoriai yra vieši ir padeda matyti, kaip vadovai elgiasi su savo bendrovės akcijomis; dividendų sprendimas svarbus pajamų iš dividendų siekiantiems akcininkams.",
+          "status": "primary",
+          "sources": [
+            {
+              "name": "Ignitis grupė: pranešimas apie vadovo sandorį (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/30/3428472/0/lt/prane%C5%A1imas-apie-vadovo-sandor%C4%AF.html",
+              "type": "primary",
+              "published": "2026-12-30T00:00:00+00:00"
+            },
+            {
+              "name": "Vilniaus baldai: 2026 m. gruodžio 30 d. eilinio akcininkų susirinkimo sprendimai (GlobeNewswire)",
+              "url": "https://www.globenewswire.com/news-release/2026/12/30/3428554/0/lt/akcin%C4%97s-bendrov%C4%97s-vilniaus-baldai-2026-m-gruod%C5%BEio-30-d-eilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html",
+              "type": "primary",
+              "published": "2026-12-30T00:00:00+00:00"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "calendar": [
+    {
+      "date": "2026-12-30",
+      "text": "FED gruodžio posėdžio protokolas (21:00 Vilniaus laiku)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Vilniaus baldai 3 mėn. rezultatai; JAV nedarbo pašalpų paraiškos",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425307/0/lt/akcin%C4%97s-bendrov%C4%97s-vilniaus-baldai-investuotojo-kalendorius-2027-finansiniais-metais.html"
+    },
+    {
+      "date": "2027-01-01",
+      "text": "Lustų eksporto įstatymas įsigalioja; JAV biržos nedirba",
+      "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    },
+    {
+      "date": "2027-01-02",
+      "text": "Tikėtina Tesla IV ketv. pristatymų ataskaita (arba sausio 4 d.)",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
+    },
+    {
+      "date": "2027-01-04",
+      "text": "IonQ įtraukiama į S&P MidCap 400",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    },
+    {
+      "date": "2027-01-05",
+      "text": "Apranga gruodžio apyvarta; antrasis Anthropic lock-up palengvinimas",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428035/0/lt/aprangos-grup%C4%97s-2027-m-investuotojo-kalendorius.html"
+    },
+    {
+      "date": "2027-01-07",
+      "text": "Ignitis grupės dividendų išmokėjimas",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3419848/0/lt/correction-ab-ignitis-grup%C4%97-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-sprendimai.html"
+    },
+    {
+      "date": "2027-01-11",
+      "text": "INVL Technology ir INVL Baltic Real Estate neeiliniai akcininkų susirinkimai",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424406/0/lt/invl-technology-neeilinio-visuotinio-akcinink%C5%B3-susirinkimo-su%C5%A1aukimas-ir-sprendim%C5%B3-projektai-susirinkimo-darbotvark%C4%97s-klausimais.html"
+    },
+    {
+      "date": "2027-01-15",
+      "text": "MTU terminas apsispręsti dėl pasiūlymo Melrose",
+      "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-evaluates-possible-offer-for-melrose-industries/"
+    },
+    {
+      "date": "2027-01-27",
+      "text": "FED palūkanų sprendimas",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+    }
+  ]
+}
