@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Naujienų ir įvykių sąrašas. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md). Nuomonės – tik iš šaltinių, abi pusės.",
  "events": [
   {
@@ -44,6 +44,15 @@
     "NASDAQ:ASML"
    ],
    "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+  },
+  {
+   "date": "2027-01-01",
+   "kind": "macro",
+   "title": "Įsigalioja 15 % JAV muitas rafinuoto vario importui",
+   "symbols": [
+    "NYSE:FCX"
+   ],
+   "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/"
   },
   {
    "date": "2027-01-02",
@@ -127,6 +136,191 @@
  ],
  "stories": [
   {
+   "id": "vario-muitas-2026-12-31",
+   "date": "2026-12-31",
+   "kind": "macro",
+   "title": "JAV įvedė 15 % muitą rafinuotam variui – vario kaina ir kasėjai šoko aukštyn",
+   "symbols": [
+    "NYSE:FCX"
+   ],
+   "lead": "Gruodžio 30 d. D. Trumpas pasirašė aktą, kuriuo nuo sausio 1 d. rafinuoto vario importui taikomas 15 % muitas, o 2028 m. – 30 %. Vario ateities sandoriai Niujorke kilo ≈ 10 %, Freeport-McMoRan akcija prieš prekybą – ≈ 11–15 %.",
+   "facts": [
+    "Muitas: 15 % nuo 2027 m. sausio 1 d., 30 % nuo 2028 m. sausio 1 d.; taikomas papildomai prie kitų muitų; rūdai, koncentratams ir laužui netaikomas.",
+    "Šalims, kurios iki 2028 m. sausio 1 d. pasirašys prekybos susitarimą su JAV, Commerce departamentas galės muitą sustabdyti ar pakeisti; 2025 m. liepą 50 % muitas įvestas pusgaminiams.",
+    "COMEX varis gruodžio 31 d. ryte ≈ 6,03 $ už svarą (+10 %); Londone kilo iki 9 %, Šanchajuje – 9 % dienos riba.",
+    "Prieš prekybą: Freeport ≈ +11–15 %, Southern Copper ≈ +7–10 %, Hudbay ≈ +10 %, Rio Tinto ≈ +2–5 %.",
+    "2025 m. JAV importavo 57 % suvartojamo rafinuoto vario (USGS); 2021–2024 m. ≈ 68 % importo atkeliavo iš Čilės."
+   ],
+   "pro": [
+    {
+     "who": "D. Ghali (Deutsche Bank)",
+     "text": "Pastebi, kad JAV jau sukaupė ≈ 96 % LME vario atsargų, ir mano, kad žaliavų saugumas rinkoje vis dar per mažai įvertintas.",
+     "source": "Benzinga"
+    },
+    {
+     "who": "C. Lang (CRU)",
+     "text": "Tikisi, kad muitas ir 2027 m. trauks rafinuotą varį į JAV, o didesnis 2028 m. tarifas šį srautą palaikys.",
+     "source": "StockAnalysis (Reuters)"
+    }
+   ],
+   "con": [
+    {
+     "who": "TipRanks",
+     "text": "Primena, kad importuotojai varį vežė iš anksto, todėl muitas gali ne iš karto padidinti vidaus paklausą.",
+     "source": "TipRanks"
+    },
+    {
+     "who": "Benzinga",
+     "text": "Primena 2025 m. liepos 31 d., kai vario kaina per dieną krito 22 %, nes laukto muito rafinuotam variui tada neįvedė – politiniai sprendimai šią rinką gali staigiai apversti.",
+     "source": "Benzinga"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "StockAnalysis: Freeport ir kiti vario kasėjai kyla po 15 % muito",
+     "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "Benzinga: Freeport ir vario kasėjai kyla po muitų",
+     "url": "https://www.benzinga.com/markets/commodities/26/12/64527088/freeport-copper-miners-trump-tariff-winners-losers",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "TipRanks: FCX kyla po 15 % rafinuoto vario muito",
+     "url": "https://www.tipranks.com/news/freeport-mcmoran-stock-fcx-soars-on-trumps-15-tariff-on-refined-copper-imports",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 31 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "published": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "iranas-nafta-2026-12-31",
+   "date": "2026-12-31",
+   "kind": "macro",
+   "title": "Nafta brangsta ≈ 5–6 %: JAV svarsto naujus smūgius Iranui",
+   "symbols": [
+    "NYSE:XOM",
+    "NYSE:CVX",
+    "LSE:SHEL"
+   ],
+   "lead": "NYT ir Axios pranešė, kad D. Trumpas rimtai svarsto atnaujinti didelius smūgius Iranui. Paskutinę 2026 m. prekybos dieną Brent pabrango iki ≈ 89 $, energetikos akcijos kyla, aviakompanijų – krenta.",
+   "facts": [
+    "Gruodžio 31 d. ryte Brent ≈ 88,8–88,9 $ (+5,3–5,5 %), WTI ≈ 80,6–80,9 $ (+5,5–5,9 %).",
+    "Per 2026 m. Brent pabrango ≈ 45 %, WTI – beveik 40 % – daugiausiai nuo 2021 m.",
+    "NYT duomenimis, galutinis sprendimas nepriimtas; Pentagonas turi parengtų variantų, mastas ir laikas neaiškūs.",
+    "Irano kariuomenė pranešė apie septynis laivus, naktį užplaukusius ant minų prie Hormuzo; gruodį sąsiauryje, JMIC duomenimis, nukentėjo 22 laivai.",
+    "JAV komercinės naftos atsargos per savaitę iki gruodžio 25 d. išaugo 5 mln. barelių (laukta sumažėjimo 2,1 mln.)."
+   ],
+   "pro": [
+    {
+     "who": "P. Sachdeva (Phillip Nova)",
+     "text": "Mano, kad geopolitinės rizikos priedas kainoje gali išsilaikyti bent iki 2027 m. vidurio, nes Hormuzo laivybos sutrikimai neišspręsti.",
+     "source": "Irish Times (Reuters)"
+    },
+    {
+     "who": "O. Hansenas (Saxo Bank)",
+     "text": "Teigia, kad 2027 m. prasideda su didele geopolitine neapibrėžtimi, kuri gali palaikyti kainas.",
+     "source": "Irish Times (Reuters)"
+    }
+   ],
+   "con": [
+    {
+     "who": "O. Hansenas (Saxo Bank)",
+     "text": "Kartu pažymi, kad šventinė maža prekyba greičiausiai išpūtė šuolį.",
+     "source": "Irish Times (Reuters)"
+    },
+    {
+     "who": "J. Goh (Sparta Commodities)",
+     "text": "Sako, kad rinka dabar ypač jautri antraštėms dėl mažo likvidumo; NYT primena, kad D. Trumpas šiais metais jau kelis kartus atsisakė atnaujinti smūgius.",
+     "source": "Al Jazeera"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Irish Times (Reuters): nafta brangsta 5 % dėl pranešimų apie galimus smūgius Iranui",
+     "url": "https://www.irishtimes.com/business/markets/2026/12/31/oil-prices-jump-5-amid-reports-us-is-weighing-new-iran-strikes/",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "Al Jazeera: naftos kainų šuolis po pranešimų apie naujus smūgius Iranui",
+     "url": "https://aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 31 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "published": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "fed-protokolas-2026-12-31",
+   "date": "2026-12-31",
+   "kind": "macro",
+   "title": "FED protokolas: dauguma mato aukštesnės infliacijos riziką, svarstomi tolesni kėlimai",
+   "symbols": [
+    "AMEX:SPY",
+    "NASDAQ:QQQ"
+   ],
+   "lead": "Gruodžio 30 d. paskelbtas FED gruodžio posėdžio protokolas parodė, kad beveik visi dalyviai infliacijos rizikas laiko padidėjusiomis. Tą dieną S&P 500 krito 0,8 %, o 10 m. pajamingumas gruodžio 31 d. ryte pakilo iki ≈ 5,13–5,14 %.",
+   "facts": [
+    "Beveik visi dalyviai infliacijos rizikas vertino kaip padidėjusias ir pakrypusias aukštyn; daugelis laikė tinkamais tolesnius kėlimus, kai kurie svarstė ir didesnį nei 0,25 p. p. žingsnį.",
+    "Mediana – dar du 0,25 p. p. kėlimai 2027 m.; 8 iš 19 FOMC narių tikisi trijų.",
+    "Gruodžio 30 d.: Dow −1 % (49 962,5), S&P 500 −0,8 % (7 331,44), Nasdaq −0,8 %; krito visi 11 S&P 500 sektorių.",
+    "Pirminių nedarbo pašalpų paraiškų per savaitę iki gruodžio 26 d. – 188 000 (laukta 190 000).",
+    "Gruodžio 9 d. FED pakėlė palūkanas iki 4,00–4,25 %; kitas sprendimas – sausio 27 d."
+   ],
+   "pro": [
+    {
+     "who": "FED pirmininkas K. Warshas",
+     "text": "Anksčiau teigė, kad infliacija per aukšta ir FED pareiga ją sumažinti.",
+     "source": "Admirals"
+    },
+    {
+     "who": "BMO",
+     "text": "Pažymi, kad rinkos įkainoja kėlimus ir sausį, ir kovą.",
+     "source": "Admirals"
+    }
+   ],
+   "con": [
+    {
+     "who": "BMO",
+     "text": "Neatmeta lėtesnio, kas ketvirtį vykstančio kėlimo tempo, jei 2027 m. pradžioje susilpnėtų infliacija ar darbo rinka.",
+     "source": "Admirals"
+    },
+    {
+     "who": "Glenmede",
+     "text": "Mano, kad tik nauji infliacijos duomenys parodys, ar FED iš tiesų reikia veikti greičiau.",
+     "source": "Admirals"
+    }
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "Zacks: rinkos naujienos, gruodžio 31 d.",
+     "url": "https://www.zacks.com/stock/news/3053174/stock-market-news-for-dec-31,-2026",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 31 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "Admirals: FOMC protokolas gruodžio 30 d. – kėlimas sausį?",
+     "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike",
+     "published": "2026-12-28"
+    }
+   ]
+  },
+  {
    "id": "google-gemini-kodo-vagyste-2026-12-30",
    "date": "2026-12-30",
    "kind": "company",
@@ -193,131 +387,6 @@
    ]
   },
   {
-   "id": "oracle-broadcom-paskola-2026-12-30",
-   "date": "2026-12-30",
-   "kind": "company",
-   "title": "Oracle – iki 15,7 mlrd. $ Broadcom paskolos OpenAI Jalapeño lustams",
-   "symbols": [
-    "NYSE:ORCL",
-    "NASDAQ:AVGO"
-   ],
-   "lead": "The Information pranešė, kad Broadcom finansuos Oracle OpenAI kuriamų Jalapeño DI lustų pirkimą. Abiejų bendrovių ataskaitose yra sutampančios iki 15,7 mlrd. $ paskolos, tačiau nė viena kitos nenurodo.",
-   "facts": [
-    "Oracle ketvirčio (iki lapkričio 30 d.) ataskaitoje – iki 15,7 mlrd. $ užtikrinta atidėto panaudojimo paskola iš tiekėjo, fiksuota 5,50 % norma; lapkričio 30 d. nepanaudota.",
-    "Broadcom metinėje (iki lapkričio 1 d.) ataskaitoje – tokio pat dydžio paskola klientui DI įrangai.",
-    "Pagal pranešimą, Oracle lustus valdytų ir nuomotų OpenAI; bendra pirkimų vertė gali viršyti paskolą.",
-    "Reuters teigė negalėjęs iš karto patikrinti pranešimo; Oracle komentuoti atsisakė, Broadcom ir OpenAI neatsakė.",
-    "Benzinga Pro duomenimis, nuo metų pradžios Oracle akcija ≈ −41 %, Broadcom – ≈ +15 %."
-   ],
-   "pro": [
-    {
-     "who": "Oracle finansų vadovė H. Maxson",
-     "text": "Gruodžio 14 d. teigė, kad Oracle investicijų ciklas 2027–2030 fin. m. yra visiškai finansuotas, ≈ 25 mlrd. $ – iš sutartinio tiekėjų finansavimo.",
-     "source": "24/7 Wall St. (per AOL)"
-    },
-    {
-     "who": "T. Thoelcke (24/7 Wall St.)",
-     "text": "Mano, kad pinigų turintis tiekėjas, siūlantis kreditą už 5,5 %, rodo, jog tiekėjai Oracle laiko patikima skolininke, o Broadcom tokį įsipareigojimą gali sau leisti.",
-     "source": "24/7 Wall St. (per AOL)"
-    }
-   ],
-   "con": [
-    {
-     "who": "T. Thoelcke (24/7 Wall St.)",
-     "text": "Kartu teigia, kad susitarimas rodo įtampą: paskola paskirsto mokėjimus, bet nemažina išlaidų (2027 fin. m. investicijos – 90–95 mlrd. $, ketvirčio laisvieji pinigų srautai – −24,42 mlrd. $), o Broadcom susieja savo balansą su vieno lusto paklausa.",
-     "source": "24/7 Wall St. (per AOL)"
-    },
-    {
-     "who": "Ultrathink",
-     "text": "Pabrėžia, kad kol bendrovės nepatvirtino šalių ir lusto, patikimai žinomos tik dvi sutampančios ataskaitų eilutės ir nepatikrintas pranešimas.",
-     "source": "Ultrathink"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Benzinga: Oracle – iki 15,7 mlrd. $ Broadcom finansavimo",
-     "url": "https://www.benzinga.com/markets/tech/26/12/64496991/oracle-taps-broadcom-for-up-to-15-7-billion-financing-for-openais-jalapeno-chips-potentially-boosting-chatgpt-makers-ai-computing-power-report",
-     "published": "2026-12-30"
-    },
-    {
-     "name": "Quartz: Oracle susitarė dėl Broadcom paskolos",
-     "url": "https://qz.com/oracle-broadcom-openai-chips-loan-financing-123026",
-     "published": "2026-12-30"
-    },
-    {
-     "name": "Ultrathink: sutampančios 15,7 mlrd. $ paskolos",
-     "url": "https://ultrathink.ai/news/oracle-broadcom-15-7-billion-jalapeno-loan-reported",
-     "published": "2026-12-30"
-    },
-    {
-     "name": "24/7 Wall St. (per AOL): kodėl svarbu, kad Broadcom finansuoja Oracle",
-     "url": "https://www.aol.com/articles/why-broadcom-bankrolling-oracle-chip-131101000.html",
-     "published": "2026-12-30"
-    }
-   ]
-  },
-  {
-   "id": "fed-protokolas-pajamingumas-2026-12-30",
-   "date": "2026-12-30",
-   "kind": "macro",
-   "title": "FED protokolas šiandien 21:00: pajamingumas ≈ 5,07 %, rinka laukia kėlimo sausį",
-   "symbols": [
-    "AMEX:SPY",
-    "NASDAQ:QQQ"
-   ],
-   "lead": "Trečiadienį 21:00 Vilniaus laiku skelbiamas FED gruodžio posėdžio protokolas. 10 m. JAV obligacijų pajamingumas laikosi virš 5 %, o rinka ≈ 85 % tikimybe tikisi dar vieno palūkanų kėlimo sausio 26–27 d.",
-   "facts": [
-    "Gruodžio 9 d. FED vienbalsiai (12–0) pakėlė palūkanas 0,25 p. p. iki 4,00–4,25 %.",
-    "Taškinė diagrama: mediana 2027 m. pabaigai – 4,6 % (dar du kėlimai); 8 iš 18 narių mato 4,875 %, vienas – 3,625 %.",
-    "CME FedWatch: sausio kėlimo tikimybė ≈ 85 %.",
-    "Gruodžio 29 d. 10 m. pajamingumas trumpam pasiekė 5,10 %, užsidarė ≈ 5,06 %; gruodžio 30 d. ryte – ≈ 5,07 %, 2 m. – ≈ 4,86 %.",
-    "Lapkritį JAV darbdaviai sumažino 6 000 darbo vietų; ketvirtadienį skelbiamos savaitinės nedarbo pašalpų paraiškos."
-   ],
-   "pro": [
-    {
-     "who": "FED pirmininkas K. Warshas",
-     "text": "Teigia, kad infliacija per aukšta ir FED pareiga ją sumažinti.",
-     "source": "Admirals"
-    },
-    {
-     "who": "BMO",
-     "text": "Pažymi, kad rinkos įkainoja kėlimus ir sausį, ir kovą.",
-     "source": "Admirals"
-    }
-   ],
-   "con": [
-    {
-     "who": "BMO",
-     "text": "Neatmeta lėtesnio, kas ketvirtį vykstančio kėlimo tempo, jei 2027 m. pradžioje susilpnėtų infliacija ar darbo rinka.",
-     "source": "Admirals"
-    },
-    {
-     "who": "Glenmede",
-     "text": "Mano, kad tik nauji infliacijos duomenys parodys, ar FED iš tiesų reikia veikti greičiau.",
-     "source": "Admirals"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "StockTitan: rinkos tiesiogiai, gruodžio 30 d.",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026",
-     "published": "2026-12-30"
-    },
-    {
-     "name": "AP (per CP24): akcijos užsidarė žemiau, technologijos vėl traukiasi",
-     "url": "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
-     "published": "2026-12-29"
-    },
-    {
-     "name": "Admirals: FOMC protokolas gruodžio 30 d. – kėlimas sausį?",
-     "url": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike",
-     "published": "2026-12-28"
-    }
-   ]
-  },
-  {
    "id": "lustu-istatymas-be-paraso-2026-12-28",
    "date": "2026-12-28",
    "kind": "macro",
@@ -375,67 +444,6 @@
      "name": "Business Recorder (Reuters): Europos akcijos – beveik be pokyčių",
      "url": "https://www.brecorder.com/news/40455634/european-shares-muted-as-energy-gains-offset-tech-losses",
      "published": "2026-12-28"
-    }
-   ]
-  },
-  {
-   "id": "hormuzas-tanklaiviai-2026-12-29",
-   "date": "2026-12-29",
-   "kind": "macro",
-   "title": "Atakos prieš tanklaivius Hormuze – Brent virš 91 $",
-   "symbols": [
-    "NYSE:XOM",
-    "NYSE:CVX",
-    "LSE:SHEL"
-   ],
-   "lead": "Gruodžio 28 d. Hormuzo sąsiauryje prie Omano apšaudyti du tanklaiviai – jau trečias pranešimas apie atakas per kelias dienas. Naftos kaina antradienį pakilo, Europos energetikos akcijos kilo ≈ 1 %.",
-   "facts": [
-    "Vienas tanklaivis apšaudytas 9 jūrmylės į rytus nuo Kumzaro, kitas – 7 jūrmylės į šiaurę nuo Chasabo; vienas įgulos narys sužeistas (UKMTO).",
-    "Apie atakas UKMTO pranešė ir gruodžio 25 bei 27 d.; JAV kariuomenė pranešė sunaikinusi Irano jūrinį droną, įtariamą minų dėjimu.",
-    "Brent gruodžio 29 d. rytą – 91,21 $ (+1,2 %), WTI – ≈ 80,9 $; per 2026 m. Brent pabrango beveik 50 %.",
-    "JAV strateginis naftos rezervas – 255,7 mln. barelių, mažiausiai nuo 1982 m.",
-    "Iranas teigia nederėsiąs su JAV, kol nebus panaikintos sankcijos ir jūrų blokada."
-   ],
-   "pro": [
-    {
-     "who": "S. Sachdeva (SS WealthStreet)",
-     "text": "Naujos atakos ir Irano sąlygos deryboms rodo užsitęsiančią aklavietę, todėl rinkoje vėl atsirado geopolitinės rizikos priedas.",
-     "source": "Reuters (per KFGO)"
-    }
-   ],
-   "con": [
-    {
-     "who": "investingLive rinkos komentaras",
-     "text": "Pirmiausia gali brangti laivyba, o ne nafta; jei laivai toliau plauks, kainų šuolis gali išblėsti – prekiautojai laukia įrodymų, kad realiai prarandama barelių.",
-     "source": "investingLive"
-    },
-    {
-     "who": "EnergyNow",
-     "text": "Tarp kainas slopinančių veiksnių nurodo galimą pasiūlos perteklių 2027 m. ir augančias JAV komercines atsargas.",
-     "source": "EnergyNow"
-    }
-   ],
-   "status": "media",
-   "sources": [
-    {
-     "name": "Reuters (per KFGO): nafta brangsta po atakų prieš tanklaivius Hormuze",
-     "url": "https://kfgo.com/2026/12/28/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/",
-     "published": "2026-12-29"
-    },
-    {
-     "name": "investingLive: du tanklaiviai apšaudyti prie Omano",
-     "url": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/",
-     "published": "2026-12-28"
-    },
-    {
-     "name": "EnergyNow: naftos kainos atsigauna po atakų Hormuze",
-     "url": "https://energynow.com/2026/12/oil-prices-rebound-as-strait-of-hormuz-tanker-attacks-renew-global-supply-concerns/",
-     "published": "2026-12-29"
-    },
-    {
-     "name": "Reuters (per Yahoo Finance): Europos akcijos kyla, Kuba neatsako į smūgius",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-climb-cuba-does-082102683.html",
-     "published": "2026-12-29"
     }
    ]
   }

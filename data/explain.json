@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
@@ -122,31 +122,33 @@
    ]
   },
   "BITSTAMP:BTCUSD": {
-   "date": "2026-12-28",
-   "direction": "down",
-   "move": "≈ −2,5–3 % per parą iki ≈ 48 300 $",
-   "headline": "Pinga kartu su rizikingais aktyvais; doleris stiprėja",
+   "date": "2026-12-31",
+   "direction": "up",
+   "move": "≈ +5–7 % per parą iki ≈ 51 000 $",
+   "headline": "Kyla po kūrėjų kompromiso dėl apsaugos nuo kvantinių kompiuterių",
    "points": [
-    "Gruodžio 23 d. bitkoinas buvo pakilęs iki ≈ 47 000 $, gruodžio 28 d. ryte – ≈ 48 300 $ (−2,5–3 %).",
-    "Tą pačią dieną krito akcijų ateities sandoriai po JAV smūgio Kubai, doleris pasiekė 5 mėn. aukštumą prieš jeną.",
-    "Atskiros bitkoino kritimo priežasties šaltiniuose nerasta."
+    "Gruodžio 30 d. kūrėjas M. Corallo paskelbė pataisytą „Waystone“ pasiūlymą: kūrėjai sutarė leisti ir dabartinius secp256k1 parašus naujame operacijų formate, taip priartėjant prie konkuruojančio „Hashstone“ pasiūlymo; aktyvavimo datos nėra.",
+    "Gruodžio 31 d. ryte bitkoinas siekė ≈ 51 000–51 250 $ (gruodžio 30 d. vakare – ≈ 48 200 $); per parą likviduota ≈ 413 mln. $ pozicijų, iš jų ≈ 343 mln. $ – trumpųjų (lažybų dėl kritimo).",
+    "Gruodžio 30 d. JAV bitkoino ETF sulaukė 53,2 mln. $ grynųjų įplaukų – pirmą kartą po gruodžio 29 d. ištekėjimo.",
+    "Glassnode nurodo, kad ties 50 000–52 000 $ susitelkę daug pardavimo pavedimų; bendras nuo rugsėjo pabaigos trunkantis kritimo trendas nėra nutrūkęs."
    ],
-   "status": "unverified",
+   "context": "Kilimas vyksta nepaisant griežto tono FED protokolo; metų pabaigos prekyba maža, todėl svyravimai gali būti didesni.",
+   "status": "media",
    "sources": [
     {
-     "name": "Eurasia Business News: akcijos krenta, doleris stiprėja po smūgio Kubai",
-     "url": "https://eurasiabusinessnews.com/2026/12/28/stock-market-today-december-28-2026-stocks-fall-and-the-dollar-strengthens-after-u-s-strikes-cuba/",
-     "published": "2026-12-28"
+     "name": "crypto.news: kodėl bitkoinas kyla gruodžio 31 d.",
+     "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
+     "published": "2026-12-31"
     },
     {
-     "name": "AP (per WDIO): JAV akcijos atsidarė žemiau po smūgių Kubai",
-     "url": "https://www.wdio.com/ap-top-news/us-stocks-open-lower-following-strikes-on-cuba-as-investors-move-assets-to-safe-havens/",
-     "published": "2026-12-28"
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 31 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "published": "2026-12-31"
     },
     {
-     "name": "XTB: Morning Wrap, gruodžio 28 d.",
-     "url": "https://www.xtb.com/en/market-analysis/morning-wrap-28-12-2026",
-     "published": "2026-12-28"
+     "name": "Yahoo Finance: rinkos tiesiogiai, gruodžio 31 d.",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+     "published": "2026-12-31"
     }
    ]
   },
@@ -550,21 +552,21 @@
    ]
   },
   "BITSTAMP:ETHUSD": {
-   "date": "2026-12-15",
-   "direction": "down",
-   "move": "≈ −4–5 % gruodžio 15 d. (≈ 1 380 $)",
-   "headline": "Krito kartu su bitkoinu bendro rizikos vengimo fone",
+   "date": "2026-12-31",
+   "direction": "up",
+   "move": "≈ +5–7 % per parą iki ≈ 1 640 $",
+   "headline": "Kyla kartu su bitkoinu ir visa kriptovaliutų rinka",
    "points": [
-    "Bloomberg: ether nukrito iki ≈ 1 380 $ (iki −4 %).",
-    "Kritimas vyko kartu su bitkoino smukimu žemiau 45 000 $ ir Azijos akcijų kritimu."
+    "Gruodžio 31 d. ryte ether pabrango ≈ 5–7 % iki ≈ 1 640–1 650 $; visos kriptovaliutų rinkos vertė per parą išaugo ≈ 5,5 %.",
+    "Rinką kelia bitkoino kūrėjų kompromisas dėl apsaugos nuo kvantinių kompiuterių ir trumpųjų pozicijų likvidavimas.",
+    "Atskiros Ethereum naujienos šaltiniuose nerasta – kyla kartu su visa rinka."
    ],
-   "context": "Atskiros, tik etheriui būdingos priežasties šaltiniuose nerasta.",
    "status": "media",
    "sources": [
     {
-     "name": "Bloomberg (per Yahoo Finance): bitkoinas žemiau 45 000 $",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-falls-below-45-000-050638150.html",
-     "published": "2026-12-15"
+     "name": "crypto.news: kodėl bitkoinas kyla gruodžio 31 d.",
+     "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
+     "published": "2026-12-31"
     }
    ]
   },
@@ -1425,6 +1427,128 @@
      "name": "Invezz: kibernetinio saugumo akcijos kyla, FBI tiria Gemini kodo vagystę",
      "url": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
      "published": "2026-12-30"
+    }
+   ]
+  },
+  "NASDAQ:MSTR": {
+   "date": "2026-12-31",
+   "direction": "up",
+   "move": "≈ +6–7 % prieš prekybą gruodžio 31 d.",
+   "headline": "Kyla kartu su bitkoinu, kurio bendrovė turi ≈ 855 000",
+   "points": [
+    "Gruodžio 31 d. rytą prieš prekybą Strategy akcija kilo ≈ 6–7 %, bitkoinui pakilus virš 50 000 $.",
+    "Gruodžio 27 d. duomenimis, bendrovė turėjo ≈ 855 000 bitkoinų, todėl jos akcija paprastai stipriai reaguoja į bitkoino kainą.",
+    "Bitkoino kilimą šaltiniai sieja su kūrėjų kompromisu dėl apsaugos nuo kvantinių kompiuterių."
+   ],
+   "status": "media",
+   "sources": [
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 31 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "crypto.news: kodėl bitkoinas kyla gruodžio 31 d.",
+     "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
+     "published": "2026-12-31"
+    }
+   ]
+  },
+  "NYSE:FCX": {
+   "date": "2026-12-31",
+   "direction": "up",
+   "move": "≈ +11–15 % prieš prekybą gruodžio 31 d. (≈ 56–57,5 $; gruodžio 30 d. uždarymas – 50,03 $)",
+   "headline": "D. Trumpas įvedė 15 % muitą rafinuoto vario importui",
+   "points": [
+    "Gruodžio 30 d. pasirašytas aktas: 15 % muitas rafinuoto vario importui nuo 2027 m. sausio 1 d., nuo 2028 m. sausio 1 d. – 30 %; rūdos, koncentratai ir laužas netaikomi.",
+    "Niujorko (COMEX) vario ateities sandoriai gruodžio 31 d. ryte kilo ≈ 8,5–10 % iki ≈ 6 $ už svarą; Londone varis buvo pakilęs iki 9 %, Šanchajuje pasiekė 9 % dienos ribą.",
+    "Freeport, pasak Benzinga, tiekia ≈ 70 % JAV gaminamo rafinuoto vario; Southern Copper prieš prekybą kilo ≈ 7–10 %, Hudbay ≈ 10 %.",
+    "Wells Fargo analitikė T. Tanners gruodžio 14 d. sumažino FCX reitingą (tikslinė kaina 50 $); analitikų vidurkis, pasak TipRanks, – 77 $."
+   ],
+   "context": "Commerce departamentas ateinančiomis savaitėmis žada pasiūlyti muitus ir vario gaminiams. Dalis importo buvo atvežta iš anksto, todėl, TipRanks teigimu, poveikis vidaus paklausai gali būti ne iš karto.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Benzinga: Freeport ir vario kasėjai kyla po muitų",
+     "url": "https://www.benzinga.com/markets/commodities/26/12/64527088/freeport-copper-miners-trump-tariff-winners-losers",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "StockAnalysis: Freeport ir kiti vario kasėjai kyla po 15 % muito",
+     "url": "https://stockanalysis.com/news/us-tariff-refined-copper-imports/",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "TipRanks: FCX kyla po 15 % rafinuoto vario muito",
+     "url": "https://www.tipranks.com/news/freeport-mcmoran-stock-fcx-soars-on-trumps-15-tariff-on-refined-copper-imports",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 31 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "published": "2026-12-31"
+    }
+   ]
+  },
+  "NYSE:XOM": {
+   "date": "2026-12-31",
+   "direction": "up",
+   "move": "≈ +1,8 % prieš prekybą gruodžio 31 d.",
+   "headline": "Nafta brangsta ≈ 5–6 % po pranešimų apie galimus JAV smūgius Iranui",
+   "points": [
+    "NYT ir Axios pranešė, kad D. Trumpas rimtai svarsto atnaujinti didelius smūgius Iranui; galutinio sprendimo nėra.",
+    "Gruodžio 31 d. ryte Brent pabrango ≈ 5,3 % iki ≈ 88,8 $, WTI – ≈ 5,5 % iki ≈ 80,6 $; per 2026 m. Brent pabrango ≈ 45 %.",
+    "Irano kariuomenė pranešė, kad naktį prie Hormuzo sąsiaurio ant minų užplaukė septyni laivai.",
+    "Exxon akcija prieš prekybą kilo kartu su energetikos sektoriumi, aviakompanijų akcijos krito (American ≈ −2 %, Delta ≈ −1,7 %)."
+   ],
+   "context": "Saxo Bank ir Sparta Commodities analitikai pažymi, kad metų pabaigos maža prekyba gali padidinti kainų reakciją į geopolitines antraštes.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Irish Times (Reuters): nafta brangsta 5 % dėl pranešimų apie galimus smūgius Iranui",
+     "url": "https://www.irishtimes.com/business/markets/2026/12/31/oil-prices-jump-5-amid-reports-us-is-weighing-new-iran-strikes/",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "Al Jazeera: naftos kainų šuolis po pranešimų apie naujus smūgius Iranui",
+     "url": "https://aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 31 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "published": "2026-12-31"
+    }
+   ]
+  },
+  "NYSE:CVX": {
+   "date": "2026-12-31",
+   "direction": "up",
+   "move": "≈ +1,3 % prieš prekybą gruodžio 31 d.",
+   "headline": "Nafta brangsta ≈ 5–6 % po pranešimų apie galimus JAV smūgius Iranui",
+   "points": [
+    "NYT ir Axios pranešė, kad D. Trumpas rimtai svarsto atnaujinti didelius smūgius Iranui; galutinio sprendimo nėra.",
+    "Gruodžio 31 d. ryte Brent pabrango ≈ 5,3 % iki ≈ 88,8 $, WTI – ≈ 5,5 % iki ≈ 80,6 $; per 2026 m. Brent pabrango ≈ 45 %.",
+    "Irano kariuomenė pranešė, kad naktį prie Hormuzo sąsiaurio ant minų užplaukė septyni laivai.",
+    "Chevron akcija prieš prekybą kilo kartu su energetikos sektoriumi, aviakompanijų akcijos krito (American ≈ −2 %, Delta ≈ −1,7 %)."
+   ],
+   "context": "Saxo Bank ir Sparta Commodities analitikai pažymi, kad metų pabaigos maža prekyba gali padidinti kainų reakciją į geopolitines antraštes.",
+   "status": "media",
+   "sources": [
+    {
+     "name": "Irish Times (Reuters): nafta brangsta 5 % dėl pranešimų apie galimus smūgius Iranui",
+     "url": "https://www.irishtimes.com/business/markets/2026/12/31/oil-prices-jump-5-amid-reports-us-is-weighing-new-iran-strikes/",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "Al Jazeera: naftos kainų šuolis po pranešimų apie naujus smūgius Iranui",
+     "url": "https://aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+     "published": "2026-12-31"
+    },
+    {
+     "name": "StockTitan: rinkos tiesiogiai, gruodžio 31 d.",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026",
+     "published": "2026-12-31"
     }
    ]
   }
