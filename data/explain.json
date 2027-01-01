@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Paaiškinimai, kodėl pasikeitė aktyvų kainos. Raktas – TradingView simbolis. Pildo kasdienė užduotis (žr. TURINIO_GIDAS.md).",
  "items": {
   "NASDAQ:NVDA": {
@@ -596,35 +596,6 @@
      "name": "Yahoo Finance: rinkos tiesiogiai, gruodžio 30 d.",
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
      "published": "2026-12-30"
-    }
-   ]
-  },
-  "NASDAQ:ADBE": {
-   "date": "2026-12-10",
-   "direction": "down",
-   "move": "≈ −5,7 % gruodžio 9 d.; po valandų prekybos ≈ −5,6 % (196,55 $), gruodžio 10 d. prieš prekybą ≈ −6,5 %",
-   "headline": "2027 fin. m. pajamų prognozė ≈ 1 mlrd. $ mažesnė už lūkesčius",
-   "points": [
-    "IV fin. ketv. pajamos – 6,87 mlrd. $ (+11 %; lūkesčiai 6,83 mlrd. $), koreguotas EPS – 6,38 $ (lūkesčiai 6,33 $).",
-    "2027 fin. m. pajamų prognozė – 27,9–28,1 mlrd. $, analitikų vidurkis – 29,05 mlrd. $."
-   ],
-   "context": "Lapkritį akcija turėjo prasčiausią lapkričio mėnesį nuo 2008 m. (24/7 Wall St.).",
-   "status": "media",
-   "sources": [
-    {
-     "name": "Stock Analysis: Adobe prognozė nesiekia lūkesčių",
-     "url": "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/",
-     "published": "2026-12-09"
-    },
-    {
-     "name": "MyAllies: judintojai prieš prekybą",
-     "url": "https://news.apps.myallies.com/story/207678/premarket-market-movers-broadcom-beats-earnings-adobe-slumps-on-weak-guidance",
-     "published": "2026-12-10"
-    },
-    {
-     "name": "24/7 Wall St.: Adobe lapkritis",
-     "url": "https://247wallst.com/investing/2026/12/01/adobe-adbe-stock-just-had-its-worst-november-since-2008-buy-the-dip-before-earnings/",
-     "published": "2026-12-01"
     }
    ]
   },
